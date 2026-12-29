@@ -70,10 +70,6 @@ url: /hu/java/customizing-output/render-lafigures-png/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk PNG-t LaTeX-ből Java-ban
 
 ## Bevezetés
@@ -225,11 +221,3 @@ A: Ciklusba vonhatja a LaTeX sztringek gyűjteményét, ugyanazt a `PngFigureRen
 - [Java PDF generálás LaTeX-ből: Haladó konverziós beállítások az Aspose.TeX-szel](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [Hogyan rendereljünk LaTeX-et SVG-re Java-ban az Aspose.TeX segítségével](/tex/java/customizing-output/render-lafigures-svg/)
 - [Hogyan használjunk ZIP archívumokat bemenetként és kimenetként az Aspose.TeX Java-ban](/tex/java/zip-archives/zip-archives-input-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -88,10 +88,6 @@ url: /ar/java/advanced-io/stream-input-image-output/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل TeX إلى PNG باستخدام إدخال تدفق ومعالجة الطرفية في Java
 
 ## المقدمة
@@ -248,10 +244,3 @@ byte[][] result = device.getResult();
 - [كيفية تحميل ترخيص Aspose.TeX في Java – دليل خطوة بخطوة](/tex/java/managing-licenses/)
 - [تحويل TeX إلى PDF، تجاوز اسم المهمة وكتابة مخرجات الطرفية إلى ZIP في Java](/tex/java/customizing-output/override-job-name-zip/)
 - [تحويل LaTeX إلى PNG – معالجة ملفات إدخال LaTeX من أنظمة الملفات في Java](/tex/java/working-with-lainputs/file-system-input/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -80,10 +80,6 @@ url: /ru/java/converting-lato-images/png-conversion/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PNG из LaTeX в Java с Aspose.TeX
 
 ## Введение
@@ -257,10 +253,3 @@ new TeXJob("Your Input Directory" + "hello-world.ltx", new ImageDevice(), option
 - [Как загрузить лицензию Aspose.TeX в Java – пошаговое руководство](/tex/java/managing-licenses/)
 - [Конвертация LaTeX в PNG — расширенные параметры с Aspose.TeX для Java](/tex/java/converting-lato-images/advanced-png-conversion/)
 - [Создание изображений из TeX с Aspose.TeX для Java](/tex/java/advanced-io/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

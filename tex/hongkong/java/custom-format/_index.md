@@ -77,10 +77,6 @@ url: /zh-hant/java/custom-format/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中使用 Aspose.TeX 建立 TeX 格式
 
 ## 簡介
@@ -216,14 +212,8 @@ A: 為每種樣式建立獨立的格式物件，執行時根據文件目的選�
 **測試版本：** Aspose.TeX 24.12 for Java  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何在 Java 中建立自訂 TeX 格式並排版 TeX](/tex/java/custom-tex-formats/typesetting-custom-tex-formats/)
 - [如何建立格式 ─ 用於一致排版的 TeX 格式（Java）](/tex/java/custom-format/creating-custom-formats/)
 - [在 Java 中建立 PDF 文件 ─ 自訂 TeX 格式](/tex/java/custom-tex-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

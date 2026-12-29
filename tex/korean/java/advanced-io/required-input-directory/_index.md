@@ -56,10 +56,6 @@ url: /ko/java/advanced-io/required-input-directory/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 입력 디렉터리 설정 Java – Aspose.TeX for Java 가이드
 
 ## 소개
@@ -180,10 +176,3 @@ A5: 구매 페이지는 [here](https://purchase.aspose.com/buy)에서 방문하�
 - [Aspose.TeX와 함께 Java에서 ZIP 파일 읽기 – 완전 가이드](/tex/java/zip-archives/)
 - [LaTeX를 PNG로 변환 – Java에서 파일 시스템의 LaTeX 입력 파일 처리](/tex/java/working-with-lainputs/file-system-input/)
 - [Java에서 Aspose.TeX 라이선스 로드 방법 – 단계별 가이드](/tex/java/managing-licenses/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -72,10 +72,6 @@ url: /cs/net/advanced-formatting-and-customization/create-custom-tex-formats/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte vlastní formát LaTeX pomocí Aspose.TeX pro .NET
 
 ## Úvod
@@ -202,11 +198,3 @@ Po provedení těchto kroků nyní víte, jak **vytvořit vlastní formát LaTeX
 - [Jak vytvořit vlastní TeX formáty s Asprose.TeX pro .NET](/tex/net/custom-tex-formats/)
 - [Naučte se převádět TeX do PDF v .NET pomocí Aspose.TeX](/tex/net/pdf-output/typeset-tex-to-pdf/)
 - [Pokročilé formátování a přizpůsobení](/tex/net/advanced-formatting-and-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -80,10 +80,6 @@ url: /pl/java/working-with-lainputs/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generować PDF z LaTeX w Javie
 
 ## Wprowadzenie
@@ -187,11 +183,3 @@ A: Aspose.TeX obsługuje Java 8 i nowsze, w tym Java 11, 17 oraz nowsze wydania 
 - [Jak konwertować LaTeX na obrazy za pomocą Aspose.TeX for Java](/tex/java/advanced-io/)
 - [Tworzenie dokumentu PDF w Javie – niestandardowe formaty TeX](/tex/java/custom-tex-formats/)
 - [Jak odczytać TeX – ustaw katalog wejściowy – przewodnik Java z Aspose.TeX for Java](/tex/java/advanced-io/required-input-directory/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

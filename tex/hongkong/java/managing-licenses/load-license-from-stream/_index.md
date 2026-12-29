@@ -45,10 +45,6 @@ url: /zh-hant/java/managing-licenses/load-license-from-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從串流載入 Aspose TeX 授權（Java）
 
 ## 簡介
@@ -191,15 +187,8 @@ A: 授權檔案通常很小（<10 KB）。若遇到記憶體問題，請確保
 **測試環境：** Aspose.TeX for Java 24.11（撰寫時的最新版本）  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何在 Java 中載入 Aspose.TeX 授權 – 步驟指南](/tex/java/managing-licenses/)
 - [在 Java 中設定計量授權 Aspose.TeX](/tex/java/managing-licenses/set-metered-license/)
 - [在 Java 中從 TeX 建立 PDF – 外部串流排版](/tex/java/typesetting-tex-to-pdf/typeset-tex-to-pdf-external-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

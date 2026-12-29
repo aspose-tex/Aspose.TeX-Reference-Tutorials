@@ -50,10 +50,6 @@ url: /ja/java/typesetting-tex-to-xps/typeset-tex-to-xps-external-stream/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで外部ストリームを使用してTeXをXPSに変換する方法
 
 ## はじめに
@@ -210,10 +206,3 @@ A: はい、一時ライセンスは [temporary license request page](https://pu
 - [Tex を PDF に組版（外部ストリーム）](/tex/java/typesetting-tex-to-pdf/typeset-tex-to-pdf-external-stream/)
 - [Java でストリーム入力とターミナル処理を使用して TeX を PNG に変換](/tex/java/advanced-io/stream-input-image-output/)
 - [TeX の読み取り方法 – Aspose.TeX for Java を使用した入力ディレクトリ設定 Java ガイド](/tex/java/advanced-io/required-input-directory/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

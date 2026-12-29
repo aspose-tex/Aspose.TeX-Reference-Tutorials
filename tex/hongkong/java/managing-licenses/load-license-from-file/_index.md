@@ -48,10 +48,6 @@ url: /zh-hant/java/managing-licenses/load-license-from-file/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 授權管理：如何從檔案設定授權
 
 ## 簡介
@@ -168,10 +164,3 @@ A: 文件可於 [官方文件頁面](https://reference.aspose.com/tex/java/) 取
 - [在 Java 中為 Aspose.TeX 設定計量授權](/tex/java/managing-licenses/set-metered-license/)
 - [從串流載入授權](/tex/java/managing-licenses/load-license-from-stream/)
 - [授權管理](/tex/java/managing-licenses/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

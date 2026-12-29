@@ -39,10 +39,6 @@ url: /zh/net/job-output/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何编写输出 aspose.tex – 控制 Aspose.TeX 作业输出
 
 ## 介绍
@@ -127,10 +123,3 @@ Aspose.TeX 使您能够简化工作流，本教程旨在让过程既有趣又易
 - [捕获控制台输出 C# – 覆盖作业名称并写入磁盘](/tex/net/job-output/override-job-name-disk-output-csharp/)
 - [将 TeX 转换为 PDF 并覆盖作业名称 – 写入 ZIP (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
 - [使用 Aspose.TeX for .NET 的逐步 PDF 输出](/tex/net/pdf-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

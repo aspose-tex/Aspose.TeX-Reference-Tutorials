@@ -55,10 +55,6 @@ url: /ko/net/custom-tex-formats/create-custom-tex-formats/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 형식으로 tex 문서 생성하는 방법
 
 현대 .NET 개발에서 **tex document generation**은 외부 LaTeX 설치에 의존하지 않고 고품질 조판 출력을 생성하는 강력한 방법입니다. Aspose.TeX for .NET은 완전한 제어를 제공합니다: **create custom tex format**을 만들고, 엔진을 전용 입력 폴더에 지정하며, XPS, PDF, PNG 또는 기타 장치로 내보낼 수 있습니다—모두 간단한 C# 코드로 수행됩니다.
@@ -199,11 +195,3 @@ Aspose.TeX for .NET은 **tex document generation**을 위한 **견고하고 고�
 - [Aspose.TeX API를 사용하여 TeX 파일 스트림 가져오기 (C#) - 필수 입력 디렉터리](/tex/net/advanced-io/required-input-directory-csharp/)
 - [Aspose.TeX for .NET으로 PDF 만들기 – 단계별 가이드](/tex/net/pdf-output/)
 - [XPS 문서 만들기 .NET – Aspose.TeX for .NET으로 TeX를 XPS 출력으로 변환](/tex/net/xps-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

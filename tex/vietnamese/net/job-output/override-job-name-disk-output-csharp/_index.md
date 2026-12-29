@@ -37,10 +37,6 @@ url: /vi/net/job-output/override-job-name-disk-output-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Ghi lại Đầu ra Console C# – Ghi đè Tên Job và Ghi vào Đĩa
 
 Trong hướng dẫn từng bước này, bạn sẽ khám phá **cách ghi lại đầu ra console C#** khi sử dụng Aspose.TeX cho .NET. Bằng cách ghi đè tên job và chuyển luồng terminal vào một tệp, bạn sẽ có tên tệp xác định, dễ dàng tổng hợp log, và nền tảng vững chắc cho các pipeline CI/CD hoặc các kịch bản xử lý batch.
@@ -182,11 +178,3 @@ Bây giờ bạn đã có một mẫu hoàn chỉnh, sẵn sàng cho môi trư�
 - [Chuyển đổi TeX sang PDF và Ghi đè Tên Job – Ghi Đầu ra vào ZIP (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
 - [Nhập và Xuất nâng cao Aspose.TeX](/tex/net/advanced-io/)
 - [Chỉ định Thư mục Đầu vào Yêu cầu cho Aspose.TeX (C#)](/tex/net/advanced-io/required-input-directory-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

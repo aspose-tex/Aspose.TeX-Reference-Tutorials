@@ -42,10 +42,6 @@ url: /zh-hant/net/licensing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 載入 Aspose.TeX 授權 – 管理 Aspose.TeX 授權
 
 ## 簡介
@@ -135,9 +131,3 @@ Aspose.TeX 支援 **30 多種輸入與輸出格式**（包括 PDF、PNG、SVG �
 - [載入授權 C# – 從檔案載入 Aspose.TeX 授權](/tex/net/licensing/load-license-from-file-csharp/)
 - [如何在 Aspose.TeX 中從串流載入授權 (C#)](/tex/net/licensing/load-license-from-stream-csharp/)
 - [如何為 Aspose.TeX 設定授權 (C#)](/tex/net/licensing/set-metered-license-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

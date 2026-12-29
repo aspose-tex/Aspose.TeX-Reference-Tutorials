@@ -38,10 +38,6 @@ url: /vi/net/licensing/load-license-from-stream-csharp/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đặt Giấy Phép Từ Luồng trong Aspose.TeX (C#)
 
 ## Giới thiệu
@@ -172,9 +168,3 @@ Bạn đã biết **how to set license** cho Aspose.TeX từ một luồng bằn
 - [Tải Giấy Phép C# – Tải Giấy Phép Aspose.TeX từ Tệp](/tex/net/licensing/load-license-from-file-csharp/)
 - [Tải Giấy Phép Aspose.TeX – Quản lý Giấy Phép Aspose.TeX](/tex/net/licensing/)
 - [Cách Đặt Giấy Phép cho Aspose.TeX (C#)](/tex/net/licensing/set-metered-license-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

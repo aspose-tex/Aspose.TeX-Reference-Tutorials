@@ -57,10 +57,6 @@ url: /nl/net/custom-tex-formats/create-custom-tex-formats/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe tex-documentgeneratie met formaat in .NET uit te voeren
 
 In moderne .NET-ontwikkeling is **tex document generation** een krachtige manier om hoogwaardige typeset-uitvoer te produceren zonder afhankelijk te zijn van externe LaTeX‑installaties. Aspose.TeX for .NET geeft je volledige controle: je kunt **create custom tex format**, wijst de engine op een speciale invoermap, en exporteert naar XPS, PDF, PNG of andere apparaten — allemaal vanuit eenvoudige C#‑code.
@@ -201,11 +197,3 @@ Aspose.TeX for .NET levert een **robust, high‑performance solution for tex doc
 - [TeX-bestandstream ophalen (C#) met Aspose.TeX API Vereiste invoermap](/tex/net/advanced-io/required-input-directory-csharp/)
 - [Hoe PDF te maken met Aspose.TeX for .NET – Stap voor stap](/tex/net/pdf-output/)
 - [Hoe XPS-document te maken .NET – Converteer TeX naar XPS-output met Aspose.TeX for .NET](/tex/net/xps-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

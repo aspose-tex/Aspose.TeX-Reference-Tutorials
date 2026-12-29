@@ -50,10 +50,6 @@ url: /hu/java/customizing-output/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # LaTeX renderelése SVG-ként: a TeX kimenet testreszabása az Aspose.TeX for Java-ban
 
 ## Bevezetés
@@ -172,10 +168,3 @@ Tanuld meg, hogyan rendereld a LaTeX matematikai egyenleteket SVG-re Java-ban az
 - [TeX konvertálása PDF-re, Feladatnév felülírása és terminál kimenet írása ZIP-be Java-ban](/tex/java/customizing-output/override-job-name-zip/)
 - [Hogyan rögzítsük a konzol kimenetet és felülírjuk a feladatnevet Java-ban](/tex/java/customizing-output/override-job-name-disk/)
 - [Hogyan használjunk ZIP archívumokat bemenethez és kimenethez az Aspose.TeX Java-ban](/tex/java/zip-archives/zip-archives-input-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

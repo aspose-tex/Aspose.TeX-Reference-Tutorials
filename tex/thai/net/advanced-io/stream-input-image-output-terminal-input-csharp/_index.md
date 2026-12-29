@@ -50,10 +50,6 @@ url: /th/net/advanced-io/stream-input-image-output-terminal-input-csharp/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง latex เป็นภาพ – แปลง TeX เป็น PNG ใน C#
 
 ในบทแนะนำเชิงลึกนี้ คุณจะ **render latex to image** จากสตริงแหล่งที่มาของ TeX โดยใช้ Aspose.TeX สำหรับ C# ไม่ว่าคุณจะต้องการฝังสูตรคณิตศาสตร์ในหน้าเว็บ, สร้างภาพตัวอย่างในบริการคลาวด์, หรืออัตโนมัติการสร้างรายงาน เราจะพาคุณผ่านการจัดการสตรีม, การกำหนดค่าการส่งออกภาพ, และการจับอินพุตจากเทอร์มินัล — ทั้งหมดโดยไม่ต้องสัมผัสระบบไฟล์
@@ -178,11 +174,3 @@ A: คุณสามารถขอรับใบอนุญาตชั่�
 - [แปลง LaTeX เป็น PNG ด้วย Aspose.TeX สำหรับ .NET – ประมวลผลไฟล์ระบบและอินพุต ZIP](/tex/net/file-input-output/required-inputs-from-filesystem-and-zip/)
 - [เรนเดอร์ LaTeX เป็น PNG ด้วย Aspose.TeX (C#)](/tex/net/render-latex-figures/png-latex-figure-renderer-csharp/)
 - [การแปลง LaTeX เป็น PDF ด้วย Aspose.TeX ใน .NET – 2 วิธีง่าย](/tex/net/latex-conversion/to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

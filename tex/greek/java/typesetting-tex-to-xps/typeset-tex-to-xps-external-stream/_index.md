@@ -52,10 +52,6 @@ url: /el/java/typesetting-tex-to-xps/typeset-tex-to-xps-external-stream/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μετατρέψετε TeX σε XPS σε Java με εξωτερική ροή
 
 ## Εισαγωγή
@@ -213,10 +209,3 @@ try {
 - [Τυποποίηση Tex σε Pdf με Εξωτερική Ροή](/tex/java/typesetting-tex-to-pdf/typeset-tex-to-pdf-external-stream/)
 - [Μετατροπή TeX σε PNG με Είσοδο Ροής και Διαχείριση Τερματικού σε Java](/tex/java/advanced-io/stream-input-image-output/)
 - [Πώς να Διαβάσετε TeX – Ορισμός Καταλόγου Εισόδου Οδηγός Java με Aspose.TeX for Java](/tex/java/advanced-io/required-input-directory/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

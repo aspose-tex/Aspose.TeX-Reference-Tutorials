@@ -50,10 +50,6 @@ url: /hu/java/customizing-output/override-job-name-zip/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF dokumentum létrehozása TeX‑ből és naplók ZIP‑be csomagolása Java‑ban
 
 ## Bevezetés
@@ -214,13 +210,6 @@ Most már látta, hogyan **hozhat létre PDF dokumentumot TeX‑ből**, hogyan f
 **Tesztelve:** Aspose.TeX for Java 24.11 (a legújabb a írás időpontjában)  
 **Szerző:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 // Finalize the output ZIP archive
 ((OutputZipDirectory) options.getOutputWorkingDirectory()).finish();
@@ -231,11 +220,3 @@ Most már látta, hogyan **hozhat létre PDF dokumentumot TeX‑ből**, hogyan f
 - [ZIP archívum létrehozása Java‑ban az Aspose.TeX‑szel – Teljes útmutató](/tex/java/zip-archives/)
 - [Java PDF generálása LaTeX‑ből: fejlett konverziós beállítások az Aspose.TeX‑szel](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [Hogyan töltse be az Aspose.TeX licencet Java‑ban – Lépésről‑lépésre útmutató](/tex/java/managing-licenses/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

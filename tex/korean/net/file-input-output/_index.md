@@ -52,10 +52,6 @@ url: /ko/net/file-input-output/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.TeX로 XPS 만들기 – 파일 입력 및 출력
 
 ## 소개
@@ -161,11 +157,3 @@ doc.Save("sample.xps", SaveFormat.Xps);
 - [Aspose.TeX를 사용한 .NET에서 TeX를 XPS로 변환하는 방법](/tex/net/xps-output/typeset-tex-to-xps/)
 - [C# XPS 문서 만들기 – Aspose.TeX와 함께 LaTeX를 XPS로](/tex/net/latex-conversion/to-xps/)
 - [Aspose.TeX API 사용하여 TeX 파일 스트림 가져오기 (C#) – 필요한 입력 디렉터리](/tex/net/advanced-io/required-input-directory-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -39,10 +39,6 @@ url: /ko/net/job-output/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose.tex 출력 작성 방법 – Aspose.TeX 작업 출력 제어
 
 ## 소개
@@ -127,10 +123,3 @@ Aspose.TeX for .NET을 사용하여 작업 이름을 재정의하고 터미널 �
 - [콘솔 출력 캡처 C# – 작업 이름 재정의 및 디스크에 출력 쓰기](/tex/net/job-output/override-job-name-disk-output-csharp/)
 - [TeX를 PDF로 변환하고 작업 이름 재정의 – ZIP에 출력 쓰기 (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
 - [Aspose.TeX for .NET을 사용한 단계별 PDF 출력](/tex/net/pdf-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ url: /zh-hant/java/customizing-output/override-job-name-zip/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中從 TeX 建立 PDF 文件並壓縮日誌
 
 ## 簡介
@@ -222,11 +218,3 @@ A: 請前往 [Aspose.TeX forum](https://forum.aspose.com/c/tex/47) 取得社群�
 - [在 Java 中使用 Aspose.TeX 建立 ZIP 壓縮檔 – 完整指南](/tex/java/zip-archives/)
 - [Java 產生 LaTeX PDF：使用 Aspose.TeX 的進階轉換選項](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [如何在 Java 中載入 Aspose.TeX 授權 – 步驟說明](/tex/java/managing-licenses/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

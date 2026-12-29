@@ -47,10 +47,6 @@ url: /vi/java/managing-licenses/load-license-from-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải giấy phép Aspose TeX từ Stream trong Java
 
 ## Giới thiệu
@@ -193,15 +189,8 @@ Có câu hỏi hoặc cần hỗ trợ? Truy cập [Aspose.TeX Forum](https://fo
 **Kiểm thử với:** Aspose.TeX for Java 24.11 (phiên bản mới nhất tại thời điểm viết)  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách tải giấy phép Aspose.TeX trong Java – Hướng dẫn từng bước](/tex/java/managing-licenses/)
 - [Đặt giấy phép Metered cho Aspose.TeX trong Java](/tex/java/managing-licenses/set-metered-license/)
 - [Tạo PDF từ TeX trong Java – Đánh máy Stream bên ngoài](/tex/java/typesetting-tex-to-pdf/typeset-tex-to-pdf-external-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

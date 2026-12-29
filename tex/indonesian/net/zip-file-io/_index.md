@@ -41,10 +41,6 @@ url: /id/net/zip-file-io/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Arsip Zip dan Membaca File ZIP dengan Aspose.TeX
 
 ## Pendahuluan
@@ -144,11 +140,3 @@ A: Menggunakan model per‑pengembang atau per‑server; versi percobaan gratis 
 - [Buat Dokumen XPS dengan Aspose.TeX – Input dan Output File](/tex/net/file-input-output/)
 - [Cara Mengonversi PDF TeX Menggunakan File Zip dengan Aspose.TeX untuk .NET](/tex/net/zip-file-io/zip-files-aspose-tex/)
 - [Konversi LaTeX ke PNG – Bekerja dengan Input Sistem File & ZIP di Aspose.TeX untuk .NET](/tex/net/file-input-output/required-inputs-from-filesystem-and-zip/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

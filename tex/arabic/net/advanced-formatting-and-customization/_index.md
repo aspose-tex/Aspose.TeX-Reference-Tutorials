@@ -73,10 +73,6 @@ url: /ar/net/advanced-formatting-and-customization/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ماكرو LaTeX مخصص في .NET – دليل TeX المتقدم
 
 في هذا البرنامج التعليمي ستكتشف كيفية **إنشاء ماكرو LaTeX مخصص** باستخدام مكتبة Aspose.TeX لـ .NET. سواء كنت تنتج أوراقًا أكاديمية، أو أدلة تقنية، أو قوالب تقارير مخصصة، فإن إتقان إنشاء الماكرو يتيح لك تضمين منطق تنسيق قابل لإعادة الاستخدام مباشرةً من كود C# أو VB.NET الخاص بك. ستتعرف أيضًا على كيفية تنسيق الأقسام، وإضافة حزم إضافية، والحفاظ على كفاءة الذاكرة في كامل خط الأنابيب.
@@ -160,10 +156,3 @@ weight: 20
 - [إنشاء تنسيقات TeX مخصصة في .NET](/tex/net/custom-tex-formats/create-custom-tex-formats/)
 - [إخراج PDF خطوة بخطوة باستخدام Aspose.TeX لـ .NET](/tex/net/pdf-output/typeset-tex-to-pdf/)
 - [تصيير رياضيات LaTeX باستخدام Aspose.TeX](/tex/net/render-latex-math/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

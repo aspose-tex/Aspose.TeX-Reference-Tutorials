@@ -67,10 +67,6 @@ url: /ru/net/job-output/override-job-name-zip-output-csharp/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как конвертировать TeX в PDF и переопределить имя задания – записать вывод в ZIP (C#)
 
 В этом учебнике вы узнаете **как конвертировать tex в pdf**, одновременно переопределяя имя задания и захватывая вывод терминала внутри ZIP‑архива. Aspose.TeX для .NET упрощает создание PDF из TeX, предоставляя полный контроль над конфигурацией задания и обработкой вывода. Независимо от того, автоматизируете ли вы генерацию отчетов или создаёте конвейер публикаций на основе TeX, приведённые ниже шаги помогут превратить обычный TeX‑файл в готовый к использованию PDF, хранящийся в ZIP‑контейнере.
@@ -208,14 +204,8 @@ new TeXJob("hello-world", new PdfDevice(), options).Run();
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Похожие учебники
 
 - [Как записать вывод — управление выводом задания Aspose.TeX](/tex/net/job-output/)
 - [Capture Console Output C# – Переопределить имя задания и записать вывод на диск](/tex/net/job-output/override-job-name-disk-output-csharp/)
 - [Пошаговый вывод PDF с использованием Aspose.TeX для .NET](/tex/net/pdf-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -73,10 +73,6 @@ url: /hu/net/advanced-formatting-and-customization/create-custom-tex-formats/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyedi LaTeX formátum létrehozása az Aspose.TeX for .NET segítségével
 
 ## Bevezetés
@@ -203,11 +199,3 @@ A fenti lépések követésével most már tudja, hogyan **create custom LaTeX f
 - [How to Create TeX Custom Formats with Asprose.TeX for .NET](/tex/net/custom-tex-formats/)
 - [Learn How to Convert TeX to PDF in .NET using Aspose.TeX](/tex/net/pdf-output/typeset-tex-to-pdf/)
 - [Advanced Formatting And Customization](/tex/net/advanced-formatting-and-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

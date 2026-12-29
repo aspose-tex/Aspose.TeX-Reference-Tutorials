@@ -41,10 +41,6 @@ url: /cs/net/zip-file-io/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření zip archivu a čtení ZIP souborů pomocí Aspose.TeX
 
 ## Úvod
@@ -142,11 +138,3 @@ A: Jedná se o model na vývojáře nebo server; pro hodnocení je k dispozici b
 - [Vytvoření XPS dokumentu s Aspose.TeX – Vstup a výstup souborů](/tex/net/file-input-output/)
 - [Jak převést TeX PDF pomocí Zip souborů s Aspose.TeX pro .NET](/tex/net/zip-file-io/zip-files-aspose-tex/)
 - [Převod LaTeX na PNG – Práce se souborovým systémem a ZIP vstupy v Aspose.TeX pro .NET](/tex/net/file-input-output/required-inputs-from-filesystem-and-zip/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

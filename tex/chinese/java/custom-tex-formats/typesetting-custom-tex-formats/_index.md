@@ -77,10 +77,6 @@ url: /zh/java/custom-tex-formats/typesetting-custom-tex-formats/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用自定义 TeX 格式从 tex 生成 pdf
 
 如果您需要在 Java 应用程序中**从 tex 生成 pdf**并排版 TeX，Aspose.TeX 提供了一种简洁、高性能的方式来处理自定义 TeX 格式文件。在本教程中，您将了解如何设置环境、加载自己的 `.fmt` 文件，并运行生成 PDF（或 XPS）输出的 TeX 作业。无论您是构建科学出版工具还是动态报告生成器，下面的步骤都能帮助您快速上手。
@@ -241,14 +237,8 @@ A: 可以。为每个 `.fmt` 文件实例化单独的 `FormatProvider`，并将�
 **测试环境：** Aspose.TeX for Java 24.10  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [使用 Aspose.TeX 在 Java 中创建自定义 TeX 格式](/tex/java/custom-format/)
 - [如何在 Java 中加载 Aspose.TeX 许可证 – 步骤指南](/tex/java/managing-licenses/)
 - [如何在 Java 中从 TeX 生成 PDF – Java PDF 转换](/tex/java/typesetting-tex-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

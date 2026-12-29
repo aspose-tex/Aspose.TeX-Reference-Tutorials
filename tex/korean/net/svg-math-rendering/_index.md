@@ -50,10 +50,6 @@ url: /ko/net/svg-math-rendering/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # LaTeX에서 SVG 생성: SVG를 이용한 수학 렌더링
 
 ## 소개
@@ -174,10 +170,3 @@ A: 예—LaTeX 문자열 컬렉션을 순회하면서 각각을 별도의 SVG �
 - [Aspose.TeX와 함께 .NET에서 LaTeX를 SVG로 만들기 – 쉬운 가이드](/tex/net/latex-conversion/to-svg/)
 - [Aspose.TeX로 LaTeX를 SVG로 렌더링 (C#)](/tex/net/render-latex-figures/svg-latex-figure-renderer-csharp/)
 - [Aspose.TeX로 LaTeX 수학 렌더링](/tex/net/render-latex-math/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

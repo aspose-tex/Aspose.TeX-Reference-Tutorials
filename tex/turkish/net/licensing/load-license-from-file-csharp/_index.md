@@ -48,10 +48,6 @@ url: /tr/net/licensing/load-license-from-file-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Aspose.TeX lisansını yükleme – aspose.tex lisansını yükle
 
 ## Giriş
@@ -164,11 +160,3 @@ Console.WriteLine("License set successfully.");
 - [Aspose.TeX Lisansını Yükle – Aspose.TeX Lisanslarını Yönet](/tex/net/licensing/)
 - [Aspose.TeX'te Akıştan Lisans Yükleme (C#)](/tex/net/licensing/load-license-from-stream-csharp/)
 - [Aspose.TeX için Lisans Ayarlama (C#)](/tex/net/licensing/set-metered-license-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

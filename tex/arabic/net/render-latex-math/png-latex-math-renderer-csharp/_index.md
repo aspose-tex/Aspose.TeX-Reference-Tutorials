@@ -38,10 +38,6 @@ url: /ar/net/render-latex-math/png-latex-math-renderer-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير LaTeX كـ PNG باستخدام Aspose.TeX (C#)
 
 في هذا الدليل الشامل ستتعلم **كيفية تصدير LaTeX كـ PNG** باستخدام مكتبة Aspose.TeX لـ .NET. سواءً كنت تبني مولد تقارير علمية، أو منصة تعليم إلكتروني، أو خدمة مخصصة لعرض المعادلات، فإن تحويل رياضيات LaTeX إلى صور PNG واضحة هو طلب شائع. سنستعرض كل خطوة — من ضبط خيارات العرض إلى حفظ الصورة النهائية — لتتمكن من دمج عرض LaTeX في تطبيقات C# الخاصة بك بثقة.
@@ -174,14 +170,7 @@ e^x = x^{\color{red}0} + x^{\color{red}1} + \frac{x^{\color{red}2}}{2} + \frac{x
 **تم الاختبار مع:** Aspose.TeX 24.11 for .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 - [تحويل LaTeX إلى PNG – العمل مع مدخلات نظام الملفات وZIP في Aspose.TeX لـ .NET](/tex/net/file-input-output/required-inputs-from-filesystem-and-zip/)
 - [عرض LaTeX إلى PNG باستخدام Aspose.TeX (C#)](/tex/net/render-latex-figures/png-latex-figure-renderer-csharp/)
 - [latex إلى pdf .net – طريقتان سهلتان مع Aspose.TeX](/tex/net/latex-conversion/to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

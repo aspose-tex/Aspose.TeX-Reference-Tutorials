@@ -47,10 +47,6 @@ url: /th/java/converting-lato-xps/simple-xps-conversion/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแปลงขั้นตอนต่อขั้นตอน – Java สร้างใบแจ้งหนี้ที่พิมพ์ได้: จาก LaTeX ไปยังรูปแบบ XPS
 
 ## บทนำ
@@ -230,9 +226,3 @@ A: เอกสาร API ครบถ้วนพร้อมให้บริ
 - [วิธีการแปลง LaTeX เป็น XPS ใน Java ด้วย Aspose.TeX](/tex/java/converting-lato-xps/advanced-xps-conversion/)
 - [Java สร้าง PDF จาก LaTeX: ตัวเลือกการแปลงขั้นสูงด้วย Aspose.TeX](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [วิธีโหลดใบอนุญาต Aspose.TeX ใน Java – คู่มือขั้นตอนต่อขั้นตอน](/tex/java/managing-licenses/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

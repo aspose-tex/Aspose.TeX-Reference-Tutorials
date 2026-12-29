@@ -32,10 +32,6 @@ url: /nl/net/latex-conversion/to-xps/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # LaTeX naar XPS in .NET – Gemakkelijke conversie met Aspose.TeX
 
 ## Introductie
@@ -270,10 +266,3 @@ Door deze stappen te volgen, heb je nu een volledige, productie‑klare workflow
 - [Hoe LaTeX naar XPS te converteren in .NET – Gemakkelijke conversie met Aspose.TeX](/tex/net/latex-conversion/to-xps/)
 - [Hoe TeX naar XPS-output te converteren met Aspose.TeX voor .NET](/tex/net/xps-output/)
 - [XPS‑document maken met Aspose.TeX – Bestandsinvoer en -uitvoer](/tex/net/file-input-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

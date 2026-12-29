@@ -74,10 +74,6 @@ url: /id/net/advanced-formatting-and-customization/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Makro LaTeX Kustom di .NET – Panduan TeX Lanjutan
 
 Dalam tutorial ini Anda akan menemukan cara **membuat makro LaTeX kustom** dengan pustaka Aspose.TeX untuk .NET. Baik Anda menghasilkan makalah akademik, manual teknis, atau templat laporan khusus, menguasai pembuatan makro memungkinkan Anda menyematkan logika pemformatan yang dapat digunakan kembali langsung dari kode C# atau VB.NET Anda. Anda juga akan melihat cara menata bagian, menambahkan paket ekstra, dan menjaga seluruh alur kerja tetap efisien memori.
@@ -161,11 +157,3 @@ A: Aspose.TeX dapat menangani dokumen yang melebihi 2 GB ketika streaming diak
 - [Membuat Format TeX Kustom di .NET](/tex/net/custom-tex-formats/create-custom-tex-formats/)
 - [Output PDF Langkah demi Langkah Menggunakan Aspose.TeX untuk .NET](/tex/net/pdf-output/typeset-tex-to-pdf/)
 - [Render Matematika LaTeX dengan Aspose.TeX](/tex/net/render-latex-math/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

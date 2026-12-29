@@ -51,10 +51,6 @@ url: /nl/java/managing-licenses/load-license-from-file/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java licentiebeheer: hoe licentie instellen vanuit bestand
 
 ## Inleiding
@@ -171,11 +167,3 @@ U heeft nu **java licentiebeheer** voor Aspose.TeX onder de knie: het initialise
 - [Metered licentie instellen voor Aspose.TeX in Java](/tex/java/managing-licenses/set-metered-license/)
 - [Licentie laden vanuit stream](/tex/java/managing-licenses/load-license-from-stream/)
 - [Licenties beheren](/tex/java/managing-licenses/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

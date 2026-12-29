@@ -80,10 +80,6 @@ url: /ar/java/custom-format/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء تنسيق TeX في Java باستخدام Aspose.TeX
 
 ## مقدمة
@@ -219,15 +215,8 @@ weight: 24
 **تم الاختبار مع:** Aspose.TeX 24.12 for Java  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية إنشاء تنسيق TeX مخصص وتنسيق TeX في Java](/tex/java/custom-tex-formats/typesetting-custom-tex-formats/)
 - [كيفية إنشاء تنسيق - تنسيقات TeX لتنسيق ثابت في Java](/tex/java/custom-format/creating-custom-formats/)
 - [إنشاء مستند PDF Java – تنسيقات TeX مخصصة](/tex/java/custom-tex-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

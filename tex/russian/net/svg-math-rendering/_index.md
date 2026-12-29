@@ -51,10 +51,6 @@ url: /ru/net/svg-math-rendering/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать SVG из LaTeX: визуализация математики с помощью SVG
 
 ## Введение
@@ -171,10 +167,3 @@ A: Да — вы можете перебрать коллекцию строк L
 - [Создать SVG из LaTeX в .NET с Aspose.TeX – Простое руководство](/tex/net/latex-conversion/to-svg/)
 - [Рендеринг LaTeX в SVG с Aspose.TeX (C#)](/tex/net/render-latex-figures/svg-latex-figure-renderer-csharp/)
 - [Рендеринг LaTeX‑математики с Aspose.TeX](/tex/net/render-latex-math/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

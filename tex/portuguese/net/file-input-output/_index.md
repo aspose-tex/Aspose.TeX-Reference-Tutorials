@@ -53,10 +53,6 @@ url: /pt/net/file-input-output/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar XPS com Aspose.TeX – entrada e saída de arquivos
 
 ## Introdução
@@ -162,11 +158,3 @@ doc.Save("sample.xps", SaveFormat.Xps);
 - [Como converter TeX para XPS em .NET com Aspose.TeX](/tex/net/xps-output/typeset-tex-to-xps/)
 - [Criar documento XPS C# – LaTeX para XPS com Aspose.TeX](/tex/net/latex-conversion/to-xps/)
 - [Obter fluxo de arquivo TeX (C#) usando a API Aspose.TeX – Diretório de entrada necessário](/tex/net/advanced-io/required-input-directory-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

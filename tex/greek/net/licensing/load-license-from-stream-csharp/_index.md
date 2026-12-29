@@ -38,10 +38,6 @@ url: /el/net/licensing/load-license-from-stream-csharp/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε άδεια από ροή στο Aspose.TeX (C#)
 
 ## Εισαγωγή
@@ -172,9 +168,3 @@ Console.WriteLine("License set successfully.");
 - [Φόρτωση Άδειας C# – Φόρτωση Άδειας Aspose.TeX από Αρχείο](/tex/net/licensing/load-license-from-file-csharp/)
 - [Φόρτωση Άδειας Aspose.TeX – Διαχείριση Αδειών Aspose.TeX](/tex/net/licensing/)
 - [Πώς να ορίσετε άδεια για Aspose.TeX (C#)](/tex/net/licensing/set-metered-license-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

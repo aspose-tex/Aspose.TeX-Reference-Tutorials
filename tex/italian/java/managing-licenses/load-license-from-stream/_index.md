@@ -47,10 +47,6 @@ url: /it/java/managing-licenses/load-license-from-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Carica la licenza Aspose TeX da uno stream in Java
 
 ## Introduzione
@@ -192,15 +188,8 @@ Hai domande o hai bisogno di assistenza? Visita il [Forum Aspose.TeX](https://fo
 **Testato con:** Aspose.TeX for Java 24.11 (latest at time of writing)  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Come caricare la licenza Aspose.TeX in Java – Guida passo‑passo](/tex/java/managing-licenses/)
 - [Imposta licenza a consumo per Aspose.TeX in Java](/tex/java/managing-licenses/set-metered-license/)
 - [Crea PDF da TeX in Java – Tipografia con stream esterno](/tex/java/typesetting-tex-to-pdf/typeset-tex-to-pdf-external-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

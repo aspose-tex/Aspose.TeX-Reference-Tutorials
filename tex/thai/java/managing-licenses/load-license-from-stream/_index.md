@@ -47,10 +47,6 @@ url: /th/java/managing-licenses/load-license-from-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โหลดใบอนุญาต Aspose TeX จาก Stream ใน Java
 
 ## บทนำ
@@ -191,15 +187,8 @@ A: License files are typically small (<10 KB). If you encounter memory issues,
 **ทดสอบกับ:** Aspose.TeX for Java 24.11 (latest at time of writing)  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีโหลดใบอนุญาต Aspose.TeX ใน Java – คู่มือขั้นตอน](/tex/java/managing-licenses/)
 - [ตั้งค่าใบอนุญาต Metered สำหรับ Aspose.TeX ใน Java](/tex/java/managing-licenses/set-metered-license/)
 - [สร้าง PDF จาก TeX ใน Java – Typesetting ด้วย Stream ภายนอก](/tex/java/typesetting-tex-to-pdf/typeset-tex-to-pdf-external-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

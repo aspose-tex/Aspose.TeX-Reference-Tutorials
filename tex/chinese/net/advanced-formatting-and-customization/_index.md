@@ -71,10 +71,6 @@ url: /zh/net/advanced-formatting-and-customization/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中创建自定义 LaTeX 宏 – 高级 TeX 指南
 
 在本教程中，您将学习如何使用 Aspose.TeX for .NET 库**创建自定义 LaTeX 宏**。无论是撰写学术论文、技术手册，还是定制报告模板，掌握宏的创建都能让您直接在 C# 或 VB.NET 代码中嵌入可复用的格式化逻辑。您还将看到如何为章节设置样式、引入额外的宏包，以及保持整个流水线的内存高效。
@@ -158,11 +154,3 @@ A: 在启用流式模式时，Aspose.TeX 可处理超过 2 GB 的文档，因�
 - [在 .NET 中创建自定义 TeX 格式](/tex/net/custom-tex-formats/create-custom-tex-formats/)
 - [使用 Aspose.TeX for .NET 的逐步 PDF 输出](/tex/net/pdf-output/typeset-tex-to-pdf/)
 - [使用 Aspose.TeX 渲染 LaTeX 数学](/tex/net/render-latex-math/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

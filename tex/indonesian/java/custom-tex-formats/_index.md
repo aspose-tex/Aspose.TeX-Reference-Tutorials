@@ -61,10 +61,6 @@ url: /id/java/custom-tex-formats/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghasilkan PDF di Java dengan format TeX khusus menggunakan Aspose.TeX
 
 ## Pendahuluan
@@ -175,11 +171,3 @@ A: Tentu saja. Muat setiap format secara berurutan atau gabungkan menjadi satu `
 - [Penataan Format Tex Kustom](/tex/java/custom-tex-formats/typesetting-custom-tex-formats/)
 - [Membuat Format Kustom](/tex/java/custom-format/creating-custom-formats/)
 - [Penataan Tex ke PDF](/tex/java/typesetting-tex-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

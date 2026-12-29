@@ -56,10 +56,6 @@ url: /ar/net/custom-tex-formats/create-custom-tex-formats/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مستندات tex مع تنسيق في .NET
 
 في تطوير .NET الحديث، **إنشاء مستندات tex** هو طريقة قوية لإنتاج مخرجات مطبوعة عالية الجودة دون الاعتماد على تثبيتات LaTeX الخارجية. توفر لك Aspose.TeX for .NET تحكمًا كاملاً: يمكنك **إنشاء تنسيق tex مخصص**، وتوجيه المحرك إلى مجلد إدخال مخصص، وتصدير إلى XPS أو PDF أو PNG أو غيرها من الأجهزة — كل ذلك من خلال كود C# بسيط.
@@ -193,11 +189,3 @@ A: نعم. أي تعديل على الماكرو أو إعدادات المحر�
 - [الحصول على تدفق ملف TeX (C#) باستخدام Aspose.TeX API دليل الإدخال المطلوب](/tex/net/advanced-io/required-input-directory-csharp/)
 - [كيفية إنشاء PDF باستخدام Aspose.TeX for .NET – خطوة بخطوة](/tex/net/pdf-output/)
 - [كيفية إنشاء مستند XPS في .NET – تحويل TeX إلى مخرجات XPS باستخدام Aspose.TeX for .NET](/tex/net/xps-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

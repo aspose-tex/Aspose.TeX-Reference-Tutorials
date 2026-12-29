@@ -37,10 +37,6 @@ url: /ar/net/pdf-output/typeset-tex-to-pdf/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل TeX إلى PDF في .NET
 
 ## مقدمة
@@ -252,10 +248,3 @@ A: نعم، يدعم المحرك Unicode بالكامل واللغات RTL مث
 - [latex إلى pdf .net – طريقتان سهلتان مع Aspose.TeX](/tex/net/latex-conversion/to-pdf/)
 - [كيفية تحويل TeX إلى مخرجات XPS باستخدام Aspose.TeX لـ .NET](/tex/net/xps-output/)
 - [تحويل TeX إلى PDF وتجاوز اسم المهمة – كتابة الإخراج إلى ZIP (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ar/net/file-input-output/filesystem-input-xps-output/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء XPS من TeX باستخدام أنظمة الملفات – Aspose.TeX لـ .NET
 
 ## المقدمة
@@ -155,10 +151,3 @@ options.TerminalOut.Writer.WriteLine();
 **آخر تحديث:** 2026-03-26  
 **تم الاختبار مع:** Aspose.TeX 24.11 لـ .NET (أحدث نسخة وقت الكتابة)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ schemas:
       rendering engine.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Convert TeX to XPS in .NET with Aspose.TeX
 
 ## Introduction
@@ -179,17 +175,8 @@ A: No external TeX distribution is required; Aspose.TeX contains its own renderi
 **Tested With:** Aspose.TeX 24.11 for .NET  
 **Author:** Aspose  
 
-
-
 ## Related Tutorials
 
 - [How to Convert TeX to PDF in .NET using Aspose.TeX](/tex/net/pdf-output/typeset-tex-to-pdf/)
 - [Convert LaTeX to PNG in .NET with Aspose.TeX](/tex/net/latex-conversion/to-png/)
 - [Advanced Aspose.TeX Input and Output](/tex/net/advanced-io/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

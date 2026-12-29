@@ -80,10 +80,6 @@ url: /vi/java/working-with-lainputs/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo PDF từ LaTeX trong Java
 
 ## Giới thiệu
@@ -182,11 +178,3 @@ A: Aspose.TeX hỗ trợ Java 8 trở lên, bao gồm Java 11, 17 và các bản
 - [Cách chuyển đổi LaTeX thành hình ảnh với Aspose.TeX cho Java](/tex/java/advanced-io/)
 - [Tạo tài liệu PDF Java – Định dạng TeX tùy chỉnh](/tex/java/custom-tex-formats/)
 - [Cách đọc TeX – Đặt thư mục đầu vào Hướng dẫn Java với Aspose.TeX cho Java](/tex/java/advanced-io/required-input-directory/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

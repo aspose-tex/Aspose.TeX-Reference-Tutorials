@@ -67,10 +67,6 @@ url: /hu/net/job-output/override-job-name-zip-output-csharp/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk TeX-et PDF-re és felülírjuk a feladat nevét – Kimenet írása ZIP-be (C#)
 
 Ebben az útmutatóban megtanulja, **hogyan konvertáljon tex-et pdf-re**, miközben felülírja a feladat nevét, és a terminál kimenetét egy ZIP archívumba menti. Az Aspose.TeX for .NET egyszerűvé teszi a PDF generálását TeX-ből, teljes irányítást biztosítva a feladat konfigurációja és a kimenet kezelése felett. Akár jelentésgenerálást automatizál, akár TeX‑alapú kiadási folyamatot épít, az alábbi lépések egy egyszerű TeX forrást egy használatra kész PDF-fájlra alakítanak, amely egy ZIP konténerben tárolódik.
@@ -208,15 +204,8 @@ Most már rendelkezik egy teljes, termelés‑kész példával, amely **konvert�
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [How to Write Output - Control Aspose.TeX Job Output](/tex/net/job-output/)
 - [Capture Console Output C# – Override Job Name & Write Output to Disk](/tex/net/job-output/override-job-name-disk-output-csharp/)
 - [Step by Step PDF Output Using Aspose.TeX for .NET](/tex/net/pdf-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -37,10 +37,6 @@ url: /ar/net/svg-math-rendering/render-latex-math-svg/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل LaTeX إلى SVG في .NET باستخدام Aspose.TeX
 
 ## المقدمة
@@ -182,8 +178,6 @@ using (System.IO.Stream stream = System.IO.File.Open(
 **س: هل هناك أي دروس مثال متاحة في الوثائق؟**  
 ن: نعم، يمكنك استكشاف المزيد من الأمثلة في [توثيق Aspose.TeX](https://reference.aspose.com/tex/net/).
 
-{{< blocks/products/products-backtop-button >}}
-
 ## الخلاصة
 
 لقد تعلمت الآن كيفية **تحويل LaTeX إلى SVG** باستخدام Aspose.TeX لـ .NET. يتيح لك هذا سير العمل **عرض LaTeX كـ SVG**، **إنشاء SVG من LaTeX**، و**إخراج معادلة LaTeX بصيغة SVG** مع تنسيق دقيق وتوسيع فوري — مثالي لأي تطبيق يتطلب رسومات رياضية عالية الجودة.
@@ -199,11 +193,6 @@ using (System.IO.Stream stream = System.IO.File.Open(
 - [تحويل LaTeX إلى PDF، PNG، SVG، و XPS في .NET](/tex/net/latex-conversion/)
 - [عرض LaTeX إلى SVG باستخدام Aspose.TeX (C#)](/tex/net/render-latex-figures/svg-latex-figure-renderer-csharp/)
 - [عرض رياضيات LaTeX باستخدام Aspose.TeX](/tex/net/render-latex-math/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```csharp
 // Show other results.

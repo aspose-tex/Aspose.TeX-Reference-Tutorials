@@ -55,10 +55,6 @@ url: /zh/java/advanced-io/required-input-directory/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 设置输入目录 Java – 使用 Aspose.TeX for Java 的指南
 
 ## 介绍
@@ -183,11 +179,3 @@ A5: 请访问购买页面[此处](https://purchase.aspose.com/buy)。
 - [使用 Aspose.TeX 读取 ZIP 文件 Java – 完整指南](/tex/java/zip-archives/)
 - [将 LaTeX 转换为 PNG – 在 Java 中处理文件系统中的 LaTeX 输入文件](/tex/java/working-with-lainputs/file-system-input/)
 - [如何在 Java 中加载 Aspose.TeX 许可证 – 步骤指南](/tex/java/managing-licenses/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

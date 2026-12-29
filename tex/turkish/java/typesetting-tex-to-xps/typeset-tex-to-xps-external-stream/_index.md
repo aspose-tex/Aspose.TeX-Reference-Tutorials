@@ -52,10 +52,6 @@ url: /tr/java/typesetting-tex-to-xps/typeset-tex-to-xps-external-stream/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da dış akış kullanarak TeX'i XPS'e dönüştürme
 
 ## Giriş
@@ -205,10 +201,3 @@ Tebrikler! Aspose.TeX ve dış bir akış kullanarak Java'da TeX'i XPS belgesine
 - [Tex'i PDF'ye Dış Akışla Dizgi](/tex/java/typesetting-tex-to-pdf/typeset-tex-to-pdf-external-stream/)
 - [TeX'i PNG'ye Akış Girişi ve Terminal İşleme ile Java'da Dönüştür](/tex/java/advanced-io/stream-input-image-output/)
 - [TeX'i Okuma – Aspose.TeX for Java ile Java Rehberi: Giriş Dizinini Ayarla](/tex/java/advanced-io/required-input-directory/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

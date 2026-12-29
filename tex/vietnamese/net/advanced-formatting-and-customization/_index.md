@@ -74,10 +74,6 @@ url: /vi/net/advanced-formatting-and-customization/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Macro LaTeX Tùy Chỉnh trong .NET – Hướng Dẫn TeX Nâng Cao
 
 Trong hướng dẫn này, bạn sẽ khám phá cách **create custom LaTeX macros** với thư viện Aspose.TeX cho .NET. Cho dù bạn đang tạo các bài báo học thuật, sổ tay kỹ thuật, hoặc mẫu báo cáo tùy chỉnh, việc thành thạo việc tạo macro cho phép bạn nhúng logic định dạng có thể tái sử dụng trực tiếp từ mã C# hoặc VB.NET của mình. Bạn cũng sẽ thấy cách định dạng các phần, chèn các gói bổ sung, và giữ toàn bộ quy trình hiệu quả về bộ nhớ.
@@ -162,11 +158,3 @@ A: Aspose.TeX có thể xử lý các tài liệu vượt quá 2 GB khi bật 
 - [Tạo Định Dạng TeX Tùy Chỉnh trong .NET](/tex/net/custom-tex-formats/create-custom-tex-formats/)
 - [Xuất PDF Bước Từng Bước Sử Dụng Aspose.TeX cho .NET](/tex/net/pdf-output/typeset-tex-to-pdf/)
 - [Render Toán Học LaTeX với Aspose.TeX](/tex/net/render-latex-math/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

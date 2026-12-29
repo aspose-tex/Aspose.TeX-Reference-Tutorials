@@ -65,10 +65,6 @@ url: /ar/net/job-output/override-job-name-zip-output-csharp/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل TeX إلى PDF وتجاوز اسم المهمة – كتابة المخرجات إلى ملف ZIP (C#)
 
 في هذا الدرس ستتعلم **كيفية تحويل tex إلى pdf** مع تجاوز اسم المهمة والتقاط مخرجات الطرفية داخل أرشيف ZIP. تجعل Aspose.TeX for .NET عملية إنشاء PDF من TeX سهلة، وتمنحك التحكم الكامل في تكوين المهمة ومعالجة المخرجات. سواءً كنت تقوم بأتمتة إنشاء التقارير أو بناء خط أنابيب نشر يعتمد على TeX، فإن الخطوات أدناه ستنقلك من مصدر TeX بسيط إلى ملف PDF جاهز للاستخدام مخزن في حاوية ZIP.
@@ -206,15 +202,8 @@ new TeXJob("hello-world", new PdfDevice(), options).Run();
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية كتابة المخرجات - التحكم في مخرجات مهمة Aspose.TeX](/tex/net/job-output/)
 - [التقاط مخرجات وحدة التحكم C# – تجاوز اسم المهمة وكتابة المخرجات إلى القرص](/tex/net/job-output/override-job-name-disk-output-csharp/)
 - [إخراج PDF خطوة بخطوة باستخدام Aspose.TeX for .NET](/tex/net/pdf-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

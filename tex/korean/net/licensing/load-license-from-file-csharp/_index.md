@@ -46,10 +46,6 @@ url: /ko/net/licensing/load-license-from-file-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Aspose.TeX 라이선스 로드 – aspose.tex 라이선스 로드
 
 ## 소개
@@ -162,11 +158,3 @@ Console.WriteLine("License set successfully.");
 - [Aspose.TeX 라이선스 로드 – Aspose.TeX 라이선스 관리](/tex/net/licensing/)
 - [Aspose.TeX에서 스트림으로 라이선스 로드하는 방법 (C#)](/tex/net/licensing/load-license-from-stream-csharp/)
 - [Aspose.TeX용 라이선스 설정 방법 (C#)](/tex/net/licensing/set-metered-license-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

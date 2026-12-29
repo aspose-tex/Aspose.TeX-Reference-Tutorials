@@ -64,10 +64,6 @@ url: /ja/net/job-output/override-job-name-zip-output-csharp/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TeX を PDF に変換しジョブ名を上書き – 出力を ZIP に書き込む (C#)
 
 このチュートリアルでは、**TeX を PDF に変換**しながらジョブ名を上書きし、端末出力を ZIP アーカイブに保存する方法を学びます。Aspose.TeX for .NET を使用すれば、TeX から PDF を生成するのが簡単になり、ジョブ設定や出力処理をフルコントロールできます。レポート自動生成や TeX ベースの出版パイプラインを構築する際に、以下の手順でプレーンな TeX ソースから ZIP コンテナ内に保存された PDF を作成できます。
@@ -205,15 +201,8 @@ new TeXJob("hello-world", new PdfDevice(), options).Run();
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [出力の書き込み方法 - Aspose.TeX ジョブ出力の制御](/tex/net/job-output/)
 - [コンソール出力の取得 C# – ジョブ名を上書きして出力をディスクに書き込む](/tex/net/job-output/override-job-name-disk-output-csharp/)
 - [Aspose.TeX for .NET を使用したステップバイステップ PDF 出力](/tex/net/pdf-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

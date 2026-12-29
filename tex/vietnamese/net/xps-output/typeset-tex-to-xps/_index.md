@@ -37,10 +37,6 @@ url: /vi/net/xps-output/typeset-tex-to-xps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Chuyển Đổi TeX sang XPS trong .NET với Aspose.TeX
 
 ## Giới thiệu
@@ -173,15 +169,8 @@ A: Không cần bản phân phối TeX bên ngoài; Aspose.TeX đã bao gồm en
 **Kiểm tra với:** Aspose.TeX 24.11 for .NET  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách Chuyển Đổi TeX sang PDF trong .NET bằng Aspose.TeX](/tex/net/pdf-output/typeset-tex-to-pdf/)
 - [Chuyển Đổi LaTeX sang PNG trong .NET với Aspose.TeX](/tex/net/latex-conversion/to-png/)
 - [Nhập và Xuất Nâng Cao với Aspose.TeX](/tex/net/advanced-io/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

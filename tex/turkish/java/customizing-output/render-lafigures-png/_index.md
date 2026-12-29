@@ -69,10 +69,6 @@ url: /tr/java/customizing-output/render-lafigures-png/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da LaTeX'ten PNG Oluşturma
 
 ## Giriş
@@ -225,11 +221,3 @@ A: You can loop over a collection of LaTeX strings, reusing the same `PngFigureR
 - [Java ile LaTeX'ten PDF Oluşturma: Aspose.TeX ile Gelişmiş Dönüştürme Seçenekleri](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [Java'da Aspose.TeX ile LaTeX'i SVG'ye Render Etme](/tex/java/customizing-output/render-lafigures-svg/)
 - [Aspose.TeX Java'da Giriş ve Çıkış için ZIP Arşivlerini Kullanma](/tex/java/zip-archives/zip-archives-input-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

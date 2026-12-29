@@ -83,10 +83,6 @@ url: /hu/java/converting-lato-pdf/advanced-pdf-conversion/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk pdf-et latex-ból Java-ban – haladó beállítások
 
 ## Bevezetés
@@ -204,13 +200,6 @@ Most már rendelkezik egy teljes, termelés‑kész munkafolyamattal a **generat
 **Tesztelve a következővel:** Aspose.TeX for Java 24.11  
 **Szerző:** Aspose
 
-
-
-
-
-
-
-
 ```java
 License license = new License();
 license.setLicense("Aspose.TeX.lic");
@@ -286,11 +275,3 @@ if (pdfStream != null)
 - [Leg egyszerűbb PDF konverzió](/tex/java/converting-lato-pdf/simplest-pdf-conversion/)
 - [Tex tipográfia PDF-be](/tex/java/typesetting-tex-to-pdf/)
 - [Kimenet testreszabása](/tex/java/customizing-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -71,10 +71,6 @@ url: /hu/java/typesetting-tex-to-xps/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A TeX fájlok lépésről lépésre történő XPS-re konvertálása Java-ban
 
 ## Bevezetés
@@ -178,11 +174,3 @@ Tanulja meg, hogyan tipográfia TeX-et XPS-re Java-ban az Aspose.TeX használat�
 - [Egyszerű XPS konverzió](/tex/java/converting-lato-xps/simple-xps-conversion/)
 - [Haladó XPS konverzió](/tex/java/converting-lato-xps/advanced-xps-conversion/)
 - [Tipográfia Tex PDF-re külső stream használatával](/tex/java/typesetting-tex-to-pdf/typeset-tex-to-pdf-external-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

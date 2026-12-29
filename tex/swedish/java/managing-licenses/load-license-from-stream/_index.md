@@ -47,10 +47,6 @@ url: /sv/java/managing-licenses/load-license-from-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ladda Aspose TeX-licens från ström i Java
 
 ## Introduktion
@@ -185,15 +181,8 @@ Har du frågor eller behöver hjälp? Besök [Aspose.TeX Forum](https://forum.as
 **Testad med:** Aspose.TeX for Java 24.11 (latest at time of writing)  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Hur man laddar Aspose.TeX‑licens i Java – Steg‑för‑steg‑guide](/tex/java/managing-licenses/)
 - [Ställ in mätlicens för Aspose.TeX i Java](/tex/java/managing-licenses/set-metered-license/)
 - [Skapa PDF från TeX i Java – Extern ström‑typsättning](/tex/java/typesetting-tex-to-pdf/typeset-tex-to-pdf-external-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -60,10 +60,6 @@ url: /zh-hant/net/advanced-io/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.TeX for .NET 中設定 TeX 輸入目錄
 
 Aspose.TeX for .NET 讓您能將完整功能的 TeX 處理直接嵌入 C# 應用程式中。在本教學中，您將學習如何**設定 TeX 輸入目錄**、從串流提供 LaTeX 內容，以及在不觸及檔案系統的情況下加入圖片。如果您需要精確控制引擎搜尋 `.tex` 檔案和資源的位置，這裡正是您需要的地方。
@@ -154,11 +150,3 @@ A: 上述兩個教學連結提供完整的程式碼範例，詳細示範每個�
 - [取得 TeX 檔案串流 (C#) 使用 Aspose.TeX API 所需的輸入目錄](/tex/net/advanced-io/required-input-directory-csharp/)
 - [使用檔案系統從 TeX 建立 XPS – Aspose.TeX for .NET](/tex/net/file-input-output/filesystem-input-xps-output/)
 - [使用 Aspose.TeX for .NET 將 LaTeX 轉換為 PNG – 處理檔案系統與 ZIP 輸入](/tex/net/file-input-output/required-inputs-from-filesystem-and-zip/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

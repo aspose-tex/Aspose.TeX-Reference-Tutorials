@@ -40,10 +40,6 @@ url: /vi/net/job-output/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Ghi Đầu Ra aspose.tex – Kiểm Soát Đầu Ra Công Việc Aspose.TeX
 
 ## Giới thiệu
@@ -130,11 +126,3 @@ A: Hoàn toàn có. Bằng cách chỉ định đầu ra tới một thư mục 
 - [Ghi Đầu Ra Console C# – Ghi Đè Tên Công Việc & Ghi Đầu Ra vào Đĩa](/tex/net/job-output/override-job-name-disk-output-csharp/)
 - [Chuyển Đổi TeX sang PDF và Ghi Đè Tên Công Việc – Ghi Đầu Ra vào ZIP (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
 - [Đầu Ra PDF Từng Bước Sử Dụng Aspose.TeX cho .NET](/tex/net/pdf-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -40,10 +40,6 @@ url: /pt/net/job-output/override-job-name-disk-output-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Capturar Saída do Console C# – Substituir Nome do Job e Gravar no Disco
 
 Neste tutorial passo a passo, você descobrirá **como capturar saída do console C#** ao usar Aspose.TeX para .NET. Ao substituir o nome do job e direcionar o fluxo do terminal para um arquivo, você obtém nomes de arquivos determinísticos, agregação de logs facilitada e uma base sólida para pipelines CI/CD ou cenários de processamento em lote.
@@ -188,11 +184,3 @@ Agora você tem um padrão completo e pronto para produção de **como capturar 
 - [Converter TeX para PDF e Substituir Nome do Job – Gravar Saída em ZIP (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
 - [Entrada e Saída Avançadas do Aspose.TeX](/tex/net/advanced-io/)
 - [Especificar Diretório de Entrada Necessário para Aspose.TeX (C#)](/tex/net/advanced-io/required-input-directory-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -72,10 +72,6 @@ url: /nl/java/custom-format/creating-custom-formats/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF te genereren vanuit TeX en formaten te maken in Java
 
 Het genereren van PDF vanuit TeX is een veelvoorkomende eis wanneer je hoogwaardige wetenschappelijke of wiskundige documenten nodig hebt in een Java‑gebaseerde pijplijn. In deze tutorial ontdek je hoe je **een aangepast TeX‑formaat maakt** met Aspose.TeX, **TeX‑invoer‑ en uitvoermappen instelt**, en uiteindelijk **PDF genereert vanuit TeX** op een herhaalbare, efficiënte manier. Aan het einde heb je een herbruikbaar `.fmt`‑bestand dat identieke opmaak garandeert voor elk document dat je verwerkt.
@@ -209,11 +205,3 @@ Je hebt nu een volledige, productie‑klare handleiding voor **het genereren van
 - [Aangepaste Tex-formaten opmaken](/tex/java/custom-tex-formats/typesetting-custom-tex-formats/)
 - [Hoe TeX lezen – Invoermap instellen Java-gids met Aspose.TeX for Java](/tex/java/advanced-io/required-input-directory/)
 - [Hoe TeX naar XPS converteren in Java – Stapsgewijze gids](/tex/java/typesetting-tex-to-xps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -70,10 +70,6 @@ url: /ja/java/customizing-output/override-job-name-disk/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java で端末出力をファイルに書き込み、ジョブ名を上書きする
 
 ## はじめに
@@ -212,10 +208,3 @@ A: 直接 [Aspose.TeX buying page](https://purchase.aspose.com/buy) から購入
 - [Java で TeX を PDF に変換し、ジョブ名を上書きし、端末出力を ZIP に書き込む](/tex/java/customizing-output/override-job-name-zip/)
 - [Aspose.TeX Java で ZIP アーカイブを入力・出力に使用する方法](/tex/java/zip-archives/zip-archives-input-output/)
 - [Java でストリーム入力と端末処理を使用して TeX を PNG に変換する方法](/tex/java/advanced-io/stream-input-image-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

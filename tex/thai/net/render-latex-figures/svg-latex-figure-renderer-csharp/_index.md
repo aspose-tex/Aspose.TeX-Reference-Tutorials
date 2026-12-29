@@ -52,10 +52,6 @@ url: /th/net/render-latex-figures/svg-latex-figure-renderer-csharp/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เรนเดอร์ LaTeX เป็น SVG ด้วย Aspose.TeX (C#)
 
 ## บทนำ
@@ -188,11 +184,3 @@ A5: หากต้องการ คุณสามารถรับใบอ
 - [สร้าง SVG จาก LaTeX ใน .NET ด้วย Aspose.TeX](/tex/net/svg-math-rendering/render-latex-math-svg/)
 - [เรนเดอร์ LaTeX เป็น PNG ด้วย Aspose.TeX (C#)](/tex/net/render-latex-figures/png-latex-figure-renderer-csharp/)
 - [สร้าง SVG จาก LaTeX ใน .NET ด้วย Aspose.TeX – คู่มือแบบง่าย](/tex/net/latex-conversion/to-svg/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

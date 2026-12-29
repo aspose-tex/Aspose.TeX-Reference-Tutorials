@@ -45,10 +45,6 @@ url: /ja/java/managing-licenses/load-license-from-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ストリームから Aspose TeX ライセンスを Java でロードする
 
 ## はじめに
@@ -190,15 +186,8 @@ A: ライセンスファイルは通常小さい（<10 KB）です。メモリ
 **テスト環境:** Aspose.TeX for Java 24.11（執筆時点での最新）  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Java で Aspose.TeX ライセンスをロードする方法 – ステップバイステップガイド](/tex/java/managing-licenses/)
 - [Java で Aspose.TeX の従量課金ライセンスを設定する](/tex/java/managing-licenses/set-metered-license/)
 - [Java で TeX から PDF を作成 – 外部ストリームで組版](/tex/java/typesetting-tex-to-pdf/typeset-tex-to-pdf-external-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

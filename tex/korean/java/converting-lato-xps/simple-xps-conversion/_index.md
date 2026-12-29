@@ -46,10 +46,6 @@ url: /ko/java/converting-lato-xps/simple-xps-conversion/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 단계별 변환 – Java 인쇄 가능한 청구서 생성: LaTeX에서 XPS 형식으로
 
 ## 소개
@@ -231,9 +227,3 @@ A: 포괄적인 API 문서는 [Aspose.TeX Java reference](https://reference.aspo
 - [Java에서 Aspose.TeX를 사용하여 LaTeX를 XPS로 변환하는 방법](/tex/java/converting-lato-xps/advanced-xps-conversion/)
 - [Java에서 LaTeX를 PDF로 생성: Aspose.TeX를 사용한 고급 변환 옵션](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [Java에서 Aspose.TeX 라이선스 로드 방법 – 단계별 가이드](/tex/java/managing-licenses/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

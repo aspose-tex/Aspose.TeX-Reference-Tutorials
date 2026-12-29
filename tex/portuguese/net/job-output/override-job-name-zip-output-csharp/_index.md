@@ -67,10 +67,6 @@ url: /pt/net/job-output/override-job-name-zip-output-csharp/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Converter TeX para PDF e Substituir o Nome do Job – Gravar Saída em ZIP (C#)
 
 Neste tutorial você aprenderá **como converter tex para pdf** enquanto também substitui o nome do job e captura a saída do terminal dentro de um arquivo ZIP. Aspose.TeX for .NET facilita a geração de PDF a partir de TeX, dando controle total sobre a configuração do job e o manuseio da saída. Seja automatizando a geração de relatórios ou construindo um pipeline de publicação baseado em TeX, os passos abaixo levarão você de um fonte TeX simples a um arquivo PDF pronto para uso armazenado em um contêiner ZIP.
@@ -206,15 +202,8 @@ Agora você tem um exemplo completo e pronto para produção que **converte TeX 
 **Testado com:** Aspose.TeX 24.12 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Como Gravar Saída - Controlar a Saída do Job Aspose.TeX](/tex/net/job-output/)
 - [Capturar Saída do Console C# – Substituir o Nome do Job & Gravar Saída no Disco](/tex/net/job-output/override-job-name-disk-output-csharp/)
 - [Saída PDF Passo a Passo Usando Aspose.TeX para .NET](/tex/net/pdf-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -10,10 +10,6 @@ url: /hu/net/file-input-output/filesystem-input-xps-output/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS létrehozása TeX-ből fájlrendszerrel – Aspose.TeX for .NET
 
 ## Bevezetés
@@ -153,10 +149,3 @@ A fenti lépések követésével most már tudja, hogyan **hozhat XPS-t TeX-ből
 **Utolsó frissítés:** 2026-03-26  
 **Tesztelve:** Aspose.TeX 24.11 for .NET (a legújabb a írás időpontjában)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

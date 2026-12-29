@@ -51,10 +51,6 @@ url: /el/java/customizing-output/override-job-name-zip/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εγγράφου PDF από TeX και συμπίεση αρχείων καταγραφής σε Java
 
 ## Εισαγωγή
@@ -209,13 +205,6 @@ new TeXJob("hello-world", new PdfDevice(), options).run();
 **Δοκιμή με:** Aspose.TeX for Java 24.11 (latest at time of writing)  
 **Συγγραφέας:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 // Finalize the output ZIP archive
 ((OutputZipDirectory) options.getOutputWorkingDirectory()).finish();
@@ -226,11 +215,3 @@ new TeXJob("hello-world", new PdfDevice(), options).run();
 - [Δημιουργία αρχείου ZIP σε Java με Aspose.TeX – Πλήρης Οδηγός](/tex/java/zip-archives/)
 - [Java δημιουργία PDF από LaTeX: Προηγμένες Επιλογές Μετατροπής με Aspose.TeX](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [Πώς να φορτώσετε άδεια Aspose.TeX σε Java – Οδηγός βήμα‑βήμα](/tex/java/managing-licenses/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

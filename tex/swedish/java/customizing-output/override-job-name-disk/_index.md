@@ -71,10 +71,6 @@ url: /sv/java/customizing-output/override-job-name-disk/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skriv terminalutdata till fil och åsidosätt jobbnamn i Java
 
 ## Introduktion
@@ -213,11 +209,3 @@ A: Köp en licens direkt från [Aspose.TeX‑köpsidan](https://purchase.aspose.
 - [Konvertera TeX till PDF, åsidosätt jobbnamn och skriv terminalutdata till ZIP i Java](/tex/java/customizing-output/override-job-name-zip/)
 - [Hur man använder ZIP‑arkiv för in- och utdata i Aspose.TeX Java](/tex/java/zip-archives/zip-archives-input-output/)
 - [Hur man konverterar TeX till PNG med ström‑inmatning och terminalhantering i Java](/tex/java/advanced-io/stream-input-image-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

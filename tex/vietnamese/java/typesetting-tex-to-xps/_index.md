@@ -72,10 +72,6 @@ url: /vi/java/typesetting-tex-to-xps/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi tệp TeX sang XPS từng bước trong Java
 
 ## Giới thiệu
@@ -181,11 +177,3 @@ Tìm hiểu cách đánh máy TeX sang XPS trong Java bằng Aspose.TeX. Khám p
 - [Chuyển đổi Xps đơn giản](/tex/java/converting-lato-xps/simple-xps-conversion/)
 - [Chuyển đổi Xps nâng cao](/tex/java/converting-lato-xps/advanced-xps-conversion/)
 - [Đánh máy Tex sang Pdf với Luồng Bên Ngoài](/tex/java/typesetting-tex-to-pdf/typeset-tex-to-pdf-external-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

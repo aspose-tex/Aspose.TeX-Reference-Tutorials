@@ -81,10 +81,6 @@ url: /hi/java/custom-tex-formats/typesetting-custom-tex-formats/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में कस्टम TeX फ़ॉर्मेट के साथ tex से pdf कैसे जनरेट करें
 
 यदि आपको **generate pdf from tex** की आवश्यकता है और जावा एप्लिकेशन के भीतर TeX को टाइपसेट करना है, तो Aspose.TeX कस्टम TeX फ़ॉर्मेट फ़ाइलों के साथ काम करने का एक साफ़, उच्च‑प्रदर्शन तरीका प्रदान करता है। इस ट्यूटोरियल में आप देखेंगे कि पर्यावरण कैसे सेट करें, अपना `.fmt` फ़ाइल कैसे लोड करें, और एक TeX जॉब चलाएँ जो PDF (या XPS) आउटपुट उत्पन्न करता है। चाहे आप एक वैज्ञानिक प्रकाशन टूल बना रहे हों या एक डायनामिक रिपोर्ट जेनरेटर, नीचे दिए गए चरण आपको जल्दी से शुरू करने में मदद करेंगे।
@@ -245,15 +241,8 @@ A: हाँ। प्रत्येक `.fmt` फ़ाइल के लिए
 **परीक्षित संस्करण:** Aspose.TeX for Java 24.10  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.TeX के साथ जावा में कस्टम TeX फ़ॉर्मेट बनाएं](/tex/java/custom-format/)
 - [जावा में Aspose.TeX लाइसेंस कैसे लोड करें – स्टेप‑बाय‑स्टेप गाइड](/tex/java/managing-licenses/)
 - [जावा में TeX से PDF कैसे जनरेट करें – जावा PDF कन्वर्ज़न](/tex/java/typesetting-tex-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

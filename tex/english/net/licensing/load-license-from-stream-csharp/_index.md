@@ -36,10 +36,6 @@ schemas:
       is active.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Set License from Stream in Aspose.TeX (C#)
 
 ## Introduction
@@ -170,9 +166,3 @@ You now know **how to set license** for Aspose.TeX from a stream using C#. By in
 - [Load License C# – Load Aspose.TeX License from File](/tex/net/licensing/load-license-from-file-csharp/)
 - [Load Aspose.TeX License – Manage Aspose.TeX Licenses](/tex/net/licensing/)
 - [How to Set License for Aspose.TeX (C#)](/tex/net/licensing/set-metered-license-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

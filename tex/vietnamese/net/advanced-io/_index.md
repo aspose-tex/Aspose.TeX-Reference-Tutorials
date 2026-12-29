@@ -62,10 +62,6 @@ url: /vi/net/advanced-io/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cấu hình thư mục đầu vào TeX trong Aspose.TeX cho .NET
 
 Aspose.TeX cho .NET cho phép bạn nhúng xử lý TeX đầy đủ tính năng trực tiếp vào các ứng dụng C# của mình. Trong hướng dẫn này, bạn sẽ học cách **cấu hình thư mục đầu vào TeX**, cung cấp nội dung LaTeX từ các luồng, và thêm hình ảnh mà không cần chạm vào hệ thống tệp. Nếu bạn cần kiểm soát chính xác nơi mà engine tìm các tệp `.tex` và tài nguyên, bạn đang ở đúng chỗ.
@@ -154,11 +150,3 @@ Aspose.TeX hỗ trợ **hơn 30 định dạng đầu vào và đầu ra** (bao 
 - [Lấy Luồng Tệp TeX (C#) Sử dụng API Aspose.TeX – Thư mục Đầu vào Yêu cầu](/tex/net/advanced-io/required-input-directory-csharp/)
 - [Tạo XPS từ TeX với Hệ thống Tệp – Aspose.TeX cho .NET](/tex/net/file-input-output/filesystem-input-xps-output/)
 - [Chuyển LaTeX sang PNG Sử dụng Aspose.TeX cho .NET – Xử lý Đầu vào Hệ thống Tệp & ZIP](/tex/net/file-input-output/required-inputs-from-filesystem-and-zip/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

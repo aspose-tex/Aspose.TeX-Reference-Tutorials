@@ -9,10 +9,6 @@ url: /cs/net/advanced-io/required-input-directory-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získání souborového proudu C# v Aspose.TeX – Požadovaný vstupní adresář
 
 ## Úvod
@@ -172,10 +168,3 @@ A: Aspose.TeX funguje s .NET 5, .NET 6 a novějšími, stejně jako s .NET F
 **Poslední aktualizace:** 2026-03-24  
 **Testováno s:** Aspose.TeX 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

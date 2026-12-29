@@ -50,10 +50,6 @@ url: /th/net/svg-math-rendering/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง SVG จาก LaTeX: การเรนเดอร์คณิตศาสตร์ด้วย SVG
 
 ## บทนำ
@@ -166,10 +162,3 @@ A: ใช่—คุณสามารถวนลูปผ่านคอล�
 - [สร้าง SVG จาก LaTeX ใน .NET ด้วย Aspose.TeX – คู่มือแบบง่าย](/tex/net/latex-conversion/to-svg/)
 - [เรนเดอร์ LaTeX เป็น SVG ด้วย Aspose.TeX (C#)](/tex/net/render-latex-figures/svg-latex-figure-renderer-csharp/)
 - [เรนเดอร์คณิตศาสตร์ LaTeX ด้วย Aspose.TeX](/tex/net/render-latex-math/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

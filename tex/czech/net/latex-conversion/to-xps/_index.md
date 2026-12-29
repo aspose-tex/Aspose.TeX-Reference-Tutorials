@@ -32,10 +32,6 @@ url: /cs/net/latex-conversion/to-xps/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # LaTeX do XPS v .NET – Snadná konverze s Aspose.TeX
 
 ## Úvod
@@ -271,10 +267,3 @@ Po absolvování těchto kroků máte nyní kompletní, připravený workflow pr
 - [Jak převést LaTeX do XPS v .NET – Snadná konverze s Aspose.TeX](/tex/net/latex-conversion/to-xps/)
 - [Jak převést TeX na XPS výstup s Aspose.TeX pro .NET](/tex/net/xps-output/)
 - [Vytvořit XPS dokument s Aspose.TeX – Vstup a výstup souboru](/tex/net/file-input-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

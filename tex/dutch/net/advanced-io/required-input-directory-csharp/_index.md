@@ -9,10 +9,6 @@ url: /nl/net/advanced-io/required-input-directory-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bestandstroom ophalen C# in Aspose.TeX Vereiste Invoermap
 
 ## Introductie
@@ -173,10 +169,3 @@ A: Aspose.TeX werkt met .NET 5, .NET 6 en later, evenals .NET Framework 4.
 **Laatst bijgewerkt:** 2026-03-24  
 **Getest met:** Aspose.TeX 24.11 for .NET  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

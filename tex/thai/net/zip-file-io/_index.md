@@ -41,10 +41,6 @@ url: /th/net/zip-file-io/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Zip Archive และอ่านไฟล์ ZIP ด้วย Aspose.TeX
 
 ## บทนำ
@@ -142,10 +138,3 @@ A: ใช้โมเดลต่อผู้พัฒนาหรือต่�
 - [สร้างเอกสาร XPS ด้วย Aspose.TeX – การนำเข้าและส่งออกไฟล์](/tex/net/file-input-output/)
 - [วิธีแปลง TeX PDF ด้วยไฟล์ Zip กับ Aspose.TeX สำหรับ .NET](/tex/net/zip-file-io/zip-files-aspose-tex/)
 - [แปลง LaTeX เป็น PNG – ทำงานกับระบบไฟล์และการนำเข้า ZIP ใน Aspose.TeX สำหรับ .NET](/tex/net/file-input-output/required-inputs-from-filesystem-and-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ url: /ru/net/file-input-output/required-inputs-from-filesystem-and-zip/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование LaTeX в PNG – работа с файловой системой и ZIP‑вводом в Aspose.TeX для .NET
 
 ## Введение
@@ -215,16 +211,8 @@ A: Движок может обрабатывать документы до **50
 **Тестировано с:** Aspose.TeX 24.11 for .NET  
 **Автор:** Aspose  
 
-
 ## Связанные учебники
 
 - [Указание требуемого входного каталога для Aspose.TeX (C#)](/tex/net/advanced-io/required-input-directory-csharp/)
 - [Как читать ZIP‑файлы с помощью Aspose.TeX для .NET](/tex/net/zip-file-io/)
 - [Создание SVG из LaTeX в .NET с Aspose.TeX – простой гид](/tex/net/latex-conversion/to-svg/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

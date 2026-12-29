@@ -45,10 +45,6 @@ url: /ar/net/licensing/set-metered-license-csharp/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعيين ترخيص مترّق C# لـ Aspose.TeX
 
 ## مقدمة
@@ -175,15 +171,8 @@ else
 **تم الاختبار مع:** Aspose.TeX 24.10 for .NET  
 **المؤلف:** Aspose  
 
-
 ## دروس ذات صلة
 
 - [تحميل الترخيص C# – تحميل ترخيص Aspose.TeX من ملف](/tex/net/licensing/load-license-from-file-csharp/)
 - [كيفية تحميل الترخيص من تدفق في Aspose.TeX (C#)](/tex/net/licensing/load-license-from-stream-csharp/)
 - [تحميل ترخيص Aspose.TeX – إدارة تراخيص Aspose.TeX](/tex/net/licensing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

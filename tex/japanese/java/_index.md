@@ -31,10 +31,6 @@ url: /ja/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでZIPアーカイブを作成し、LaTeXをPDFに変換する方法
 
 ## はじめに
@@ -174,10 +170,3 @@ A: はい、`extractEntry("path/to/file.tex")` を呼び出すことで単一エ
 - [LaTeX を PNG に変換 - Aspose.TeX for Java の高度なオプション](/tex/java/converting-lato-images/advanced-png-conversion/)
 - [Java で LaTeX を XPS に変換する方法 - Aspose.TeX](/tex/java/converting-lato-xps/advanced-xps-conversion/)
 - [Aspose.TeX Java で ZIP アーカイブを入出力に使用する](/tex/java/zip-archives/zip-archives-input-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

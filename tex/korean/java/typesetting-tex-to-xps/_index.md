@@ -70,10 +70,6 @@ url: /ko/java/typesetting-tex-to-xps/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 TeX 파일을 XPS로 단계별 변환
 
 ## 소개
@@ -179,10 +175,3 @@ A: 예. 변환 전에 `RenderingOptions`를 사용해 DPI, 색상 모드 및 기
 - [간단한 Xps 변환](/tex/java/converting-lato-xps/simple-xps-conversion/)
 - [고급 Xps 변환](/tex/java/converting-lato-xps/advanced-xps-conversion/)
 - [외부 스트림을 사용한 Tex PDF 조판](/tex/java/typesetting-tex-to-pdf/typeset-tex-to-pdf-external-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

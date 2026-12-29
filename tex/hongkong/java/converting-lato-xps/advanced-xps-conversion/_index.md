@@ -64,10 +64,6 @@ url: /zh-hant/java/converting-lato-xps/advanced-xps-conversion/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.TeX 將 LaTeX 轉換為 XPS
 
 ## 介紹
@@ -212,15 +208,8 @@ A5：您可於 [此處](https://purchase.aspose.com/buy) 購買 Aspose.TeX for J
 **測試環境：** Aspose.TeX 24.11 for Java  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何在 Java 中載入 Aspose.TeX 授權 – 步驟指南](/tex/java/managing-licenses/)
 - [Java 從 LaTeX 產生 PDF：使用 Aspose.TeX 的進階轉換選項](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [java 建立可列印發票 – 在 Java 中將 LaTeX 轉換為 XPS](/tex/java/converting-lato-xps/simple-xps-conversion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -9,10 +9,6 @@ url: /tr/net/custom-tex-formats/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.TeX for .NET ile TeX Özel Biçimleri Nasıl Oluşturulur
 
 ## Giriş
@@ -86,13 +82,6 @@ C: Derlenmiş format genellikle birkaç megabayt olur; gereksiz şişkinliği ö
 
 **S: Aspose.TeX PDF/A veya diğer uyumluluk standartlarını destekliyor mu?**  
 C: Evet, çıktı renderleyicisini PDF/A‑1b, PDF/A‑2u ve diğer uyumluluk formatlarını üretmek üzere yapılandırabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

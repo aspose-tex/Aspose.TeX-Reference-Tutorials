@@ -8,10 +8,6 @@ url: /zh/net/file-input-output/filesystem-input-xps-output/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用文件系统从 TeX 创建 XPS – Aspose.TeX for .NET
 
 ## 介绍
@@ -154,10 +150,3 @@ A5: 请浏览 Aspose.TeX 的 GitHub 仓库，获取示例项目和代码片段�
 **Last Updated:** 2026-03-26  
 **Tested With:** Aspose.TeX 24.11 for .NET (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

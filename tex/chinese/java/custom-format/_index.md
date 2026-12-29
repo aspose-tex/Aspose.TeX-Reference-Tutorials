@@ -79,10 +79,6 @@ url: /zh/java/custom-format/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.TeX 在 Java 中创建 TeX 格式
 
 ## 简介
@@ -217,15 +213,8 @@ Aspose.TeX 能处理 **50+ 输入和输出格式**（包括 PDF、HTML、图像�
 **测试环境：** Aspose.TeX 24.12 for Java  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [How to Create Custom TeX Format and Typeset TeX in Java](/tex/java/custom-tex-formats/typesetting-custom-tex-formats/)
 - [How to Create Format - TeX Formats for Consistent Typesetting in Java](/tex/java/custom-format/creating-custom-formats/)
 - [Create PDF Document Java – Custom TeX Formats](/tex/java/custom-tex-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

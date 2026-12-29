@@ -37,10 +37,6 @@ url: /ar/net/licensing/load-license-from-stream-csharp/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعيين الترخيص من تدفق في Aspose.TeX (C#)
 
 ## المقدمة
@@ -171,9 +167,3 @@ Console.WriteLine("License set successfully.");
 - [تحميل الترخيص C# – تحميل ترخيص Aspose.TeX من ملف](/tex/net/licensing/load-license-from-file-csharp/)
 - [تحميل ترخيص Aspose.TeX – إدارة تراخيص Aspose.TeX](/tex/net/licensing/)
 - [كيفية تعيين الترخيص لـ Aspose.TeX (C#)](/tex/net/licensing/set-metered-license-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

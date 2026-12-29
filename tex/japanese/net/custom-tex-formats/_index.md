@@ -9,10 +9,6 @@ url: /ja/net/custom-tex-formats/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.TeX for .NET を使用した TeX カスタムフォーマットの作成方法
 
 ## はじめに
@@ -86,13 +82,6 @@ A: コンパイルされたフォーマットは通常数メガバイト程度�
 
 **Q: Aspose.TeX は PDF/A やその他のコンプライアンス標準をサポートしていますか？**  
 A: はい、出力レンダラを設定して PDF/A‑1b、PDF/A‑2u などのコンプライアンス形式を生成できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

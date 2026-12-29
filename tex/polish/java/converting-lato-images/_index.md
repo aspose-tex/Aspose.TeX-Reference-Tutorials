@@ -85,10 +85,6 @@ url: /pl/java/converting-lato-images/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyeksportować LaTeX do przezroczystych obrazów PNG w Javie
 
 ## Wprowadzenie
@@ -235,10 +231,3 @@ A: Ponownie używaj jednej instancji `PngExportOptions`, zwiększ stertę JVM w 
 - [Jak ustawić licencję i wygenerować PNG z LaTeX (Java)](/tex/java/converting-lato-images/png-conversion/)
 - [Jak renderować LaTeX do PNG w Javie z Aspose.TeX](/tex/java/customizing-output/render-lamath-png/)
 - [Jak konwertować TeX do PNG przy użyciu strumieniowego wejścia i obsługi terminala w Javie](/tex/java/advanced-io/stream-input-image-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

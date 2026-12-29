@@ -37,10 +37,6 @@ url: /pl/net/xps-output/typeset-tex-to-xps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przekonwertować TeX na XPS w .NET przy użyciu Aspose.TeX
 
 ## Wprowadzenie
@@ -180,15 +176,8 @@ O: Nie wymagana jest zewnętrzna dystrybucja TeX; Aspose.TeX zawiera własny sil
 **Testowano z:** Aspose.TeX 24.11 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Jak przekonwertować TeX na PDF w .NET przy użyciu Aspose.TeX](/tex/net/pdf-output/typeset-tex-to-pdf/)
 - [Konwertuj LaTeX na PNG w .NET z Aspose.TeX](/tex/net/latex-conversion/to-png/)
 - [Zaawansowany Aspose.TeX – wejście i wyjście](/tex/net/advanced-io/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

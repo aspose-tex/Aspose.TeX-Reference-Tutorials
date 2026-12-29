@@ -46,10 +46,6 @@ url: /ar/java/customizing-output/override-job-name-zip/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند PDF من TeX وضغط السجلات في ملف ZIP باستخدام Java
 
 ## المقدمة
@@ -210,13 +206,6 @@ new TeXJob("hello-world", new PdfDevice(), options).run();
 **تم الاختبار مع:** Aspose.TeX for Java 24.11 (أحدث نسخة وقت الكتابة)  
 **المؤلف:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 // Finalize the output ZIP archive
 ((OutputZipDirectory) options.getOutputWorkingDirectory()).finish();
@@ -227,11 +216,3 @@ new TeXJob("hello-world", new PdfDevice(), options).run();
 - [Create ZIP Archive in Java with Aspose.TeX – Complete Guide](/tex/java/zip-archives/)
 - [Java generate PDF from LaTeX: Advanced Conversion Options with Aspose.TeX](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [How to Load Aspose.TeX License in Java – Step‑by‑Step Guide](/tex/java/managing-licenses/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

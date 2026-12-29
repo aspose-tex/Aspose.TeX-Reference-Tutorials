@@ -58,10 +58,6 @@ url: /sv/java/advanced-io/required-input-directory/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in inmatningskatalog Java – Guide med Aspose.TeX för Java
 
 ## Introduktion
@@ -186,11 +182,3 @@ A5: För att köpa, besök köpsidan [här](https://purchase.aspose.com/buy).
 - [Read ZIP File Java with Aspose.TeX – Complete Guide](/tex/java/zip-archives/)
 - [Convert LaTeX to PNG – Handle LaTeX Input Files from File Systems in Java](/tex/java/working-with-lainputs/file-system-input/)
 - [How to Load Aspose.TeX License in Java – Step‑by‑Step Guide](/tex/java/managing-licenses/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

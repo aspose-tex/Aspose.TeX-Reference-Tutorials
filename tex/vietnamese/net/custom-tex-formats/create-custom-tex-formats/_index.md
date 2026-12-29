@@ -57,10 +57,6 @@ url: /vi/net/custom-tex-formats/create-custom-tex-formats/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thực hiện tạo tài liệu tex với định dạng trong .NET
 
 Trong phát triển .NET hiện đại, **tex document generation** là một cách mạnh mẽ để tạo ra đầu ra typeset chất lượng cao mà không cần dựa vào các cài đặt LaTeX bên ngoài. Aspose.TeX cho .NET cung cấp cho bạn toàn quyền kiểm soát: bạn có thể **create custom tex format**, chỉ định engine vào một thư mục đầu vào riêng, và xuất ra XPS, PDF, PNG, hoặc các thiết bị khác — tất cả từ mã C# đơn giản.
@@ -194,11 +190,3 @@ Aspose.TeX cho .NET cung cấp một **giải pháp mạnh mẽ, hiệu năng ca
 - [Lấy luồng tệp TeX (C#) bằng API Aspose.TeX - Thư mục đầu vào bắt buộc](/tex/net/advanced-io/required-input-directory-csharp/)
 - [Cách tạo PDF với Aspose.TeX cho .NET – Bước từng bước](/tex/net/pdf-output/)
 - [Cách tạo tài liệu XPS .NET – Chuyển đổi TeX sang đầu ra XPS với Aspose.TeX cho .NET](/tex/net/xps-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

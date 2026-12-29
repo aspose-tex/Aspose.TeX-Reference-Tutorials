@@ -70,10 +70,6 @@ url: /cs/java/typesetting-tex-to-xps/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Krok za krokem převod souborů TeX na XPS v Javě
 
 ## Úvod
@@ -180,11 +176,3 @@ A: Ano. API poskytuje `RenderingOptions`, kde můžete před převodem nastavit 
 - [Jednoduchá konverze Xps](/tex/java/converting-lato-xps/simple-xps-conversion/)
 - [Pokročilá konverze Xps](/tex/java/converting-lato-xps/advanced-xps-conversion/)
 - [Sazba Tex do PDF externí stream](/tex/java/typesetting-tex-to-pdf/typeset-tex-to-pdf-external-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

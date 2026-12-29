@@ -58,10 +58,6 @@ url: /hi/java/advanced-io/required-input-directory/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इनपुट डायरेक्टरी सेट करें जावा – Aspose.TeX for Java के साथ गाइड
 
 ## परिचय
@@ -187,11 +183,3 @@ A5: खरीदने के लिए, खरीद पेज [यहाँ](h
 - [Aspose.TeX के साथ ZIP फ़ाइल जावा पढ़ें – पूर्ण गाइड](/tex/java/zip-archives/)
 - [LaTeX को PNG में बदलें – जावा में फ़ाइल सिस्टम से LaTeX इनपुट फ़ाइलों को संभालें](/tex/java/working-with-lainputs/file-system-input/)
 - [जावा में Aspose.TeX लाइसेंस कैसे लोड करें – चरण‑दर‑चरण गाइड](/tex/java/managing-licenses/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -74,10 +74,6 @@ url: /de/java/customizing-output/render-lamath-svg/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man LaTeX zu SVG in Java rendert
 
 ## Einführung
@@ -231,10 +227,3 @@ Sie haben nun einen vollständigen, produktionsbereiten Workflow, um **LaTeX zu 
 - [Java LaTeX zu SVG: Anpassung der TeX-Ausgabe in Aspose.TeX für Java](/tex/java/customizing-output/)
 - [LaTeX zu PNG konvertieren – Erweiterte Optionen mit Aspose.TeX für Java](/tex/java/converting-lato-images/advanced-png-conversion/)
 - [Wie man die Aspose.TeX‑Lizenz in Java lädt – Schritt‑für‑Schritt‑Anleitung](/tex/java/managing-licenses/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

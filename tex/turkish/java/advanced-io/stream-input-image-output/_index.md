@@ -89,10 +89,6 @@ url: /tr/java/advanced-io/stream-input-image-output/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da akış girişi ve terminal yönetimiyle TeX'i PNG'ye Dönüştür
 
 ## Giriş
@@ -248,10 +244,3 @@ byte[][] result = device.getResult();
 - [Java'da Aspose.TeX Lisansını Yükleme – Adım Adım Kılavuz](/tex/java/managing-licenses/)
 - [TeX'i PDF'ye Dönüştür, İş Adını Geçersiz Kıl ve Terminal Çıktısını ZIP'e Yaz Java'da](/tex/java/customizing-output/override-job-name-zip/)
 - [LaTeX'i PNG'ye Dönüştür – Java'da Dosya Sistemlerinden LaTeX Giriş Dosyalarını İşle](/tex/java/working-with-lainputs/file-system-input/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

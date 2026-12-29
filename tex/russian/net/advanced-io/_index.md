@@ -62,10 +62,6 @@ url: /ru/net/advanced-io/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка каталога ввода TeX в Aspose.TeX для .NET
 
 Aspose.TeX for .NET позволяет встраивать полнофункциональную обработку TeX непосредственно в ваши C#‑приложения. В этом руководстве вы узнаете, как **настроить каталог ввода TeX**, подавать LaTeX‑контент из потоков и добавлять изображения без обращения к файловой системе. Если вам нужен точный контроль над тем, где движок ищет файлы `.tex` и ресурсы, вы попали по адресу.
@@ -154,11 +150,3 @@ A: Оба вышеуказанных учебных руководства со�
 - [Получить поток TeX‑файла (C#) с использованием Aspose.TeX API Required Input Directory](/tex/net/advanced-io/required-input-directory-csharp/)
 - [Создать XPS из TeX с помощью файловых систем – Aspose.TeX для .NET](/tex/net/file-input-output/filesystem-input-xps-output/)
 - [Конвертировать LaTeX в PNG с использованием Aspose.TeX для .NET – обработка файловой системы и ZIP‑вводов](/tex/net/file-input-output/required-inputs-from-filesystem-and-zip/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

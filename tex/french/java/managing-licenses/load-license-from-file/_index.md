@@ -52,10 +52,6 @@ url: /fr/java/managing-licenses/load-license-from-file/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestion des licences Java : comment définir la licence à partir d'un fichier
 
 ## Introduction
@@ -173,10 +169,3 @@ Vous avez maintenant maîtrisé **java license management** pour Aspose.TeX : 
 - [Définir une licence à quota pour Aspose.TeX en Java](/tex/java/managing-licenses/set-metered-license/)
 - [Charger la licence depuis un flux](/tex/java/managing-licenses/load-license-from-stream/)
 - [Gestion des licences](/tex/java/managing-licenses/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

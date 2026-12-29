@@ -64,10 +64,6 @@ schemas:
       entire file into memory, thanks to its streaming architecture.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert LaTeX to PNG – Work with Filesystem & ZIP Inputs in Aspose.TeX for .NET
 
 ## Introduction
@@ -215,15 +211,8 @@ You’ve now learned how to **convert LaTeX to PNG**, **save LaTeX as PNG**, and
 **Tested With:** Aspose.TeX 24.11 for .NET  
 **Author:** Aspose  
 
-
 ## Related Tutorials
 
-[Specify Required Input Directory for Aspose.TeX (C#)]({{< relref "/net/advanced-io/required-input-directory-csharp/" >}})
-[How to Read Zip Files Using Aspose.TeX for .NET]({{< relref "/net/zip-file-io/" >}})
-[Create SVG from LaTeX in .NET with Aspose.TeX – Easy Guide]({{< relref "/net/latex-conversion/to-svg/" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+[Specify Required Input Directory for Aspose.TeX (C#)](../../advanced-io/required-input-directory-csharp/)
+[How to Read Zip Files Using Aspose.TeX for .NET](../../zip-file-io/)
+[Create SVG from LaTeX in .NET with Aspose.TeX – Easy Guide](../../latex-conversion/to-svg/)

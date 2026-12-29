@@ -42,10 +42,6 @@ url: /ja/java/managing-licenses/set-metered-license/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.TeX の Java 用ライセンス設定方法
 
 ## はじめに
@@ -157,11 +153,3 @@ A: ライセンスの検証は JVM 起動時に一度だけ行われ、5 ms �
 - [ライセンスの管理](/tex/java/managing-licenses/)
 - [Java ライセンス管理: ファイルからライセンスを設定する方法](/tex/java/managing-licenses/load-license-from-file/)
 - [ストリームからライセンスをロード](/tex/java/managing-licenses/load-license-from-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

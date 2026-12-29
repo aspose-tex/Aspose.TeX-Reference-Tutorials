@@ -45,10 +45,6 @@ url: /zh/java/managing-licenses/load-license-from-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从流中加载 Aspose TeX 许可证（Java）
 
 ## 介绍
@@ -191,15 +187,8 @@ A: 许可证文件通常很小 (<10 KB)。如果遇到内存问题，请确保
 **测试环境:** Aspose.TeX for Java 24.11 (latest at time of writing)  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [如何在 Java 中加载 Aspose.TeX 许可证 – 步骤指南](/tex/java/managing-licenses/)
 - [在 Java 中为 Aspose.TeX 设置计量许可证](/tex/java/managing-licenses/set-metered-license/)
 - [在 Java 中从 TeX 创建 PDF – 外部流排版](/tex/java/typesetting-tex-to-pdf/typeset-tex-to-pdf-external-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

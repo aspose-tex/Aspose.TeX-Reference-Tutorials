@@ -40,10 +40,6 @@ url: /fr/net/job-output/override-job-name-disk-output-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment capturer la sortie console C# – Remplacer le nom du travail et écrire sur le disque
 
 ## Réponses rapides
@@ -171,11 +167,3 @@ Vous disposez maintenant d’un modèle complet, prêt pour la production, pour 
 - [Convertir TeX en PDF et remplacer le nom du travail – écrire la sortie dans un ZIP (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
 - [Entrée et sortie avancées Aspose.TeX](/tex/net/advanced-io/)
 - [Spécifier le répertoire d’entrée requis pour Aspose.TeX (C#)](/tex/net/advanced-io/required-input-directory-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

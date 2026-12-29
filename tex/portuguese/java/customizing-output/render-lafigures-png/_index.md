@@ -69,10 +69,6 @@ url: /pt/java/customizing-output/render-lafigures-png/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como gerar PNG a partir de LaTeX em Java
 
 ## Introdução
@@ -225,11 +221,3 @@ A: Você pode iterar sobre uma coleção de strings LaTeX, reutilizando a mesma 
 - [Java gerar PDF a partir de LaTeX: Opções avançadas de conversão com Aspose.TeX](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [Como renderizar LaTeX para SVG em Java com Aspose.TeX](/tex/java/customizing-output/render-lafigures-svg/)
 - [Como usar arquivos ZIP para entrada e saída no Aspose.TeX Java](/tex/java/zip-archives/zip-archives-input-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

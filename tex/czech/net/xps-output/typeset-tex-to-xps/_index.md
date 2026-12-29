@@ -37,10 +37,6 @@ url: /cs/net/xps-output/typeset-tex-to-xps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést TeX na XPS v .NET pomocí Aspose.TeX
 
 ## Úvod
@@ -178,14 +174,8 @@ A: Ne, není vyžadována žádná externí TeX distribuce; Aspose.TeX obsahuje 
 **Testováno s:** Aspose.TeX 24.11 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak převést TeX na PDF v .NET pomocí Aspose.TeX](/tex/net/pdf-output/typeset-tex-to-pdf/)
 - [Převést LaTeX na PNG v .NET s Aspose.TeX](/tex/net/latex-conversion/to-png/)
 - [Pokročilý vstup a výstup Aspose.TeX](/tex/net/advanced-io/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

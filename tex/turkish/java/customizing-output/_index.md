@@ -49,10 +49,6 @@ url: /tr/java/customizing-output/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # LaTeX'i SVG olarak işleme: Aspose.TeX for Java'da TeX çıktısını özelleştirme
 
 ## Giriş
@@ -171,11 +167,3 @@ Aspose.TeX kullanarak Java'da LaTeX matematik denklemlerini SVG'ye render etmeyi
 - [TeX'i PDF'ye Dönüştürme, İş Adını Geçersiz Kılma ve Java'da Terminal Çıktısını ZIP'e Yazma](/tex/java/customizing-output/override-job-name-zip/)
 - [Java'da Konsol Çıktısını Yakalama ve İş Adını Geçersiz Kılma](/tex/java/customizing-output/override-job-name-disk/)
 - [Aspose.TeX Java'da Giriş ve Çıkış için ZIP Arşivlerini Kullanma](/tex/java/zip-archives/zip-archives-input-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

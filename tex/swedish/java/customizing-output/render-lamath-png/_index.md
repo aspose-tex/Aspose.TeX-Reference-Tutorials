@@ -48,10 +48,6 @@ url: /sv/java/customizing-output/render-lamath-png/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man renderar LaTeX till PNG i Java
 
 Om du letar efter **hur man renderar LaTeX** i en Java‑applikation, ger Aspose.TeX för Java dig ett rent, licensklart sätt att **konvertera LaTeX till PNG** utan att installera en fullständig TeX‑distribution. Under de kommande minuterna kommer vi att konfigurera projektet, justera renderingsalternativ och skapa en högkvalitativ PNG som du kan bädda in i rapporter, webbsidor eller skrivbords‑GUI:er.
@@ -188,10 +184,3 @@ Du har nu lärt dig **hur man renderar LaTeX** och **konverterar LaTeX till PNG*
 - [Konvertera LaTeX till PNG – Avancerade alternativ med Aspose.TeX för Java](/tex/java/converting-lato-images/advanced-png-conversion/)
 - [Hur man renderar LaTeX till SVG i Java med Aspose.TeX](/tex/java/customizing-output/render-lafigures-svg/)
 - [Konvertera LaTeX till PNG – Hantera LaTeX‑inmatningsfiler från filsystem i Java](/tex/java/working-with-lainputs/file-system-input/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /zh/net/advanced-io/required-input-directory-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.TeX 必需输入目录中获取文件流 C#
 
 ## 介绍
@@ -172,10 +168,3 @@ public void Dispose()
 **最后更新：** 2026-03-24  
 **测试环境：** Aspose.TeX 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

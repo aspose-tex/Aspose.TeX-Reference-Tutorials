@@ -49,10 +49,6 @@ url: /el/java/customizing-output/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόδοση latex ως svg: προσαρμογή εξόδου TeX στο Aspose.TeX for Java
 
 ## Εισαγωγή
@@ -172,10 +168,3 @@ A: Ναι. Με την αντικατάσταση του ονόματος εργ
 - [Μετατροπή TeX σε PDF, Αντικατάσταση ονόματος εργασίας και καταγραφή εξόδου τερματικού σε ZIP σε Java](/tex/java/customizing-output/override-job-name-zip/)
 - [Πώς να καταγράψετε την έξοδο κονσόλας και να αντικαταστήσετε το όνομα εργασίας σε Java](/tex/java/customizing-output/override-job-name-disk/)
 - [Πώς να χρησιμοποιήσετε αρχεία ZIP για είσοδο και έξοδο στο Aspose.TeX Java](/tex/java/zip-archives/zip-archives-input-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

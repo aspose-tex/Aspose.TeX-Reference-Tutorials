@@ -74,10 +74,6 @@ url: /ru/net/advanced-formatting-and-customization/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание пользовательских макросов LaTeX в .NET – Руководство по продвинутому TeX
 
 В этом руководстве вы узнаете, как **создавать пользовательские макросы LaTeX** с помощью библиотеки Aspose.TeX для .NET. Независимо от того, пишете ли вы академические статьи, технические руководства или индивидуальные шаблоны отчетов, освоение создания макросов позволяет внедрять переиспользуемую логику форматирования непосредственно из вашего кода C# или VB.NET. Вы также увидите, как стилизовать разделы, подключать дополнительные пакеты и сохранять всю цепочку обработки экономичной по памяти.
@@ -162,11 +158,3 @@ A: Aspose.TeX может работать с документами более 2
 - [Создание пользовательских форматов TeX в .NET](/tex/net/custom-tex-formats/create-custom-tex-formats/)
 - [Пошаговый вывод PDF с использованием Aspose.TeX для .NET](/tex/net/pdf-output/typeset-tex-to-pdf/)
 - [Отображение LaTeX‑математики с Aspose.TeX](/tex/net/render-latex-math/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

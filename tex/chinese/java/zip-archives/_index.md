@@ -64,10 +64,6 @@ url: /zh/java/zip-archives/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.TeX 读取 Java zip 文件 – 完整指南
 
 ## 简介
@@ -196,10 +192,3 @@ A: 请查看官方 Aspose.TeX 文档以及 Aspose 网站上的示例项目，了
 - [使用 Aspose.TeX 在 Java 中创建 ZIP 存档 – 完整指南](/tex/java/zip-archives/)
 - [ZIP 存档输入输出](/tex/java/zip-archives/zip-archives-input-output/)
 - [在 Java 中从 ZIP 存档将 LaTeX 转换为 PNG](/tex/java/working-with-lainputs/zip-archive-input/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

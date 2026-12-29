@@ -53,10 +53,6 @@ url: /hu/java/customizing-output/render-lafigures-svg/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan rendereljük a LaTeX-et SVG-re Java-ban az Aspose.TeX segítségével
 
 A LaTeX ábrák renderelése egy Java alkalmazásban ijesztőnek tűnhet, de **how to render latex** SVG-re való átalakítása egyszerűbb, mint gondolnád. Akár skálázható grafikákra van szükséged tudományos jelentésekhez, interaktív webes műszerfalakhoz vagy nyomtatható PDF-ekhez, a LaTeX közvetlen SVG-re konvertálása éles, felbontás‑független képeket biztosít, amelyek bármilyen méretben nagyszerűen mutatnak. Ez az útmutató azt is bemutatja, hogyan tudja ugyanaz a motor **convert latex to png**, ha raszteres formátumra van szükség.
@@ -183,11 +179,3 @@ A: Lásd az [Aspose.TeX dokumentációt](https://reference.aspose.com/tex/java/)
 - [Hogyan rendereljük a LaTeX-et SVG-re Java-ban](/tex/java/customizing-output/render-lamath-svg/)
 - [Hogyan rendereljük a LaTeX-et PNG-re Java-ban az Aspose.TeX segítségével](/tex/java/customizing-output/render-lamath-png/)
 - [Hogyan töltsük be az Aspose.TeX licencet Java-ban – Lépésről‑lépésre útmutató](/tex/java/managing-licenses/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

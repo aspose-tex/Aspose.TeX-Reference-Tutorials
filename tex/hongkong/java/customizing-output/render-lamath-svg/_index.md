@@ -72,10 +72,6 @@ url: /zh-hant/java/customizing-output/render-lamath-svg/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中將 LaTeX 渲染為 SVG
 
 ## 介紹
@@ -228,11 +224,3 @@ A: 詳細的參考資料位於 **[Aspose.TeX Java Documentation](https://referen
 - [java latex to svg：在 Aspose.TeX for Java 中自訂 TeX 輸出](/tex/java/customizing-output/)
 - [將 LaTeX 轉換為 PNG - 使用 Aspose.TeX for Java 的進階選項](/tex/java/converting-lato-images/advanced-png-conversion/)
 - [如何在 Java 中載入 Aspose.TeX 授權 – 步驟指南](/tex/java/managing-licenses/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

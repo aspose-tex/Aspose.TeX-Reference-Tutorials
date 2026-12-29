@@ -67,10 +67,6 @@ url: /pl/net/job-output/override-job-name-zip-output-csharp/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przekonwertować TeX na PDF i nadpisać nazwę zadania – zapisać wyjście do ZIP (C#)
 
 W tym samouczku dowiesz się **jak konwertować tex na pdf**, jednocześnie nadpisując nazwę zadania i przechwytując wyjście terminala wewnątrz archiwum ZIP. Aspose.TeX for .NET ułatwia generowanie PDF z TeX, dając pełną kontrolę nad konfiguracją zadania i obsługą wyjścia. Niezależnie od tego, czy automatyzujesz generowanie raportów, czy budujesz pipeline publikacji oparty na TeX, poniższe kroki przeniosą Cię od zwykłego źródła TeX do gotowego pliku PDF przechowywanego w kontenerze ZIP.
@@ -206,15 +202,8 @@ Masz teraz kompletny, gotowy do produkcji przykład, który **konwertuje TeX na 
 **Testowano z:** Aspose.TeX 24.12 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Jak zapisać wyjście – kontrola wyjścia zadania Aspose.TeX](/tex/net/job-output/)
 - [Przechwytywanie wyjścia konsoli C# – nadpisanie nazwy zadania i zapis wyjścia na dysk](/tex/net/job-output/override-job-name-disk-output-csharp/)
 - [Krok po kroku wyjście PDF przy użyciu Aspose.TeX for .NET](/tex/net/pdf-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

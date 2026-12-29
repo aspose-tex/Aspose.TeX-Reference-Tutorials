@@ -66,10 +66,6 @@ url: /vi/java/zip-archives/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đọc tệp zip java bằng Aspose.TeX – hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -199,11 +195,3 @@ Sẵn sàng tăng tốc quy trình Java với Aspose.TeX? Bắt đầu với hư
 - [Tạo Kho Lưu Trữ ZIP trong Java với Aspose.TeX – Hướng Dẫn Đầy Đủ](/tex/java/zip-archives/)
 - [Zip Archives Input Output](/tex/java/zip-archives/zip-archives-input-output/)
 - [Chuyển LaTeX sang PNG từ Kho Lưu Trữ ZIP trong Java](/tex/java/working-with-lainputs/zip-archive-input/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

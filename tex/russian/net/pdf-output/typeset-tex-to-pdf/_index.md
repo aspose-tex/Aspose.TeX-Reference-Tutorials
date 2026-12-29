@@ -37,10 +37,6 @@ url: /ru/net/pdf-output/typeset-tex-to-pdf/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование TeX в PDF в .NET
 
 ## Введение
@@ -252,11 +248,3 @@ A: Да, движок полностью поддерживает Unicode и RTL
 - [latex to pdf .net – 2 простых метода с Aspose.TeX](/tex/net/latex-conversion/to-pdf/)
 - [Как преобразовать TeX в XPS‑вывод с Aspose.TeX для .NET](/tex/net/xps-output/)
 - [Преобразовать TeX в PDF и переопределить имя задания – записать вывод в ZIP (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

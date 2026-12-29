@@ -51,10 +51,6 @@ url: /hi/java/managing-licenses/load-license-from-file/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java लाइसेंस प्रबंधन: फ़ाइल से लाइसेंस कैसे सेट करें
 
 ## परिचय
@@ -172,10 +168,3 @@ System.out.println("License set successfully.");
 - [Java में Aspose.TeX के लिए मीटरड लाइसेंस सेट करें](/tex/java/managing-licenses/set-metered-license/)
 - [स्ट्रीम से लाइसेंस लोड करें](/tex/java/managing-licenses/load-license-from-stream/)
 - [लाइसेंस प्रबंधन](/tex/java/managing-licenses/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

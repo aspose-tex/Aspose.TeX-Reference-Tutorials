@@ -79,10 +79,6 @@ url: /th/java/custom-format/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างรูปแบบ TeX ใน Java ด้วย Aspose.TeX
 
 ## บทนำ
@@ -217,15 +213,8 @@ A: Create separate format objects for each style and select the appropriate one 
 **ทดสอบกับ:** Aspose.TeX 24.12 for Java  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีสร้างรูปแบบ TeX กำหนดเองและจัดพิมพ์ TeX ใน Java](/tex/java/custom-tex-formats/typesetting-custom-tex-formats/)
 - [วิธีสร้างรูปแบบ - TeX Formats สำหรับการจัดพิมพ์ที่สอดคล้องใน Java](/tex/java/custom-format/creating-custom-formats/)
 - [สร้างเอกสาร PDF Java – รูปแบบ TeX กำหนดเอง](/tex/java/custom-tex-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

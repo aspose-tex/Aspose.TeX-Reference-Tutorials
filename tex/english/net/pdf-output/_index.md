@@ -66,10 +66,6 @@ schemas:
       fonts.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Create PDF with Aspose.TeX for .NET – Step by Step  
 
 ## Introduction  
@@ -173,23 +169,14 @@ A: Enable the library’s logging feature to capture detailed parsing informatio
 **Q: Is it possible to embed fonts in the generated PDF?**  
 A: Yes, set the `EmbedFonts` option in `PdfSaveOptions` to embed all used fonts.  
 
-
-
 ## Related Tutorials
 
-- [How to Write Output - Control Aspose.TeX Job Output]({{< relref "/net/job-output/" >}})
-- [Convert LaTeX to PNG in .NET with Aspose.TeX]({{< relref "/net/latex-conversion/to-png/" >}})
-- [Advanced Aspose.TeX Input and Output]({{< relref "/net/advanced-io/" >}})
+- [How to Write Output - Control Aspose.TeX Job Output](../job-output/)
+- [Convert LaTeX to PNG in .NET with Aspose.TeX](../latex-conversion/to-png/)
+- [Advanced Aspose.TeX Input and Output](../advanced-io/)
 
 ---  
 
 **Last Updated:** 2026-05-15  
 **Tested With:** Aspose.TeX for .NET 24.12  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

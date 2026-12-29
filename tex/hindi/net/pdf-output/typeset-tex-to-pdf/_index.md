@@ -37,10 +37,6 @@ url: /hi/net/pdf-output/typeset-tex-to-pdf/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में TeX को PDF में बदलें
 
 ## परिचय
@@ -239,11 +235,3 @@ A5: आप [इस लिंक](https://purchase.aspose.com/temporary-license/)
 - [latex to pdf .net – Aspose.TeX के साथ 2 आसान विधियाँ](/tex/net/latex-conversion/to-pdf/)
 - [Aspose.TeX for .NET के साथ TeX को XPS आउटपुट में बदलने का तरीका](/tex/net/xps-output/)
 - [TeX को PDF में बदलें और जॉब नाम ओवरराइड करें – आउटपुट को ZIP में लिखें (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

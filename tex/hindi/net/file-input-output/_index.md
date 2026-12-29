@@ -53,10 +53,6 @@ url: /hi/net/file-input-output/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS कैसे बनाएं Aspose.TeX के साथ – फ़ाइल इनपुट और आउटपुट
 
 ## परिचय
@@ -157,11 +153,6 @@ A: Yes. When you load a TeX document, the library resolves `\usepackage` and `\d
 **Tested With:** Aspose.TeX 24.11 for .NET  
 **Author:** Aspose  
 
-
-
-
-
-
 ```csharp
 // Load a TeX file and export to XPS
 var loadOptions = new LoadOptions();
@@ -174,11 +165,3 @@ doc.Save("sample.xps", SaveFormat.Xps);
 - [Aspose.TeX के साथ .NET में TeX को XPS में कैसे परिवर्तित करें](/tex/net/xps-output/typeset-tex-to-xps/)
 - [C# में XPS दस्तावेज़ बनाएं – Aspose.TeX के साथ LaTeX से XPS](/tex/net/latex-conversion/to-xps/)
 - [Aspose.TeX API का उपयोग करके TeX फ़ाइल स्ट्रीम प्राप्त करें (C#) – आवश्यक इनपुट डायरेक्टरी](/tex/net/advanced-io/required-input-directory-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

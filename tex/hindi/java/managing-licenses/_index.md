@@ -77,10 +77,6 @@ url: /hi/java/managing-licenses/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में aspose tex लाइसेंस कैसे लोड करें – चरण‑दर‑चरण गाइड
 
 ## परिचय
@@ -236,10 +232,3 @@ A: `License` ऑब्जेक्ट को फिर से इंस्टै
 - [जावा लाइसेंस प्रबंधन: फ़ाइल से लाइसेंस सेट कैसे करें](/tex/java/managing-licenses/load-license-from-file/)
 - [स्ट्रीम से लाइसेंस लोड करें](/tex/java/managing-licenses/load-license-from-stream/)
 - [जावा में Aspose.TeX के लिए मीटरड लाइसेंस सेट करें](/tex/java/managing-licenses/set-metered-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

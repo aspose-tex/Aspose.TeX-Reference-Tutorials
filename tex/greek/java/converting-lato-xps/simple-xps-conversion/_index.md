@@ -48,10 +48,6 @@ url: /el/java/converting-lato-xps/simple-xps-conversion/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # βήμα προς βήμα μετατροπή – Java δημιουργία εκτυπώσιμων τιμολογίων: LaTeX σε μορφή XPS
 
 ## Εισαγωγή
@@ -233,9 +229,3 @@ A: Αναλυτικά API docs είναι διαθέσιμα στη [Aspose.TeX 
 - [Πώς να μετατρέψετε LaTeX σε XPS σε Java με Aspose.TeX](/tex/java/converting-lato-xps/advanced-xps-conversion/)
 - [Java δημιουργία PDF από LaTeX: Προηγμένες επιλογές μετατροπής με Aspose.TeX](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [Πώς να φορτώσετε την άδεια Aspose.TeX σε Java – Οδηγός βήμα‑βήμα](/tex/java/managing-licenses/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

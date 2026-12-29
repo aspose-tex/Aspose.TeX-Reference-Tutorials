@@ -71,10 +71,6 @@ url: /ar/net/advanced-formatting-and-customization/create-custom-tex-formats/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء تنسيق LaTeX مخصص باستخدام Aspose.TeX لـ .NET
 
 ## المقدمة
@@ -201,11 +197,3 @@ options.TerminalOut.Writer.WriteLine();
 - [كيفية إنشاء تنسيقات TeX مخصصة باستخدام Aspose.TeX لـ .NET](/tex/net/custom-tex-formats/)
 - [تعلم كيفية تحويل TeX إلى PDF في .NET باستخدام Aspose.TeX](/tex/net/pdf-output/typeset-tex-to-pdf/)
 - [التنسيق المتقدم والتخصيص](/tex/net/advanced-formatting-and-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

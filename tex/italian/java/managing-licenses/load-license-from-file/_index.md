@@ -51,10 +51,6 @@ url: /it/java/managing-licenses/load-license-from-file/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestione della licenza Java: come impostare la licenza da file
 
 ## Introduzione
@@ -171,10 +167,3 @@ Ora hai padroneggiato la **gestione della licenza Java** per Aspose.TeX: inizial
 - [Imposta licenza a consumo per Aspose.TeX in Java](/tex/java/managing-licenses/set-metered-license/)
 - [Carica licenza da stream](/tex/java/managing-licenses/load-license-from-stream/)
 - [Gestione delle licenze](/tex/java/managing-licenses/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

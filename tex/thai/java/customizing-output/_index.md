@@ -47,10 +47,6 @@ url: /th/java/customizing-output/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เรนเดอร์ latex เป็น svg: ปรับแต่งผลลัพธ์ TeX ใน Aspose.TeX สำหรับ Java
 
 ## บทนำ
@@ -168,11 +164,3 @@ A: ได้. โดยการแทนที่ชื่องานและ
 - [แปลง TeX เป็น PDF, แทนที่ชื่องานและเขียนผลลัพธ์เทอร์มินัลไปยัง ZIP ใน Java](/tex/java/customizing-output/override-job-name-zip/)
 - [วิธีจับผลลัพธ์คอนโซลและแทนที่ชื่องานใน Java](/tex/java/customizing-output/override-job-name-disk/)
 - [วิธีใช้ไฟล์ ZIP สำหรับอินพุตและเอาต์พุตใน Aspose.TeX Java](/tex/java/zip-archives/zip-archives-input-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

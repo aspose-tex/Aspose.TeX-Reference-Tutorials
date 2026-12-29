@@ -48,10 +48,6 @@ url: /zh-hant/net/svg-math-rendering/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 LaTeX 產生 SVG：使用 SVG 進行數學渲染
 
 ## 介紹
@@ -167,11 +163,3 @@ A: 支援——您可以遍歷 LaTeX 字串集合，為每個字串渲染獨立�
 - [使用 Aspose.TeX 在 .NET 中從 LaTeX 建立 SVG – 簡易指南](/tex/net/latex-conversion/to-svg/)
 - [使用 Aspose.TeX (C#) 將 LaTeX 渲染為 SVG](/tex/net/render-latex-figures/svg-latex-figure-renderer-csharp/)
 - [使用 Aspose.TeX 渲染 LaTeX 數學](/tex/net/render-latex-math/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

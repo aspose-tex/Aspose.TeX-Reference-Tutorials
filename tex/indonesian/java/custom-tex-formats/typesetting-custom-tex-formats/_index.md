@@ -80,10 +80,6 @@ url: /id/java/custom-tex-formats/typesetting-custom-tex-formats/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghasilkan pdf dari tex dengan format TeX khusus di Java
 
 Jika Anda perlu **menghasilkan pdf dari tex** dan melakukan typeset TeX di dalam aplikasi Java, Aspose.TeX menyediakan cara yang bersih dan berperforma tinggi untuk bekerja dengan file format TeX khusus. Dalam tutorial ini Anda akan melihat cara menyiapkan lingkungan, memuat file `.fmt` Anda sendiri, dan menjalankan pekerjaan TeX yang menghasilkan output PDF (atau XPS). Baik Anda membangun alat penerbitan ilmiah atau generator laporan dinamis, langkah‑langkah di bawah ini akan membantu Anda memulai dengan cepat.
@@ -242,15 +238,8 @@ Anda sekarang tahu **cara menghasilkan pdf dari tex** dan **cara melakukan types
 **Diuji Dengan:** Aspose.TeX for Java 24.10  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Buat Format TeX Kustom di Java dengan Aspose.TeX](/tex/java/custom-format/)
 - [Cara Memuat Lisensi Aspose.TeX di Java – Panduan Langkah‑demi‑Langkah](/tex/java/managing-licenses/)
 - [Cara Menghasilkan PDF dari TeX di Java – Konversi PDF Java](/tex/java/typesetting-tex-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -68,10 +68,6 @@ url: /ko/java/customizing-output/render-lafigures-png/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 LaTeX를 사용하여 PNG 생성하기
 
 ## 소개
@@ -224,11 +220,3 @@ A: LaTeX 문자열 컬렉션을 반복하면서 동일한 `PngFigureRendererOpti
 - [Java에서 LaTeX를 사용하여 PDF 생성: Aspose.TeX를 활용한 고급 변환 옵션](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [Java에서 Aspose.TeX로 LaTeX를 SVG로 렌더링하는 방법](/tex/java/customizing-output/render-lafigures-svg/)
 - [Aspose.TeX Java에서 ZIP 아카이브를 입력 및 출력으로 사용하는 방법](/tex/java/zip-archives/zip-archives-input-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

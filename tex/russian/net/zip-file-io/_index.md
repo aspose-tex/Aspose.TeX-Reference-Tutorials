@@ -41,10 +41,6 @@ url: /ru/net/zip-file-io/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать zip‑архив и читать ZIP‑файлы с Aspose.TeX
 
 ## Введение
@@ -144,11 +140,3 @@ Aspose.TeX поддерживает **более 60 форматов ввода 
 - [Создать XPS‑документ с Aspose.TeX – ввод и вывод файлов](/tex/net/file-input-output/)
 - [Как конвертировать TeX PDF с помощью Zip‑файлов с Aspose.TeX для .NET](/tex/net/zip-file-io/zip-files-aspose-tex/)
 - [Конвертировать LaTeX в PNG – работа с файловой системой и ZIP‑вводом в Aspose.TeX для .NET](/tex/net/file-input-output/required-inputs-from-filesystem-and-zip/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

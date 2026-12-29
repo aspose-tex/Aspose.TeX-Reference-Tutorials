@@ -36,10 +36,6 @@ url: /zh/net/xps-output/typeset-tex-to-xps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 .NET 中使用 Aspose.TeX 将 TeX 转换为 XPS
 
 ## 介绍
@@ -175,14 +171,8 @@ A: 不需要外部 TeX 发行版；Aspose.TeX 自带渲染引擎。
 **测试环境：** Aspose.TeX 24.11 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [如何在 .NET 中使用 Aspose.TeX 将 TeX 转换为 PDF](/tex/net/pdf-output/typeset-tex-to-pdf/)
 - [在 .NET 中使用 Aspose.TeX 将 LaTeX 转换为 PNG](/tex/net/latex-conversion/to-png/)
 - [高级 Aspose.TeX 输入与输出](/tex/net/advanced-io/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

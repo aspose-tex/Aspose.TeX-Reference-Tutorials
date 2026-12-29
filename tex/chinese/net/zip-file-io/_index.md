@@ -40,10 +40,6 @@ url: /zh/net/zip-file-io/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 Zip Archive 并使用 Aspose.TeX 读取 ZIP 文件
 
 ## 简介
@@ -141,10 +137,3 @@ A: 按开发者或按服务器计费；提供免费试用供评估。
 - [使用 Aspose.TeX 创建 XPS 文档 – 文件输入输出](/tex/net/file-input-output/)
 - [如何使用 Zip 文件将 TeX PDF 转换为 Aspose.TeX for .NET](/tex/net/zip-file-io/zip-files-aspose-tex/)
 - [将 LaTeX 转换为 PNG – 在 Aspose.TeX for .NET 中使用文件系统和 ZIP 输入](/tex/net/file-input-output/required-inputs-from-filesystem-and-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

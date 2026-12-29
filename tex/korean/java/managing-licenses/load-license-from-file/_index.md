@@ -49,10 +49,6 @@ url: /ko/java/managing-licenses/load-license-from-file/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 라이선스 관리: 파일에서 라이선스 설정 방법
 
 ## 소개
@@ -169,10 +165,3 @@ A: 문서는 [official documentation page](https://reference.aspose.com/tex/java
 - [Java에서 Aspose.TeX에 대한 사용량 기반 라이선스 설정](/tex/java/managing-licenses/set-metered-license/)
 - [스트림에서 라이선스 로드](/tex/java/managing-licenses/load-license-from-stream/)
 - [라이선스 관리](/tex/java/managing-licenses/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ url: /hu/net/licensing/load-license-from-stream-csharp/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a licencet streamből az Aspose.TeX-ben (C#)
 
 ## Bevezetés
@@ -172,8 +168,3 @@ Most már tudja, **hogyan állítsuk be a licencet** az Aspose.TeX számára str
 - [Licenc betöltése C# – Aspose.TeX licenc betöltése fájlból](/tex/net/licensing/load-license-from-file-csharp/)
 - [Aspose.TeX licenc betöltése – Aspose.TeX licencek kezelése](/tex/net/licensing/)
 - [Hogyan állítsuk be a licencet az Aspose.TeX-hez (C#)](/tex/net/licensing/set-metered-license-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

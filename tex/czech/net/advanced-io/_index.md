@@ -62,10 +62,6 @@ url: /cs/net/advanced-io/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení vstupního adresáře TeX v Aspose.TeX pro .NET
 
 Aspose.TeX pro .NET vám umožňuje vložit plnohodnotné zpracování TeX přímo do vašich C# aplikací. V tomto tutoriálu se naučíte, jak **nastavit vstupní adresář TeX**, poskytovat LaTeX obsah ze streamů a přidávat obrázky bez zásahu do souborového systému. Pokud potřebujete přesnou kontrolu nad tím, kde engine hledá soubory `.tex` a zdroje, jste na správném místě.
@@ -154,10 +150,3 @@ A: Dva výše uvedené odkazy na tutoriály obsahují kompletní ukázky kódu, 
 - [Získat TeX souborový stream (C#) pomocí Aspose.TeX API – požadovaný vstupní adresář](/tex/net/advanced-io/required-input-directory-csharp/)
 - [Vytvořit XPS z TeX pomocí souborových systémů – Aspose.TeX pro .NET](/tex/net/file-input-output/filesystem-input-xps-output/)
 - [Převést LaTeX na PNG pomocí Aspose.TeX pro .NET – zpracování vstupů ze souborového systému a ZIP](/tex/net/file-input-output/required-inputs-from-filesystem-and-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

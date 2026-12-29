@@ -85,10 +85,6 @@ url: /tr/java/converting-lato-images/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da LaTeX'i şeffaf PNG görüntülerine nasıl dışa aktarılır
 
 ## Giriş
@@ -235,10 +231,3 @@ A: Tek bir `PngExportOptions` örneğini yeniden kullanın, gerekirse JVM yığ�
 - [LaTeX'ten PNG Oluşturma ve Lisansı Ayarlama (Java)](/tex/java/converting-lato-images/png-conversion/)
 - [Aspose.TeX ile Java'da LaTeX'i PNG'ye Renderleme](/tex/java/customizing-output/render-lamath-png/)
 - [Java'da Akış Girişi ve Terminal İşleme ile TeX'i PNG'ye Dönüştürme](/tex/java/advanced-io/stream-input-image-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

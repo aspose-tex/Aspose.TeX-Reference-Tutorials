@@ -66,10 +66,6 @@ url: /zh-hant/java/converting-lato-xps/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何轉換 XPS：在 Java 中將 LaTeX 轉換為 XPS
 
 ## 介紹
@@ -153,11 +149,3 @@ A: 在渲染前使用 `FontSettings` 類別指定自訂字型集合。
 - [Java 產生 PDF 從 LaTeX：使用 Aspose.TeX 的進階轉換選項](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [如何在 Java 中載入 Aspose.TeX 授權 – 步驟指南](/tex/java/managing-licenses/)
 - [java latex 轉 svg：在 Aspose.TeX for Java 中自訂 TeX 輸出](/tex/java/customizing-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

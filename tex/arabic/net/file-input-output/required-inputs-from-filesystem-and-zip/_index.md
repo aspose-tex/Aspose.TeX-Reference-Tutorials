@@ -67,10 +67,6 @@ url: /ar/net/file-input-output/required-inputs-from-filesystem-and-zip/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل LaTeX إلى PNG – العمل مع نظام الملفات ومدخلات ZIP في Aspose.TeX لـ .NET
 
 ## مقدمة
@@ -219,16 +215,8 @@ new TeXJob(Path.Combine("Your Input Directory", "required-input-fs.tex"), new Im
 **Tested With:** Aspose.TeX 24.11 for .NET  
 **Author:** Aspose  
 
-
 ## دروس ذات صلة
 
 - [تحديد دليل الإدخال المطلوب لـ Aspose.TeX (C#)](/tex/net/advanced-io/required-input-directory-csharp/)
 - [كيفية قراءة ملفات Zip باستخدام Aspose.TeX لـ .NET](/tex/net/zip-file-io/)
 - [إنشاء SVG من LaTeX في .NET باستخدام Aspose.TeX – دليل سهل](/tex/net/latex-conversion/to-svg/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

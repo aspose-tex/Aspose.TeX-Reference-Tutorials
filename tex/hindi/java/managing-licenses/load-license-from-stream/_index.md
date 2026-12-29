@@ -47,10 +47,6 @@ url: /hi/java/managing-licenses/load-license-from-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में Stream से Aspose TeX लाइसेंस लोड करें
 
 ## परिचय
@@ -185,14 +181,8 @@ A: लाइसेंस फ़ाइलें आमतौर पर छोट�
 **Tested With:** Aspose.TeX for Java 24.11 (latest at time of writing)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Java में Aspose.TeX लाइसेंस कैसे लोड करें – चरण‑दर‑चरण गाइड](/tex/java/managing-licenses/)
 - [Java में Aspose.TeX के लिए मीटर लाइसेंस सेट करें](/tex/java/managing-licenses/set-metered-license/)
 - [Java में TeX से PDF बनाएं – बाहरी स्ट्रीम टाइपसेटिंग](/tex/java/typesetting-tex-to-pdf/typeset-tex-to-pdf-external-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

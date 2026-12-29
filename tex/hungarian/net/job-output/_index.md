@@ -40,10 +40,6 @@ url: /hu/net/job-output/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan írjunk kimenetet aspose.tex – Az Aspose.TeX feladat kimenetének vezérlése
 
 ## Bevezetés
@@ -130,11 +126,3 @@ A: Teljesen. A kimenet egy meghatározott mappába irányításával és egy egy
 - [Konzol kimenet rögzítése C# – Feladat nevének felülírása és kimenet írása lemezre](/tex/net/job-output/override-job-name-disk-output-csharp/)
 - [TeX konvertálása PDF-re és feladat nevének felülírása – Kimenet írása ZIP‑be (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
 - [Lépésről lépésre PDF kimenet az Aspose.TeX for .NET használatával](/tex/net/pdf-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /cs/net/file-input-output/filesystem-input-xps-output/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření XPS z TeX pomocí souborových systémů – Aspose.TeX pro .NET
 
 ## Úvod
@@ -155,10 +151,3 @@ Po provedení výše uvedených kroků nyní víte, jak **vytvořit XPS z TeX** 
 **Poslední aktualizace:** 2026-03-26  
 **Testováno s:** Aspose.TeX 24.11 for .NET (latest at time of writing)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ url: /tr/java/advanced-io/required-input-directory/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java İçin Girdi Dizinini Ayarlama – Aspose.TeX for Java ile Kılavuz
 
 ## Giriş
@@ -186,11 +182,3 @@ A5: Satın almak için satın alma sayfasını [buradan](https://purchase.aspose
 - [Aspose.TeX ile Java ZIP Dosyası Okuma – Tam Kılavuz](/tex/java/zip-archives/)
 - [LaTeX'i PNG'ye Dönüştür – Java'da Dosya Sistemlerinden LaTeX Girdi Dosyalarını İşleme](/tex/java/working-with-lainputs/file-system-input/)
 - [Aspose.TeX Lisansını Java'da Nasıl Yüklenir – Adım Adım Kılavuz](/tex/java/managing-licenses/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /vi/net/file-input-output/filesystem-input-xps-output/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo XPS từ TeX với Hệ thống Tập tin – Aspose.TeX cho .NET
 
 ## Giới thiệu
@@ -152,10 +148,3 @@ Bằng cách làm theo các bước trên, bạn đã biết cách **tạo XPS t
 **Cập nhật lần cuối:** 2026-03-26  
 **Đã kiểm tra với:** Aspose.TeX 24.11 for .NET (latest at time of writing)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

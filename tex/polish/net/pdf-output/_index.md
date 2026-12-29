@@ -67,10 +67,6 @@ url: /pl/net/pdf-output/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć PDF przy użyciu Aspose.TeX dla .NET – krok po kroku  
 
 ## Wprowadzenie  
@@ -174,18 +170,11 @@ O: Włącz funkcję logowania biblioteki, aby uzyskać szczegółowe informacje 
 **P: Czy można osadzać czcionki w generowanym PDF?**  
 O: Tak, ustaw opcję `EmbedFonts` w `PdfSaveOptions`, aby osadzić wszystkie użyte czcionki.  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Jak zapisywać wyjście – kontrola wyjścia zadania Aspose.TeX](/tex/net/job-output/)
 - [Konwertuj LaTeX do PNG w .NET przy użyciu Aspose.TeX](/tex/net/latex-conversion/to-png/)
 - [Zaawansowane wejście i wyjście Aspose.TeX](/tex/net/advanced-io/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---  
 

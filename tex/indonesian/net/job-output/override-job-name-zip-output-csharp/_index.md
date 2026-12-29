@@ -67,10 +67,6 @@ url: /id/net/job-output/override-job-name-zip-output-csharp/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengonversi TeX ke PDF dan Menimpa Nama Pekerjaan – Menulis Output ke ZIP (C#)
 
 Dalam tutorial ini Anda akan belajar **cara mengonversi tex ke pdf** sambil juga menimpa nama pekerjaan dan menangkap output terminal di dalam arsip ZIP. Aspose.TeX untuk .NET memudahkan pembuatan PDF dari TeX, memberi Anda kontrol penuh atas konfigurasi pekerjaan dan penanganan output. Baik Anda mengotomatisasi pembuatan laporan maupun membangun pipeline penerbitan berbasis TeX, langkah‑langkah di bawah ini akan membawa Anda dari sumber TeX biasa ke file PDF siap pakai yang disimpan dalam kontainer ZIP.
@@ -208,15 +204,8 @@ Anda kini memiliki contoh lengkap yang siap produksi untuk **mengonversi TeX ke 
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Cara Menulis Output - Mengontrol Output Pekerjaan Aspose.TeX](/tex/net/job-output/)
 - [Tangkap Output Konsol C# – Menimpa Nama Pekerjaan & Menulis Output ke Disk](/tex/net/job-output/override-job-name-disk-output-csharp/)
 - [Langkah demi Langkah Output PDF Menggunakan Aspose.TeX untuk .NET](/tex/net/pdf-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

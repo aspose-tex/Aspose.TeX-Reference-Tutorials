@@ -73,10 +73,6 @@ url: /id/java/custom-format/creating-custom-formats/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghasilkan PDF dari TeX dan membuat format di Java
 
 Menghasilkan PDF dari TeX adalah kebutuhan umum ketika Anda membutuhkan dokumen ilmiah atau matematika berkualitas tinggi dalam alur kerja berbasis Java. Dalam tutorial ini Anda akan menemukan cara **membuat format TeX khusus** dengan Aspose.TeX, **mengatur direktori input dan output TeX**, dan akhirnya **menghasilkan PDF dari TeX** secara berulang dan efisien. Pada akhir tutorial Anda akan memiliki file `.fmt` yang dapat digunakan kembali yang menjamin gaya yang identik untuk setiap dokumen yang diproses.
@@ -210,11 +206,3 @@ Anda kini memiliki resep lengkap yang siap produksi untuk **menghasilkan PDF dar
 - [Menyusun Format Tex Kustom](/tex/java/custom-tex-formats/typesetting-custom-tex-formats/)
 - [Cara Membaca TeX – Panduan Java Mengatur Direktori Input dengan Aspose.TeX for Java](/tex/java/advanced-io/required-input-directory/)
 - [Cara Mengonversi TeX ke XPS di Java – Panduan Langkah demi Langkah](/tex/java/typesetting-tex-to-xps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

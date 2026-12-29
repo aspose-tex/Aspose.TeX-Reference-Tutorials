@@ -45,10 +45,6 @@ url: /vi/net/licensing/set-metered-license-csharp/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thiết lập giấy phép Metered C# cho Aspose.TeX
 
 ## Giới thiệu
@@ -177,15 +173,8 @@ Bằng cách thực hiện các bước trên, bạn đã biết **cách thiết
 **Kiểm tra với:** Aspose.TeX 24.10 for .NET  
 **Tác giả:** Aspose  
 
-
 ## Hướng dẫn liên quan
 
 - [Tải giấy phép C# – Tải giấy phép Aspose.TeX từ tệp](/tex/net/licensing/load-license-from-file-csharp/)
 - [Cách tải giấy phép từ Stream trong Aspose.TeX (C#)](/tex/net/licensing/load-license-from-stream-csharp/)
 - [Tải giấy phép Aspose.TeX – Quản lý giấy phép Aspose.TeX](/tex/net/licensing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

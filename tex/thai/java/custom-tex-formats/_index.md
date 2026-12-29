@@ -61,10 +61,6 @@ url: /th/java/custom-tex-formats/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง PDF ใน Java ด้วยรูปแบบ TeX แบบกำหนดเองโดยใช้ Aspose.TeX
 
 ## บทนำ
@@ -167,11 +163,3 @@ A: แน่นอน. โหลดแต่ละรูปแบบตามล
 - [การจัดรูปแบบ Tex แบบกำหนดเอง](/tex/java/custom-tex-formats/typesetting-custom-tex-formats/)
 - [การสร้างรูปแบบกำหนดเอง](/tex/java/custom-format/creating-custom-formats/)
 - [การจัดรูปแบบ Tex เป็น Pdf](/tex/java/typesetting-tex-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ url: /hu/net/render-latex-figures/svg-latex-figure-renderer-csharp/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # LaTeX renderelése SVG-be az Aspose.TeX segítségével (C#)
 
 ## Bevezetés
@@ -189,11 +185,3 @@ Most már rendelkezik egy teljes, termelés‑kész mintával a **latex renderel
 - [SVG létrehozása LaTeX‑ből .NET‑ben az Aspose.TeX segítségével](/tex/net/svg-math-rendering/render-latex-math-svg/)
 - [LaTeX renderelése PNG‑be az Aspose.TeX‑el (C#)](/tex/net/render-latex-figures/png-latex-figure-renderer-csharp/)
 - [SVG létrehozása LaTeX‑ből .NET‑ben az Aspose.TeX‑el – Egyszerű útmutató](/tex/net/latex-conversion/to-svg/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

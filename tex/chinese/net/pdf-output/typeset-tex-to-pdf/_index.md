@@ -36,10 +36,6 @@ url: /zh/net/pdf-output/typeset-tex-to-pdf/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中将 TeX 转换为 PDF
 
 ## 介绍
@@ -251,11 +247,3 @@ A: 是的，引擎完全支持 Unicode 和 RTL 脚本，如阿拉伯语和希伯
 - [latex to pdf .net – 使用 Aspose.TeX 的两种简易方法](/tex/net/latex-conversion/to-pdf/)
 - [如何使用 Aspose.TeX for .NET 将 TeX 转换为 XPS 输出](/tex/net/xps-output/)
 - [将 TeX 转换为 PDF 并覆盖作业名称 – 将输出写入 ZIP (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

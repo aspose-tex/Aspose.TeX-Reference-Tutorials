@@ -11,10 +11,6 @@ url: /es/java/working-with-lainputs/file-system-input/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir LaTeX a PNG – Manejar archivos de entrada LaTeX desde sistemas de archivos en Java
 
 ## Respuestas rápidas
@@ -152,10 +148,3 @@ Ahora has aprendido cómo **convertir LaTeX a PNG** usando Aspose.TeX, cómo **e
 **Última actualización:** 2026-02-20  
 **Probado con:** Aspose.TeX 24.11 for Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

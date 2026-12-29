@@ -72,10 +72,6 @@ url: /fr/java/customizing-output/override-job-name-disk/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Écrire la sortie du terminal dans un fichier et remplacer le nom du job en Java
 
 ## Introduction
@@ -214,11 +210,3 @@ Lorsque le job se termine, vous trouverez un fichier nommé `overridden-job-name
 - [Convertir TeX en PDF, remplacer le nom du job et écrire la sortie du terminal dans un ZIP en Java](/tex/java/customizing-output/override-job-name-zip/)
 - [Comment utiliser les archives ZIP pour l’entrée et la sortie dans Aspose.TeX Java](/tex/java/zip-archives/zip-archives-input-output/)
 - [Comment convertir TeX en PNG avec entrée en flux et gestion du terminal en Java](/tex/java/advanced-io/stream-input-image-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

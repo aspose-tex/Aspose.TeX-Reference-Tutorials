@@ -61,10 +61,6 @@ url: /zh/net/render-latex-figures/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.TeX 在 c# 中创建 LaTeX 图形
 
 ## 介绍
@@ -159,10 +155,3 @@ A: 上述子教程包含完整源码，Aspose.TeX 文档也提供了用于高级
 - [使用 Aspose.TeX (C#) 将 LaTeX 渲染为 PNG](/tex/net/render-latex-figures/png-latex-figure-renderer-csharp/)
 - [如何使用 Aspose.TeX FigureRenderer (C#) 将 LaTeX 渲染为 SVG](/tex/net/render-latex-figures/svg-latex-figure-renderer-csharp/)
 - [Aspose.TeX LaTeX PDF 转换（.NET）– 两种简易方法](/tex/net/latex-conversion/to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

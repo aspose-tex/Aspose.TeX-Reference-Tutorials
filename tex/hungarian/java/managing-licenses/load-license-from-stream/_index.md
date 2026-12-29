@@ -48,10 +48,6 @@ url: /hu/java/managing-licenses/load-license-from-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose TeX licenc betöltése streamből Java-ban
 
 ## Bevezetés
@@ -191,15 +187,8 @@ Van kérdése vagy segítségre van szüksége? Látogassa meg az [Aspose.TeX F�
 **Tested With:** Aspose.TeX for Java 24.11 (latest at time of writing)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan töltsük be az Aspose.TeX licencet Java-ban – Lépésről lépésre útmutató](/tex/java/managing-licenses/)
 - [Mérő licenc beállítása az Aspose.TeX-hez Java-ban](/tex/java/managing-licenses/set-metered-license/)
 - [PDF létrehozása TeX-ből Java-ban – Külső stream típusú nyomtatás](/tex/java/typesetting-tex-to-pdf/typeset-tex-to-pdf-external-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

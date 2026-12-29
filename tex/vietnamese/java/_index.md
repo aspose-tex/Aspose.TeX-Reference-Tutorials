@@ -33,10 +33,6 @@ url: /vi/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo zip archive java và chuyển LaTeX sang PDF
 
 ## Giới thiệu
@@ -174,10 +170,3 @@ A: Có, bạn có thể gọi `extractEntry("path/to/file.tex")` để lấy m�
 - [Chuyển đổi LaTeX sang PNG - Tùy chọn nâng cao với Aspose.TeX cho Java](/tex/java/converting-lato-images/advanced-png-conversion/)
 - [Cách chuyển đổi LaTeX sang XPS trong Java với Aspose.TeX](/tex/java/converting-lato-xps/advanced-xps-conversion/)
 - [Sử dụng ZIP Archives cho đầu vào và đầu ra trong Aspose.TeX Java](/tex/java/zip-archives/zip-archives-input-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

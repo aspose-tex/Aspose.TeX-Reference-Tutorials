@@ -37,10 +37,6 @@ url: /sv/net/job-output/override-job-name-disk-output-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man fångar konsolutdata C# – Åsidosätt jobbnamn och skriv till disk
 
 ## Snabba svar
@@ -180,11 +176,3 @@ Du har nu ett komplett, produktionsklart mönster för **hur man fångar konsolu
 - [Konvertera TeX till PDF och åsidosätt jobbnamn – skriv utdata till ZIP (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
 - [Avancerad Aspose.TeX‑indata och -utdata](/tex/net/advanced-io/)
 - [Ange obligatorisk indatamapp för Aspose.TeX (C#)](/tex/net/advanced-io/required-input-directory-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

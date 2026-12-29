@@ -40,10 +40,6 @@ url: /el/net/job-output/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να γράψετε έξοδο aspose.tex – Έλεγχος εξόδου εργασίας Aspose.TeX
 
 ## Εισαγωγή
@@ -128,11 +124,3 @@ A: Απόλυτα. Κατευθύνοντας την έξοδο σε συγκε�
 - [Καταγραφή εξόδου κονσόλας C# – Αντικατάσταση ονόματος εργασίας & εγγραφή εξόδου σε δίσκο](/tex/net/job-output/override-job-name-disk-output-csharp/)
 - [Μετατροπή TeX σε PDF και Αντικατάσταση ονόματος εργασίας – Εγγραφή εξόδου σε ZIP (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
 - [Βήμα-βήμα έξοδο PDF χρησιμοποιώντας Aspose.TeX για .NET](/tex/net/pdf-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

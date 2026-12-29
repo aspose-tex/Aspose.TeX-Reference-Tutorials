@@ -9,10 +9,6 @@ url: /ko/net/custom-tex-formats/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.TeX for .NET로 TeX 사용자 정의 형식 만들기
 
 ## Introduction
@@ -86,13 +82,6 @@ A: 컴파일된 형식은 보통 몇 메가바이트 정도이며, 불필요한 
 
 **Q: Aspose.TeX가 PDF/A 또는 기타 준수 표준을 지원하나요?**  
 A: 예, 출력 렌더러를 설정하여 PDF/A‑1b, PDF/A‑2u 및 기타 준수 형식을 생성할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

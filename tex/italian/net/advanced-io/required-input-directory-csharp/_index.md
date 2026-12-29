@@ -9,10 +9,6 @@ url: /it/net/advanced-io/required-input-directory-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni stream di file C# in Aspose.TeX Required Input Directory
 
 ## Introduction
@@ -171,10 +167,3 @@ A: Aspose.TeX funziona con .NET 5, .NET 6 e successive, così come con .NET 
 **Ultimo aggiornamento:** 2026-03-24  
 **Testato con:** Aspose.TeX 24.11 for .NET  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

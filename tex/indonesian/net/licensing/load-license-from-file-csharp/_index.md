@@ -48,10 +48,6 @@ url: /id/net/licensing/load-license-from-file-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Muat lisensi Aspose.TeX di C# – muat lisensi aspose.tex
 
 ## Pendahuluan
@@ -164,11 +160,3 @@ Console.WriteLine("License set successfully.");
 - [Muat Lisensi Aspose.TeX – Kelola Lisensi Aspose.TeX](/tex/net/licensing/)
 - [Cara Memuat Lisensi dari Stream di Aspose.TeX (C#)](/tex/net/licensing/load-license-from-stream-csharp/)
 - [Cara Menetapkan Lisensi untuk Aspose.TeX (C#)](/tex/net/licensing/set-metered-license-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ url: /ja/java/converting-lato-xps/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPSへの変換方法: JavaでLaTeXをXPSに変換
 
 ## はじめに
@@ -154,10 +150,3 @@ A: レンダリング前に `FontSettings` クラスを使用してカスタム�
 - [JavaでLaTeXからPDFを生成: Aspose.TeXによる高度な変換オプション](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [JavaでAspose.TeXライセンスをロードする方法 – 手順ガイド](/tex/java/managing-licenses/)
 - [java latex to svg: Aspose.TeX for JavaでTeX出力をカスタマイズ](/tex/java/customizing-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

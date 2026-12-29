@@ -73,10 +73,6 @@ url: /cs/net/advanced-formatting-and-customization/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte vlastní LaTeX makra v .NET – Pokročilý průvodce TeX
 
 V tomto tutoriálu objevíte, jak **vytvořit vlastní LaTeX makra** pomocí knihovny Aspose.TeX pro .NET. Ať už vytváříte akademické práce, technické manuály nebo zakázkové šablony zpráv, zvládnutí tvorby maker vám umožní vkládat znovupoužitelnou logiku formátování přímo z vašeho C# nebo VB.NET kódu. Také uvidíte, jak stylovat sekce, přidat další balíčky a udržet celý proces paměťově efektivní.
@@ -160,11 +156,3 @@ A: Aspose.TeX zvládne dokumenty přesahující 2 GB při aktivovaném streamo
 - [Vytváření vlastních TeX formátů v .NET](/tex/net/custom-tex-formats/create-custom-tex-formats/)
 - [Krok za krokem PDF výstup pomocí Aspose.TeX pro .NET](/tex/net/pdf-output/typeset-tex-to-pdf/)
 - [Vykreslení LaTeX matematiky s Aspose.TeX](/tex/net/render-latex-math/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

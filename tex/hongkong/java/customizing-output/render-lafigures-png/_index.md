@@ -66,10 +66,6 @@ url: /zh-hant/java/customizing-output/render-lafigures-png/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中從 LaTeX 產生 PNG
 
 ## 介紹
@@ -220,10 +216,3 @@ A: You can loop over a collection of LaTeX strings, reusing the same `PngFigureR
 - [Java 從 LaTeX 產生 PDF：使用 Aspose.TeX 的進階轉換選項](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [如何在 Java 中使用 Aspose.TeX 渲染 LaTeX 為 SVG](/tex/java/customizing-output/render-lafigures-svg/)
 - [如何在 Aspose.TeX Java 中使用 ZIP 壓縮檔作為輸入與輸出](/tex/java/zip-archives/zip-archives-input-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ url: /es/java/customizing-output/override-job-name-zip/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear documento PDF a partir de TeX y comprimir registros en Java
 
 ## Introducción
@@ -214,13 +210,6 @@ Ahora has visto cómo **crear documento PDF a partir de TeX**, sobrescribir el n
 **Probado con:** Aspose.TeX para Java 24.11 (última versión al momento de escribir)  
 **Autor:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 // Finalize the output ZIP archive
 ((OutputZipDirectory) options.getOutputWorkingDirectory()).finish();
@@ -231,11 +220,3 @@ Ahora has visto cómo **crear documento PDF a partir de TeX**, sobrescribir el n
 - [Crear archivo ZIP en Java con Aspose.TeX – Guía completa](/tex/java/zip-archives/)
 - [Java generar PDF desde LaTeX: Opciones avanzadas de conversión con Aspose.TeX](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [Cómo cargar la licencia de Aspose.TeX en Java – Guía paso a paso](/tex/java/managing-licenses/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

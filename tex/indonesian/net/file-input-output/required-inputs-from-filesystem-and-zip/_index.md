@@ -67,10 +67,6 @@ url: /id/net/file-input-output/required-inputs-from-filesystem-and-zip/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi LaTeX ke PNG – Bekerja dengan Input Filesystem & ZIP di Aspose.TeX untuk .NET
 
 ## Pendahuluan
@@ -217,16 +213,8 @@ Anda kini telah belajar cara **mengonversi LaTeX ke PNG**, **menyimpan LaTeX seb
 **Diuji Dengan:** Aspose.TeX 24.11 for .NET  
 **Penulis:** Aspose  
 
-
 ## Tutorial Terkait
 
 - [Tentukan Direktori Input yang Diperlukan untuk Aspose.TeX (C#)](/tex/net/advanced-io/required-input-directory-csharp/)
 - [Cara Membaca File Zip Menggunakan Aspose.TeX untuk .NET](/tex/net/zip-file-io/)
 - [Buat SVG dari LaTeX di .NET dengan Aspose.TeX – Panduan Mudah](/tex/net/latex-conversion/to-svg/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

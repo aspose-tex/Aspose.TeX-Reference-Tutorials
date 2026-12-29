@@ -57,10 +57,6 @@ url: /hu/net/custom-tex-formats/create-custom-tex-formats/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan készítsünk tex dokumentumgenerálást formátummal .NET-ben
 
 A modern .NET fejlesztésben a **tex dokumentumgenerálás** hatékony módja a magas minőségű tipográfiai kimenet előállításának külső LaTeX telepítések nélkül. Az Aspose.TeX for .NET teljes irányítást biztosít: **egyedi tex formátumot hozhat létre**, megadhatja a motor számára a dedikált bemeneti mappát, és exportálhat XPS, PDF, PNG vagy más eszközökre – mindezt egyszerű C# kódból.
@@ -200,11 +196,3 @@ Aspose.TeX for .NET egy **robusztus, nagy teljesítményű megoldást nyújt a t
 - [TeX fájl stream lekérése (C#) az Aspose.TeX API-val – Szükséges bemeneti könyvtár](/tex/net/advanced-io/required-input-directory-csharp/)
 - [PDF létrehozása Aspose.TeX for .NET‑tel – Lépésről lépésre](/tex/net/pdf-output/)
 - [XPS dokumentum létrehozása .NET‑ben – TeX konvertálása XPS kimenetre az Aspose.TeX for .NET‑tel](/tex/net/xps-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

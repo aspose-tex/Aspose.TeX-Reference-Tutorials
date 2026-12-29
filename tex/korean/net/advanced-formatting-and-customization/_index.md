@@ -73,10 +73,6 @@ url: /ko/net/advanced-formatting-and-customization/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 사용자 정의 LaTeX 매크로 만들기 – 고급 TeX 가이드
 
 이 튜토리얼에서는 .NET용 Aspose.TeX 라이브러리를 사용하여 **사용자 정의 LaTeX 매크로**를 만드는 방법을 알아봅니다. 학술 논문, 기술 매뉴얼 또는 맞춤형 보고서 템플릿을 제작하든, 매크로 제작을 마스터하면 C# 또는 VB.NET 코드에서 직접 재사용 가능한 서식 로직을 삽입할 수 있습니다. 또한 섹션 스타일링, 추가 패키지 연결 및 전체 파이프라인을 메모리 효율적으로 유지하는 방법도 확인할 수 있습니다.
@@ -160,11 +156,3 @@ A: 스트리밍이 활성화된 경우 Aspose.TeX는 2 GB를 초과하는 문�
 - [.NET에서 사용자 정의 TeX 포맷 만들기](/tex/net/custom-tex-formats/create-custom-tex-formats/)
 - [Aspose.TeX for .NET을 사용한 단계별 PDF 출력](/tex/net/pdf-output/typeset-tex-to-pdf/)
 - [Aspose.TeX로 LaTeX 수식 렌더링](/tex/net/render-latex-math/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

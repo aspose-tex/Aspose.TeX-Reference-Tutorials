@@ -76,10 +76,6 @@ url: /zh/java/managing-licenses/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中加载 aspose tex 许可证 – 步骤指南
 
 ## 介绍
@@ -237,11 +233,3 @@ A: 重新实例化 `License` 对象并再次调用 `setLicense`；新许可证�
 - [Java 许可证管理：如何从文件设置许可证](/tex/java/managing-licenses/load-license-from-file/)
 - [从流加载许可证](/tex/java/managing-licenses/load-license-from-stream/)
 - [在 Java 中为 Aspose.TeX 设置计量许可证](/tex/java/managing-licenses/set-metered-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

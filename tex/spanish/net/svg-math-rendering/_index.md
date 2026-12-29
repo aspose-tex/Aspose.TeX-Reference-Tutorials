@@ -52,10 +52,6 @@ url: /es/net/svg-math-rendering/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generar SVG a partir de LaTeX: Renderizado de matemáticas con SVG
 
 ## Introducción
@@ -178,10 +174,3 @@ A: Sí—puede iterar sobre una colección de cadenas LaTeX y renderizar cada un
 - [Crear SVG a partir de LaTeX en .NET con Aspose.TeX – Guía fácil](/tex/net/latex-conversion/to-svg/)
 - [Renderizar LaTeX a SVG con Aspose.TeX (C#)](/tex/net/render-latex-figures/svg-latex-figure-renderer-csharp/)
 - [Renderizar matemáticas LaTeX con Aspose.TeX](/tex/net/render-latex-math/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

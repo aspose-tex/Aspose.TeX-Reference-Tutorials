@@ -33,10 +33,6 @@ url: /ko/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 zip 아카이브 만들기 및 LaTeX를 PDF로 변환하는 방법
 
 ## 소개
@@ -176,10 +172,3 @@ A: 예, `extractEntry("path/to/file.tex")`를 호출하여 단일 항목을 가�
 - [Java에서 LaTeX를 PNG로 변환 - Aspose.TeX for Java 고급 옵션](/tex/java/converting-lato-images/advanced-png-conversion/)
 - [Aspose.TeX를 사용한 Java에서 LaTeX를 XPS로 변환하는 방법](/tex/java/converting-lato-xps/advanced-xps-conversion/)
 - [Aspose.TeX Java에서 입력 및 출력을 위한 ZIP 아카이브 사용](/tex/java/zip-archives/zip-archives-input-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

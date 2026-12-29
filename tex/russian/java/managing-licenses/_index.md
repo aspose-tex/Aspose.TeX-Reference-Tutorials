@@ -77,10 +77,6 @@ url: /ru/java/managing-licenses/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как загрузить лицензию aspose tex в Java – пошаговое руководство
 
 ## Введение
@@ -236,11 +232,3 @@ if (License.isLicenseSet()) {
 - [Управление лицензиями Java: Как установить лицензию из файла](/tex/java/managing-licenses/load-license-from-file/)
 - [Загрузка лицензии из потока](/tex/java/managing-licenses/load-license-from-stream/)
 - [Настройка лицензии с измерением для Aspose.TeX в Java](/tex/java/managing-licenses/set-metered-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

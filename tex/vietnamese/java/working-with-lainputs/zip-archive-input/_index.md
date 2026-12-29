@@ -78,10 +78,6 @@ url: /vi/java/working-with-lainputs/zip-archive-input/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển LaTeX sang PNG từ các tệp Zip trong Java
 
 ## Giới thiệu
@@ -251,10 +247,3 @@ Việc thành thạo quy trình **convert latex to png** từ các tệp zip tro
 - [Chuyển LaTeX sang PNG – Xử lý tệp đầu vào LaTeX từ hệ thống tệp trong Java](/tex/java/working-with-lainputs/file-system-input/)
 - [Tạo tệp ZIP trong Java với Aspose.TeX – Hướng dẫn đầy đủ](/tex/java/zip-archives/)
 - [Cách chuyển LaTeX sang hình ảnh với Aspose.TeX cho Java](/tex/java/advanced-io/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

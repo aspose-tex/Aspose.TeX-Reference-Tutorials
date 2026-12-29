@@ -60,10 +60,6 @@ url: /ja/net/advanced-io/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.TeX for .NET で TeX 入力ディレクトリを構成する
 
 Aspose.TeX for .NET を使用すると、C# アプリケーションにフル機能の TeX 処理を直接組み込むことができます。このチュートリアルでは、**TeX 入力ディレクトリを構成**する方法、ストリームから LaTeX コンテンツを供給する方法、ファイルシステムに触れずに画像を追加する方法を学びます。エンジンが `.tex` ファイルやリソースを検索する場所を正確に制御したい場合は、ここが適切な場所です。
@@ -152,10 +148,3 @@ A: 上記の 2 つのチュートリアルリンクには、エラーハンド�
 - [Aspose.TeX API を使用して TeX ファイルストリームを取得する (C#) 必要な入力ディレクトリ](/tex/net/advanced-io/required-input-directory-csharp/)
 - [ファイルシステムで TeX から XPS を作成 – Aspose.TeX for .NET](/tex/net/file-input-output/filesystem-input-xps-output/)
 - [Aspose.TeX for .NET を使用して LaTeX を PNG に変換 – ファイルシステムと ZIP 入力を処理](/tex/net/file-input-output/required-inputs-from-filesystem-and-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

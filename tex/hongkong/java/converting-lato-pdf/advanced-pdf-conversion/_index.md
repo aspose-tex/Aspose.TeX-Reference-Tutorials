@@ -79,10 +79,6 @@ url: /zh-hant/java/converting-lato-pdf/advanced-pdf-conversion/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中從 LaTeX 產生 PDF – 進階選項
 
 ## 介紹
@@ -194,13 +190,6 @@ A: 可透過授權入口網站 [Aspose.TeX temporary license portal](https://pur
 **測試環境：** Aspose.TeX for Java 24.11  
 **作者：** Aspose
 
-
-
-
-
-
-
-
 ```java
 License license = new License();
 license.setLicense("Aspose.TeX.lic");
@@ -276,11 +265,3 @@ if (pdfStream != null)
 - [最簡單的 PDF 轉換](/tex/java/converting-lato-pdf/simplest-pdf-conversion/)
 - [Tex 排版至 PDF](/tex/java/typesetting-tex-to-pdf/)
 - [自訂輸出](/tex/java/customizing-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

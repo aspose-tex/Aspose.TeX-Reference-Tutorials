@@ -8,10 +8,6 @@ url: /zh-hant/net/advanced-io/required-input-directory-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.TeX 必要輸入目錄中取得檔案串流（C#）
 
 ## 簡介
@@ -172,10 +168,3 @@ A: Aspose.TeX 相容 .NET 5、.NET 6 以及更新版本，同時支援 .NET 
 **最後更新：** 2026-03-24  
 **測試環境：** Aspose.TeX 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

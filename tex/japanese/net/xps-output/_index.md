@@ -39,10 +39,6 @@ url: /ja/net/xps-output/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS ドキュメントを作成 .NET – XPS 出力の操作
 
 ## はじめに
@@ -132,15 +128,8 @@ A: Aspose offers perpetual and subscription licenses. Contact sales for volume p
 **Tested With:** Aspose.TeX 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Create XPS Document with Aspose.TeX – File Input and Output](/tex/net/file-input-output/)
 - [Step by Step PDF Output Using Aspose.TeX for .NET](/tex/net/pdf-output/)
 - [How to Write Output - Control Aspose.TeX Job Output](/tex/net/job-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

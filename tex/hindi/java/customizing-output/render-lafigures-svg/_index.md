@@ -53,10 +53,6 @@ url: /hi/java/customizing-output/render-lafigures-svg/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में Aspose.TeX के साथ लेटेक्स को SVG में रेंडर कैसे करें
 
 जावा एप्लिकेशन में LaTeX चित्रों को रेंडर करना कठिन लग सकता है, लेकिन **how to render latex** को SVG में बदलना आपके सोचे से आसान है। चाहे आपको वैज्ञानिक रिपोर्टों, इंटरैक्टिव वेब डैशबोर्ड या प्रिंटेबल PDFs के लिए स्केलेबल ग्राफिक्स चाहिए, LaTeX को सीधे SVG में बदलने से आपको तेज़, रिज़ॉल्यूशन‑इंडिपेंडेंट इमेज मिलती हैं जो किसी भी आकार में शानदार दिखती हैं। यह ट्यूटोरियल यह भी दिखाता है कि वही इंजन **convert latex to png** कैसे कर सकता है जब रास्टर फ़ॉर्मेट की आवश्यकता हो।
@@ -183,11 +179,3 @@ System.out.println("Size: " + size.getWidth() + "x" + size.getHeight());
 - [जावा में LaTeX को SVG में रेंडर कैसे करें](/tex/java/customizing-output/render-lamath-svg/)
 - [Aspose.TeX के साथ जावा में LaTeX को PNG में रेंडर कैसे करें](/tex/java/customizing-output/render-lamath-png/)
 - [जावा में Aspose.TeX लाइसेंस कैसे लोड करें – चरण‑दर‑चरण गाइड](/tex/java/managing-licenses/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

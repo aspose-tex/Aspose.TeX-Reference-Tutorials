@@ -50,10 +50,6 @@ url: /es/java/customizing-output/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderizar LaTeX como SVG: personalizando la salida TeX en Aspose.TeX para Java
 
 ## Introducción
@@ -173,11 +169,3 @@ Aprende cómo renderizar ecuaciones matemáticas LaTeX a SVG en Java usando Aspo
 - [Convertir TeX a PDF, sobrescribir nombre de trabajo y escribir salida de terminal a ZIP en Java](/tex/java/customizing-output/override-job-name-zip/)
 - [Cómo capturar la salida de consola y sobrescribir nombre de trabajo en Java](/tex/java/customizing-output/override-job-name-disk/)
 - [Cómo usar archivos ZIP para entrada y salida en Aspose.TeX Java](/tex/java/zip-archives/zip-archives-input-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

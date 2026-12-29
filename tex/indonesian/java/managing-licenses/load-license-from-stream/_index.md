@@ -48,10 +48,6 @@ url: /id/java/managing-licenses/load-license-from-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Muat Lisensi Aspose TeX dari Stream di Java
 
 ## Pendahuluan
@@ -194,15 +190,8 @@ Ada pertanyaan atau membutuhkan bantuan? Kunjungi [Forum Aspose.TeX](https://for
 **Diuji Dengan:** Aspose.TeX for Java 24.11 (latest at time of writing)  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Cara Memuat Lisensi Aspose.TeX di Java – Panduan Langkah‑demi‑Langkah](/tex/java/managing-licenses/)
 - [Setel Lisensi Metered untuk Aspose.TeX di Java](/tex/java/managing-licenses/set-metered-license/)
 - [Buat PDF dari TeX di Java – Pengetikan Stream Eksternal](/tex/java/typesetting-tex-to-pdf/typeset-tex-to-pdf-external-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -59,10 +59,6 @@ url: /zh/java/custom-tex-formats/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.TeX 在 Java 中通过自定义 TeX 格式生成 PDF
 
 ## 介绍
@@ -165,11 +161,3 @@ A: 完全可以。在处理之前，顺序加载每个格式或将它们合并�
 - [自定义 Tex 格式排版](/tex/java/custom-tex-formats/typesetting-custom-tex-formats/)
 - [创建自定义格式](/tex/java/custom-format/creating-custom-formats/)
 - [Tex 排版为 Pdf](/tex/java/typesetting-tex-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

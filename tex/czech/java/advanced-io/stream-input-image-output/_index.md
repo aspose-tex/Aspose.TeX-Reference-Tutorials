@@ -88,10 +88,6 @@ url: /cs/java/advanced-io/stream-input-image-output/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod TeX na PNG se vstupem jako stream a obsluhou terminálu v Javě
 
 ## Úvod
@@ -247,10 +243,3 @@ byte[][] result = device.getResult();
 - [Jak načíst licenci Aspose.TeX v Javě – krok za krokem průvodce](/tex/java/managing-licenses/)
 - [Převod TeX na PDF, přepsání názvu úlohy a zápis výstupu terminálu do ZIP v Javě](/tex/java/customizing-output/override-job-name-zip/)
 - [Převod LaTeX na PNG – zpracování vstupních souborů LaTeX ze souborových systémů v Javě](/tex/java/working-with-lainputs/file-system-input/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

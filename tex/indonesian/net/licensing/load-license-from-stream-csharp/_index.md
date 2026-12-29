@@ -38,10 +38,6 @@ url: /id/net/licensing/load-license-from-stream-csharp/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menetapkan Lisensi dari Stream di Aspose.TeX (C#)
 
 ## Pendahuluan
@@ -172,9 +168,3 @@ Anda kini mengetahui **cara menetapkan lisensi** untuk Aspose.TeX dari stream me
 - [Muat Lisensi C# – Muat Lisensi Aspose.TeX dari File](/tex/net/licensing/load-license-from-file-csharp/)
 - [Muat Lisensi Aspose.TeX – Kelola Lisensi Aspose.TeX](/tex/net/licensing/)
 - [Cara Menetapkan Lisensi untuk Aspose.TeX (C#)](/tex/net/licensing/set-metered-license-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

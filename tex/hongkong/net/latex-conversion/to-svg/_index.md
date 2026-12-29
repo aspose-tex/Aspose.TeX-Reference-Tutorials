@@ -72,10 +72,6 @@ url: /zh-hant/net/latex-conversion/to-svg/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中使用 Aspose.TeX 將 LaTeX 轉換為 SVG – 簡易指南
 
 ## 簡介
@@ -205,15 +201,8 @@ A: 當然可以。遍歷檔案路徑集合，為每個檔案建立 `TeXJob`，�
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [latex 轉 pdf .net – 兩種簡易方法（使用 Aspose.TeX）](/tex/net/latex-conversion/to-pdf/)
 - [在 .NET 中使用 Aspose.TeX 將 LaTeX 轉換為 PNG](/tex/net/latex-conversion/to-png/)
 - [使用 Aspose.TeX (C#) 將 LaTeX 呈現為 SVG](/tex/net/render-latex-figures/svg-latex-figure-renderer-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

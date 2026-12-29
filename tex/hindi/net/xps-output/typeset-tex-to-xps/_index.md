@@ -37,10 +37,6 @@ url: /hi/net/xps-output/typeset-tex-to-xps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में Aspose.TeX के साथ TeX को XPS में कैसे बदलें
 
 ## परिचय
@@ -171,15 +167,8 @@ A: कोई बाहरी TeX वितरण आवश्यक नहीं
 **परीक्षित संस्करण:** Aspose.TeX 24.11 for .NET  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.TeX का उपयोग करके .NET में TeX को PDF में कैसे बदलें](/tex/net/pdf-output/typeset-tex-to-pdf/)
 - [Aspose.TeX के साथ .NET में LaTeX को PNG में बदलें](/tex/net/latex-conversion/to-png/)
 - [उन्नत Aspose.TeX इनपुट और आउटपुट](/tex/net/advanced-io/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

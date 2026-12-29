@@ -81,10 +81,6 @@ url: /hu/java/custom-tex-formats/typesetting-custom-tex-formats/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk pdf-et tex-ből egyedi TeX formátummal Java-ban
 
 Ha **pdf-et generálni tex-ből** és TeX-et kell tipográfiailag megjeleníteni egy Java alkalmazásban, az Aspose.TeX tiszta, nagy teljesítményű módot biztosít az egyedi TeX formátumfájlok kezelésére. Ebben az útmutatóban megmutatjuk, hogyan állítsuk be a környezetet, töltsük be a saját `.fmt` fájlt, és futtassunk egy TeX feladatot, amely PDF (vagy XPS) kimenetet hoz létre. Akár tudományos kiadványszerkesztő eszközt, akár dinamikus jelentésgenerátort épít, az alábbi lépések gyorsan beindítanak.
@@ -245,15 +241,8 @@ Most már tudja, **hogyan generáljon pdf-et tex-ből** és **hogyan tipográfia
 **Tesztelve a következővel:** Aspose.TeX for Java 24.10  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Egyedi TeX formátum létrehozása Java-ban az Aspose.TeX-szel](/tex/java/custom-format/)
 - [Hogyan töltsük be az Aspose.TeX licencet Java-ban – Lépésről‑lépésre útmutató](/tex/java/managing-licenses/)
 - [Hogyan generáljunk PDF-et TeX-ből Java-ban – Java PDF konverzió](/tex/java/typesetting-tex-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

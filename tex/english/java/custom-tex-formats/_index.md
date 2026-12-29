@@ -63,10 +63,6 @@ url: /java/custom-tex-formats/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to generate PDF in Java with custom TeX formats using Aspose.TeX
 
 ## Introduction
@@ -169,11 +165,3 @@ A: Absolutely. Load each format sequentially or merge them into a master `.fmt` 
 - [Typesetting Custom Tex Formats](/tex/java/custom-tex-formats/typesetting-custom-tex-formats/)
 - [Creating Custom Formats](/tex/java/custom-format/creating-custom-formats/)
 - [Typesetting Tex To Pdf](/tex/java/typesetting-tex-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

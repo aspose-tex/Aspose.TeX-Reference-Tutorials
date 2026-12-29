@@ -70,10 +70,6 @@ url: /ru/java/customizing-output/render-lafigures-png/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как генерировать PNG из LaTeX в Java
 
 ## Введение
@@ -225,11 +221,3 @@ A: Вы можете перебрать коллекцию строк LaTeX, п�
 - [Java: генерация PDF из LaTeX: расширенные параметры конвертации с Aspose.TeX](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [Как отрендерить LaTeX в SVG в Java с Aspose.TeX](/tex/java/customizing-output/render-lafigures-svg/)
 - [Как использовать ZIP‑архивы для ввода и вывода в Aspose.TeX Java](/tex/java/zip-archives/zip-archives-input-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ url: /zh/java/customizing-output/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 LaTeX 渲染为 SVG：在 Aspose.TeX for Java 中自定义 TeX 输出
 
 ## 介绍
@@ -169,11 +165,3 @@ A: 可以。通过覆盖作业名称并将输出定向到已知目录或 ZIP 文
 - [将 TeX 转换为 PDF、覆盖作业名称并写入终端输出到 ZIP（Java）](/tex/java/customizing-output/override-job-name-zip/)
 - [如何捕获控制台输出并在 Java 中覆盖作业名称](/tex/java/customizing-output/override-job-name-disk/)
 - [如何在 Aspose.TeX Java 中使用 ZIP 存档进行输入和输出](/tex/java/zip-archives/zip-archives-input-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

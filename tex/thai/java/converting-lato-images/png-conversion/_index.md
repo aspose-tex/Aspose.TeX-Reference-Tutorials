@@ -79,10 +79,6 @@ url: /th/java/converting-lato-images/png-conversion/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PNG จาก LaTeX ใน Java ด้วย Aspose.TeX
 
 ## บทนำ
@@ -256,10 +252,3 @@ A: ได้. วนลูปรายการไฟล์ของคุณแ
 - [วิธีโหลดไลเซนส์ Aspose.TeX ใน Java – คู่มือขั้นตอน](/tex/java/managing-licenses/)
 - [แปลง LaTeX เป็น PNG - ตัวเลือกขั้นสูงกับ Aspose.TeX for Java](/tex/java/converting-lato-images/advanced-png-conversion/)
 - [สร้างภาพจาก TeX ด้วย Aspose.TeX for Java](/tex/java/advanced-io/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

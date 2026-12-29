@@ -37,10 +37,6 @@ url: /th/net/pdf-output/typeset-tex-to-pdf/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง TeX เป็น PDF ใน .NET
 
 ## บทนำ
@@ -252,11 +248,3 @@ In this tutorial we’ve covered everything you need to **convert TeX to PDF** i
 - [latex เป็น pdf .net – 2 วิธีง่ายด้วย Aspose.TeX](/tex/net/latex-conversion/to-pdf/)
 - [วิธีแปลง TeX เป็น XPS Output ด้วย Aspose.TeX for .NET](/tex/net/xps-output/)
 - [แปลง TeX เป็น PDF และแทนที่ชื่อ Job – เขียนผลลัพธ์เป็น ZIP (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

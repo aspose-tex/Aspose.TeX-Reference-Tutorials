@@ -52,10 +52,6 @@ url: /id/net/svg-math-rendering/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hasilkan SVG dari LaTeX: Rendering Matematika dengan SVG
 
 ## Pendahuluan
@@ -176,10 +172,3 @@ A: Ya—Anda dapat melakukan loop melalui koleksi string LaTeX dan merender masi
 - [Buat SVG dari LaTeX di .NET dengan Aspose.TeX – Panduan Mudah](/tex/net/latex-conversion/to-svg/)
 - [Render LaTeX ke SVG dengan Aspose.TeX (C#)](/tex/net/render-latex-figures/svg-latex-figure-renderer-csharp/)
 - [Render Matematika LaTeX dengan Aspose.TeX](/tex/net/render-latex-math/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

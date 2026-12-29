@@ -47,10 +47,6 @@ url: /ko/java/managing-licenses/load-license-from-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 스트림에서 Java로 Aspose TeX 라이선스 로드하기
 
 ## 소개
@@ -193,15 +189,8 @@ A: 라이선스 파일은 일반적으로 작으며 (<10 KB) 메모리 문제�
 **테스트 환경:** Aspose.TeX for Java 24.11 (latest at time of writing)  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Java에서 Aspose.TeX 라이선스 로드 방법 – 단계별 가이드](/tex/java/managing-licenses/)
 - [Java에서 Aspose.TeX 메터링 라이선스 설정](/tex/java/managing-licenses/set-metered-license/)
 - [Java에서 TeX를 PDF로 만들기 – 외부 스트림 조판](/tex/java/typesetting-tex-to-pdf/typeset-tex-to-pdf-external-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

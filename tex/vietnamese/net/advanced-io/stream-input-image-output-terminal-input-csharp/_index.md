@@ -50,10 +50,6 @@ url: /vi/net/advanced-io/stream-input-image-output-terminal-input-csharp/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kết xuất latex thành hình ảnh – chuyển TeX sang PNG trong C#
 
 Trong hướng dẫn toàn diện này, bạn sẽ **kết xuất latex thành hình ảnh** từ một chuỗi nguồn TeX bằng cách sử dụng Aspose.TeX cho C#. Cho dù bạn cần nhúng công thức toán học vào trang web, tạo hình ảnh xem trước trong dịch vụ đám mây, hoặc tự động tạo báo cáo, chúng tôi sẽ hướng dẫn bạn cách xử lý các stream, cấu hình đầu ra hình ảnh và bắt đầu nhập từ terminal — tất cả mà không cần chạm tới hệ thống tệp.
@@ -178,11 +174,3 @@ Bạn đã thấy cách **kết xuất latex thành hình ảnh** bằng Aspose.
 - [Chuyển đổi LaTeX sang PNG bằng Aspose.TeX cho .NET – Xử lý đầu vào hệ thống tệp & ZIP](/tex/net/file-input-output/required-inputs-from-filesystem-and-zip/)
 - [Kết xuất LaTeX sang PNG với Aspose.TeX (C#)](/tex/net/render-latex-figures/png-latex-figure-renderer-csharp/)
 - [Chuyển đổi LaTeX sang PDF trong .NET bằng Aspose.TeX – 2 phương pháp dễ dàng](/tex/net/latex-conversion/to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

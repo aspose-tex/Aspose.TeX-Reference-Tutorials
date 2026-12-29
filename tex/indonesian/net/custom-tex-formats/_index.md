@@ -9,10 +9,6 @@ url: /id/net/custom-tex-formats/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Format Kustom TeX dengan Aspose.TeX untuk .NET
 
 ## Pendahuluan
@@ -86,13 +82,6 @@ A: Format yang dikompilasi biasanya berukuran beberapa megabyte; jaga definisi m
 
 **Q: Apakah Aspose.TeX mendukung PDF/A atau standar kepatuhan lainnya?**  
 A: Ya, Anda dapat mengonfigurasi renderer output untuk menghasilkan PDF/A‑1b, PDF/A‑2u, dan format kepatuhan lainnya.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

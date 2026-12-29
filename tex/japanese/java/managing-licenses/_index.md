@@ -76,10 +76,6 @@ url: /ja/java/managing-licenses/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java で Aspose.TeX ライセンスをロードする方法 – ステップバイステップ ガイド
 
 ## はじめに
@@ -237,10 +233,3 @@ A: `License` オブジェクトを再生成し、再度 `setLicense` を呼び�
 - [Java ライセンス管理: ファイルからライセンスを設定する方法](/tex/java/managing-licenses/load-license-from-file/)
 - [ストリームからライセンスをロード](/tex/java/managing-licenses/load-license-from-stream/)
 - [Java で Aspose.TeX のメータリング ライセンスを設定](/tex/java/managing-licenses/set-metered-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

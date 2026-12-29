@@ -47,10 +47,6 @@ url: /el/java/managing-licenses/load-license-from-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φόρτωση άδειας Aspose TeX από ροή σε Java
 
 ## Εισαγωγή
@@ -190,15 +186,8 @@ System.out.println("License set successfully.");
 **Δοκιμή με:** Aspose.TeX for Java 24.11 (latest at time of writing)  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Πώς να φορτώσετε την άδεια Aspose.TeX σε Java – Οδηγός βήμα‑βήμα](/tex/java/managing-licenses/)
 - [Ορισμός μετρημένης άδειας για Aspose.TeX σε Java](/tex/java/managing-licenses/set-metered-license/)
 - [Δημιουργία PDF από TeX σε Java – Εξωτερική ροή τυπογραφίας](/tex/java/typesetting-tex-to-pdf/typeset-tex-to-pdf-external-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

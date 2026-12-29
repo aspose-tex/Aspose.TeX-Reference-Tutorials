@@ -40,10 +40,6 @@ url: /hi/net/job-output/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # आउटपुट aspose.tex कैसे लिखें – Aspose.TeX जॉब आउटपुट को नियंत्रित करें
 
 ## परिचय
@@ -122,10 +118,3 @@ Aspose.TeX for .NET का उपयोग करके जॉब नाम क�
 - [कंसोल आउटपुट कैप्चर करें C# – जॉब नाम ओवरराइड करें और आउटपुट को डिस्क पर लिखें](/tex/net/job-output/override-job-name-disk-output-csharp/)
 - [TeX को PDF में परिवर्तित करें और जॉब नाम ओवरराइड करें – आउटपुट को ZIP में लिखें (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
 - [Aspose.TeX for .NET का उपयोग करके चरण‑दर‑चरण PDF आउटपुट](/tex/net/pdf-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

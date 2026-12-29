@@ -72,10 +72,6 @@ url: /th/net/advanced-formatting-and-customization/create-custom-tex-formats/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างรูปแบบ LaTeX แบบกำหนดเองด้วย Aspose.TeX สำหรับ .NET
 
 ## บทนำ
@@ -203,11 +199,3 @@ options.TerminalOut.Writer.WriteLine();
 - [วิธีสร้างรูปแบบ TeX แบบกำหนดเองด้วย Aspose.TeX สำหรับ .NET](/tex/net/custom-tex-formats/)
 - [เรียนรู้วิธีแปลง TeX เป็น PDF ใน .NET ด้วย Aspose.TeX](/tex/net/pdf-output/typeset-tex-to-pdf/)
 - [การจัดรูปแบบขั้นสูงและการปรับแต่ง](/tex/net/advanced-formatting-and-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

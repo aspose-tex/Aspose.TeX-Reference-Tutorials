@@ -81,10 +81,6 @@ url: /ru/java/custom-format/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать TeX-формат в Java с Aspose.TeX
 
 ## Введение
@@ -219,15 +215,8 @@ Aspose.TeX может обрабатывать **более 50 форматов 
 **Тестировано с:** Aspose.TeX 24.12 for Java  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные учебные материалы
 
 - [Как создать пользовательский TeX‑формат и набрать TeX в Java](/tex/java/custom-tex-formats/typesetting-custom-tex-formats/)
 - [Как создать формат — TeX‑форматы для согласованной наборки в Java](/tex/java/custom-format/creating-custom-formats/)
 - [Создать PDF‑документ Java — пользовательские TeX‑форматы](/tex/java/custom-tex-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

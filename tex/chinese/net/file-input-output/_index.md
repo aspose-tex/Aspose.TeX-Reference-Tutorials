@@ -51,10 +51,6 @@ url: /zh/net/file-input-output/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.TeX 创建 XPS – 文件输入与输出
 
 ## 介绍
@@ -160,11 +156,3 @@ doc.Save("sample.xps", SaveFormat.Xps);
 - [如何在 .NET 中使用 Aspose.TeX 将 TeX 转换为 XPS](/tex/net/xps-output/typeset-tex-to-xps/)
 - [使用 Aspose.TeX 将 LaTeX 转换为 XPS 的 C# 文档创建](/tex/net/latex-conversion/to-xps/)
 - [获取 TeX 文件流（C#）使用 Aspose.TeX API 必需的输入目录](/tex/net/advanced-io/required-input-directory-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

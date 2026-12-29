@@ -37,10 +37,6 @@ url: /id/net/job-output/override-job-name-disk-output-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menangkap Output Konsol C# – Ganti Nama Pekerjaan & Tulis ke Disk
 
 Dalam tutorial langkah‑demi‑langkah ini Anda akan menemukan **cara menangkap output konsol C#** saat menggunakan Aspose.TeX untuk .NET. Dengan mengganti nama pekerjaan dan mengarahkan aliran terminal ke sebuah file, Anda mendapatkan penamaan file yang deterministik, agregasi log yang mudah, dan fondasi yang kuat untuk pipeline CI/CD atau skenario pemrosesan batch.
@@ -182,11 +178,3 @@ Anda sekarang memiliki pola lengkap yang siap produksi untuk **cara menangkap ou
 - [Konversi TeX ke PDF dan Ganti Nama Pekerjaan – Tulis Output ke ZIP (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
 - [Input dan Output Aspose.TeX Lanjutan](/tex/net/advanced-io/)
 - [Tentukan Direktori Input yang Diperlukan untuk Aspose.TeX (C#)](/tex/net/advanced-io/required-input-directory-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

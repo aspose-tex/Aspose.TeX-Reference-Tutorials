@@ -51,10 +51,6 @@ schemas:
     answer: Yes – use `FigureRendererOptions` to set scale, background, and more
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Render LaTeX to SVG with Aspose.TeX (C#)
 
 ## Introduction
@@ -184,14 +180,6 @@ You now have a complete, production‑ready pattern for **render latex to svg** 
 
 ## Related Tutorials
 
-- [Create SVG from LaTeX in .NET with Aspose.TeX]({{< relref "/net/svg-math-rendering/render-latex-math-svg/" >}})
-- [Render LaTeX to PNG with Aspose.TeX (C#)]({{< relref "/net/render-latex-figures/png-latex-figure-renderer-csharp/" >}})
-- [Create SVG from LaTeX in .NET with Aspose.TeX – Easy Guide]({{< relref "/net/latex-conversion/to-svg/" >}})
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+- [Create SVG from LaTeX in .NET with Aspose.TeX](../../svg-math-rendering/render-latex-math-svg/)
+- [Render LaTeX to PNG with Aspose.TeX (C#)](../png-latex-figure-renderer-csharp/)
+- [Create SVG from LaTeX in .NET with Aspose.TeX – Easy Guide](../../latex-conversion/to-svg/)

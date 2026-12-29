@@ -9,10 +9,6 @@ url: /ar/net/advanced-io/required-input-directory-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على تدفق الملف C# في Aspose.TeX دليل الإدخال المطلوب
 
 ## المقدمة
@@ -171,10 +167,3 @@ public void Dispose()
 **آخر تحديث:** 2026-03-24  
 **تم الاختبار مع:** Aspose.TeX 24.11 لـ .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

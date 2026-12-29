@@ -81,10 +81,6 @@ url: /th/java/converting-lato-images/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีส่งออก latex เป็นภาพ PNG โปร่งใสใน Java
 
 ## บทนำ
@@ -229,10 +225,3 @@ A: ใช้อินสแตนซ์ `PngExportOptions` เดียว, เ�
 - [วิธีตั้งค่าไลเซนส์และสร้าง PNG จาก LaTeX (Java)](/tex/java/converting-lato-images/png-conversion/)
 - [วิธีเรนเดอร์ LaTeX เป็น PNG ใน Java ด้วย Aspose.TeX](/tex/java/customizing-output/render-lamath-png/)
 - [วิธีแปลง TeX เป็น PNG ด้วยการรับข้อมูลสตรีมและการจัดการเทอร์มินัลใน Java](/tex/java/advanced-io/stream-input-image-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

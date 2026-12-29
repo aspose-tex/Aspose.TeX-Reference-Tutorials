@@ -38,10 +38,6 @@ url: /zh/net/render-latex-math/png-latex-math-renderer-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.TeX (C#) 将 LaTeX 导出为 PNG
 
 在本综合教程中，您将学习使用 .NET 的 Aspose.TeX 库 **将 LaTeX 导出为 PNG**。无论您是在构建科学报告生成器、电子学习平台，还是自定义公式渲染服务，将 LaTeX 数学公式转换为清晰的 PNG 图像都是常见需求。我们将逐步演示每一步——从配置渲染选项到保存最终图像——帮助您自信地在 C# 应用程序中集成 LaTeX 渲染。
@@ -168,14 +164,8 @@ e^x = x^{\color{red}0} + x^{\color{red}1} + \frac{x^{\color{red}2}}{2} + \frac{x
 **测试环境：** Aspose.TeX 24.11 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [将 LaTeX 转换为 PNG – 在 Aspose.TeX for .NET 中使用文件系统和 ZIP 输入](/tex/net/file-input-output/required-inputs-from-filesystem-and-zip/)
 - [使用 Aspose.TeX (C#) 将 LaTeX 渲染为 PNG](/tex/net/render-latex-figures/png-latex-figure-renderer-csharp/)
 - [latex 转 pdf .net – 使用 Aspose.TeX 的两种简易方法](/tex/net/latex-conversion/to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

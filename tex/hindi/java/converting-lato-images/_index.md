@@ -84,10 +84,6 @@ url: /hi/java/converting-lato-images/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में लेटेक्स को ट्रांसपेरेंट PNG इमेजेज़ में एक्सपोर्ट कैसे करें
 
 ## परिचय
@@ -217,10 +213,3 @@ Aspose.TeX for Java केवल बेसिक रूपांतरण पर
 - [कैसे लाइसेंस सेट करें और LaTeX से PNG जनरेट करें (Java)](/tex/java/converting-lato-images/png-conversion/)
 - [कैसे Aspose.TeX के साथ जावा में LaTeX को PNG में रेंडर करें](/tex/java/customizing-output/render-lamath-png/)
 - [कैसे जावा में स्ट्रीम इनपुट और टर्मिनल हैंडलिंग के साथ TeX को PNG में कनवर्ट करें](/tex/java/advanced-io/stream-input-image-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ url: /it/java/advanced-io/required-input-directory/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta Directory di Input Java – Guida con Aspose.TeX per Java
 
 ## Introduzione
@@ -187,11 +183,3 @@ A5: Per acquistare, visita la pagina di acquisto [qui](https://purchase.aspose.c
 - [Leggi File ZIP Java con Aspose.TeX – Guida Completa](/tex/java/zip-archives/)
 - [Converti LaTeX in PNG – Gestisci File di Input LaTeX da File System in Java](/tex/java/working-with-lainputs/file-system-input/)
 - [Come Caricare la Licenza Aspose.TeX in Java – Guida Passo‑Passo](/tex/java/managing-licenses/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

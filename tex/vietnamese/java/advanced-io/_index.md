@@ -55,10 +55,6 @@ url: /vi/java/advanced-io/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Chuyển Đổi LaTeX Thành Hình Ảnh với Aspose.TeX cho Java
 
 Nếu bạn cần **how to convert latex** thành các hình ảnh sẵn sàng sử dụng cho trang web, báo cáo hoặc ứng dụng di động, hướng dẫn này sẽ chỉ cho bạn các bước cụ thể với Aspose.TeX cho Java. Bạn sẽ học cách chỉ định bộ xử lý tới một thư mục đầu vào tùy chỉnh, tạo ra đầu ra PNG, SVG hoặc PDF, và giữ mức sử dụng bộ nhớ thấp bằng cách stream các tài liệu lớn.
@@ -140,16 +136,8 @@ Tìm hiểu đầu vào dạng stream, đầu ra hình ảnh và đầu vào t�
 **Tested With:** Aspose.TeX for Java 24.11  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các Hướng Dẫn Liên Quan
 
 - [Đặt Thư Mục Đầu Vào Java – Hướng Dẫn với Aspose.TeX cho Java](/tex/java/advanced-io/required-input-directory/)
 - [Cách Chuyển Đổi TeX sang PNG với Đầu Vào Dạng Stream và Xử Lý Terminal trong Java](/tex/java/advanced-io/stream-input-image-output/)
 - [Chuyển Đổi LaTeX sang PNG - Các Tùy Chọn Nâng Cao với Aspose.TeX cho Java](/tex/java/converting-lato-images/advanced-png-conversion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -48,10 +48,6 @@ url: /ja/net/svg-math-rendering/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # LaTeX から SVG を生成: SVG での数式レンダリング
 
 ## はじめに
@@ -167,11 +163,3 @@ A: はい。LaTeX 文字列のコレクションをループし、各々を個�
 - [.NET の LaTeX から SVG 作成 – 簡単ガイド](/tex/net/latex-conversion/to-svg/)
 - [Aspose.TeX (C#) で LaTeX を SVG にレンダリング](/tex/net/render-latex-figures/svg-latex-figure-renderer-csharp/)
 - [Aspose.TeX で LaTeX 数式をレンダリング](/tex/net/render-latex-math/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /nl/net/custom-tex-formats/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe TeX Custom Formats te Maken met Aspose.TeX voor .NET
 
 ## Introductie
@@ -87,13 +83,6 @@ A: Het gecompileerde format is doorgaans een paar megabytes; houd macro‑defini
 
 **Q: Ondersteunt Aspose.TeX PDF/A of andere compliance‑standaarden?**  
 A: Ja, je kunt de output‑renderer configureren om PDF/A‑1b, PDF/A‑2u en andere compliance‑formaten te produceren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

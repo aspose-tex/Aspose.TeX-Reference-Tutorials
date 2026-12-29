@@ -69,10 +69,6 @@ url: /id/java/converting-lato-xps/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengonversi XPS: Mengonversi LaTeX ke XPS di Java
 
 ## Pendahuluan
@@ -158,11 +154,3 @@ A: Gunakan kelas `FontSettings` untuk menentukan koleksi font khusus sebelum ren
 - [Java menghasilkan PDF dari LaTeX: Opsi Konversi Lanjutan dengan Aspose.TeX](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [Cara Memuat Lisensi Aspose.TeX di Java – Panduan Langkah‑per‑Langkah](/tex/java/managing-licenses/)
 - [java latex ke svg: Menyesuaikan Output TeX di Aspose.TeX untuk Java](/tex/java/customizing-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

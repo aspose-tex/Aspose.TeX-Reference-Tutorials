@@ -61,10 +61,6 @@ url: /ko/java/custom-tex-formats/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose.TeX를 사용하여 사용자 정의 TeX 형식으로 PDF 생성하는 방법
 
 ## 소개
@@ -166,11 +162,3 @@ A: 물론입니다. 각 형식을 순차적으로 로드하거나 마스터 `.fm
 - [사용자 정의 Tex 형식 조판](/tex/java/custom-tex-formats/typesetting-custom-tex-formats/)
 - [사용자 정의 형식 만들기](/tex/java/custom-format/creating-custom-formats/)
 - [Tex를 Pdf로 조판](/tex/java/typesetting-tex-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

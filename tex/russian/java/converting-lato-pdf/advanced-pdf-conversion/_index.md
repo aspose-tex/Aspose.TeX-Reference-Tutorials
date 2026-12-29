@@ -81,10 +81,6 @@ url: /ru/java/converting-lato-pdf/advanced-pdf-conversion/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как генерировать PDF из LaTeX в Java – расширенные параметры
 
 ## Введение
@@ -278,11 +274,3 @@ if (pdfStream != null)
 - [Самый простой конвертатор PDF](/tex/java/converting-lato-pdf/simplest-pdf-conversion/)
 - [Вёрстка Tex в PDF](/tex/java/typesetting-tex-to-pdf/)
 - [Настройка вывода](/tex/java/customizing-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

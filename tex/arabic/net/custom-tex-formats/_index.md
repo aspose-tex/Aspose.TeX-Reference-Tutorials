@@ -9,10 +9,6 @@ url: /ar/net/custom-tex-formats/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء تنسيقات TeX مخصصة باستخدام Aspose.TeX لـ .NET
 
 ## مقدمة
@@ -86,13 +82,6 @@ weight: 31
 
 **س: هل يدعم Aspose.TeX PDF/A أو معايير توافق أخرى؟**  
 ج: نعم، يمكنك ضبط مُظهر الإخراج لإنتاج PDF/A‑1b، PDF/A‑2u، وغيرها من صيغ التوافق.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

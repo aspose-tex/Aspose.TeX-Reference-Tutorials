@@ -35,10 +35,6 @@ url: /de/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein ZIP-Archiv in Java erstellt und LaTeX in PDF konvertiert
 
 ## Einleitung
@@ -189,10 +185,3 @@ A: Ja, Sie können `extractEntry("path/to/file.tex")` aufrufen, um einen einzeln
 - [LaTeX zu PNG konvertieren – Erweiterte Optionen mit Aspose.TeX für Java](/tex/java/converting-lato-images/advanced-png-conversion/)
 - [Wie man LaTeX zu XPS in Java mit Aspose.TeX konvertiert](/tex/java/converting-lato-xps/advanced-xps-conversion/)
 - [Verwendung von ZIP‑Archiven für Ein- und Ausgabe in Aspose.TeX Java](/tex/java/zip-archives/zip-archives-input-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

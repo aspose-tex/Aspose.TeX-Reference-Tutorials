@@ -74,10 +74,6 @@ url: /th/net/zip-file-io/zip-files-aspose-tex/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้ไฟล์ Zip กับ Aspose.TeX สำหรับ .NET
 
 ## บทนำ
@@ -228,18 +224,11 @@ A: Visit [this link](https://purchase.aspose.com/temporary-license/) to get a te
 **Tested With:** Aspose.TeX 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีอ่านไฟล์ Zip ด้วย Aspose.TeX สำหรับ .NET](/tex/net/zip-file-io/)
 - [แปลง TeX เป็น PDF และ Override Job Name – เขียนเอาต์พุตไปยัง ZIP (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
 - [latex to pdf .net – 2 วิธีง่ายกับ Aspose.TeX](/tex/net/latex-conversion/to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```csharp
 using Aspose.TeX.IO;

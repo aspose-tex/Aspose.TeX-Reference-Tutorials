@@ -15,10 +15,6 @@ url: /vi/net/render-latex-figures/png-latex-figure-renderer-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kết xuất LaTeX sang PNG với Aspose.TeX (C#)
 
 ## Giới thiệu
@@ -146,10 +142,3 @@ Bằng cách làm theo các bước này, bạn có thể tin cậy **kết xu�
 **Last Updated:** 2026-05-05  
 **Tested With:** Aspose.TeX 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

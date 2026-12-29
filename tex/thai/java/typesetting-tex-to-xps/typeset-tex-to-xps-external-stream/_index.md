@@ -50,10 +50,6 @@ url: /th/java/typesetting-tex-to-xps/typeset-tex-to-xps-external-stream/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลง TeX เป็น XPS ใน Java ด้วยสตรีมภายนอก
 
 ## บทนำ
@@ -208,11 +204,3 @@ A: ใช่, คุณสามารถขอไลเซนส์ชั่ว
 - [พิมพ์ Tex ไปเป็น Pdf ด้วยสตรีมภายนอก](/tex/java/typesetting-tex-to-pdf/typeset-tex-to-pdf-external-stream/)
 - [แปลง TeX เป็น PNG ด้วยการรับสตรีมและการจัดการเทอร์มินัลใน Java](/tex/java/advanced-io/stream-input-image-output/)
 - [วิธีอ่าน TeX – ตั้งค่าไดเรกทอรีอินพุตใน Java ด้วย Aspose.TeX for Java](/tex/java/advanced-io/required-input-directory/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

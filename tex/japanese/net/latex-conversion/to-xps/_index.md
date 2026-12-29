@@ -32,10 +32,6 @@ url: /ja/net/latex-conversion/to-xps/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # LaTeX を XPS に変換 (.NET) – Aspose.TeX で簡単変換
 
 ## はじめに
@@ -240,10 +236,3 @@ A: はい、Aspose.TeX のサンプルは **[here](https://github.com/aspose-tex
 - [LaTeX を .NET で XPS に変換する方法 – Aspose.TeX で簡単変換](/tex/net/latex-conversion/to-xps/)
 - [Aspose.TeX for .NET を使用して TeX を XPS 出力に変換する方法](/tex/net/xps-output/)
 - [Aspose.TeX で XPS ドキュメントを作成 – ファイル入力と出力](/tex/net/file-input-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -71,10 +71,6 @@ url: /cs/java/customizing-output/override-job-name-disk/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisování výstupu terminálu do souboru a přepsání názvu úlohy v Javě
 
 ## Úvod
@@ -211,11 +207,3 @@ A: Zakupte licenci přímo na [Aspose.TeX buying page](https://purchase.aspose.c
 - [Převést TeX na PDF, přepsat název úlohy a zapsat výstup terminálu do ZIP v Javě](/tex/java/customizing-output/override-job-name-zip/)
 - [Jak používat ZIP archivy pro vstup a výstup v Aspose.TeX Java](/tex/java/zip-archives/zip-archives-input-output/)
 - [Jak převést TeX na PNG se vstupem ze streamu a zpracováním terminálu v Javě](/tex/java/advanced-io/stream-input-image-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

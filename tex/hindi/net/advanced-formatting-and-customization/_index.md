@@ -74,10 +74,6 @@ url: /hi/net/advanced-formatting-and-customization/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में कस्टम LaTeX मैक्रो बनाएं – उन्नत TeX गाइड
 
 इस ट्यूटोरियल में आप Aspose.TeX लाइब्रेरी for .NET के साथ **कस्टम LaTeX मैक्रो बनाना** सीखेंगे। चाहे आप शैक्षणिक पेपर, तकनीकी मैनुअल, या कस्टम रिपोर्ट टेम्पलेट बना रहे हों, मैक्रो निर्माण में निपुणता आपको अपने C# या VB.NET कोड से सीधे पुन: उपयोग योग्य फ़ॉर्मेटिंग लॉजिक एम्बेड करने देती है। आप यह भी देखेंगे कि सेक्शन को कैसे स्टाइल करें, अतिरिक्त पैकेज कैसे जोड़ें, और पूरे पाइपलाइन को मेमोरी‑कुशल कैसे रखें।
@@ -159,10 +155,3 @@ Aspose.TeX आपको LaTeX जनरेशन पर पूर्ण, प्�
 - [.NET में कस्टम TeX फ़ॉर्मेट बनाना](/tex/net/custom-tex-formats/create-custom-tex-formats/)
 - [Aspose.TeX for .NET का उपयोग करके चरण‑दर‑चरण PDF आउटपुट](/tex/net/pdf-output/typeset-tex-to-pdf/)
 - [Aspose.TeX के साथ LaTeX गणित रेंडर करें](/tex/net/render-latex-math/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

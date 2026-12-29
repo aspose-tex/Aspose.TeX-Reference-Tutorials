@@ -51,10 +51,6 @@ url: /es/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir LaTeX a PDF con Aspose.TeX – tutoriales de procesamiento de documentos
 
 En este centro integral descubrirá cómo **convertir LaTeX a PDF** usando la biblioteca Aspose.TeX, además de cómo renderizar ecuaciones como PNG, SVG o XPS. Ya sea que esté construyendo una herramienta de escritorio .NET, un microservicio Java o una API nativa de la nube, las guías a continuación lo acompañarán en cada paso—desde la conversión básica hasta el formato TeX avanzado y el procesamiento por lotes. Todos los tutoriales se mantienen sincronizados para .NET y Java, para que pueda elegir la pila que se ajuste a su proyecto.
@@ -79,9 +75,8 @@ La clase `Document` representa un archivo fuente LaTeX cargado en memoria y prop
 Aspose.TeX puede generar **PDF, PNG, SVG y XPS** directamente desde fuentes LaTeX. También le permite extraer el flujo DVI intermedio para post‑procesamiento personalizado. Todos los formatos de salida conservan la calidad vectorial e incrustan fuentes, garantizando un renderizado consistente en navegadores e impresoras.
 
 ## Tutoriales de Aspose.TeX para .NET
-{{% alert color="primary" %}}
-Descubra las infinitas posibilidades de Aspose.TeX para .NET. Desde el formato TeX avanzado hasta la conversión fluida de LaTeX (PDF, PNG, SVG, XPS), manejo de archivos, dominio de licencias y más, nuestras guías le permiten aprovechar al máximo Aspose.TeX. Eleve sus habilidades de desarrollo .NET sin esfuerzo y desbloquee un procesamiento de documentos preciso. ¡Feliz codificación!
-{{% /alert %}}
+> [!NOTE]
+> Descubra las infinitas posibilidades de Aspose.TeX para .NET. Desde el formato TeX avanzado hasta la conversión fluida de LaTeX (PDF, PNG, SVG, XPS), manejo de archivos, dominio de licencias y más, nuestras guías le permiten aprovechar al máximo Aspose.TeX. Eleve sus habilidades de desarrollo .NET sin esfuerzo y desbloquee un procesamiento de documentos preciso. ¡Feliz codificación!
 
 Estos son enlaces a algunos recursos útiles:
 
@@ -100,9 +95,8 @@ Estos son enlaces a algunos recursos útiles:
 - [Entrada y salida de archivos ZIP](./net/zip-file-io/)
 
 ## Tutoriales de Aspose.TeX para Java
-{{% alert color="primary" %}}
-Emprenda un viaje transformador con Aspose.TeX para Java, donde la integración fluida y la optimización del procesamiento de documentos se convierten en realidad. Nuestros tutoriales exhaustivos cubren la conversión de LaTeX a PDF, XPS e imágenes, la creación de formatos TeX personalizados y I/O avanzado en Java. Desbloquee capacidades poderosas y eleve sus proyectos Java con una guía paso a paso.
-{{% /alert %}}
+> [!NOTE]
+> Emprenda un viaje transformador con Aspose.TeX para Java, donde la integración fluida y la optimización del procesamiento de documentos se convierten en realidad. Nuestros tutoriales exhaustivos cubren la conversión de LaTeX a PDF, XPS e imágenes, la creación de formatos TeX personalizados y I/O avanzado en Java. Desbloquee capacidades poderosas y eleve sus proyectos Java con una guía paso a paso.
 
 Estos son enlaces a algunos recursos útiles:
 
@@ -139,10 +133,3 @@ A: Sí, la API proporciona registros detallados y una bandera `DebugMode`. La ba
 **Última actualización:** 2026-10-25  
 **Probado con:** Aspose.TeX 2026.1 (última versión estable)  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ url: /cs/net/job-output/override-job-name-zip-output-csharp/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést TeX na PDF a přepsat název úlohy – Zapsat výstup do ZIP (C#)
 
 V tomto tutoriálu se naučíte **jak převést tex na pdf** a zároveň přepsat název úlohy a zachytit výstup terminálu uvnitř archivu ZIP. Aspose.TeX pro .NET to usnadňuje, poskytuje plnou kontrolu nad konfigurací úlohy a zpracováním výstupu. Ať už automatizujete generování reportů nebo budujete publikovací pipeline založenou na TeX, níže uvedené kroky vás provedou od prostého zdrojového TeX souboru až po připravený PDF soubor uložený v ZIP kontejneru.
@@ -206,15 +202,8 @@ Nyní máte kompletní, připravený příklad, který **převádí TeX na PDF**
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak zapisovat výstup – řízení výstupu úlohy Aspose.TeX](/tex/net/job-output/)
 - [Zachytit výstup konzole C# – přepsat název úlohy a zapisovat výstup na disk](/tex/net/job-output/override-job-name-disk-output-csharp/)
 - [Krok za krokem PDF výstup pomocí Aspose.TeX pro .NET](/tex/net/pdf-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -41,10 +41,6 @@ url: /es/net/zip-file-io/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear archivo Zip y leer archivos ZIP con Aspose.TeX
 
 ## Introducción
@@ -144,11 +140,3 @@ Sigue un modelo por desarrollador o por servidor; una prueba gratuita está disp
 - [Crear documento XPS con Aspose.TeX – Entrada y salida de archivos](/tex/net/file-input-output/)
 - [Cómo convertir PDF TeX usando archivos Zip con Aspose.TeX para .NET](/tex/net/zip-file-io/zip-files-aspose-tex/)
 - [Convertir LaTeX a PNG – Trabajar con entradas de sistema de archivos y ZIP en Aspose.TeX para .NET](/tex/net/file-input-output/required-inputs-from-filesystem-and-zip/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

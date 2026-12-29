@@ -68,10 +68,6 @@ url: /zh-hant/java/customizing-output/override-job-name-disk/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中將終端輸出寫入檔案並覆寫作業名稱
 
 ## 介紹
@@ -208,11 +204,3 @@ A: 可直接於 [Aspose.TeX 購買頁面](https://purchase.aspose.com/buy) 購�
 - [在 Java 中將 TeX 轉換為 PDF、覆寫作業名稱並將終端輸出寫入 ZIP](/tex/java/customizing-output/override-job-name-zip/)
 - [在 Aspose.TeX Java 中如何使用 ZIP 壓縮檔作為輸入與輸出](/tex/java/zip-archives/zip-archives-input-output/)
 - [在 Java 中使用串流輸入與終端處理將 TeX 轉換為 PNG](/tex/java/advanced-io/stream-input-image-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

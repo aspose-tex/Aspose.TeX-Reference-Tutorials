@@ -67,10 +67,6 @@ url: /sv/net/job-output/override-job-name-zip-output-csharp/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man konverterar TeX till PDF och åsidosätter jobbnamn – Skriver utdata till ZIP (C#)
 
 I den här handledningen kommer du att lära dig **how to convert tex to pdf** medan du också åsidosätter jobbnamnet och fångar terminalutdata i ett ZIP‑arkiv. Aspose.TeX för .NET gör det enkelt att generera PDF från TeX, vilket ger dig full kontroll över jobbkonfiguration och utdatahantering. Oavsett om du automatiserar rapportgenerering eller bygger en TeX‑baserad publiceringspipeline, kommer stegen nedan att ta dig från en enkel TeX‑källa till en färdig‑att‑använda PDF‑fil lagrad i en ZIP‑behållare.
@@ -206,15 +202,8 @@ Du har nu ett komplett, produktionsklart exempel som **converts TeX to PDF**, **
 **Testad med:** Aspose.TeX 24.12 för .NET  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Hur man skriver utdata - Kontrollera Aspose.TeX jobboutput](/tex/net/job-output/)
 - [Fånga konsolutdata C# – Åsidosätt jobbnamn & skriv utdata till disk](/tex/net/job-output/override-job-name-disk-output-csharp/)
 - [Steg för steg PDF‑utdata med Aspose.TeX för .NET](/tex/net/pdf-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

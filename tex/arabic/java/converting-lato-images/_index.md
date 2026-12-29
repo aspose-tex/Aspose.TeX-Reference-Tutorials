@@ -82,10 +82,6 @@ url: /ar/java/converting-lato-images/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير LaTeX إلى صور PNG شفافة في Java
 
 ## مقدمة
@@ -230,10 +226,3 @@ LaTeX، نظام تنضيد، يُستخدم على نطاق واسع لإنتا
 - [كيفية ضبط الترخيص وتوليد PNG من LaTeX (Java)](/tex/java/converting-lato-images/png-conversion/)
 - [كيفية تصيير LaTeX إلى PNG في Java باستخدام Aspose.TeX](/tex/java/customizing-output/render-lamath-png/)
 - [كيفية تحويل TeX إلى PNG باستخدام إدخال تدفق ومعالجة الطرفية في Java](/tex/java/advanced-io/stream-input-image-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

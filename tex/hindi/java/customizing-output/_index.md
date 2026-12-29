@@ -50,10 +50,6 @@ url: /hi/java/customizing-output/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render latex as svg: Aspose.TeX for Java में TeX आउटपुट को अनुकूलित करना
 
 ## परिचय
@@ -173,10 +169,3 @@ Aspose.TeX का उपयोग करके Java में LaTeX गणित
 - [Java में TeX को PDF में बदलें, जॉब नाम ओवरराइड करें और ZIP में टर्मिनल आउटपुट लिखें](/tex/java/customizing-output/override-job-name-zip/)
 - [Java में कंसोल आउटपुट कैप्चर करें और जॉब नाम ओवरराइड करें](/tex/java/customizing-output/override-job-name-disk/)
 - [Aspose.TeX Java में इनपुट और आउटपुट के लिए ZIP आर्काइव का उपयोग कैसे करें](/tex/java/zip-archives/zip-archives-input-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ url: /zh-hant/net/job-output/override-job-name-disk-output-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何捕獲 C# 主控台輸出 – 覆寫工作名稱並寫入磁碟
 
 在本步驟教學中，您將了解在使用 Aspose.TeX for .NET 時 **如何捕獲 C# 主控台輸出**。透過覆寫工作名稱並將終端串流導向檔案，您可以獲得確定性的檔案命名、輕鬆的日誌彙總，以及為 CI/CD 管線或批次處理情境奠定堅實基礎。
@@ -181,11 +177,3 @@ A: 文件可在此取得 [here](https://reference.aspose.com/tex/net/).
 - [將 TeX 轉換為 PDF 並覆寫工作名稱 – 輸出至 ZIP (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
 - [進階 Aspose.TeX 輸入與輸出](/tex/net/advanced-io/)
 - [指定 Aspose.TeX 必要的輸入目錄 (C#)](/tex/net/advanced-io/required-input-directory-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

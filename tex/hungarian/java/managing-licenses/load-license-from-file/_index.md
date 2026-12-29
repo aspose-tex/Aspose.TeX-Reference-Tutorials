@@ -52,10 +52,6 @@ url: /hu/java/managing-licenses/load-license-from-file/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java licenckezelés: hogyan állítsuk be a licencet fájlból
 
 ## Bevezetés
@@ -170,10 +166,3 @@ Most már elsajátította az **java license management**-et az Aspose.TeX szám�
 - [Metered licenc beállítása Aspose.TeX-hez Java-ban](/tex/java/managing-licenses/set-metered-license/)
 - [Licenc betöltése streamből](/tex/java/managing-licenses/load-license-from-stream/)
 - [Licencek kezelése](/tex/java/managing-licenses/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

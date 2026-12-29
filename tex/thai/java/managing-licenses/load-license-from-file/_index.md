@@ -49,10 +49,6 @@ url: /th/java/managing-licenses/load-license-from-file/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการใบอนุญาต Java: วิธีตั้งค่าใบอนุญาตจากไฟล์
 
 ## บทนำ
@@ -169,11 +165,3 @@ A: เอกสารพร้อมใช้งานที่ [official docume
 - [ตั้งค่าใบอนุญาตแบบตามการใช้งานสำหรับ Aspose.TeX ใน Java](/tex/java/managing-licenses/set-metered-license/)
 - [โหลดใบอนุญาตจากสตรีม](/tex/java/managing-licenses/load-license-from-stream/)
 - [การจัดการใบอนุญาต](/tex/java/managing-licenses/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

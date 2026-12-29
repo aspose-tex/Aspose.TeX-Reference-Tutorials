@@ -38,10 +38,6 @@ url: /hi/net/job-output/override-job-name-disk-output-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कंसोल आउटपुट कैप्चर कैसे करें C# – जॉब नाम ओवरराइड करें और डिस्क पर लिखें
 
 इस चरण‑दर‑चरण ट्यूटोरियल में आप Aspose.TeX for .NET का उपयोग करते समय **C# में कंसोल आउटपुट कैसे कैप्चर करें** की खोज करेंगे। जॉब नाम को ओवरराइड करके और टर्मिनल स्ट्रीम को फ़ाइल में रूट करके, आपको निर्धारित फ़ाइल नामकरण, आसान लॉग एग्रीगेशन, और CI/CD पाइपलाइन या बैच‑प्रोसेसिंग परिदृश्यों के लिए एक ठोस आधार मिलता है।
@@ -183,10 +179,3 @@ A: डॉक्यूमेंटेशन [यहाँ](https://reference.aspo
 - [TeX को PDF में कनवर्ट करें और जॉब नाम ओवरराइड करें – आउटपुट को ZIP में लिखें (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
 - [उन्नत Aspose.TeX इनपुट और आउटपुट](/tex/net/advanced-io/)
 - [Aspose.TeX के लिए आवश्यक इनपुट डायरेक्टरी निर्दिष्ट करें (C#)](/tex/net/advanced-io/required-input-directory-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

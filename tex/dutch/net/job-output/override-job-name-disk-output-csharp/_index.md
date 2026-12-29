@@ -37,10 +37,6 @@ url: /nl/net/job-output/override-job-name-disk-output-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe console‑output vastleggen in C# – Jobnaam overschrijven & naar schijf schrijven
 
 In deze stap‑voor‑stap‑tutorial ontdek je **hoe je console‑output in C# kunt vastleggen** bij het gebruik van Aspose.TeX voor .NET. Door de jobnaam te overschrijven en de terminal‑stroom naar een bestand te leiden, krijg je deterministische bestandsnamen, eenvoudige log‑aggregatie en een solide basis voor CI/CD‑pijplijnen of batch‑verwerkingsscenario's.
@@ -182,11 +178,3 @@ Je hebt nu een compleet, productie‑klaar patroon voor **hoe je console‑outpu
 - [TeX naar PDF converteren en Jobnaam overschrijven – Output naar ZIP schrijven (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
 - [Geavanceerde Aspose.TeX Invoer en Uitvoer](/tex/net/advanced-io/)
 - [Vereiste invoermap specificeren voor Aspose.TeX (C#)](/tex/net/advanced-io/required-input-directory-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

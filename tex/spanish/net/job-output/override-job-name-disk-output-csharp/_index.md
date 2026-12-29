@@ -40,10 +40,6 @@ url: /es/net/job-output/override-job-name-disk-output-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo capturar la salida de consola C# – Sobrescribir el nombre del trabajo y escribir en disco
 
 En este tutorial paso a paso descubrirá **cómo capturar la salida de consola C#** al usar Aspose.TeX para .NET. Al sobrescribir el nombre del trabajo y dirigir el flujo del terminal a un archivo, obtendrá nombres de archivo determinísticos, una fácil agregación de registros y una base sólida para canalizaciones CI/CD o escenarios de procesamiento por lotes.
@@ -185,11 +181,3 @@ Ahora tiene un patrón completo y listo para producción para **cómo capturar l
 - [Convertir TeX a PDF y sobrescribir el nombre del trabajo – escribir salida en ZIP (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
 - [Entrada y salida avanzadas de Aspose.TeX](/tex/net/advanced-io/)
 - [Especificar directorio de entrada requerido para Aspose.TeX (C#)](/tex/net/advanced-io/required-input-directory-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

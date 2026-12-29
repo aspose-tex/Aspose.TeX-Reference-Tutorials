@@ -50,10 +50,6 @@ url: /hi/net/svg-math-rendering/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # LaTeX से SVG उत्पन्न करें: SVG के साथ गणित रेंडरिंग
 
 ## परिचय
@@ -170,10 +166,3 @@ A: हाँ—आप LaTeX स्ट्रिंग्स के संग्�
 - [Aspose.TeX के साथ .NET में LaTeX से SVG बनाएं – आसान गाइड](/tex/net/latex-conversion/to-svg/)
 - [Aspose.TeX (C#) के साथ LaTeX को SVG में रेंडर करें](/tex/net/render-latex-figures/svg-latex-figure-renderer-csharp/)
 - [Aspose.TeX के साथ LaTeX गणित रेंडर करें](/tex/net/render-latex-math/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

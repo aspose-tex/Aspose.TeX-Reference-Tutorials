@@ -38,10 +38,6 @@ url: /hu/net/job-output/override-job-name-disk-output-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan rögzítsük a konzol kimenetet C# – Munka nevének felülbírálása és lemezre írás
 
 ## Gyors válaszok
@@ -181,10 +177,3 @@ Most már rendelkezik egy teljes, termelés‑kész mintával arra, **hogyan rö
 - [TeX konvertálása PDF-re és a munka név felülbírálása – Kimenet írása ZIP-be (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
 - [Haladó Aspose.TeX bemenet és kimenet](/tex/net/advanced-io/)
 - [Kötelező bemeneti könyvtár megadása az Aspose.TeX-hez (C#)](/tex/net/advanced-io/required-input-directory-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

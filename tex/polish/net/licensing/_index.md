@@ -45,10 +45,6 @@ url: /pl/net/licensing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Załaduj licencję Aspose.TeX – zarządzaj licencjami Aspose.TeX
 
 ## Wprowadzenie
@@ -136,9 +132,3 @@ Poznaj Aspose.TeX dla .NET, skonfiguruj licencjonowanie metrowe bez wysiłku i o
 - [Załaduj licencję C# – Załaduj licencję Aspose.TeX z pliku](/tex/net/licensing/load-license-from-file-csharp/)
 - [Jak załadować licencję ze strumienia w Aspose.TeX (C#)](/tex/net/licensing/load-license-from-stream-csharp/)
 - [Jak ustawić licencję dla Aspose.TeX (C#)](/tex/net/licensing/set-metered-license-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

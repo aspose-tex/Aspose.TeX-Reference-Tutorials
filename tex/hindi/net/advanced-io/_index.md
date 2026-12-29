@@ -62,10 +62,6 @@ url: /hi/net/advanced-io/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.TeX for .NET में TeX इनपुट डायरेक्टरी कॉन्फ़िगर करें
 
 Aspose.TeX for .NET आपको अपने C# एप्लिकेशन में सीधे पूर्ण‑विशेषताओं वाला TeX प्रोसेसिंग एम्बेड करने देता है। इस ट्यूटोरियल में आप सीखेंगे कि **TeX इनपुट डायरेक्टरी कॉन्फ़िगर करें**, स्ट्रीम से LaTeX कंटेंट कैसे फीड करें, और फ़ाइल सिस्टम को छुए बिना इमेजेज़ कैसे जोड़ें। यदि आपको यह सटीक नियंत्रण चाहिए कि इंजन `.tex` फ़ाइलों और रिसोर्सेज़ को कहाँ देखे, तो आप सही जगह पर हैं।
@@ -154,10 +150,3 @@ A: ऊपर दिए गए दो ट्यूटोरियल लिंक
 - [Aspose.TeX API का उपयोग करके TeX फ़ाइल स्ट्रीम प्राप्त करें (C#) – आवश्यक इनपुट डायरेक्टरी](/tex/net/advanced-io/required-input-directory-csharp/)
 - [फ़ाइल सिस्टम के साथ TeX से XPS बनाएं – Aspose.TeX for .NET](/tex/net/file-input-output/filesystem-input-xps-output/)
 - [Aspose.TeX for .NET का उपयोग करके LaTeX को PNG में कन्वर्ट करें – फ़ाइल सिस्टम और ZIP इनपुट प्रोसेस करें](/tex/net/file-input-output/required-inputs-from-filesystem-and-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

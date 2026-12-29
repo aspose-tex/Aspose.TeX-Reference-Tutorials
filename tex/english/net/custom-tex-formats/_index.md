@@ -8,10 +8,6 @@ url: /net/custom-tex-formats/
 date: 2026-03-26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Create TeX Custom Formats with Aspose.TeX for .NET
 
 ## Introduction
@@ -96,13 +92,6 @@ A: The compiled format is typically a few megabytes; keep macro definitions conc
 **Q: Does Aspose.TeX support PDF/A or other compliance standards?**  
 A: Yes, you can configure the output renderer to produce PDF/A‑1b, PDF/A‑2u, and other compliance formats.
 
-
-
-
-
-
-
-
 ---
 
 **Last Updated:** 2026-03-26  
@@ -110,10 +99,3 @@ A: Yes, you can configure the output renderer to produce PDF/A‑1b, PDF/A‑2u,
 **Author:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ schemas:
       from other developers and the Aspose team.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Export LaTeX as PNG with Aspose.TeX (C#)
 
 In this comprehensive tutorial you’ll learn **how to export LaTeX as PNG** using the Aspose.TeX library for .NET. Whether you’re building a scientific report generator, an e‑learning platform, or a custom equation‑rendering service, turning LaTeX math into crisp PNG images is a frequent requirement. We’ll walk through every step—from configuring rendering options to saving the final image—so you can integrate LaTeX rendering into your C# applications with confidence.
@@ -178,17 +174,8 @@ A: Visit the [Aspose.TeX forum](https://forum.aspose.com/c/tex/47) for help from
 **Tested With:** Aspose.TeX 24.11 for .NET  
 **Author:** Aspose  
 
-
-
 ## Related Tutorials
 
 - [Convert LaTeX to PNG – Work with Filesystem & ZIP Inputs in Aspose.TeX for .NET](/tex/net/file-input-output/required-inputs-from-filesystem-and-zip/)
 - [Render LaTeX to PNG with Aspose.TeX (C#)](/tex/net/render-latex-figures/png-latex-figure-renderer-csharp/)
 - [latex to pdf .net – 2 Easy Methods with Aspose.TeX](/tex/net/latex-conversion/to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

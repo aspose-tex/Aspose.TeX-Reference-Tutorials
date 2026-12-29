@@ -83,10 +83,6 @@ url: /vi/java/converting-lato-images/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất latex thành hình PNG trong suốt trong Java
 
 ## Giới thiệu
@@ -231,10 +227,3 @@ A: Tái sử dụng một thể hiện `PngExportOptions` duy nhất, tăng heap
 - [Cách Đặt Giấy Phép và Tạo PNG từ LaTeX (Java)](/tex/java/converting-lato-images/png-conversion/)
 - [Cách Render LaTeX sang PNG trong Java với Aspose.TeX](/tex/java/customizing-output/render-lamath-png/)
 - [Cách Chuyển Đổi TeX sang PNG với Đầu Vào Stream và Xử Lý Terminal trong Java](/tex/java/advanced-io/stream-input-image-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

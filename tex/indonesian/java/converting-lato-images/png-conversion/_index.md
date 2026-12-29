@@ -80,10 +80,6 @@ url: /id/java/converting-lato-images/png-conversion/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menghasilkan PNG dari LaTeX di Java dengan Aspose.TeX
 
 ## Pendahuluan
@@ -255,10 +251,3 @@ Anda kini memiliki alur kerja lengkap dan siap produksi untuk **menghasilkan PNG
 - [Cara Memuat Lisensi Aspose.TeX di Java – Panduan Langkah‑per‑Langkah](/tex/java/managing-licenses/)
 - [Konversi LaTeX ke PNG - Opsi Lanjutan dengan Aspose.TeX untuk Java](/tex/java/converting-lato-images/advanced-png-conversion/)
 - [Hasilkan Gambar dari TeX dengan Aspose.TeX untuk Java](/tex/java/advanced-io/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

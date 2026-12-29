@@ -48,10 +48,6 @@ url: /zh-hant/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.TeX 轉換 LaTeX 為 PDF – 文件處理教學
 
 在這個綜合中心，您將了解如何使用 Aspose.TeX 函式庫 **將 LaTeX 轉換為 PDF**，以及如何將公式渲染為 PNG、SVG 或 XPS。無論您是開發 .NET 桌面工具、Java 微服務，或是雲端原生 API，以下指南都會一步步帶領您完成——從基礎轉換到進階 TeX 格式化與批次處理。所有教學同時支援 .NET 與 Java，讓您可依專案需求選擇合適的技術棧。
@@ -76,9 +72,8 @@ Aspose.TeX 是 Aspose 系列函式庫，可將 LaTeX 文件轉換為 PDF、PNG�
 Aspose.TeX 可直接從 LaTeX 原始碼輸出 **PDF、PNG、SVG 與 XPS**。同時也能擷取中間的 DVI 串流供自訂後處理使用。所有輸出格式皆保留向量品質並嵌入字型，確保在瀏覽器與印表機上都有一致的渲染效果。
 
 ## Aspose.TeX .NET 教學
-{{% alert color="primary" %}}
-探索 Aspose.TeX for .NET 的無限可能性。從進階 TeX 格式化到無縫的 LaTeX 轉換（PDF、PNG、SVG、XPS）、檔案處理、授權管理等，我們的教學讓您能充分發揮 Aspose.TeX 的全部潛能。輕鬆提升 .NET 開發技能，解鎖精確的文件處理。祝開發愉快！
-{{% /alert %}}
+> [!NOTE]
+> 探索 Aspose.TeX for .NET 的無限可能性。從進階 TeX 格式化到無縫的 LaTeX 轉換（PDF、PNG、SVG、XPS）、檔案處理、授權管理等，我們的教學讓您能充分發揮 Aspose.TeX 的全部潛能。輕鬆提升 .NET 開發技能，解鎖精確的文件處理。祝開發愉快！
 
 These are links to some useful resources:
 
@@ -97,9 +92,8 @@ These are links to some useful resources:
 - [ZIP 檔案輸入與輸出](./net/zip-file-io/)
 
 ## Aspose.TeX Java 教學
-{{% alert color="primary" %}}
-踏上 Aspose.TeX for Java 的變革之旅，讓文件處理的無縫整合與最佳化成為現實。我們的完整教學涵蓋 LaTeX 轉換為 PDF、XPS 與影像、自訂 TeX 格式建立，以及 Java 中的進階 I/O。解鎖強大功能，透過一步步指引提升您的 Java 專案。
-{{% /alert %}}
+> [!NOTE]
+> 踏上 Aspose.TeX for Java 的變革之旅，讓文件處理的無縫整合與最佳化成為現實。我們的完整教學涵蓋 LaTeX 轉換為 PDF、XPS 與影像、自訂 TeX 格式建立，以及 Java 中的進階 I/O。解鎖強大功能，透過一步步指引提升您的 Java 專案。
 
 These are links to some useful resources:
 
@@ -138,10 +132,3 @@ A: 有，API 提供詳細日誌與 `DebugMode` 標誌。啟用 `DebugMode` 後�
 **最後更新：** 2026-10-25  
 **測試環境：** Aspose.TeX 2026.1（最新穩定版）  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

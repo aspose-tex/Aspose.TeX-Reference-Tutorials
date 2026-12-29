@@ -37,10 +37,6 @@ url: /tr/net/job-output/override-job-name-disk-output-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konsol Çıktısını Yakalama C# – İş Adını Geçersiz Kılma ve Diske Yazma
 
 ## Hızlı Yanıtlar
@@ -180,11 +176,3 @@ Artık **konsol çıktısını yakalama C#** için iş adını geçersiz kılara
 - [TeX'i PDF'ye Dönüştür ve İş Adını Geçersiz Kıl – Çıktıyı ZIP'e Yaz (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
 - [Gelişmiş Aspose.TeX Giriş ve Çıkış](/tex/net/advanced-io/)
 - [Aspose.TeX için Gerekli Giriş Dizinini Belirt (C#)](/tex/net/advanced-io/required-input-directory-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

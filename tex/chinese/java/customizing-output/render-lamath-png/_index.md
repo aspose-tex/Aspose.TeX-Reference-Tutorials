@@ -46,10 +46,6 @@ url: /zh/java/customizing-output/render-lamath-png/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中将 LaTeX 渲染为 PNG
 
 如果您正在寻找在 Java 应用程序中 **渲染 LaTeX** 的方法，Aspose.TeX for Java 为您提供一种简洁、可授权的方式来 **将 LaTeX 转换为 PNG**，无需安装完整的 TeX 发行版。在接下来的几分钟里，我们将设置项目，调整渲染选项，并生成高质量的 PNG，您可以将其嵌入报告、网页或桌面 GUI 中。
@@ -186,10 +182,3 @@ A: 访问[Aspose.TeX 论坛](https://forum.aspose.com/c/tex/47)，提问、分�
 - [将 LaTeX 转换为 PNG - 使用 Aspose.TeX for Java 的高级选项](/tex/java/converting-lato-images/advanced-png-conversion/)
 - [如何在 Java 中使用 Aspose.TeX 将 LaTeX 渲染为 SVG](/tex/java/customizing-output/render-lafigures-svg/)
 - [将 LaTeX 转换为 PNG – 在 Java 中处理来自文件系统的 LaTeX 输入文件](/tex/java/working-with-lainputs/file-system-input/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

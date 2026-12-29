@@ -52,10 +52,6 @@ url: /ar/net/render-latex-figures/svg-latex-figure-renderer-csharp/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل LaTeX إلى SVG باستخدام Aspose.TeX (C#)
 
 ## مقدمة
@@ -186,11 +182,3 @@ A5: إذا لزم الأمر، يمكنك الحصول على ترخيص مؤق�
 - [إنشاء SVG من LaTeX في .NET باستخدام Aspose.TeX](/tex/net/svg-math-rendering/render-latex-math-svg/)
 - [تحويل LaTeX إلى PNG باستخدام Aspose.TeX (C#)](/tex/net/render-latex-figures/png-latex-figure-renderer-csharp/)
 - [إنشاء SVG من LaTeX في .NET باستخدام Aspose.TeX – دليل سهل](/tex/net/latex-conversion/to-svg/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

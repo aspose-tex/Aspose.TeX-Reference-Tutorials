@@ -52,10 +52,6 @@ url: /sv/net/file-input-output/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar XPS med Aspose.TeX – filinmatning & utmatning
 
 ## Introduktion
@@ -151,11 +147,6 @@ A: Ja. När du laddar ett TeX‑dokument löser biblioteket automatiskt `\usepac
 **Testad med:** Aspose.TeX 24.11 för .NET  
 **Författare:** Aspose  
 
-
-
-
-
-
 ```csharp
 // Load a TeX file and export to XPS
 var loadOptions = new LoadOptions();
@@ -168,11 +159,3 @@ doc.Save("sample.xps", SaveFormat.Xps);
 - [Hur man konverterar TeX till XPS i .NET med Aspose.TeX](/tex/net/xps-output/typeset-tex-to-xps/)
 - [Skapa XPS‑dokument C# – LaTeX till XPS med Aspose.TeX](/tex/net/latex-conversion/to-xps/)
 - [Hämta TeX‑filström (C#) med Aspose.TeX API – Krävd inmatningskatalog](/tex/net/advanced-io/required-input-directory-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

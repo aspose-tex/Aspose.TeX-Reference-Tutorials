@@ -61,10 +61,6 @@ url: /vi/net/render-latex-figures/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo đồ họa latex c# với Aspose.TeX
 
 ## Giới thiệu
@@ -160,10 +156,3 @@ A: Các sub‑tutorial được liên kết ở trên chứa mã nguồn đầy 
 - [Render LaTeX sang PNG với Aspose.TeX (C#)](/tex/net/render-latex-figures/png-latex-figure-renderer-csharp/)
 - [Cách render LaTeX sang SVG bằng Aspose.TeX FigureRenderer (C#)](/tex/net/render-latex-figures/svg-latex-figure-renderer-csharp/)
 - [Chuyển đổi LaTeX PDF bằng Aspose.TeX trong .NET – 2 phương pháp dễ dàng](/tex/net/latex-conversion/to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

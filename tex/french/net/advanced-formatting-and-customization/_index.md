@@ -75,10 +75,6 @@ url: /fr/net/advanced-formatting-and-customization/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer des macros LaTeX personnalisées en .NET – Guide avancé de TeX
 
 Dans ce tutoriel, vous découvrirez comment **créer des macros LaTeX personnalisées** avec la bibliothèque Aspose.TeX pour .NET. Que vous rédigiez des articles académiques, des manuels techniques ou des modèles de rapports sur mesure, maîtriser la création de macros vous permet d’intégrer une logique de mise en forme réutilisable directement depuis votre code C# ou VB.NET. Vous verrez également comment styliser des sections, ajouter des packages supplémentaires et garder l’ensemble du pipeline efficace en mémoire.
@@ -162,11 +158,3 @@ R : Aspose.TeX peut gérer des documents dépassant 2 Go lorsqu’il est en 
 - [Création de formats TeX personnalisés en .NET](/tex/net/custom-tex-formats/create-custom-tex-formats/)
 - [Sortie PDF étape par étape avec Aspose.TeX pour .NET](/tex/net/pdf-output/typeset-tex-to-pdf/)
 - [Rendu de formules LaTeX avec Aspose.TeX](/tex/net/render-latex-math/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

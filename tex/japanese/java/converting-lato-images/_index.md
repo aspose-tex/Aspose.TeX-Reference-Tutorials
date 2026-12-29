@@ -80,10 +80,6 @@ url: /ja/java/converting-lato-images/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでLaTeXを透明なPNG画像にエクスポートする方法
 
 ## はじめに
@@ -232,10 +228,3 @@ A: 単一の `PngExportOptions` インスタンスを再利用し、必要に応
 - [LaTeX から PNG を生成しライセンスを設定する方法 (Java)](/tex/java/converting-lato-images/png-conversion/)
 - [Aspose.TeX を使用して Java で LaTeX を PNG にレンダリングする方法](/tex/java/customizing-output/render-lamath-png/)
 - [Java でストリーム入力と端末処理を使用して TeX を PNG に変換する方法](/tex/java/advanced-io/stream-input-image-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

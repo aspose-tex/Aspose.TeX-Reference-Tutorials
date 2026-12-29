@@ -66,10 +66,6 @@ url: /tr/net/job-output/override-job-name-zip-output-csharp/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TeX'i PDF'ye Dönüştürme ve İş Adını Geçersiz Kılma – Çıktıyı ZIP'e Yazma (C#)
 
 Bu öğreticide **tex'i pdf'ye nasıl dönüştüreceğinizi** öğrenirken aynı zamanda iş adını geçersiz kılacak ve terminal çıktısını bir ZIP arşivine yakalayacaksınız. Aspose.TeX for .NET, TeX'ten PDF oluşturmayı basitleştirir ve iş yapılandırması ve çıktı yönetimi üzerinde tam kontrol sağlar. Rapor oluşturmayı otomatikleştiriyor ya da TeX tabanlı bir yayın akışı kuruyor olun, aşağıdaki adımlar sizi düz bir TeX kaynağından ZIP konteynerinde saklanan kullanıma hazır bir PDF dosyasına götürecektir.
@@ -207,15 +203,8 @@ Artık Aspose.TeX for .NET kullanarak **TeX'i PDF'ye dönüştüren**, **iş ad�
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Çıktıyı Yazma - Aspose.TeX İş Çıktısını Kontrol Et](/tex/net/job-output/)
 - [Konsol Çıktısını Yakala C# – İş Adını Geçersiz Kıl & Çıktıyı Diske Yaz](/tex/net/job-output/override-job-name-disk-output-csharp/)
 - [Adım Adım PDF Çıktısı Aspose.TeX for .NET Kullanarak](/tex/net/pdf-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

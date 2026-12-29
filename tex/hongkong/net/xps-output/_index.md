@@ -40,10 +40,6 @@ url: /zh-hant/net/xps-output/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 XPS 文件 .NET – 處理 XPS 輸出
 
 ## 簡介
@@ -132,15 +128,8 @@ A: Aspose 提供永久授權與訂閱授權。請聯絡業務了解批量定價�
 **測試環境：** Aspose.TeX 24.11 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [使用 Aspose.TeX 建立 XPS 文件 – 檔案輸入與輸出](/tex/net/file-input-output/)
 - [使用 Aspose.TeX for .NET 的逐步 PDF 輸出](/tex/net/pdf-output/)
 - [如何寫入輸出 - 控制 Aspose.TeX 工作輸出](/tex/net/job-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

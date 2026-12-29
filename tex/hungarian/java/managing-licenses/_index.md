@@ -77,10 +77,6 @@ url: /hu/java/managing-licenses/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töltsük be az aspose tex licencet Java-ban – lépésről‑lépésre útmutató
 
 ## Bevezetés
@@ -236,10 +232,3 @@ A: Hozzon létre új `License` objektumot, és hívja meg újra a `setLicense`-t
 - [Java licenckezelés: licenc beállítása fájlból](/tex/java/managing-licenses/load-license-from-file/)
 - [Licenc betöltése streamből](/tex/java/managing-licenses/load-license-from-stream/)
 - [Metered licenc beállítása az Aspose.TeX-hez Java-ban](/tex/java/managing-licenses/set-metered-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

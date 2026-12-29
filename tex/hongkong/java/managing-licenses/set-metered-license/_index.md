@@ -40,10 +40,6 @@ url: /zh-hant/java/managing-licenses/set-metered-license/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中設定 Aspose.TeX 授權
 
 ## 介紹
@@ -155,11 +151,3 @@ A: 授權驗證僅在 JVM 啟動時執行一次，開銷不到 5 ms，對大�
 - [Managing Licenses](/tex/java/managing-licenses/)
 - [Java License Management: How to Set License from File](/tex/java/managing-licenses/load-license-from-file/)
 - [Load License From Stream](/tex/java/managing-licenses/load-license-from-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

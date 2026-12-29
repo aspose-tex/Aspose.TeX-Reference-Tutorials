@@ -70,10 +70,6 @@ url: /zh-hant/java/custom-format/creating-custom-formats/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中從 TeX 產生 PDF 並建立格式
 
 從 TeX 產生 PDF 是在需要高品質科學或數學文件的 Java 流程中常見的需求。在本教學中，您將學習如何使用 Aspose.TeX **建立自訂 TeX 格式**、**設定 TeX 輸入與輸出目錄**，以及最終 **從 TeX 產生 PDF**，以可重複且高效的方式完成。完成後，您將擁有可重複使用的 `.fmt` 檔案，確保每份文件的樣式一致。
@@ -202,11 +198,3 @@ A: 您可以在 [Aspose.TeX 論壇](https://forum.aspose.com/c/tex/47) 尋求支
 - [自訂 Tex 格式排版](/tex/java/custom-tex-formats/typesetting-custom-tex-formats/)
 - [如何讀取 TeX – 使用 Aspose.TeX for Java 的 Java 輸入目錄設定指南](/tex/java/advanced-io/required-input-directory/)
 - [如何在 Java 中將 TeX 轉換為 XPS – 逐步指南](/tex/java/typesetting-tex-to-xps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

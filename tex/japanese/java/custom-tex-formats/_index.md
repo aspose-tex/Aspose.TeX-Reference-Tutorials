@@ -60,10 +60,6 @@ url: /ja/java/custom-tex-formats/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.TeX を使用したカスタム TeX フォーマットで Java の PDF を生成する方法
 
 ## はじめに
@@ -176,11 +172,3 @@ A: もちろんです。各フォーマットを順次ロードするか、処�
 - [カスタム Tex フォーマットの組版](/tex/java/custom-tex-formats/typesetting-custom-tex-formats/)
 - [カスタムフォーマットの作成](/tex/java/custom-format/creating-custom-formats/)
 - [Tex を PDF に組版](/tex/java/typesetting-tex-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

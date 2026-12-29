@@ -69,10 +69,6 @@ url: /tr/java/converting-lato-xps/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS'yi nasıl dönüştürülür: LaTeX'i Java'da XPS'e dönüştürme
 
 ## Giriş
@@ -156,11 +152,3 @@ A: Render öncesinde özel bir yazı tipi koleksiyonu belirlemek için `FontSett
 - [Java'da LaTeX'ten PDF oluşturma: Aspose.TeX ile Gelişmiş Dönüşüm Seçenekleri](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [Java'da Aspose.TeX Lisansını Yükleme – Adım‑Adım Kılavuz](/tex/java/managing-licenses/)
 - [java latex to svg: Aspose.TeX for Java'da TeX Çıktısını Özelleştirme](/tex/java/customizing-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

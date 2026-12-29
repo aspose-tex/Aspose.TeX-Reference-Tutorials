@@ -34,10 +34,6 @@ url: /cs/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit zip archiv v Javě a převést LaTeX na PDF
 
 ## Úvod
@@ -186,10 +182,3 @@ A: Ano, můžete zavolat `extractEntry("path/to/file.tex")` pro získání jedn�
 - [Převod LaTeX na PNG – Pokročilé možnosti s Aspose.TeX pro Java](/tex/java/converting-lato-images/advanced-png-conversion/)
 - [Jak převést LaTeX na XPS v Javě s Aspose.TeX](/tex/java/converting-lato-xps/advanced-xps-conversion/)
 - [Použití ZIP archivů pro vstup a výstup v Aspose.TeX Java](/tex/java/zip-archives/zip-archives-input-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

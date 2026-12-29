@@ -9,10 +9,6 @@ url: /es/net/advanced-io/required-input-directory-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener flujo de archivo C# en Aspose.TeX – Directorio de Entrada Requerido
 
 ## Introducción
@@ -173,10 +169,3 @@ R: Aspose.TeX funciona con .NET 5, .NET 6 y versiones posteriores, así como
 **Última actualización:** 2026-03-24  
 **Probado con:** Aspose.TeX 24.11 para .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

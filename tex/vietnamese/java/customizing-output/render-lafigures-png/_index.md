@@ -69,10 +69,6 @@ url: /vi/java/customizing-output/render-lafigures-png/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo PNG từ LaTeX trong Java
 
 ## Giới thiệu
@@ -221,11 +217,3 @@ A: Bạn có thể lặp qua một tập hợp các chuỗi LaTeX, tái sử d�
 - [Java tạo PDF từ LaTeX: Tùy chọn chuyển đổi nâng cao với Aspose.TeX](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [Cách render latex sang svg trong Java với Aspose.TeX](/tex/java/customizing-output/render-lafigures-svg/)
 - [Cách sử dụng ZIP Archives cho Input và Output trong Aspose.TeX Java](/tex/java/zip-archives/zip-archives-input-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

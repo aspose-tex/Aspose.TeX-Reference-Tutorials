@@ -56,10 +56,6 @@ url: /nl/java/advanced-io/required-input-directory/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stel invoermap Java in – Gids met Aspose.TeX voor Java
 
 ## Introductie
@@ -185,11 +181,3 @@ A5: Om te kopen, bezoek de aankooppagina [hier](https://purchase.aspose.com/buy)
 - [ZIP‑bestand lezen Java met Aspose.TeX – Complete gids](/tex/java/zip-archives/)
 - [LaTeX naar PNG converteren – LaTeX‑invoergegevens uit bestandssystemen in Java verwerken](/tex/java/working-with-lainputs/file-system-input/)
 - [Hoe Aspose.TeX‑licentie te laden in Java – Stapsgewijze gids](/tex/java/managing-licenses/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

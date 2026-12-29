@@ -73,10 +73,6 @@ url: /vi/net/advanced-formatting-and-customization/create-custom-tex-formats/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo định dạng LaTeX tùy chỉnh với Aspose.TeX cho .NET
 
 ## Giới thiệu
@@ -203,11 +199,3 @@ Bằng cách thực hiện các bước trên, bạn đã biết cách **create 
 - [Cách tạo định dạng TeX tùy chỉnh với Aspose.TeX cho .NET](/tex/net/custom-tex-formats/)
 - [Học cách chuyển đổi TeX sang PDF trong .NET bằng Aspose.TeX](/tex/net/pdf-output/typeset-tex-to-pdf/)
 - [Định dạng nâng cao và tùy chỉnh](/tex/net/advanced-formatting-and-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

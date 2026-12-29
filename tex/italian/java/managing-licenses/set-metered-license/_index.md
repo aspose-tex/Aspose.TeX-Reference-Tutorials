@@ -43,10 +43,6 @@ url: /it/java/managing-licenses/set-metered-license/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come impostare la licenza per Aspose.TeX in Java
 
 ## Introduzione
@@ -158,11 +154,3 @@ Ora sai **come impostare la licenza** per Aspose.TeX in Java, dalla preparazione
 - [Gestione licenze](/tex/java/managing-licenses/)
 - [Gestione licenza Java: Come impostare la licenza da file](/tex/java/managing-licenses/load-license-from-file/)
 - [Carica licenza da stream](/tex/java/managing-licenses/load-license-from-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

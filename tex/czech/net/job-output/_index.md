@@ -40,10 +40,6 @@ url: /cs/net/job-output/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisovat výstup aspose.tex – Ovládání výstupu úlohy Aspose.TeX
 
 ## Úvod
@@ -128,11 +124,3 @@ A: Rozhodně. Směřováním výstupu do konkrétní složky a použitím vlastn
 - [Zachytit výstup konzole C# – Přepsat název úlohy a zapisovat výstup na disk](/tex/net/job-output/override-job-name-disk-output-csharp/)
 - [Převést TeX na PDF a přepsat název úlohy – Zapisovat výstup do ZIP (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
 - [Krok za krokem PDF výstup pomocí Aspose.TeX pro .NET](/tex/net/pdf-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

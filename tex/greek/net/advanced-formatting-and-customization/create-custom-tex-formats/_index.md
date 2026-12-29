@@ -72,10 +72,6 @@ url: /el/net/advanced-formatting-and-customization/create-custom-tex-formats/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία προσαρμοσμένης μορφής LaTeX με Aspose.TeX για .NET
 
 ## Εισαγωγή
@@ -203,10 +199,3 @@ A: Ναι, οποιαδήποτε αρχεία `.sty` ή `.tex` τοποθετη
 - [Πώς να δημιουργήσετε προσαρμοσμένες μορφές TeX με Aspose.TeX για .NET](/tex/net/custom-tex-formats/)
 - [Μάθετε πώς να μετατρέψετε TeX σε PDF σε .NET χρησιμοποιώντας Aspose.TeX](/tex/net/pdf-output/typeset-tex-to-pdf/)
 - [Προηγμένη μορφοποίηση και προσαρμογή](/tex/net/advanced-formatting-and-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

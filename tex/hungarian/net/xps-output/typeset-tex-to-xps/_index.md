@@ -38,10 +38,6 @@ url: /hu/net/xps-output/typeset-tex-to-xps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk TeX-et XPS-re .NET-ben az Aspose.TeX segítségével
 
 ## Bevezetés
@@ -174,15 +170,8 @@ A: Nem szükséges külső TeX disztribúció; az Aspose.TeX saját renderelő m
 **Tesztelve ezzel:** Aspose.TeX 24.11 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [Hogyan konvertáljunk TeX-et PDF-re .NET-ben az Aspose.TeX használatával](/tex/net/pdf-output/typeset-tex-to-pdf/)
 - [LaTeX konvertálása PNG-re .NET-ben az Aspose.TeX segítségével](/tex/net/latex-conversion/to-png/)
 - [Haladó Aspose.TeX bemenet és kimenet](/tex/net/advanced-io/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

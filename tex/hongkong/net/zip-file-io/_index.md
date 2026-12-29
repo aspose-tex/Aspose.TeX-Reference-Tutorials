@@ -40,10 +40,6 @@ url: /zh-hant/net/zip-file-io/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 Zip 壓縮檔並使用 Aspose.TeX 讀取 ZIP 檔案
 
 ## 簡介
@@ -149,10 +145,3 @@ A: 採用每位開發者或每台伺服器的授權模式；提供免費試用�
 - [使用 Aspose.TeX 建立 XPS 文件 – 檔案輸入與輸出](/tex/net/file-input-output/)
 - [使用 Zip 檔案將 TeX PDF 轉換為 Aspose.TeX for .NET](/tex/net/zip-file-io/zip-files-aspose-tex/)
 - [將 LaTeX 轉換為 PNG – 在 Aspose.TeX for .NET 中使用檔案系統與 ZIP 輸入](/tex/net/file-input-output/required-inputs-from-filesystem-and-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

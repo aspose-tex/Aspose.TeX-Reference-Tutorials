@@ -74,10 +74,6 @@ url: /ar/net/zip-file-io/zip-files-aspose-tex/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام ملفات ZIP مع Aspose.TeX لـ .NET
 
 ## مقدمة
@@ -228,18 +224,11 @@ job.Run();
 **تم الاختبار مع:** Aspose.TeX 24.11 لـ .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية قراءة ملفات Zip باستخدام Aspose.TeX لـ .NET](/tex/net/zip-file-io/)
 - [تحويل TeX إلى PDF وتجاوز اسم المهمة – كتابة الإخراج إلى ZIP (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
 - [latex إلى pdf .net – طريقتان سهلتان مع Aspose.TeX](/tex/net/latex-conversion/to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```csharp
 using Aspose.TeX.IO;

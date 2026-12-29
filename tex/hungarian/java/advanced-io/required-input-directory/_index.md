@@ -59,10 +59,6 @@ url: /hu/java/advanced-io/required-input-directory/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beállítási bemeneti könyvtár Java – Útmutató az Aspose.TeX for Java használatához
 
 ## Bevezetés
@@ -186,10 +182,3 @@ A vásárláshoz látogassa meg a vásárlási oldalt [here](https://purchase.as
 - [ZIP fájl olvasása Java-val az Aspose.TeX segítségével – Teljes útmutató](/tex/java/zip-archives/)
 - [LaTeX konvertálása PNG-re – LaTeX bemeneti fájlok kezelése fájlrendszerekből Java-ban](/tex/java/working-with-lainputs/file-system-input/)
 - [Hogyan töltse be az Aspose.TeX licencet Java-ban – Lépésről‑lépésre útmutató](/tex/java/managing-licenses/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

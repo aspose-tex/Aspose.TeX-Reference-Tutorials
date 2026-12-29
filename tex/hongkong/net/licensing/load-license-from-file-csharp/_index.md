@@ -44,10 +44,6 @@ url: /zh-hant/net/licensing/load-license-from-file-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中載入 Aspose.TeX 授權 – 載入 aspose.tex 授權
 
 ## 簡介
@@ -160,11 +156,3 @@ Console.WriteLine("License set successfully.");
 - [載入 Aspose.TeX 授權 – 管理 Aspose.TeX 授權](/tex/net/licensing/)
 - [如何在 Aspose.TeX 中從串流載入授權 (C#)](/tex/net/licensing/load-license-from-stream-csharp/)
 - [如何為 Aspose.TeX 設定授權 (C#)](/tex/net/licensing/set-metered-license-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

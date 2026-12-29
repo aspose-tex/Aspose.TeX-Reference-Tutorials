@@ -76,10 +76,6 @@ url: /zh/java/zip-archives/zip-archives-input-output/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tex zip 转 pdf – 在 Aspose.TeX Java 中使用 ZIP 存档进行输入和输出
 
 在本教程中，您将学习**如何使用 ZIP 存档**将一组 TeX 源文件转换为单个 PDF 文件，使用 Aspose.TeX for Java。完成本指南后，您将能够将 `.tex` 文件、图像和辅助数据打包成 `.zip`，运行转换，并在另一个 `.zip` 中获取生成的 PDF。此方法可减少文件系统杂乱，加快 I/O，并使 CI/CD 流水线更加简洁。
@@ -216,11 +212,3 @@ options.getTerminalOut().getWriter().newLine();
 - [在 Java 中使用 Aspose.TeX 创建 ZIP 存档 – 完整指南](/tex/java/zip-archives/)
 - [在 Java 中将 TeX 转换为 PDF，覆盖作业名称并将终端输出写入 ZIP](/tex/java/customizing-output/override-job-name-zip/)
 - [在 Java 中从 Zip 存档将 LaTeX 转换为 PNG](/tex/java/working-with-lainputs/zip-archive-input/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

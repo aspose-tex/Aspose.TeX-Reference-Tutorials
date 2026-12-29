@@ -70,10 +70,6 @@ url: /ru/java/typesetting-tex-to-xps/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Пошаговое преобразование TeX файлов в XPS на Java
 
 ## Введение
@@ -178,11 +174,3 @@ Learn how to typeset TeX to XPS in Java using Aspose.TeX. Explore step‑by‑st
 - [Простое преобразование Xps](/tex/java/converting-lato-xps/simple-xps-conversion/)
 - [Продвинутое преобразование Xps](/tex/java/converting-lato-xps/advanced-xps-conversion/)
 - [Набор Tex в Pdf с внешним потоком](/tex/java/typesetting-tex-to-pdf/typeset-tex-to-pdf-external-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

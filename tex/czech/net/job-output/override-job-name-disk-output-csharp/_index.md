@@ -37,10 +37,6 @@ url: /cs/net/job-output/override-job-name-disk-output-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zachytit výstup konzole v C# – Přepsat název úlohy a zapisovat na disk
 
 V tomto krok‑za‑krokem tutoriálu objevíte **jak zachytit výstup konzole v C#** při použití Aspose.TeX pro .NET. Přepsáním názvu úlohy a směrováním výstupního proudu terminálu do souboru získáte deterministické pojmenování souborů, snadnou agregaci logů a solidní základ pro CI/CD pipeline nebo scénáře dávkového zpracování.
@@ -182,11 +178,3 @@ Nyní máte kompletní, produkčně připravený vzor, jak **zachytit výstup ko
 - [Convert TeX to PDF and Override Job Name – Write Output to ZIP (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
 - [Advanced Aspose.TeX Input and Output](/tex/net/advanced-io/)
 - [Specify Required Input Directory for Aspose.TeX (C#)](/tex/net/advanced-io/required-input-directory-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

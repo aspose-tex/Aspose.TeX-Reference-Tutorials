@@ -50,10 +50,6 @@ url: /vi/net/svg-math-rendering/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo SVG từ LaTeX: Kết xuất toán học với SVG
 
 ## Giới thiệu
@@ -170,10 +166,3 @@ A: Có—bạn có thể lặp qua một tập hợp các chuỗi LaTeX và kế
 - [Tạo SVG từ LaTeX trong .NET với Aspose.TeX – Hướng dẫn dễ dàng](/tex/net/latex-conversion/to-svg/)
 - [Kết xuất LaTeX sang SVG với Aspose.TeX (C#)](/tex/net/render-latex-figures/svg-latex-figure-renderer-csharp/)
 - [Kết xuất Toán học LaTeX với Aspose.TeX](/tex/net/render-latex-math/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

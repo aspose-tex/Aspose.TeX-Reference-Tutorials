@@ -72,10 +72,6 @@ url: /hi/net/advanced-formatting-and-customization/create-custom-tex-formats/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कस्टम LaTeX फ़ॉर्मेट Aspose.TeX for .NET के साथ बनाएं
 
 ## परिचय
@@ -203,11 +199,3 @@ A: हाँ, इनपुट डायरेक्टरी में रखी
 - [Aspose.TeX for .NET के साथ TeX कस्टम फ़ॉर्मेट कैसे बनाएं](/tex/net/custom-tex-formats/)
 - [Aspose.TeX का उपयोग करके .NET में TeX को PDF में बदलना सीखें](/tex/net/pdf-output/typeset-tex-to-pdf/)
 - [उन्नत फ़ॉर्मेटिंग और कस्टमाइज़ेशन](/tex/net/advanced-formatting-and-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

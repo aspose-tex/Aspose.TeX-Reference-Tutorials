@@ -43,10 +43,6 @@ url: /vi/java/managing-licenses/set-metered-license/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thiết lập giấy phép cho Aspose.TeX trong Java
 
 ## Giới thiệu
@@ -158,11 +154,3 @@ Bây giờ bạn đã biết **cách thiết lập giấy phép** cho Aspose.TeX
 - [Quản lý giấy phép](/tex/java/managing-licenses/)
 - [Quản lý giấy phép Java: Cách thiết lập giấy phép từ tệp](/tex/java/managing-licenses/load-license-from-file/)
 - [Tải giấy phép từ luồng](/tex/java/managing-licenses/load-license-from-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

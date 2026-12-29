@@ -70,10 +70,6 @@ url: /pl/java/customizing-output/render-lafigures-png/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wygenerować PNG z LaTeX w Javie
 
 ## Wprowadzenie
@@ -226,11 +222,3 @@ A: Możesz iterować po kolekcji łańcuchów LaTeX, ponownie używając tego sa
 - [Java generowanie PDF z LaTeX: Zaawansowane opcje konwersji z Aspose.TeX](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [Jak renderować LaTeX do SVG w Javie z Aspose.TeX](/tex/java/customizing-output/render-lafigures-svg/)
 - [Jak używać archiwów ZIP do wejścia i wyjścia w Aspose.TeX Java](/tex/java/zip-archives/zip-archives-input-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

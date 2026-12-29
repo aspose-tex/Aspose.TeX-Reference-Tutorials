@@ -45,10 +45,6 @@ url: /cs/net/licensing/set-metered-license-csharp/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit měřenou licenci C# pro Aspose.TeX
 
 ## Úvod
@@ -177,16 +173,8 @@ Postupem podle výše uvedených kroků nyní víte, **jak nastavit měřenou li
 **Tested With:** Aspose.TeX 24.10 for .NET  
 **Author:** Aspose  
 
-
 ## Související tutoriály
 
 - [Načíst licenci C# – Načíst licenci Aspose.TeX ze souboru](/tex/net/licensing/load-license-from-file-csharp/)
 - [Jak načíst licenci ze streamu v Aspose.TeX (C#)](/tex/net/licensing/load-license-from-stream-csharp/)
 - [Načíst licenci Aspose.TeX – Spravovat licence Aspose.TeX](/tex/net/licensing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

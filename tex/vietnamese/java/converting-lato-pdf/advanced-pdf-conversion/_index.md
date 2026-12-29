@@ -82,10 +82,6 @@ url: /vi/java/converting-lato-pdf/advanced-pdf-conversion/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo pdf từ latex trong Java – tùy chọn nâng cao
 
 ## Giới thiệu
@@ -198,13 +194,6 @@ Bạn đã có một quy trình hoàn chỉnh, sẵn sàng cho sản xuất đ�
 **Đã kiểm tra với:** Aspose.TeX for Java 24.11  
 **Tác giả:** Aspose
 
-
-
-
-
-
-
-
 ```java
 License license = new License();
 license.setLicense("Aspose.TeX.lic");
@@ -280,11 +269,3 @@ if (pdfStream != null)
 - [Chuyển đổi Pdf đơn giản nhất](/tex/java/converting-lato-pdf/simplest-pdf-conversion/)
 - [Định dạng Tex sang Pdf](/tex/java/typesetting-tex-to-pdf/)
 - [Tùy chỉnh đầu ra](/tex/java/customizing-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

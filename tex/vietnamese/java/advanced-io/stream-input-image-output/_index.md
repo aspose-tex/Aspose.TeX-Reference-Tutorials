@@ -89,10 +89,6 @@ url: /vi/java/advanced-io/stream-input-image-output/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi TeX sang PNG với đầu vào luồng và xử lý terminal trong Java
 
 ## Giới thiệu
@@ -249,10 +245,3 @@ byte[][] result = device.getResult();
 - [Cách tải giấy phép Aspose.TeX trong Java – Hướng dẫn từng bước](/tex/java/managing-licenses/)
 - [Chuyển đổi TeX sang PDF, Ghi đè tên Job và Ghi đầu ra terminal vào ZIP trong Java](/tex/java/customizing-output/override-job-name-zip/)
 - [Chuyển đổi LaTeX sang PNG – Xử lý tệp đầu vào LaTeX từ hệ thống tệp trong Java](/tex/java/working-with-lainputs/file-system-input/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

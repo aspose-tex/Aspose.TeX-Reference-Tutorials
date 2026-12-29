@@ -62,10 +62,6 @@ url: /pl/net/advanced-io/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skonfiguruj katalog wejściowy TeX w Aspose.TeX dla .NET
 
 Aspose.TeX dla .NET pozwala osadzić w pełni funkcjonalne przetwarzanie TeX bezpośrednio w aplikacjach C#. W tym samouczku dowiesz się, jak **skonfigurować katalog wejściowy TeX**, dostarczać zawartość LaTeX ze strumieni oraz dodawać obrazy bez ingerencji w system plików. Jeśli potrzebujesz precyzyjnej kontroli nad tym, gdzie silnik szuka plików `.tex` i zasobów, jesteś we właściwym miejscu.
@@ -154,11 +150,3 @@ O: Dwa powyższe linki do samouczków zawierają pełne przykłady kodu, które 
 - [Pobierz strumień pliku TeX (C#) przy użyciu Aspose.TeX API – Wymagany katalog wejściowy](/tex/net/advanced-io/required-input-directory-csharp/)
 - [Utwórz XPS z TeX przy użyciu systemów plików – Aspose.TeX dla .NET](/tex/net/file-input-output/filesystem-input-xps-output/)
 - [Konwertuj LaTeX do PNG przy użyciu Aspose.TeX dla .NET – Przetwarzaj wejścia z systemu plików i ZIP](/tex/net/file-input-output/required-inputs-from-filesystem-and-zip/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

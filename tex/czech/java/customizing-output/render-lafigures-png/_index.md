@@ -69,10 +69,6 @@ url: /cs/java/customizing-output/render-lafigures-png/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generovat PNG z LaTeXu v Javě
 
 ## Úvod
@@ -223,11 +219,3 @@ A: Můžete iterovat přes kolekci LaTeXových řetězců a opakovaně používa
 - [Java generování PDF z LaTeXu: Pokročilé možnosti konverze s Aspose.TeX](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [Jak vykreslit LaTeX do SVG v Javě s Aspose.TeX](/tex/java/customizing-output/render-lafigures-svg/)
 - [Jak používat ZIP archivy pro vstup a výstup v Aspose.TeX Java](/tex/java/zip-archives/zip-archives-input-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

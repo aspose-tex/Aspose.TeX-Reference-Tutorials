@@ -67,10 +67,6 @@ url: /zh/net/pdf-output/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.TeX for .NET 创建 PDF – 步骤指南  
 
 ## 介绍  
@@ -174,18 +170,11 @@ A: 启用库的日志功能以捕获详细的解析信息。
 **Q: 能否在生成的 PDF 中嵌入字体？**  
 A: 可以，在 `PdfSaveOptions` 中设置 `EmbedFonts` 选项以嵌入所有使用的字体。  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [如何编写输出 - 控制 Aspose.TeX 作业输出](/tex/net/job-output/)  
 - [在 .NET 中使用 Aspose.TeX 将 LaTeX 转换为 PNG](/tex/net/latex-conversion/to-png/)  
 - [高级 Aspose.TeX 输入与输出](/tex/net/advanced-io/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---  
 

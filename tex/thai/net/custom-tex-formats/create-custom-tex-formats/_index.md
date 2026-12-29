@@ -55,10 +55,6 @@ url: /th/net/custom-tex-formats/create-custom-tex-formats/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างเอกสาร tex ด้วยฟอร์แมตใน .NET
 
 ## คำตอบสั้น
@@ -197,11 +193,3 @@ Aspose.TeX for .NET ให้โซลูชัน **ที่แข็งแก
 - [รับสตรีมไฟล์ TeX (C#) ด้วย Aspose.TeX API จำเป็นต้องมีไดเรกทอรีอินพุต](/tex/net/advanced-io/required-input-directory-csharp/)
 - [วิธีสร้าง PDF ด้วย Aspose.TeX for .NET – ขั้นตอนโดยละเอียด](/tex/net/pdf-output/)
 - [วิธีสร้างเอกสาร XPS .NET – แปลง TeX เป็น XPS ด้วย Aspose.TeX for .NET](/tex/net/xps-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

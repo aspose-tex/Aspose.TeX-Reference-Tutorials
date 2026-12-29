@@ -65,10 +65,6 @@ url: /ru/java/zip-archives/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Чтение zip‑файла Java с помощью Aspose.TeX – полное руководство
 
 ## Введение
@@ -194,11 +190,3 @@ Aspose.TeX для Java поддерживает **более 50 форматов
 - [Создать ZIP‑архив в Java с Aspose.TeX – Полное руководство](/tex/java/zip-archives/)
 - [ZIP‑архивы ввод‑вывод](/tex/java/zip-archives/zip-archives-input-output/)
 - [Преобразовать LaTeX в PNG из ZIP‑архивов в Java](/tex/java/working-with-lainputs/zip-archive-input/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

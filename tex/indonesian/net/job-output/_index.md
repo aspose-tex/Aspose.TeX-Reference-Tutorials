@@ -40,10 +40,6 @@ url: /id/net/job-output/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menulis Output aspose.tex – Mengontrol Output Pekerjaan Aspose.TeX
 
 ## Pendahuluan
@@ -129,10 +125,3 @@ A: Tentu saja. Dengan mengarahkan output ke folder tertentu dan menggunakan nama
 - [Tangkap Output Konsol C# – Ganti Nama Pekerjaan & Tulis Output ke Disk](/tex/net/job-output/override-job-name-disk-output-csharp/)
 - [Konversi TeX ke PDF dan Ganti Nama Pekerjaan – Tulis Output ke ZIP (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
 - [Output PDF Langkah demi Langkah Menggunakan Aspose.TeX untuk .NET](/tex/net/pdf-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

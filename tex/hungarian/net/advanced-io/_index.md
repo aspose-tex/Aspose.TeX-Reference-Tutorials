@@ -63,10 +63,6 @@ url: /hu/net/advanced-io/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TeX bemeneti könyvtár konfigurálása az Aspose.TeX for .NET-ben
 
 Az Aspose.TeX for .NET lehetővé teszi, hogy teljes körű TeX feldolgozást ágyazz be közvetlenül C# alkalmazásaidba. Ebben az útmutatóban megtanulod, hogyan **konfiguráld a TeX bemeneti könyvtárat**, hogyan táplálj LaTeX tartalmat adatfolyamokból, és hogyan adj hozzá képeket anélkül, hogy a fájlrendszert érintenéd. Ha pontos irányítást igényelsz arról, hogy a motor hol keresse a `.tex` fájlokat és erőforrásokat, jó helyen vagy.
@@ -155,10 +151,3 @@ A: A fentebb szereplő két útmutató teljes kódmintákat tartalmaz, amelyek r
 - [TeX fájl adatfolyam lekérése (C#) az Aspose.TeX API-val – szükséges bemeneti könyvtár](/tex/net/advanced-io/required-input-directory-csharp/)
 - [XPS létrehozása TeX‑ből fájlrendszerrel – Aspose.TeX for .NET](/tex/net/file-input-output/filesystem-input-xps-output/)
 - [LaTeX konvertálása PNG‑re az Aspose.TeX for .NET használatával – fájlrendszer és ZIP bemenetek feldolgozása](/tex/net/file-input-output/required-inputs-from-filesystem-and-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

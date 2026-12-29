@@ -54,10 +54,6 @@ url: /zh-hant/net/custom-tex-formats/create-custom-tex-formats/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 .NET 中使用格式生成 tex 文件
 
 在現代 .NET 開發中，**tex 文件生成**是一種強大的方式，可在不依賴外部 LaTeX 安裝的情況下產生高品質的排版輸出。Aspose.TeX for .NET 為您提供完整控制：您可以**建立自訂 tex 格式**、將引擎指向專用的輸入資料夾，並匯出為 XPS、PDF、PNG 或其他裝置——全部透過簡單的 C# 程式碼完成。
@@ -198,11 +194,3 @@ Aspose.TeX for .NET 提供 **穩健且高效能的 tex 文件生成解決方案*
 - [取得 TeX 檔案串流 (C#) 使用 Aspose.TeX API 必要的輸入目錄](/tex/net/advanced-io/required-input-directory-csharp/)
 - [如何使用 Aspose.TeX for .NET 建立 PDF – 步驟說明](/tex/net/pdf-output/)
 - [如何在 .NET 建立 XPS 文件 – 使用 Aspose.TeX for .NET 將 TeX 轉換為 XPS 輸出](/tex/net/xps-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

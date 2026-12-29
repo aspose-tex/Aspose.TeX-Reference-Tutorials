@@ -38,10 +38,6 @@ url: /de/net/licensing/load-license-from-stream-csharp/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man die Lizenz aus einem Stream in Aspose.TeX (C#) setzt
 
 ## Einführung
@@ -169,9 +165,3 @@ Sie wissen jetzt, **wie man die Lizenz** für Aspose.TeX aus einem Stream mit C#
 - [Lizenz laden C# – Aspose.TeX‑Lizenz aus Datei laden](/tex/net/licensing/load-license-from-file-csharp/)
 - [Aspose.TeX‑Lizenz laden – Aspose.TeX‑Lizenzen verwalten](/tex/net/licensing/)
 - [Wie man die Lizenz für Aspose.TeX (C#) setzt](/tex/net/licensing/set-metered-license-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

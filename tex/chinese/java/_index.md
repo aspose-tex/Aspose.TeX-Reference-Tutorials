@@ -32,10 +32,6 @@ url: /zh/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中创建 zip 存档并将 LaTeX 转换为 PDF
 
 ## 介绍
@@ -187,10 +183,3 @@ A: 是的，您可以调用 `extractEntry("path/to/file.tex")` 来获取单个�
 - [将 LaTeX 转换为 PNG - 使用 Aspose.TeX for Java 的高级选项](/tex/java/converting-lato-images/advanced-png-conversion/)
 - [如何在 Java 中使用 Aspose.TeX 将 LaTeX 转换为 XPS](/tex/java/converting-lato-xps/advanced-xps-conversion/)
 - [在 Aspose.TeX Java 中使用 ZIP 存档进行输入和输出](/tex/java/zip-archives/zip-archives-input-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

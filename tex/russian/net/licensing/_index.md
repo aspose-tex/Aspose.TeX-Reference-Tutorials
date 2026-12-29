@@ -44,10 +44,6 @@ url: /ru/net/licensing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Загрузить лицензию Aspose.TeX – управление лицензиями Aspose.TeX
 
 ## Введение
@@ -135,9 +131,3 @@ Aspose.TeX поддерживает **более 30 форматов ввода 
 - [Загрузка лицензии C# – Загрузка лицензии Aspose.TeX из файла](/tex/net/licensing/load-license-from-file-csharp/)
 - [Как загрузить лицензию из потока в Aspose.TeX (C#)](/tex/net/licensing/load-license-from-stream-csharp/)
 - [Как установить лицензию для Aspose.TeX (C#)](/tex/net/licensing/set-metered-license-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

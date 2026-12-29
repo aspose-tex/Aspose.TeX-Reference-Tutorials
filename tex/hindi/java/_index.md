@@ -35,10 +35,6 @@ url: /hi/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में ज़िप आर्काइव कैसे बनाएं और LaTeX को PDF में बदलें
 
 ## परिचय
@@ -187,10 +183,3 @@ A: हाँ, आप `extractEntry("path/to/file.tex")` कॉल करके �
 - [Aspose.TeX for Java के साथ LaTeX को PNG में बदलना - उन्नत विकल्प](/tex/java/converting-lato-images/advanced-png-conversion/)
 - [Aspose.TeX के साथ जावा में LaTeX को XPS में बदलने का तरीका](/tex/java/converting-lato-xps/advanced-xps-conversion/)
 - [Aspose.TeX जावा में इनपुट और आउटपुट के लिए ZIP आर्काइव्स का उपयोग](/tex/java/zip-archives/zip-archives-input-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

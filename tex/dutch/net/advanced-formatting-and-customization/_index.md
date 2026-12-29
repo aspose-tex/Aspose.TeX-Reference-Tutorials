@@ -74,10 +74,6 @@ url: /nl/net/advanced-formatting-and-customization/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Aangepaste LaTeX Macros in .NET – Geavanceerde TeX Gids
 
 In deze tutorial ontdek je hoe je **aangepaste LaTeX macros maken** met de Aspose.TeX bibliotheek voor .NET. Of je nu academische papers, technische handleidingen of op maat gemaakte rapporttemplates produceert, het beheersen van macro‑creatie stelt je in staat om herbruikbare opmaaklogica direct vanuit je C# of VB.NET code in te sluiten. Je ziet ook hoe je secties stijlt, extra pakketten toevoegt en de volledige pipeline geheugen‑efficiënt houdt.
@@ -161,11 +157,3 @@ A: Aspose.TeX kan documenten van meer dan 2 GB aan wanneer streaming is ingesc
 - [Aangepaste TeX‑formaten maken in .NET](/tex/net/custom-tex-formats/create-custom-tex-formats/)
 - [Stapsgewijze PDF‑output met Aspose.TeX voor .NET](/tex/net/pdf-output/typeset-tex-to-pdf/)
 - [LaTeX‑wiskunde renderen met Aspose.TeX](/tex/net/render-latex-math/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ url: /ko/net/licensing/load-license-from-stream-csharp/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 스트림에서 Aspose.TeX (C#) 라이선스 설정 방법
 
 ## 소개
@@ -171,8 +167,3 @@ A: `SetLicense` 호출 후 평가 모드에서 비활성화된 기능(예: 대�
 - [C# 라이선스 로드 – 파일에서 Aspose.TeX 라이선스 로드](/tex/net/licensing/load-license-from-file-csharp/)
 - [Aspose.TeX 라이선스 로드 – Aspose.TeX 라이선스 관리](/tex/net/licensing/)
 - [Aspose.TeX (C#) 라이선스 설정 방법](/tex/net/licensing/set-metered-license-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

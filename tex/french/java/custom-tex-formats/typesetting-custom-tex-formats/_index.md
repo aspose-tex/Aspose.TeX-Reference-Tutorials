@@ -82,10 +82,6 @@ url: /fr/java/custom-tex-formats/typesetting-custom-tex-formats/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment générer pdf à partir de tex avec un format TeX personnalisé en Java
 
 Si vous devez **générer pdf à partir de tex** et composer du TeX dans une application Java, Aspose.TeX offre une solution propre et haute‑performance pour travailler avec des fichiers de format TeX personnalisés. Dans ce tutoriel, vous verrez comment configurer l'environnement, charger votre propre fichier `.fmt`, et exécuter un travail TeX qui produit une sortie PDF (ou XPS). Que vous construisiez un outil de publication scientifique ou un générateur de rapports dynamique, les étapes ci‑dessous vous permettront de démarrer rapidement.
@@ -233,13 +229,7 @@ Vous savez maintenant **comment générer pdf à partir de tex** et **comment co
 **Testé avec :** Aspose.TeX for Java 24.10  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 - [Créer un format TeX personnalisé en Java avec Aspose.TeX](/tex/java/custom-format/)
 - [Comment charger la licence Aspose.TeX en Java – Guide étape par étape](/tex/java/managing-licenses/)
 - [Comment générer PDF à partir de TeX en Java – Conversion PDF Java](/tex/java/typesetting-tex-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

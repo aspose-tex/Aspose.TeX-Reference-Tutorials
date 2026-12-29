@@ -73,10 +73,6 @@ url: /th/net/advanced-formatting-and-customization/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างแมโคร LaTeX แบบกำหนดเองใน .NET – คู่มือ TeX ขั้นสูง
 
 ในบทแนะนำนี้คุณจะได้ค้นพบวิธี **สร้างแมโคร LaTeX แบบกำหนดเอง** ด้วยไลบรารี Aspose.TeX สำหรับ .NET ไม่ว่าคุณจะกำลังผลิตเอกสารวิชาการ คู่มือเทคนิค หรือเทมเพลตรายงานที่ออกแบบเฉพาะ การเชี่ยวชาญการสร้างแมโครจะทำให้คุณสามารถฝังตรรกะการจัดรูปแบบที่ใช้ซ้ำได้โดยตรงจากโค้ด C# หรือ VB.NET ของคุณ คุณยังจะได้เห็นวิธีจัดสไตล์ให้กับส่วนต่าง ๆ การเพิ่มแพคเกจเสริม และการทำให้กระบวนการทั้งหมดใช้หน่วยความจำน้อยลง
@@ -161,11 +157,3 @@ A: Aspose.TeX สามารถจัดการเอกสารที่ใ
 - [สร้างรูปแบบ TeX แบบกำหนดเองใน .NET](/tex/net/custom-tex-formats/create-custom-tex-formats/)
 - [PDF Output ทีละขั้นตอนโดยใช้ Aspose.TeX สำหรับ .NET](/tex/net/pdf-output/typeset-tex-to-pdf/)
 - [เรนเดอร์คณิตศาสตร์ LaTeX ด้วย Aspose.TeX](/tex/net/render-latex-math/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

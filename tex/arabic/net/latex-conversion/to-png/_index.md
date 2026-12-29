@@ -58,10 +58,6 @@ url: /ar/net/latex-conversion/to-png/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل LaTeX إلى PNG في .NET باستخدام Aspose.TeX
 
 تحويل **LaTeX إلى PNG** هو طلب شائع عندما تحتاج إلى تضمين صيغ رياضية أو نص منسق بشكل غني في صفحات الويب أو التطبيقات المحمولة أو أي منصة لا تستطيع عرض LaTeX الأصلي. في هذا الدرس ستتعلم كيفية **convert latex to png** باستخدام Aspose.TeX لـ .NET، ولماذا غالبًا ما يكون تنسيق PNG هو الخيار الأفضل، وكيفية تخصيص التحويل ليتناسب مع مشروعك.
@@ -169,13 +165,7 @@ PngSaveOptions يحدد إعدادات إخراج PNG، مثل DPI، لون ال
 **تم الاختبار مع:** Aspose.TeX 24.12 لـ .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 - [تحويل LaTeX إلى PDF، PNG، SVG، و XPS في .NET](/tex/net/latex-conversion/)
 - [latex إلى pdf .net – طريقتان سهلتان مع Aspose.TeX](/tex/net/latex-conversion/to-pdf/)
 - [إنشاء SVG من LaTeX في .NET باستخدام Aspose.TeX – دليل سهل](/tex/net/latex-conversion/to-svg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

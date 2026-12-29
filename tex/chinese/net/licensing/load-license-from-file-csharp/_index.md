@@ -44,10 +44,6 @@ url: /zh/net/licensing/load-license-from-file-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中加载 Aspose.TeX 许可证 – 加载 aspose.tex 许可证
 
 ## 介绍
@@ -160,10 +156,3 @@ Console.WriteLine("License set successfully.");
 - [加载 Aspose.TeX 许可证 – 管理 Aspose.TeX 许可证](/tex/net/licensing/)
 - [如何在 Aspose.TeX 中从流加载许可证 (C#)](/tex/net/licensing/load-license-from-stream-csharp/)
 - [如何为 Aspose.TeX 设置许可证 (C#)](/tex/net/licensing/set-metered-license-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

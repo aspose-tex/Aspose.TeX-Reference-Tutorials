@@ -68,10 +68,6 @@ url: /zh/java/customizing-output/render-lafigures-png/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中从 LaTeX 生成 PNG
 
 ## 介绍
@@ -222,11 +218,3 @@ A: 可以——遍历 LaTeX 字符串集合，复用同一个 `PngFigureRenderer
 - [Java 从 LaTeX 生成 PDF：使用 Aspose.TeX 的高级转换选项](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [如何在 Java 中使用 Aspose.TeX 将 LaTeX 渲染为 SVG](/tex/java/customizing-output/render-lafigures-svg/)
 - [如何在 Aspose.TeX Java 中使用 ZIP 存档进行输入输出](/tex/java/zip-archives/zip-archives-input-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

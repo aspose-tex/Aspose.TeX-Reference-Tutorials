@@ -54,10 +54,6 @@ url: /hu/net/file-input-output/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozhatunk létre XPS-t az Aspose.TeX segítségével – fájl bemenet és kimenet
 
 ## Bevezetés
@@ -165,10 +161,3 @@ doc.Save("sample.xps", SaveFormat.Xps);
 - [Hogyan konvertáljunk TeX-et XPS-re .NET-ben az Aspose.TeX segítségével](/tex/net/xps-output/typeset-tex-to-xps/)
 - [XPS dokumentum létrehozása C# – LaTeX XPS-re az Aspose.TeX segítségével](/tex/net/latex-conversion/to-xps/)
 - [TeX fájl stream lekérése (C#) az Aspose.TeX API használatával – szükséges bemeneti könyvtár](/tex/net/advanced-io/required-input-directory-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

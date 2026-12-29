@@ -35,10 +35,6 @@ url: /it/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un archivio zip in Java e convertire LaTeX in PDF
 
 ## Introduzione
@@ -178,10 +174,3 @@ A: Sì, puoi chiamare `extractEntry("path/to/file.tex")` per recuperare una sing
 - [Convert LaTeX to PNG - Advanced Options with Aspose.TeX for Java](/tex/java/converting-lato-images/advanced-png-conversion/)
 - [How to Convert LaTeX to XPS in Java with Aspose.TeX](/tex/java/converting-lato-xps/advanced-xps-conversion/)
 - [Using ZIP Archives for Input and Output in Aspose.TeX Java](/tex/java/zip-archives/zip-archives-input-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

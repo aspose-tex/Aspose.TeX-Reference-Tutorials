@@ -50,10 +50,6 @@ url: /pt/net/advanced-io/stream-input-image-output-terminal-input-csharp/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderizar LaTeX para imagem – converter TeX para PNG em C#
 
 Neste tutorial abrangente você **renderizará LaTeX para imagem** a partir de uma string de origem TeX usando Aspose.TeX para C#. Seja para incorporar fórmulas matemáticas em uma página web, gerar imagens de pré‑visualização em um serviço em nuvem ou automatizar a criação de relatórios, vamos guiá‑lo pelo manuseio de streams, configuração da saída de imagem e captura de entrada de terminal — tudo sem tocar no sistema de arquivos.
@@ -178,10 +174,3 @@ Agora você viu como **renderizar LaTeX para imagem** usando Aspose.TeX para C#.
 - [Converter LaTeX para PNG usando Aspose.TeX para .NET – Processar entradas de Sistema de Arquivos & ZIP](/tex/net/file-input-output/required-inputs-from-filesystem-and-zip/)
 - [Renderizar LaTeX para PNG com Aspose.TeX (C#)](/tex/net/render-latex-figures/png-latex-figure-renderer-csharp/)
 - [Conversão de LaTeX para PDF com Aspose.TeX em .NET – 2 Métodos Fáceis](/tex/net/latex-conversion/to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

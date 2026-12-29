@@ -61,10 +61,6 @@ url: /ar/java/custom-tex-formats/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء PDF في Java باستخدام تنسيقات TeX مخصصة باستخدام Aspose.TeX
 
 ## مقدمة
@@ -166,11 +162,3 @@ doc.save("output.pdf", SaveFormat.Pdf);
 - [الطباعة باستخدام تنسيقات Tex مخصصة](/tex/java/custom-tex-formats/typesetting-custom-tex-formats/)
 - [إنشاء تنسيقات مخصصة](/tex/java/custom-format/creating-custom-formats/)
 - [الطباعة من Tex إلى Pdf](/tex/java/typesetting-tex-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
