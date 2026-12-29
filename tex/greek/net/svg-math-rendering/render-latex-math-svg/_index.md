@@ -185,9 +185,9 @@ using (System.IO.Stream stream = System.IO.File.Open(
 
 ---
 
-**Last Updated:** 2026-05-15  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-05-15  
+**Δοκιμάστηκε με:** Aspose.TeX 24.11 for .NET  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Σεμινάρια
 

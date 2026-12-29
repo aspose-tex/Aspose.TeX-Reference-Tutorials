@@ -198,9 +198,9 @@ Anda kini memiliki contoh lengkap yang siap produksi untuk **mengonversi TeX ke 
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.TeX 24.12 for .NET  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-06-19  
+**Diuji Dengan:** Aspose.TeX 24.12 for .NET  
+**Penulis:** Aspose  
 
 ---
 

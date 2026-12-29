@@ -157,9 +157,9 @@ U weet nu **licentie instellen** voor Aspose.TeX vanuit een stream met C#. Door 
 
 ---
 
-**Last Updated:** 2026-05-20  
-**Tested With:** Aspose.TeX for .NET 24.11  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-05-20  
+**Getest met:** Aspose.TeX for .NET 24.11  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

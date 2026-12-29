@@ -124,9 +124,9 @@ Aspose.TeX for .NET'i keşfedin, ölçümlü lisanslamayı zahmetsizce kurun ve 
 **Q:** *Lisansı gömülü bir kaynaktan yükleyebilir miyim?*  
 **A:** Evet. Kaynak akışını alın ve diğer `Stream` gibi lisans yükleyicisine geçirin.
 
-**Last Updated:** 2026-08-13  
-**Tested With:** Aspose.TeX for .NET (latest version)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-08-13  
+**Test Edilen:** Aspose.TeX for .NET (latest version)  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

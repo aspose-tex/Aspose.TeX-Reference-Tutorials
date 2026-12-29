@@ -181,7 +181,7 @@ A: Rozhodně. Použijte `Save("output.svg")` nebo třídu `SvgSaveOptions` k jem
 
 ---
 
-**Last Updated:** 2026-06-19  
+**Poslední aktualizace:** 2026-06-19  
 **Testováno s:** Aspose.TeX for .NET (latest release)  
 **Autor:** Aspose
 

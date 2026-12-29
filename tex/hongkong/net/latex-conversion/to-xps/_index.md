@@ -256,9 +256,9 @@ A: 有，請探索 Aspose.TeX 範例 **[here](https://github.com/aspose-tex/Aspo
 
 ---
 
-**Last Updated:** 2026-05-20  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**最後更新：** 2026-05-20  
+**測試環境：** Aspose.TeX 24.11 for .NET  
+**作者：** Aspose
 
 ## 相關教學
 

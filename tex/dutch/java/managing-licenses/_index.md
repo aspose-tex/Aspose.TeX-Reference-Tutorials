@@ -223,9 +223,9 @@ A: Haal de resource op als een `InputStream` met `ClassLoader.getResourceAsStrea
 **Q: Wat als ik de licentie moet wijzigen tijdens runtime (bijv. overschakelen naar een proefversie)?**  
 A: Instantieer het `License`‑object opnieuw en roep `setLicense` opnieuw aan; de nieuwe licentie wordt direct van kracht.
 
-**Last Updated:** 2026-08-29  
-**Tested With:** Aspose.TeX for Java 24.0  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-08-29  
+**Getest met:** Aspose.TeX for Java 24.0  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

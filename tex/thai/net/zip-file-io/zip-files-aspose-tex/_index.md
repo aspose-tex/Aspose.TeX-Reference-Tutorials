@@ -220,9 +220,9 @@ A: Visit [this link](https://purchase.aspose.com/temporary-license/) to get a te
 
 ---
 
-**Last Updated:** 2026-05-30  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-05-30  
+**ทดสอบด้วย:** Aspose.TeX 24.11 for .NET  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 

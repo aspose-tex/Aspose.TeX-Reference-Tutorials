@@ -169,9 +169,9 @@ Nyní máte kompletní, produkčně připravený vzor, jak **zachytit výstup ko
 
 ---
 
-**Last Updated:** 2026-05-20  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-05-20  
+**Testováno s:** Aspose.TeX 24.11 for .NET  
+**Autor:** Aspose
 
 ## Související tutoriály
 

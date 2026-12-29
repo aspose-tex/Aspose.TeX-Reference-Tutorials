@@ -228,9 +228,9 @@ A: 请查阅完整的 [documentation](https://reference.aspose.com/tex/java/) �
 
 ---
 
-**Last Updated:** 2026-11-18  
-**Tested With:** Aspose.TeX for Java 24.11  
-**Author:** Aspose
+**最后更新：** 2026-11-18  
+**测试环境：** Aspose.TeX for Java 24.11  
+**作者：** Aspose
 
 ```java
 byte[][] result = device.getResult();

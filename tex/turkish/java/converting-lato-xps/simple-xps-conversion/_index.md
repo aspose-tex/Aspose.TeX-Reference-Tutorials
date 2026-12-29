@@ -214,9 +214,9 @@ C: Kapsamlı API belgeleri [Aspose.TeX Java reference](https://reference.aspose.
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.TeX 24.11 for Java  
-**Author:** Aspose
+**Son Güncelleme:** 2026-07-23  
+**Test Edilen:** Aspose.TeX 24.11 for Java  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

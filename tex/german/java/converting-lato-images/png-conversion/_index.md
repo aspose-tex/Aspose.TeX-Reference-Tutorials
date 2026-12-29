@@ -245,9 +245,9 @@ Sie haben nun einen vollständigen, produktionsbereiten Workflow, um **PNG aus L
 
 ---
 
-**Last updated:** 2026-10-31  
-**Tested with:** Aspose.TeX for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-10-31  
+**Getestet mit:** Aspose.TeX for Java 24.11 (latest at time of writing)  
+**Autor:** Aspose  
 
 ## Verwandte Tutorials
 

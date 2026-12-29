@@ -198,9 +198,9 @@ Gratulálunk! Most már tudja, **hogyan konvertáljunk TeX-et** XPS dokumentumm�
 
 ---
 
-**Last Updated:** 2026-09-14  
-**Tested with:** Aspose.TeX for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-09-14  
+**Tesztelve:** Aspose.TeX for Java 24.11 (latest at time of writing)  
+**Szerző:** Aspose
 
 ## Kapcsolódó útmutatók
 

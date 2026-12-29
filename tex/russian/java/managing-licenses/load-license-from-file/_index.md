@@ -156,9 +156,9 @@ A: Документация доступна на [official documentation page](
 
 ---
 
-**Last Updated:** 2026-09-04  
-**Tested With:** Aspose.TeX for Java 24.12 (latest)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-09-04  
+**Тестировано с:** Aspose.TeX for Java 24.12 (latest)  
+**Автор:** Aspose  
 
 ---
 

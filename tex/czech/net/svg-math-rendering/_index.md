@@ -156,9 +156,9 @@ A: Rozměry SVG jsou automaticky vypočteny na základě ohraničujícího ráme
 **Q: Podporuje knihovna hromadné zpracování více rovnic?**  
 A: Ano—můžete projít kolekci LaTeX řetězců a vykreslit každý do samostatného SVG souboru s minimální režijní zátěží.
 
-**Last Updated:** 2026-08-08  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-08-08  
+**Testováno s:** Aspose.TeX 24.11 for .NET  
+**Autor:** Aspose
 
 ## Související tutoriály
 

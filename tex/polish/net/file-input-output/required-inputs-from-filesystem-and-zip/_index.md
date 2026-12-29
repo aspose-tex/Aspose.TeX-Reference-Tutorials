@@ -207,9 +207,9 @@ Teraz wiesz, jak **konwertować LaTeX do PNG**, **zapisować LaTeX jako PNG** i 
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-05-25  
+**Testowano z:** Aspose.TeX 24.11 for .NET  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 

@@ -167,9 +167,9 @@ A: हाँ, जब तक सर्विस Aspose लाइसेंसि�
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.TeX 24.10 for .NET  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-05-25  
+**परीक्षित संस्करण:** Aspose.TeX 24.10 for .NET  
+**लेखक:** Aspose  
 
 ## संबंधित ट्यूटोरियल
 

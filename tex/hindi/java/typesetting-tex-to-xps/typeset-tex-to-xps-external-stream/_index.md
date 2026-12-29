@@ -200,9 +200,9 @@ XPS को सीधे `OutputStream` में स्ट्रीम करन
 
 ---
 
-**Last Updated:** 2026-09-14  
-**Tested with:** Aspose.TeX for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-09-14  
+**परीक्षित संस्करण:** Aspose.TeX for Java 24.11 (latest at time of writing)  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

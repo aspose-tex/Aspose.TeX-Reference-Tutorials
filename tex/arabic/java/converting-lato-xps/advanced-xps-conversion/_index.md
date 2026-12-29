@@ -206,9 +206,9 @@ finally {
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.TeX 24.11 for Java  
-**Author:** Aspose  
+**آخر تحديث:** 2026-07-23  
+**تم الاختبار مع:** Aspose.TeX 24.11 for Java  
+**المؤلف:** Aspose  
 
 ## دروس ذات صلة
 

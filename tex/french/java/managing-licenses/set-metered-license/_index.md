@@ -147,9 +147,9 @@ Vous savez maintenant **comment définir la licence** pour Aspose.TeX en Java, d
 
 ---
 
-**Last Updated:** 2026-09-04  
-**Tested With:** Aspose.TeX 24.0 for Java  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-09-04  
+**Testé avec :** Aspose.TeX 24.0 for Java  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

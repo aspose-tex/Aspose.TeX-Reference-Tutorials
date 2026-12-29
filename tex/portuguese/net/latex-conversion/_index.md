@@ -183,9 +183,9 @@ A: Aspose.TeX lida com documentos grandes, mas para arquivos extremamente grande
 **Q: O Aspose.TeX suporta converter latex para svg para gráficos vetoriais?**  
 A: Absolutamente. Use `Save("output.svg")` ou a classe `SvgSaveOptions` para ajustar finamente a saída.
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.TeX for .NET (latest release)  
-**Author:** Aspose
+**Última atualização:** 2026-06-19  
+**Testado com:** Aspose.TeX for .NET (latest release)  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

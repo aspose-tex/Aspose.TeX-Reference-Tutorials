@@ -122,6 +122,6 @@ R : Vous pouvez enregistrer des fichiers de format personnalisés ou des packa
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.TeX for .NET 24.11  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-03-24  
+**Testé avec :** Aspose.TeX for .NET 24.11  
+**Auteur :** Aspose

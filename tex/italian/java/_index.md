@@ -165,9 +165,9 @@ A: Sì, puoi chiamare `extractEntry("path/to/file.tex")` per recuperare una sing
 
 ---
 
-**Last Updated:** 2026-10-25  
-**Tested With:** Aspose.TeX latest stable release (2026)  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-10-25  
+**Testato con:** Aspose.TeX latest stable release (2026)  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

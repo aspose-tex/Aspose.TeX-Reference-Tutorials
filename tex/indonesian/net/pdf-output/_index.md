@@ -179,6 +179,6 @@ A: Ya, atur opsi `EmbedFonts` dalam `PdfSaveOptions` untuk menyematkan semua fon
 
 ---  
 
-**Last Updated:** 2026-05-15  
-**Tested With:** Aspose.TeX for .NET 24.12  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-05-15  
+**Diuji Dengan:** Aspose.TeX for .NET 24.12  
+**Penulis:** Aspose

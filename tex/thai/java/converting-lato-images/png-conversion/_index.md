@@ -243,9 +243,9 @@ A: ได้. วนลูปรายการไฟล์ของคุณแ
 
 ---
 
-**Last updated:** 2026-10-31  
-**Tested with:** Aspose.TeX for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-10-31  
+**ทดสอบด้วย:** Aspose.TeX for Java 24.11 (latest at time of writing)  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 

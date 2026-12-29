@@ -144,9 +144,9 @@ weight: 22
 
 ---
 
-**Last Updated:** 2026-10-19  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-10-19  
+**Δοκιμάστηκε με:** Aspose.TeX 24.11 for .NET  
+**Συγγραφέας:** Aspose  
 
 ```csharp
 // Load a TeX file and export to XPS

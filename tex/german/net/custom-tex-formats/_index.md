@@ -86,8 +86,8 @@ A: Ja, Sie können den Ausgaberechner so konfigurieren, dass er PDF/A‑1b, PDF/
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.TeX for .NET (latest release)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-03-26  
+**Getestet mit:** Aspose.TeX for .NET (latest release)  
+**Autor:** Aspose  
 
 ---

@@ -133,9 +133,9 @@ Learn stream input, image output, and terminal input in Java using Aspose.TeX. A
 
 ---
 
-**Last Updated:** 2026-07-05  
-**Tested With:** Aspose.TeX for Java 24.11  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-07-05  
+**ทดสอบด้วย:** Aspose.TeX for Java 24.11  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

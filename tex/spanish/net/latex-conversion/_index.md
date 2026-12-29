@@ -181,9 +181,9 @@ A: Absolutamente. Usa `Save("output.svg")` o la clase `SvgSaveOptions` para afin
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.TeX for .NET (latest release)  
-**Author:** Aspose
+**Última actualización:** 2026-06-19  
+**Probado con:** Aspose.TeX for .NET (latest release)  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

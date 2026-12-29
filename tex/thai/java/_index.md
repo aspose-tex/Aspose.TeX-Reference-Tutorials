@@ -163,9 +163,9 @@ A: ได้, คุณสามารถเรียก `extractEntry("path/to/
 
 ---
 
-**Last Updated:** 2026-10-25  
-**Tested With:** Aspose.TeX latest stable release (2026)  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-10-25  
+**ทดสอบด้วย:** Aspose.TeX latest stable release (2026)  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

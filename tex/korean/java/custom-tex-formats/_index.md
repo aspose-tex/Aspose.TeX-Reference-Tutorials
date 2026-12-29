@@ -153,9 +153,9 @@ A: 물론입니다. 각 형식을 순차적으로 로드하거나 마스터 `.fm
 
 ---
 
-**Last Updated:** 2026-10-09  
-**Tested With:** Aspose.TeX for Java 24.12  
-**Author:** Aspose
+**마지막 업데이트:** 2026-10-09  
+**테스트 환경:** Aspose.TeX for Java 24.12  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

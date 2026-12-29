@@ -114,6 +114,6 @@ A5: 是的，请在此处获取临时许可证 [here](https://purchase.aspose.co
 
 ---
 
-**Last Updated:** 2026-05-05  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**最后更新：** 2026-05-05  
+**测试环境：** Aspose.TeX 24.11 for .NET  
+**作者：** Aspose  

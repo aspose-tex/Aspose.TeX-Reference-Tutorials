@@ -131,9 +131,9 @@ A: Si basa su un modello per sviluppatore o per server; è disponibile una prova
 
 ---
 
-**Last Updated:** 2026-05-30  
-**Tested With:** Aspose.TeX per .NET (ultima release)  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-05-30  
+**Testato con:** Aspose.TeX per .NET (ultima release)  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

@@ -167,9 +167,9 @@ Postępując zgodnie z powyższymi krokami, teraz wiesz **jak ustawić licencję
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.TeX 24.10 for .NET  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-05-25  
+**Testowano z:** Aspose.TeX 24.10 for .NET  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 

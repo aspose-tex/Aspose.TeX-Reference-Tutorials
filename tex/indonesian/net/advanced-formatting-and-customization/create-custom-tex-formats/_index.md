@@ -189,9 +189,9 @@ Dengan mengikuti langkah‑langkah ini Anda kini tahu cara **create custom LaTeX
 
 ---
 
-**Last Updated:** 2026-10-04  
-**Tested With:** Aspose.TeX 24.11 untuk .NET (terbaru pada saat penulisan)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-10-04  
+**Diuji Dengan:** Aspose.TeX 24.11 untuk .NET (terbaru pada saat penulisan)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

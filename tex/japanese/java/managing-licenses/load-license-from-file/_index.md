@@ -155,9 +155,9 @@ A: ドキュメントは [official documentation page](https://reference.aspose.
 
 ---
 
-**Last Updated:** 2026-09-04  
-**Tested With:** Aspose.TeX for Java 24.12 (latest)  
-**Author:** Aspose  
+**最終更新日:** 2026-09-04  
+**テスト環境:** Aspose.TeX for Java 24.12 (latest)  
+**作者:** Aspose  
 
 ---
 

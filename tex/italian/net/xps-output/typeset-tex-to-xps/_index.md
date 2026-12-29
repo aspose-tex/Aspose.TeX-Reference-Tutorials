@@ -175,9 +175,9 @@ A10: Nessuna distribuzione TeX esterna è richiesta; Aspose.TeX contiene il prop
 
 ---
 
-**Last Updated:** 2026-05-30  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-05-30  
+**Testato con:** Aspose.TeX 24.11 for .NET  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

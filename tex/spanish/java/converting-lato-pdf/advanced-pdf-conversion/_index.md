@@ -195,9 +195,9 @@ Ahora dispones de un flujo de trabajo completo y listo para producción para **g
 
 ---
 
-**Last Updated:** 2026-11-05  
-**Tested With:** Aspose.TeX for Java 24.11  
-**Author:** Aspose
+**Última actualización:** 2026-11-05  
+**Probado con:** Aspose.TeX for Java 24.11  
+**Autor:** Aspose
 
 ```java
 License license = new License();

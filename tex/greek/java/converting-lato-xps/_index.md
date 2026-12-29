@@ -143,9 +143,9 @@ A: Απόλυτα. Αντικαταστήστε το `SaveFormat.XPS` με `Save
 **Q: Τι γίνεται αν χρειαστεί να αλλάξω την προεπιλεγμένη οικογένεια γραμματοσειρών;**  
 A: Χρησιμοποιήστε την κλάση `FontSettings` για να ορίσετε μια προσαρμοσμένη συλλογή γραμματοσειρών πριν από την απόδοση.
 
-**Last updated:** 2026-08-23  
-**Tested with:** Aspose.TeX for Java (latest)  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-08-23  
+**Δοκιμάστηκε με:** Aspose.TeX for Java (latest)  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Tutorials
 - [Java δημιουργία PDF από LaTeX: Προηγμένες επιλογές μετατροπής με Aspose.TeX](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)

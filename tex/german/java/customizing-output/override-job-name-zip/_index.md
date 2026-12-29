@@ -206,9 +206,9 @@ Sie haben nun gesehen, wie man **PDF-Dokument aus TeX** erstellt, den Jobnamen Ã
 
 ---
 
-**Last Updated:** 2026-08-23  
-**Tested With:** Aspose.TeX for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-08-23  
+**Getestet mit:** Aspose.TeX for Java 24.11 (latest at time of writing)  
+**Autor:** Aspose  
 
 ```java
 // Finalize the output ZIP archive

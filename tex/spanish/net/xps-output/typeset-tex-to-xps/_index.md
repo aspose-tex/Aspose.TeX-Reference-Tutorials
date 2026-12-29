@@ -173,9 +173,9 @@ A10: No se requiere una distribución TeX externa; Aspose.TeX contiene su propio
 
 ---
 
-**Last Updated:** 2026-05-30  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**Última actualización:** 2026-05-30  
+**Probado con:** Aspose.TeX 24.11 for .NET  
+**Autor:** Aspose  
 
 ## Tutoriales relacionados
 

@@ -202,9 +202,9 @@ Ahora sabes cómo **convertir LaTeX a PNG**, **guardar LaTeX como PNG** y **conf
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**Última actualización:** 2026-05-25  
+**Probado con:** Aspose.TeX 24.11 for .NET  
+**Autor:** Aspose  
 
 ## Tutoriales relacionados
 

@@ -145,9 +145,9 @@ A: लाइसेंस वैधता केवल JVM स्टार्ट 
 
 ---
 
-**Last Updated:** 2026-09-04  
-**Tested With:** Aspose.TeX 24.0 for Java  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-09-04  
+**परीक्षित संस्करण:** Aspose.TeX 24.0 for Java  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

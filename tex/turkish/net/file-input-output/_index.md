@@ -142,8 +142,8 @@ Aspose.TeX for .NET'i keşfedin, TeX ve LaTeX belge işleme için sağlam bir k�
 **C:** Evet. Bir TeX belgesi yüklediğinizde, kütüphane `\usepackage` ve `\documentclass` yönergelerini otomatik olarak çözer; gerekli dosyalar aynı klasörde veya ZIP içinde erişilebilir olduğu sürece.
 
 **Son Güncelleme:** 2026-10-19  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**Test Edilen:** Aspose.TeX 24.11 for .NET  
+**Yazar:** Aspose  
 
 ```csharp
 // Load a TeX file and export to XPS

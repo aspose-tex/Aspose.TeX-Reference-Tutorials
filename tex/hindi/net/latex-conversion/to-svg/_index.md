@@ -193,9 +193,9 @@ A: बिल्कुल। फ़ाइल पाथों के संग्�
 
 ---
 
-**Last Updated:** 2026-08-03  
-**Tested With:** Aspose.TeX 24.12 for .NET  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-08-03  
+**परीक्षित संस्करण:** Aspose.TeX 24.12 for .NET  
+**लेखक:** Aspose  
 
 ---
 

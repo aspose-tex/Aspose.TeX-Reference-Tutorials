@@ -185,9 +185,9 @@ A: हाँ, आप अधिक उदाहरणों को [Aspose.TeX do
 
 ---
 
-**Last Updated:** 2026-05-15  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-05-15  
+**परीक्षित संस्करण:** Aspose.TeX 24.11 for .NET  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

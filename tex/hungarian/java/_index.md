@@ -166,9 +166,9 @@ A: Igen, meghívhatod az `extractEntry("path/to/file.tex")` metódust egyetlen b
 
 ---
 
-**Last Updated:** 2026-10-25  
-**Tested With:** Aspose.TeX latest stable release (2026)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-10-25  
+**Tesztelve:** Aspose.TeX latest stable release (2026)  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

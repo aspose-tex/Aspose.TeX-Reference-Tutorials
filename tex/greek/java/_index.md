@@ -165,9 +165,9 @@ A: Ναι, μπορείτε να καλέσετε `extractEntry("path/to/file.te
 
 ---
 
-**Last Updated:** 2026-10-25  
-**Tested With:** Aspose.TeX latest stable release (2026)  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-10-25  
+**Δοκιμάστηκε με:** Aspose.TeX latest stable release (2026)  
+**Συγγραφέας:** Aspose
 
 ## Σχετικές οδηγίες
 

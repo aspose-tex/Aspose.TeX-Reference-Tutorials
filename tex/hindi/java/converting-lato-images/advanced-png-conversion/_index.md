@@ -232,9 +232,9 @@ Aspose.TeX for Java Java डेवलपर्स को **LaTeX को PNG म�
 
 ---
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.TeX for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-09-09  
+**परीक्षित संस्करण:** Aspose.TeX for Java 24.11 (latest at time of writing)  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

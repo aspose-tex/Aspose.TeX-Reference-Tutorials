@@ -156,9 +156,9 @@ U heeft nu **java licentiebeheer** voor Aspose.TeX onder de knie: het initialise
 
 ---
 
-**Last Updated:** 2026-09-04  
-**Tested With:** Aspose.TeX for Java 24.12 (latest)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-09-04  
+**Getest met:** Aspose.TeX for Java 24.12 (latest)  
+**Auteur:** Aspose  
 
 ---
 

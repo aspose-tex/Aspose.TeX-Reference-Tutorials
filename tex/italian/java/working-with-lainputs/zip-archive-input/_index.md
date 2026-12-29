@@ -235,9 +235,9 @@ Padroneggiare il processo di **convert latex to png** da archivi zip in Java è 
 
 ---
 
-**Last Updated:** 2026-09-14  
-**Tested With:** Aspose.TeX per Java 24.11  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-09-14  
+**Testato con:** Aspose.TeX per Java 24.11  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

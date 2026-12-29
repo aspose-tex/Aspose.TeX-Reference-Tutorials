@@ -163,9 +163,9 @@ A10: Tidak diperlukan distribusi TeX eksternal; Aspose.TeX memiliki mesin render
 
 ---
 
-**Last Updated:** 2026-05-30  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-05-30  
+**Diuji Dengan:** Aspose.TeX 24.11 for .NET  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

@@ -170,9 +170,9 @@ A: Aspose.TeX es compatible con Java 8 y posteriores, incluidas Java 11, 17 y ve
 
 ---
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.TeX latest release (2026)  
-**Author:** Aspose
+**Última actualización:** 2026-09-09  
+**Probado con:** Aspose.TeX latest release (2026)  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

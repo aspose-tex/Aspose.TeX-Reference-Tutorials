@@ -182,7 +182,7 @@ A: Chắc chắn. Sử dụng `Save("output.svg")` hoặc lớp `SvgSaveOptions`
 
 ---
 
-**Last Updated:** 2026-06-19  
+**Cập nhật lần cuối:** 2026-06-19  
 **Được kiểm tra với:** Aspose.TeX for .NET (latest release)  
 **Tác giả:** Aspose
 

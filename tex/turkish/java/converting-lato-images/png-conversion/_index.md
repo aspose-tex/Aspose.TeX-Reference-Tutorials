@@ -244,9 +244,9 @@ Artık Java'da Aspose.TeX kullanarak **LaTeX'ten PNG oluşturma** için eksiksiz
 
 ---
 
-**Last updated:** 2026-10-31  
-**Tested with:** Aspose.TeX for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-10-31  
+**Test Edilen:** Aspose.TeX for Java 24.11 (latest at time of writing)  
+**Yazar:** Aspose  
 
 ## İlgili öğreticiler
 

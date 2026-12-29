@@ -157,9 +157,9 @@ A: हाँ—आप LaTeX स्ट्रिंग्स के संग्�
 
 ---
 
-**Last Updated:** 2026-08-08  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-08-08  
+**परीक्षित संस्करण:** Aspose.TeX 24.11 for .NET  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल्स
 

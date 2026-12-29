@@ -146,6 +146,6 @@ Most már megtanultad, hogyan **konvertálj LaTeX‑t PNG‑re** az Aspose.TeX s
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.TeX 24.11 for Java  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-02-20  
+**Tesztelve:** Aspose.TeX 24.11 for Java  
+**Szerző:** Aspose  

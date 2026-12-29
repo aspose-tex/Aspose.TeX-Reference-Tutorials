@@ -174,9 +174,9 @@ A: Aspose.TeX बड़े दस्तावेज़ों को संभा
 **Q: क्या Aspose.TeX वेक्टर ग्राफ़िक्स के लिए LaTeX को SVG में बदलने का समर्थन करता है?**  
 A: बिल्कुल। आउटपुट को फाइन‑ट्यून करने के लिए `Save("output.svg")` या `SvgSaveOptions` क्लास का उपयोग करें।
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.TeX for .NET (latest release)  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-06-19  
+**परीक्षित संस्करण:** Aspose.TeX for .NET (latest release)  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

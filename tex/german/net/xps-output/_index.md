@@ -126,9 +126,9 @@ A: Aspose bietet unbefristete und Abonnement‑Lizenzen an. Kontaktieren Sie den
 
 ---
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-06-04  
+**Getestet mit:** Aspose.TeX 24.11 for .NET  
+**Autor:** Aspose  
 
 ## Verwandte Tutorials
 

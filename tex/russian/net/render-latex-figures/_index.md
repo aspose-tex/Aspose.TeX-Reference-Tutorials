@@ -145,9 +145,9 @@ A: The sub‑tutorials linked above contain full source code, and the Aspose.TeX
 
 ---
 
-**Last Updated:** 2026-08-29  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**Последнее обновление:** 2026-08-29  
+**Тестировано с:** Aspose.TeX 24.11 for .NET  
+**Автор:** Aspose
 
 ## Связанные руководства
 

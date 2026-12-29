@@ -199,9 +199,9 @@ job.run();
 
 ---
 
-**Last Updated:** 2026-08-18  
-**Tested With:** Aspose.TeX 24.11 for Java  
-**Author:** Aspose
+**最后更新：** 2026-08-18  
+**测试环境：** Aspose.TeX 24.11 for Java  
+**作者：** Aspose
 
 ## 相关教程
 

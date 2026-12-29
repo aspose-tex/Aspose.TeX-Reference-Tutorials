@@ -131,9 +131,9 @@ Aspose.TeX поддерживает **более 60 форматов ввода 
 
 ---
 
-**Last Updated:** 2026-05-30  
-**Tested With:** Aspose.TeX for .NET (latest release)  
-**Author:** Aspose
+**Последнее обновление:** 2026-05-30  
+**Тестировано с:** Aspose.TeX for .NET (latest release)  
+**Автор:** Aspose
 
 ## Связанные учебники
 

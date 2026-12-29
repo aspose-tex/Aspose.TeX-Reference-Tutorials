@@ -145,9 +145,9 @@ Du vet nu **hur man ställer in licens** för Aspose.TeX i Java, från att förb
 
 ---
 
-**Last Updated:** 2026-09-04  
-**Tested With:** Aspose.TeX 24.0 for Java  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-09-04  
+**Testad med:** Aspose.TeX 24.0 for Java  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

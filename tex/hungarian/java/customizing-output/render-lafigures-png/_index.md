@@ -212,9 +212,9 @@ A: Ciklusba vonhatja a LaTeX sztringek gyűjteményét, ugyanazt a `PngFigureRen
 
 ---
 
-**Last Updated:** 2026-08-18  
-**Tested With:** Aspose.TeX for Java 24.11  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-08-18  
+**Tesztelve:** Aspose.TeX for Java 24.11  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

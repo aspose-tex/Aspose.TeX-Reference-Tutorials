@@ -129,9 +129,9 @@ A: Ja, je kunt een ZIP in update‑modus openen en items on‑the‑fly toevoege
 **Q: Welk licentiemodel geldt voor Aspose.TeX voor .NET?**  
 A: Het volgt een per‑developer of per‑server model; een gratis proefversie is beschikbaar voor evaluatie.
 
-**Last Updated:** 2026-05-30  
-**Tested With:** Aspose.TeX for .NET (latest release)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-05-30  
+**Getest met:** Aspose.TeX for .NET (latest release)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

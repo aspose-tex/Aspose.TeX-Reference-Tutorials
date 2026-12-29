@@ -148,9 +148,9 @@ Most már egy teljes, termelésre kész megközelítést birtokolsz a **hogyan k
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-05-25  
+**Tesztelve:** Aspose.TeX 24.11 for .NET  
+**Szerző:** Aspose  
 
 ## Kapcsolódó oktatóanyagok
 

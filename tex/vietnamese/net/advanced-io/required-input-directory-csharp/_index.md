@@ -164,6 +164,6 @@ A: Aspose.TeX hỗ trợ .NET 5, .NET 6 và các phiên bản sau, cũng nh�
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-03-24  
+**Kiểm tra với:** Aspose.TeX 24.11 for .NET  
+**Tác giả:** Aspose  

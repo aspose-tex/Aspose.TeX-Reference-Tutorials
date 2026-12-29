@@ -179,9 +179,9 @@ A: Aspose.TeX รองรับเอกสารขนาดใหญ่ แ�
 **Q: Aspose.TeX รองรับการแปลง latex เป็น svg สำหรับกราฟิกเวกเตอร์หรือไม่?**  
 A: แน่นอน ใช้ `Save("output.svg")` หรือคลาส `SvgSaveOptions` เพื่อปรับแต่งผลลัพธ์  
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.TeX for .NET (latest release)  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-06-19  
+**ทดสอบด้วย:** Aspose.TeX for .NET (latest release)  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

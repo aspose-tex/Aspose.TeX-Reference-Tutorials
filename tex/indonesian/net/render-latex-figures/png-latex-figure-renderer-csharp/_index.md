@@ -139,6 +139,6 @@ Dengan mengikuti langkah‑langkah ini Anda dapat secara andal **render LaTeX ke
 
 ---
 
-**Last Updated:** 2026-05-05  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-05-05  
+**Diuji Dengan:** Aspose.TeX 24.11 for .NET  
+**Penulis:** Aspose  

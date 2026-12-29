@@ -218,9 +218,9 @@ A: Có. API an toàn đa luồng và có thể được khởi tạo một lần
 **Q: Làm sao cải thiện tốc độ chuyển đổi cho các lô lớn?**  
 A: Tái sử dụng một thể hiện `PngExportOptions` duy nhất, tăng heap JVM nếu cần, và cân nhắc xử lý song song bằng một pool luồng.
 
-**Last Updated:** 2026-10-31  
-**Tested With:** Aspose.TeX for Java 24.11 (latest)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-10-31  
+**Kiểm tra với:** Aspose.TeX for Java 24.11 (latest)  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 

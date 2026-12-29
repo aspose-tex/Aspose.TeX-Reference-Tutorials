@@ -122,6 +122,6 @@ A: Regisztrálhatsz egyedi formátumfájlokat vagy további csomagokat a `TeXEng
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.TeX for .NET 24.11  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-03-24  
+**Tesztelve:** Aspose.TeX for .NET 24.11  
+**Szerző:** Aspose

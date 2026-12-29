@@ -190,9 +190,9 @@ A fenti lépések követésével most már tudja, hogyan **create custom LaTeX f
 
 ---
 
-**Last Updated:** 2026-10-04  
-**Tested With:** Aspose.TeX 24.11 for .NET (latest at time of writing)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-10-04  
+**Tesztelve:** Aspose.TeX 24.11 for .NET (latest at time of writing)  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

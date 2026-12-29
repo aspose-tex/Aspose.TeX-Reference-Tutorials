@@ -239,9 +239,9 @@ Att behärska processen att **convert latex to png** från zip‑arkiv i Java ä
 
 ---
 
-**Last Updated:** 2026-09-14  
-**Tested With:** Aspose.TeX for Java 24.11  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-09-14  
+**Testad med:** Aspose.TeX for Java 24.11  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

@@ -158,9 +158,9 @@ Dowiedz się, jak renderować równania matematyczne LaTeX do SVG w Javie przy u
 
 ---
 
-**Last Updated:** 2026-08-18  
-**Tested With:** Aspose.TeX for Java 24.11  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-08-18  
+**Testowano z:** Aspose.TeX for Java 24.11  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

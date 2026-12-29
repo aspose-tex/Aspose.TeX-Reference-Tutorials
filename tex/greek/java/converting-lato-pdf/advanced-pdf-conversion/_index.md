@@ -196,9 +196,9 @@ A: Οι προσωρινές άδειες παρέχονται κατόπιν α
 
 ---
 
-**Last Updated:** 2026-11-05  
-**Tested With:** Aspose.TeX for Java 24.11  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-11-05  
+**Δοκιμάστηκε με:** Aspose.TeX for Java 24.11  
+**Συγγραφέας:** Aspose
 
 ```java
 License license = new License();

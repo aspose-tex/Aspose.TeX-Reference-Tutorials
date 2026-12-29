@@ -141,9 +141,9 @@ A: De två handledningslänkarna ovan innehåller kompletta kodexempel som demon
 
 ---
 
-**Last Updated:** 2026-09-24  
-**Tested With:** Aspose.TeX 24.11 för .NET  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-09-24  
+**Testad med:** Aspose.TeX 24.11 för .NET  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

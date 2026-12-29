@@ -210,9 +210,9 @@ A: Ja – platzieren Sie die Rendering‑Logik einfach in einem Service‑Bean u
 **Q7: Unterstützt Aspose.TeX das Batch‑Rendering vieler Abbildungen?**  
 A: Sie können über eine Sammlung von LaTeX‑Strings iterieren und dieselbe `PngFigureRendererOptions`‑Instanz wiederverwenden, um jede Abbildung nacheinander zu rendern.
 
-**Last Updated:** 2026-08-18  
-**Tested With:** Aspose.TeX for Java 24.11  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-08-18  
+**Getestet mit:** Aspose.TeX for Java 24.11  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

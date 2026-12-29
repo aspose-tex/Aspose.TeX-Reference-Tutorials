@@ -86,8 +86,8 @@ A: हाँ, आप आउटपुट रेंडरर को कॉन्�
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.TeX for .NET (latest release)  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-03-26  
+**परीक्षित संस्करण:** Aspose.TeX for .NET (latest release)  
+**लेखक:** Aspose  
 
 ---

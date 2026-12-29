@@ -210,9 +210,9 @@ Förbättra typografikonsistensen i Java med Aspose.TeX. Skapa anpassade TeX‑f
 
 ---
 
-**Last Updated:** 2026-07-28  
-**Tested With:** Aspose.TeX 24.12 for Java  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-07-28  
+**Testad med:** Aspose.TeX 24.12 for Java  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

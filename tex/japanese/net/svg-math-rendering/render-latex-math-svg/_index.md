@@ -184,9 +184,9 @@ Aspose.TeX for .NET を使用して **convert LaTeX to SVG**（LaTeX を SVG に
 
 ---
 
-**Last Updated:** 2026-05-15  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**最終更新日:** 2026-05-15  
+**テスト環境:** Aspose.TeX 24.11 for .NET  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

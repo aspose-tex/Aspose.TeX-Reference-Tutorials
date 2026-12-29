@@ -218,9 +218,9 @@ Bu öğreticide Aspose.TeX ile .NET'te **TeX'i PDF'ye dönüştürmek** için ge
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-05-25  
+**Test Edilen:** Aspose.TeX 24.11 for .NET  
+**Yazar:** Aspose  
 
 ```csharp
 // Finalize output ZIP archive

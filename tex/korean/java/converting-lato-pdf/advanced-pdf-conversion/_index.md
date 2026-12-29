@@ -194,9 +194,9 @@ A: 라이선스 포털 [Aspose.TeX temporary license portal](https://purchase.as
 
 ---
 
-**Last Updated:** 2026-11-05  
-**Tested With:** Aspose.TeX for Java 24.11  
-**Author:** Aspose
+**마지막 업데이트:** 2026-11-05  
+**테스트 환경:** Aspose.TeX for Java 24.11  
+**작성자:** Aspose
 
 ```java
 License license = new License();

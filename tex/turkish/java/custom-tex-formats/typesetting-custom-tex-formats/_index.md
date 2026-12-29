@@ -233,9 +233,9 @@ Artık **tex'ten pdf oluşturma** ve **java içinde tex tipografisi** konuların
 
 ---
 
-**Last Updated:** 2026-08-13  
-**Tested With:** Aspose.TeX for Java 24.10  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-08-13  
+**Test Edilen:** Aspose.TeX for Java 24.10  
+**Yazar:** Aspose  
 
 ## İlgili Öğreticiler
 

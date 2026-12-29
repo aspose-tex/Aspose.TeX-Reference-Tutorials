@@ -204,9 +204,9 @@ Bạn đã có một ví dụ hoàn chỉnh, sẵn sàng cho môi trường sả
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.TeX 24.11 for Java  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-07-23  
+**Kiểm tra với:** Aspose.TeX 24.11 for Java  
+**Tác giả:** Aspose  
 
 ## Hướng dẫn liên quan
 

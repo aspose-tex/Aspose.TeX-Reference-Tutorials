@@ -238,7 +238,7 @@ Aspose.TeX för Java ger Java‑utvecklare möjlighet att **konvertera LaTeX til
 
 ---
 
-**Last Updated:** 2026-09-09  
+**Senast uppdaterad:** 2026-09-09  
 **Testad med:** Aspose.TeX för Java 24.11 (senaste vid skrivtillfället)  
 **Författare:** Aspose
 

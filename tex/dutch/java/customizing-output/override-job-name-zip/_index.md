@@ -204,9 +204,9 @@ U heeft nu gezien hoe u **PDF-documenten kunt maken vanuit TeX**, de jobnaam kun
 
 ---
 
-**Last Updated:** 2026-08-23  
-**Tested With:** Aspose.TeX for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-08-23  
+**Getest met:** Aspose.TeX for Java 24.11 (latest at time of writing)  
+**Auteur:** Aspose  
 
 ```java
 // Finalize the output ZIP archive

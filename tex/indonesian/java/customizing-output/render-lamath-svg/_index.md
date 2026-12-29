@@ -218,9 +218,9 @@ Anda kini memiliki alur kerja lengkap yang siap produksi untuk **mengonversi LaT
 
 ---
 
-**Last Updated:** 2026-08-29  
-**Tested With:** Aspose.TeX for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-08-29  
+**Diuji Dengan:** Aspose.TeX for Java 24.12 (latest at time of writing)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

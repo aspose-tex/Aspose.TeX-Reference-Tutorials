@@ -188,9 +188,9 @@ Aspose.TeX for .NET एक **मजबूत, उच्च‑प्रदर्�
 
 ---
 
-**Last Updated:** 2026-10-19  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-10-19  
+**परीक्षित संस्करण:** Aspose.TeX 24.11 for .NET  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

@@ -170,9 +170,9 @@ Naučte se, jak v Javě typeset TeX do PDF pomocí externích streamů s Aspose.
 
 ---
 
-**Last Updated:** 2026-07-28  
-**Tested With:** Aspose.TeX for Java 24.11  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-07-28  
+**Testováno s:** Aspose.TeX for Java 24.11  
+**Autor:** Aspose
 
 ## Související tutoriály
 

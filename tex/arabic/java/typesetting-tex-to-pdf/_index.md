@@ -172,9 +172,9 @@ Aspose.TeX يوفر تحويلًا **عالي الدقة**—يحافظ على �
 
 ---
 
-**Last Updated:** 2026-07-28  
-**Tested With:** Aspose.TeX for Java 24.11  
-**Author:** Aspose
+**آخر تحديث:** 2026-07-28  
+**تم الاختبار مع:** Aspose.TeX for Java 24.11  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

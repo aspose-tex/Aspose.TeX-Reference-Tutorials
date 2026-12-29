@@ -145,6 +145,6 @@ A: Purchase options are available [here](https://purchase.aspose.com/buy).
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.TeX 24.11 for Java  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-02-20  
+**테스트 환경:** Aspose.TeX 24.11 for Java  
+**작성자:** Aspose  

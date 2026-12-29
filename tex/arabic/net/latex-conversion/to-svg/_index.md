@@ -196,9 +196,9 @@ new TeXJob(Path.Combine("Your Input Directory", "hello-world.ltx"), new SvgDevic
 
 ---
 
-**Last Updated:** 2026-08-03  
-**Tested With:** Aspose.TeX 24.12 for .NET  
-**Author:** Aspose  
+**آخر تحديث:** 2026-08-03  
+**تم الاختبار مع:** Aspose.TeX 24.12 for .NET  
+**المؤلف:** Aspose  
 
 ---
 

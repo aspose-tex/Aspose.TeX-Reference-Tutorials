@@ -236,9 +236,9 @@ A: Ναι, η μηχανή υποστηρίζει πλήρως Unicode και σ
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-05-25  
+**Δοκιμάστηκε με:** Aspose.TeX 24.11 for .NET  
+**Συγγραφέας:** Aspose  
 
 ```csharp
 // Finalize output ZIP archive

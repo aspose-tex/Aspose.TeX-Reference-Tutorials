@@ -204,9 +204,9 @@ Du har nu ett komplett, produktionsklart exempel som visar **hur man konverterar
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.TeX 24.11 for Java  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-07-23  
+**Testad med:** Aspose.TeX 24.11 for Java  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

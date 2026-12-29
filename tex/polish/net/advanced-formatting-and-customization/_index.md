@@ -148,9 +148,9 @@ A: Aspose.TeX radzi sobie z dokumentami przekraczającymi 2 GB przy włączony
 
 ---
 
-**Last Updated:** 2026-08-03  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-08-03  
+**Testowano z:** Aspose.TeX 24.11 for .NET  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

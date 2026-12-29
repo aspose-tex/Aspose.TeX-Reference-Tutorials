@@ -195,9 +195,9 @@ You’ve now seen how to **create PDF document from TeX**, override the job name
 
 ---
 
-**Last Updated:** 2026-08-23  
-**Tested With:** Aspose.TeX for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-08-23  
+**Test Edilen:** Aspose.TeX for Java 24.11 (latest at time of writing)  
+**Yazar:** Aspose  
 
 ```java
 // Finalize the output ZIP archive

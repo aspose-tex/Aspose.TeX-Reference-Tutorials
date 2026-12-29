@@ -165,9 +165,9 @@ Unlock the power of Aspose.TeX for Java with our comprehensive tutorials on hand
 
 ---
 
-**Last Updated:** 2026-10-25  
-**Tested With:** Aspose.TeX latest stable release (2026)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-10-25  
+**Testowano z:** Aspose.TeX latest stable release (2026)  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

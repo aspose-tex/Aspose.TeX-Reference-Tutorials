@@ -197,9 +197,9 @@ A: Το φόρουμ Aspose.TeX είναι ενεργό και παρακολο�
 
 ---
 
-**Last Updated:** 2026-08-03  
-**Tested With:** Aspose.TeX for Java (latest release)  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-08-03  
+**Δοκιμάστηκε με:** Aspose.TeX for Java (latest release)  
+**Συγγραφέας:** Aspose
 
 ```java
 // For further output to look fine. 

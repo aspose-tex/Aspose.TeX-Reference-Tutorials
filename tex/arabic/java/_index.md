@@ -172,9 +172,9 @@ Aspose.TeX هي مكتبة جافا تقوم بتحليل ملفات المصد�
 **Q:** هل يدعم Aspose.TeX استخراج ملفات محددة من أرشيف zip دون فك ضغط كل شيء؟  
 **A:** نعم، يمكنك استدعاء `extractEntry("path/to/file.tex")` لاسترجاع مدخل واحد، وهو مفيد للمعالجة الانتقائية.
 
-**Last Updated:** 2026-10-25  
-**Tested With:** Aspose.TeX latest stable release (2026)  
-**Author:** Aspose
+**آخر تحديث:** 2026-10-25  
+**تم الاختبار مع:** Aspose.TeX latest stable release (2026)  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

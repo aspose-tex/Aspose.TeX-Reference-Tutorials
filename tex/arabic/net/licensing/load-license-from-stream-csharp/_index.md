@@ -158,9 +158,9 @@ Console.WriteLine("License set successfully.");
 
 ---
 
-**Last Updated:** 2026-05-20  
-**Tested With:** Aspose.TeX for .NET 24.11  
-**Author:** Aspose
+**آخر تحديث:** 2026-05-20  
+**تم الاختبار مع:** Aspose.TeX for .NET 24.11  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

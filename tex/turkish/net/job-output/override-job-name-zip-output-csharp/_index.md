@@ -197,9 +197,9 @@ Artık Aspose.TeX for .NET kullanarak **TeX'i PDF'ye dönüştüren**, **iş ad�
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.TeX 24.12 for .NET  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-06-19  
+**Test Edilen:** Aspose.TeX 24.12 for .NET  
+**Yazar:** Aspose  
 
 ---
 

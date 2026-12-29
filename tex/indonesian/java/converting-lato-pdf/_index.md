@@ -152,9 +152,9 @@ Jelajahi konversi LaTeX ke PDF lanjutan di Java menggunakan Aspose.TeX. Buka pot
 
 ---
 
-**Last Updated:** 2026-08-13  
-**Tested With:** Aspose.TeX for Java latest release  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-08-13  
+**Diuji Dengan:** Aspose.TeX for Java latest release  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

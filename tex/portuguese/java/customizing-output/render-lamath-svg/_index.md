@@ -216,9 +216,9 @@ Agora você tem um fluxo de trabalho completo e pronto para produção para **co
 
 ---
 
-**Last Updated:** 2026-08-29  
+**Última atualização:** 2026-08-29  
 **Testado com:** Aspose.TeX para Java 24.12 (mais recente no momento da escrita)  
-**Author:** Aspose
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

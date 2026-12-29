@@ -156,9 +156,9 @@ Ora hai padroneggiato la **gestione della licenza Java** per Aspose.TeX: inizial
 
 ---
 
-**Last Updated:** 2026-09-04  
-**Tested With:** Aspose.TeX for Java 24.12 (latest)  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-09-04  
+**Testato con:** Aspose.TeX for Java 24.12 (latest)  
+**Autore:** Aspose  
 
 ---
 

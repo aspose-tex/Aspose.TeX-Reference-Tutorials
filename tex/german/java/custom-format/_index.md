@@ -210,9 +210,9 @@ Verbessern Sie die Konsistenz des Satzes in Java mit Aspose.TeX. Erstellen Sie b
 
 ---
 
-**Last Updated:** 2026-07-28  
-**Tested With:** Aspose.TeX 24.12 for Java  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-07-28  
+**Getestet mit:** Aspose.TeX 24.12 for Java  
+**Autor:** Aspose  
 
 ## Verwandte Tutorials
 

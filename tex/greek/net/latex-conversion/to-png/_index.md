@@ -182,9 +182,9 @@ new TeXJob(Path.Combine("Your Input Directory", "hello-world.ltx"), new ImageDev
 
 ---
 
-**Last Updated:** 2026-06-24  
-**Tested With:** Aspose.TeX 24.12 for .NET  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-06-24  
+**Δοκιμάστηκε με:** Aspose.TeX 24.12 for .NET  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά Μαθήματα
 

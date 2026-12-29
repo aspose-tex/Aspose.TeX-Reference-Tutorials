@@ -172,9 +172,9 @@ A5: To buy, visit the purchase page [here](https://purchase.aspose.com/buy).
 
 ---
 
-**Last Updated:** 2026-07-05  
-**Tested With:** Aspose.TeX for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-07-05  
+**ทดสอบด้วย:** Aspose.TeX for Java 24.12 (latest at time of writing)  
+**ผู้เขียน:** Aspose
 
 ## บทเรียนที่เกี่ยวข้อง
 

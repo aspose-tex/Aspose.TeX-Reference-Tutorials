@@ -142,9 +142,9 @@ A: 在渲染之前使用 `FontSettings` 类指定自定义字体集合。
 
 ---
 
-**Last updated:** 2026-08-23  
-**Tested with:** Aspose.TeX for Java (latest)  
-**Author:** Aspose
+**最后更新：** 2026-08-23  
+**测试环境：** Aspose.TeX for Java (latest)  
+**作者：** Aspose
 
 ## 相关教程
 

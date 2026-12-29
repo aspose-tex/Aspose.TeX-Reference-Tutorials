@@ -204,9 +204,9 @@ Je hebt nu een compleet, productie‑klaar voorbeeld dat laat zien **hoe je late
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.TeX 24.11 for Java  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-07-23  
+**Getest met:** Aspose.TeX 24.11 for Java  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

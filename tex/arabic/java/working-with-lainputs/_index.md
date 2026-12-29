@@ -169,9 +169,9 @@ A: Aspose.TeX supports Java 8 and later, including Java 11, 17, and newer LTS re
 
 ---
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.TeX latest release (2026)  
-**Author:** Aspose
+**آخر تحديث:** 2026-09-09  
+**تم الاختبار مع:** Aspose.TeX latest release (2026)  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

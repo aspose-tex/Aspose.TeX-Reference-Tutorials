@@ -198,9 +198,9 @@ Bạn đã có một ví dụ hoàn chỉnh, sẵn sàng cho môi trường sả
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.TeX 24.12 for .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-06-19  
+**Kiểm tra với:** Aspose.TeX 24.12 for .NET  
+**Tác giả:** Aspose  
 
 ---
 

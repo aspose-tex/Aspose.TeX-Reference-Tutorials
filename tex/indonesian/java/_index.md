@@ -175,9 +175,9 @@ Buka kekuatan Aspose.TeX untuk Java dengan tutorial komprehensif kami tentang pe
 
 ---
 
-**Last Updated:** 2026-10-25  
-**Tested With:** Aspose.TeX latest stable release (2026)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-10-25  
+**Diuji Dengan:** Aspose.TeX latest stable release (2026)  
+**Penulis:** Aspose
 
 ## Tutorial terkait
 

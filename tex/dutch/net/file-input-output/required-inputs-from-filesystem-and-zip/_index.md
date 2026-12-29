@@ -210,9 +210,9 @@ Je hebt nu geleerd hoe je **LaTeX naar PNG kunt converteren**, **LaTeX als PNG k
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-05-25  
+**Getest met:** Aspose.TeX 24.11 for .NET  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

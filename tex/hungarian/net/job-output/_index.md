@@ -117,9 +117,9 @@ A: Teljesen. A kimenet egy meghatározott mappába irányításával és egy egy
 
 ---
 
-**Last Updated:** 2026-05-20  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-05-20  
+**Tesztelve:** Aspose.TeX 24.11 for .NET  
+**Szerző:** Aspose
 
 ## Kapcsolódó tutorialok
 

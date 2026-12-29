@@ -148,9 +148,9 @@ Bạn giờ đã có một phương pháp hoàn chỉnh, sẵn sàng cho sản x
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-05-25  
+**Kiểm tra với:** Aspose.TeX 24.11 for .NET  
+**Tác giả:** Aspose  
 
 ## Các hướng dẫn liên quan
 

@@ -149,9 +149,9 @@ A: Aspose.TeX может работать с документами более 2
 
 ---
 
-**Last Updated:** 2026-08-03  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**Последнее обновление:** 2026-08-03  
+**Тестировано с:** Aspose.TeX 24.11 for .NET  
+**Автор:** Aspose
 
 ## Связанные руководства
 

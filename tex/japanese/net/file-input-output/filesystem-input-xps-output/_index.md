@@ -147,6 +147,6 @@ A5: Aspose.TeX の GitHub リポジトリでサンプルプロジェクトやコ
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.TeX 24.11 for .NET (latest at time of writing)  
-**Author:** Aspose  
+**最終更新日:** 2026-03-26  
+**テスト環境:** Aspose.TeX 24.11 for .NET (latest at time of writing)  
+**作者:** Aspose  

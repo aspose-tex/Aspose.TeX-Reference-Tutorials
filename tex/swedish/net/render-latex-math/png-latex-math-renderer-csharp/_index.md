@@ -172,9 +172,9 @@ A: Besök [Aspose.TeX forum](https://forum.aspose.com/c/tex/47) för hjälp frå
 
 ---
 
-**Last Updated:** 2026-05-15  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-05-15  
+**Testad med:** Aspose.TeX 24.11 for .NET  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

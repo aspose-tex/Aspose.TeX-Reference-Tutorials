@@ -154,9 +154,9 @@ A: เอกสารพร้อมใช้งานที่ [official docume
 
 ---
 
-**Last Updated:** 2026-09-04  
-**Tested With:** Aspose.TeX for Java 24.12 (latest)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-09-04  
+**ทดสอบด้วย:** Aspose.TeX for Java 24.12 (latest)  
+**ผู้เขียน:** Aspose  
 
 ---
 

@@ -148,9 +148,9 @@ Agora você tem uma abordagem completa e pronta para produção **como converter
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**Última atualização:** 2026-05-25  
+**Testado com:** Aspose.TeX 24.11 for .NET  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 

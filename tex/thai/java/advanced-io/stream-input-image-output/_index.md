@@ -229,9 +229,9 @@ options.getTerminalOut().getWriter().newLine();
 
 ---
 
-**Last Updated:** 2026-11-18  
-**Tested With:** Aspose.TeX for Java 24.11  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-11-18  
+**ทดสอบด้วย:** Aspose.TeX for Java 24.11  
+**ผู้เขียน:** Aspose
 
 ```java
 byte[][] result = device.getResult();

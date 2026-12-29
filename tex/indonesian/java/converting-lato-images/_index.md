@@ -218,9 +218,9 @@ A: Ya. API ini aman untuk thread dan dapat diinstansiasi sekali per aplikasi, la
 **Q: Bagaimana cara meningkatkan kecepatan konversi untuk batch besar?**  
 A: Gunakan kembali satu instance `PngExportOptions`, tingkatkan heap JVM bila perlu, dan pertimbangkan pemrosesan paralel dengan thread pool.
 
-**Last Updated:** 2026-10-31  
-**Tested With:** Aspose.TeX for Java 24.11 (latest)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-10-31  
+**Diuji Dengan:** Aspose.TeX for Java 24.11 (latest)  
+**Penulis:** Aspose
 
 ## Tutorial terkait
 

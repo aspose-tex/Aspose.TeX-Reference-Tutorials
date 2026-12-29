@@ -175,9 +175,9 @@ Anda kini memiliki pola lengkap yang siap produksi untuk **render latex to svg**
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-05-25  
+**Diuji Dengan:** Aspose.TeX 24.11 for .NET  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

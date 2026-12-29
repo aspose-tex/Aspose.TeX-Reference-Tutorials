@@ -169,9 +169,9 @@ A: Aspose.TeX hỗ trợ Java 8 trở lên, bao gồm Java 11, 17 và các bản
 
 ---
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.TeX latest release (2026)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-09-09  
+**Kiểm tra với:** Aspose.TeX latest release (2026)  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

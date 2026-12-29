@@ -200,9 +200,9 @@ Selamat! Anda baru saja mempelajari **cara mengonversi TeX** ke dokumen XPS di J
 
 ---
 
-**Last Updated:** 2026-09-14  
-**Tested with:** Aspose.TeX for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-09-14  
+**Diuji Dengan:** Aspose.TeX for Java 24.11 (latest at time of writing)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

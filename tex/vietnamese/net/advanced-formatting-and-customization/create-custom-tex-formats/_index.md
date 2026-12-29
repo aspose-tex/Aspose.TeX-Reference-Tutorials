@@ -190,9 +190,9 @@ Bằng cách thực hiện các bước trên, bạn đã biết cách **create 
 
 ---
 
-**Last Updated:** 2026-10-04  
-**Tested With:** Aspose.TeX 24.11 for .NET (latest at time of writing)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-10-04  
+**Kiểm tra với:** Aspose.TeX 24.11 for .NET (latest at time of writing)  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

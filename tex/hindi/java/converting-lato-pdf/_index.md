@@ -152,9 +152,9 @@ Aspose.TeX का उपयोग करके जावा में उन्�
 
 ---
 
-**Last Updated:** 2026-08-13  
-**Tested With:** Aspose.TeX for Java latest release  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-08-13  
+**परीक्षित संस्करण:** Aspose.TeX for Java latest release  
+**लेखक:** Aspose  
 
 ## संबंधित ट्यूटोरियल्स
 

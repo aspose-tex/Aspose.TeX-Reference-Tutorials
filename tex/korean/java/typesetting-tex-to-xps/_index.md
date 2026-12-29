@@ -166,9 +166,9 @@ A: 버퍼링된 `Reader`로 입력을 스트리밍하고 결과를 `ByteArrayOut
 **Q: XPS 출력(예: DPI, 색상 공간)을 커스터마이즈할 수 있나요?**  
 A: 예. 변환 전에 `RenderingOptions`를 사용해 DPI, 색상 모드 및 기타 렌더링 매개변수를 설정할 수 있습니다.
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.TeX for Java (latest release)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-09-09  
+**테스트 환경:** Aspose.TeX for Java (latest release)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

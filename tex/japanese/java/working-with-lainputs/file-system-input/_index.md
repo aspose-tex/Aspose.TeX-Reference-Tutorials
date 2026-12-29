@@ -145,6 +145,6 @@ A: 購入オプションは [こちら](https://purchase.aspose.com/buy) にあ�
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.TeX 24.11 for Java  
-**Author:** Aspose  
+**最終更新日:** 2026-02-20  
+**テスト環境:** Aspose.TeX 24.11 for Java  
+**作者:** Aspose  

@@ -183,9 +183,9 @@ A: 是的，您可以在 [Aspose.TeX 文档](https://reference.aspose.com/tex/ne
 
 ---
 
-**Last Updated:** 2026-05-15  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**最后更新：** 2026-05-15  
+**测试环境：** Aspose.TeX 24.11 for .NET  
+**作者：** Aspose
 
 ## 相关教程
 

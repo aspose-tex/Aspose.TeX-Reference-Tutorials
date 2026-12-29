@@ -86,8 +86,8 @@ A: Ja, je kunt de output‑renderer configureren om PDF/A‑1b, PDF/A‑2u en an
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.TeX for .NET (latest release)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-03-26  
+**Getest met:** Aspose.TeX for .NET (latest release)  
+**Auteur:** Aspose  
 
 ---

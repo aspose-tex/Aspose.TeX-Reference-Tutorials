@@ -126,9 +126,9 @@ Ontdek Aspose.TeX voor .NET, stel metered‑licensing moeiteloos in, en ontgrend
 
 ---
 
-**Last Updated:** 2026-08-13  
-**Tested With:** Aspose.TeX for .NET (latest version)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-08-13  
+**Getest met:** Aspose.TeX for .NET (latest version)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

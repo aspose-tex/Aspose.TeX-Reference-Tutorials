@@ -238,9 +238,9 @@ Dans ce tutoriel, nous avons couvert tout ce dont vous avez besoin pour **conver
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-05-25  
+**Testé avec :** Aspose.TeX 24.11 for .NET  
+**Auteur :** Aspose  
 
 ```csharp
 // Finalize output ZIP archive

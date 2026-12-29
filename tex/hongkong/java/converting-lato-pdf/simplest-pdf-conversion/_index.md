@@ -211,9 +211,9 @@ new TeXJob("Your Input Directory" + "hello-world.ltx", new PdfDevice(), options)
 
 ---
 
-**Last Updated:** 2026-11-05  
-**Tested With:** Aspose.TeX for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**最後更新：** 2026-11-05  
+**測試環境：** Aspose.TeX for Java 24.11 (latest at time of writing)  
+**作者：** Aspose  
 
 ## 相關教學
 

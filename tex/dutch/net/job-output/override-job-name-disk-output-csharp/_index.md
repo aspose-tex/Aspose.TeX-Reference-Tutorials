@@ -169,9 +169,9 @@ Je hebt nu een compleet, productie‑klaar patroon voor **hoe je console‑outpu
 
 ---
 
-**Last Updated:** 2026-05-20  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-05-20  
+**Getest met:** Aspose.TeX 24.11 for .NET  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

@@ -146,9 +146,9 @@ new Metered().setMeteredKey(
 
 ---
 
-**Last Updated:** 2026-09-04  
-**Tested With:** Aspose.TeX 24.0 for Java  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-09-04  
+**Δοκιμάστηκε με:** Aspose.TeX 24.0 for Java  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

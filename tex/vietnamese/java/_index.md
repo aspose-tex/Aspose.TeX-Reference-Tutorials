@@ -161,9 +161,9 @@ A: Thư viện xử lý các tệp ZIP lớn hơn 2 GB bằng chế độ stre
 **Q: Aspose.TeX có hỗ trợ giải nén các tệp cụ thể từ zip mà không cần giải nén toàn bộ không?**  
 A: Có, bạn có thể gọi `extractEntry("path/to/file.tex")` để lấy một mục duy nhất, hữu ích cho việc xử lý chọn lọc.
 
-**Last Updated:** 2026-10-25  
-**Tested With:** Aspose.TeX latest stable release (2026)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-10-25  
+**Kiểm tra với:** Aspose.TeX latest stable release (2026)  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 

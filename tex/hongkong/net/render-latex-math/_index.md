@@ -147,9 +147,9 @@ Aspose.TeX for .NET 是一套功能強大的工具，為將 LaTeX 數學渲染�
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**最後更新：** 2026-05-25  
+**測試環境：** Aspose.TeX 24.11 for .NET  
+**作者：** Aspose  
 
 ## 相關教學
 

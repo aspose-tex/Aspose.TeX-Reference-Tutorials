@@ -167,9 +167,9 @@ A: はい。API の `RenderingOptions` で変換前に DPI、カラーモード�
 
 ---
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.TeX for Java (latest release)  
-**Author:** Aspose
+**最終更新日:** 2026-09-09  
+**テスト環境:** Aspose.TeX for Java (latest release)  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

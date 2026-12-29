@@ -153,9 +153,9 @@ A: Evet—LaTeX dizesi koleksiyonunu döngüyle işleyebilir ve her birini minim
 
 ---
 
-**Last Updated:** 2026-08-08  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**Son Güncelleme:** 2026-08-08  
+**Test Edilen:** Aspose.TeX 24.11 for .NET  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

@@ -152,9 +152,9 @@ Explore advanced LaTeX to PDF conversion in Java using Aspose.TeX. Unlock powerf
 
 ---
 
-**Last Updated:** 2026-08-13  
-**Tested With:** Aspose.TeX for Java latest release  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-08-13  
+**Testad med:** Aspose.TeX for Java latest release  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

@@ -189,9 +189,9 @@ Door deze stappen te volgen weet je nu hoe je **custom LaTeX format** bestanden 
 
 ---
 
-**Last Updated:** 2026-10-04  
-**Tested With:** Aspose.TeX 24.11 for .NET (latest at time of writing)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-10-04  
+**Getest met:** Aspose.TeX 24.11 for .NET (latest at time of writing)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

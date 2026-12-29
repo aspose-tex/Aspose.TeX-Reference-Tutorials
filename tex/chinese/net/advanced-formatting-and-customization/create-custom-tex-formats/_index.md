@@ -187,9 +187,9 @@ A: 包含，输入目录中的任何 `.sty` 或 `.tex` 文件都会被编译进�
 
 ---
 
-**Last Updated:** 2026-10-04  
-**Tested With:** Aspose.TeX 24.11 for .NET (latest at time of writing)  
-**Author:** Aspose
+**最后更新：** 2026-10-04  
+**测试环境：** Aspose.TeX 24.11 for .NET (latest at time of writing)  
+**作者：** Aspose
 
 ## 相关教程
 

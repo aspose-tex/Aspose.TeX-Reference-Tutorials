@@ -231,9 +231,9 @@ Artık **TeX'i PNG'ye dönüştür**, **Java tarzı konsol girişi yönet** ve *
 
 ---
 
-**Last Updated:** 2026-11-18  
-**Tested With:** Aspose.TeX for Java 24.11  
-**Author:** Aspose
+**Son Güncelleme:** 2026-11-18  
+**Test Edilen:** Aspose.TeX for Java 24.11  
+**Yazar:** Aspose
 
 ```java
 byte[][] result = device.getResult();

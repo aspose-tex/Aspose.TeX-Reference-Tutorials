@@ -86,6 +86,6 @@ R : Oui, vous pouvez configurer le moteur de rendu de sortie pour produire PDF/A
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.TeX for .NET (latest release)  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-03-26  
+**Testé avec :** Aspose.TeX for .NET (latest release)  
+**Auteur :** Aspose

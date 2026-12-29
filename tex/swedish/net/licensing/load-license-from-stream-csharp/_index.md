@@ -157,9 +157,9 @@ Du vet nu **hur man anger licens** för Aspose.TeX från en ström med C#. Genom
 
 ---
 
-**Last Updated:** 2026-05-20  
-**Tested With:** Aspose.TeX for .NET 24.11  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-05-20  
+**Testad med:** Aspose.TeX for .NET 24.11  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

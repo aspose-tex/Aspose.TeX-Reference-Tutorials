@@ -134,9 +134,9 @@ Aspose.TeX kullanarak Java'da akış girişi, görüntü çıkışı ve terminal
 
 ---
 
-**Last Updated:** 2026-07-05  
-**Tested With:** Aspose.TeX for Java 24.11  
-**Author:** Aspose
+**Son Güncelleme:** 2026-07-05  
+**Test Edilen:** Aspose.TeX for Java 24.11  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

@@ -200,7 +200,7 @@ Herzlichen Glückwunsch! Sie haben gerade **wie man TeX** in ein XPS‑Dokument 
 
 ---
 
-**Last Updated:** 2026-09-14  
+**Zuletzt aktualisiert:** 2026-09-14  
 **Getestet mit:** Aspose.TeX für Java 24.11 (aktuell zum Zeitpunkt des Schreibens)  
 **Autor:** Aspose
 

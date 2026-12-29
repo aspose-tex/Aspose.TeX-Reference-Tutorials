@@ -188,7 +188,7 @@ Tem perguntas ou precisa de assistência? Visite o [Aspose.TeX Forum](https://fo
 
 ---
 
-**Last Updated:** 2026-07-28  
+**Última atualização:** 2026-07-28  
 **Testado com:** Aspose.TeX for Java 24.11 (latest at time of writing)  
 **Autor:** Aspose  
 

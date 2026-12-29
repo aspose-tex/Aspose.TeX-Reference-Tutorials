@@ -201,9 +201,9 @@ A: Kaufen Sie eine Lizenz direkt auf der [Aspose.TeX buying page](https://purcha
 
 ---
 
-**Last Updated:** 2026-08-18  
-**Tested With:** Aspose.TeX 24.11 for Java  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-08-18  
+**Getestet mit:** Aspose.TeX 24.11 for Java  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

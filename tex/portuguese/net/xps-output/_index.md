@@ -126,9 +126,9 @@ A: Aspose oferece licenças perpétuas e por assinatura. Entre em contato com ve
 
 ---
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**Última atualização:** 2026-06-04  
+**Testado com:** Aspose.TeX 24.11 for .NET  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 

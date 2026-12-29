@@ -143,9 +143,9 @@ A: Pod‑tutoriály uvedené výše obsahují kompletní zdrojový kód a dokume
 
 ---
 
-**Last Updated:** 2026-08-29  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-08-29  
+**Testováno s:** Aspose.TeX 24.11 for .NET  
+**Autor:** Aspose
 
 ## Související tutoriály
 

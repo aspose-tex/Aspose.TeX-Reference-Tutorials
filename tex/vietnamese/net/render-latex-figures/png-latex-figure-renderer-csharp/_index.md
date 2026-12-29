@@ -139,6 +139,6 @@ Bằng cách làm theo các bước này, bạn có thể tin cậy **kết xu�
 
 ---
 
-**Last Updated:** 2026-05-05  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-05-05  
+**Kiểm tra với:** Aspose.TeX 24.11 for .NET  
+**Tác giả:** Aspose  

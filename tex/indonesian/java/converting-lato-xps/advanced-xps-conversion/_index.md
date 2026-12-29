@@ -205,9 +205,9 @@ Anda kini memiliki contoh lengkap yang siap produksi yang menunjukkan **cara men
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.TeX 24.11 for Java  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-07-23  
+**Diuji Dengan:** Aspose.TeX 24.11 for Java  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

@@ -198,9 +198,9 @@ new TeXJob("hello-world", new PdfDevice(), options).Run();
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.TeX 24.12 for .NET  
-**Author:** Aspose  
+**Последнее обновление:** 2026-06-19  
+**Тестировано с:** Aspose.TeX 24.12 for .NET  
+**Автор:** Aspose  
 
 ---
 

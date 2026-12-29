@@ -156,9 +156,9 @@ A: Absolut. Laden Sie jedes Format nacheinander oder fügen Sie sie zu einer Mas
 
 ---
 
-**Last Updated:** 2026-10-09  
-**Tested With:** Aspose.TeX for Java 24.12  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-10-09  
+**Getestet mit:** Aspose.TeX for Java 24.12  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

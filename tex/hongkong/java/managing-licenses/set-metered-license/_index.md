@@ -142,9 +142,9 @@ A: 授權驗證僅在 JVM 啟動時執行一次，開銷不到 5 ms，對大�
 
 ---
 
-**Last Updated:** 2026-09-04  
-**Tested With:** Aspose.TeX 24.0 for Java  
-**Author:** Aspose
+**最後更新：** 2026-09-04  
+**測試環境：** Aspose.TeX 24.0 for Java  
+**作者：** Aspose
 
 ## 相關教學
 

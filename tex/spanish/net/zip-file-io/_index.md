@@ -131,9 +131,9 @@ Sigue un modelo por desarrollador o por servidor; una prueba gratuita está disp
 
 ---
 
-**Last Updated:** 2026-05-30  
-**Tested With:** Aspose.TeX for .NET (latest release)  
-**Author:** Aspose
+**Última actualización:** 2026-05-30  
+**Probado con:** Aspose.TeX for .NET (latest release)  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

@@ -192,9 +192,9 @@ A: Consulta la documentación oficial de Aspose.TeX y los proyectos de ejemplo e
 
 ---
 
-**Last Updated:** 2026-09-14  
-**Tested With:** Aspose.TeX for Java 23.12 (latest)  
-**Author:** Aspose
+**Última actualización:** 2026-09-14  
+**Probado con:** Aspose.TeX for Java 23.12 (latest)  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

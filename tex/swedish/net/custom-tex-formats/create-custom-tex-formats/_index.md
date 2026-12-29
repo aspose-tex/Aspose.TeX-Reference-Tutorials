@@ -187,7 +187,7 @@ Aspose.TeX för .NET levererar en **robust, high‑performance solution for tex 
 
 ---
 
-**Last Updated:** 2026-10-19  
+**Senast uppdaterad:** 2026-10-19  
 **Testad med:** Aspose.TeX 24.11 för .NET  
 **Författare:** Aspose
 

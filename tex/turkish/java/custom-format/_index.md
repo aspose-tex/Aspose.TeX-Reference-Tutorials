@@ -211,9 +211,9 @@ Java'da Aspose.TeX ile dizgi tutarlılığını artırın. Özel TeX formatları
 
 ---
 
-**Last Updated:** 2026-07-28  
-**Tested With:** Aspose.TeX 24.12 for Java  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-07-28  
+**Test Edilen:** Aspose.TeX 24.12 for Java  
+**Yazar:** Aspose  
 
 ## İlgili Eğitimler
 

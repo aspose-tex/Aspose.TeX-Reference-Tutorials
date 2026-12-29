@@ -186,9 +186,9 @@ Van kérdése vagy segítségre van szüksége? Látogassa meg az [Aspose.TeX F�
 
 ---
 
-**Last Updated:** 2026-07-28  
-**Tested With:** Aspose.TeX for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-07-28  
+**Tesztelve:** Aspose.TeX for Java 24.11 (latest at time of writing)  
+**Szerző:** Aspose  
 
 ## Kapcsolódó oktatóanyagok
 

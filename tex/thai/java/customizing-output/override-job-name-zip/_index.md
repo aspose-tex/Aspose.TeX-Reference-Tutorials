@@ -204,9 +204,9 @@ A: เยี่ยมชม [ฟอรั่ม Aspose.TeX](https://forum.aspose
 
 ---
 
-**Last Updated:** 2026-08-23  
-**Tested With:** Aspose.TeX for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-08-23  
+**ทดสอบด้วย:** Aspose.TeX for Java 24.11 (latest at time of writing)  
+**ผู้เขียน:** Aspose  
 
 ```java
 // Finalize the output ZIP archive

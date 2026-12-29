@@ -193,9 +193,9 @@ Artık Aspose.TeX for Java kullanarak **generate pdf from latex** işlemi için 
 
 ---
 
-**Last Updated:** 2026-11-05  
-**Tested With:** Aspose.TeX for Java 24.11  
-**Author:** Aspose
+**Son Güncelleme:** 2026-11-05  
+**Test Edilen:** Aspose.TeX for Java 24.11  
+**Yazar:** Aspose
 
 ```java
 License license = new License();

@@ -183,9 +183,9 @@ Vous avez maintenant appris comment **convertir LaTeX en SVG** en utilisant Aspo
 
 ---
 
-**Last Updated:** 2026-05-15  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-05-15  
+**Testé avec :** Aspose.TeX 24.11 for .NET  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

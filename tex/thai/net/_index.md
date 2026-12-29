@@ -121,6 +121,6 @@ A: คุณสามารถลงทะเบียนไฟล์รูป�
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.TeX for .NET 24.11  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-03-24  
+**ทดสอบด้วย:** Aspose.TeX for .NET 24.11  
+**ผู้เขียน:** Aspose

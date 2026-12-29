@@ -167,9 +167,9 @@ Seguendo i passaggi sopra, ora sai **come impostare la licenza a consumo C#** pe
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.TeX 24.10 for .NET  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-05-25  
+**Testato con:** Aspose.TeX 24.10 for .NET  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

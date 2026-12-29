@@ -200,9 +200,9 @@ A: Köp en licens direkt från [Aspose.TeX‑köpsidan](https://purchase.aspose.
 
 ---
 
-**Last Updated:** 2026-08-18  
-**Tested With:** Aspose.TeX 24.11 for Java  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-08-18  
+**Testad med:** Aspose.TeX 24.11 for Java  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

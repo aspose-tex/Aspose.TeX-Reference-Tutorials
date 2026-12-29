@@ -216,9 +216,9 @@ Je hebt nu een volledige, productie‑klare workflow om **convert LaTeX to SVG**
 
 ---
 
-**Last Updated:** 2026-08-29  
-**Tested With:** Aspose.TeX for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-08-29  
+**Getest met:** Aspose.TeX for Java 24.12 (latest at time of writing)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

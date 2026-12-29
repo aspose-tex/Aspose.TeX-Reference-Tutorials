@@ -183,9 +183,9 @@ A: Absoluut. Gebruik `Save("output.svg")` of de `SvgSaveOptions`‑klasse om de 
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.TeX for .NET (latest release)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-06-19  
+**Getest met:** Aspose.TeX for .NET (latest release)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

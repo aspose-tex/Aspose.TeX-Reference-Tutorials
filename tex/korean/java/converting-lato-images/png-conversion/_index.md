@@ -242,9 +242,9 @@ A: 예. 파일 목록을 반복하면서 각 파일에 대해 새로운 `TeXJob`
 
 ---
 
-**Last updated:** 2026-10-31  
-**Tested with:** Aspose.TeX for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-10-31  
+**테스트 환경:** Aspose.TeX for Java 24.11 (latest at time of writing)  
+**작성자:** Aspose  
 
 ## 관련 튜토리얼
 

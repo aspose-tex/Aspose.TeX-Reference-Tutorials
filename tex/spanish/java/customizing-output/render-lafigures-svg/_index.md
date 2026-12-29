@@ -170,9 +170,9 @@ A: Consulta la [Aspose.TeX documentation](https://reference.aspose.com/tex/java/
 
 ---
 
-**Last updated:** 2026-08-23  
-**Tested with:** Aspose.TeX 24.11 for Java  
-**Author:** Aspose
+**Última actualización:** 2026-08-23  
+**Probado con:** Aspose.TeX 24.11 for Java  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

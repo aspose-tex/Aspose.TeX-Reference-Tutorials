@@ -236,9 +236,9 @@ A: Да. Создайте отдельный `FormatProvider` для каждо�
 
 ---
 
-**Last Updated:** 2026-08-13  
-**Tested With:** Aspose.TeX for Java 24.10  
-**Author:** Aspose  
+**Последнее обновление:** 2026-08-13  
+**Тестировано с:** Aspose.TeX for Java 24.10  
+**Автор:** Aspose  
 
 ## Связанные руководства
 

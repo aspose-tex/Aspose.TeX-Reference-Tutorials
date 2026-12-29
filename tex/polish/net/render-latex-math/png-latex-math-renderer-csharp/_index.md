@@ -161,9 +161,9 @@ O: Odwiedź [forum Aspose.TeX](https://forum.aspose.com/c/tex/47), aby uzyskać 
 
 ---
 
-**Last Updated:** 2026-05-15  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-05-15  
+**Testowano z:** Aspose.TeX 24.11 for .NET  
+**Autor:** Aspose  
 
 ## Powiązane poradniki
 

@@ -181,9 +181,9 @@ A: .NET Core 버전의 Aspose.TeX는 크로스‑플랫폼이며, 코드 변�
 
 ---
 
-**Last Updated:** 2026-06-24  
-**Tested With:** Aspose.TeX 24.12 for .NET  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-06-24  
+**테스트 환경:** Aspose.TeX 24.12 for .NET  
+**작성자:** Aspose  
 
 ## 관련 튜토리얼
 

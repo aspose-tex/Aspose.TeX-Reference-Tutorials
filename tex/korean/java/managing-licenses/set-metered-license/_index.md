@@ -144,9 +144,9 @@ A: 라이선스 검증은 JVM 시작 시 한 번만 수행되며 5 ms 미만�
 
 ---
 
-**Last Updated:** 2026-09-04  
-**Tested With:** Aspose.TeX 24.0 for Java  
-**Author:** Aspose
+**마지막 업데이트:** 2026-09-04  
+**테스트 환경:** Aspose.TeX 24.0 for Java  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

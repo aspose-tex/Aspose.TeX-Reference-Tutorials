@@ -116,9 +116,9 @@ A: Absolutamente. Ao direcionar a saída para uma pasta específica e usar um no
 
 ---
 
-**Last Updated:** 2026-05-20  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**Última atualização:** 2026-05-20  
+**Testado com:** Aspose.TeX 24.11 for .NET  
+**Autor:** Aspose
 
 ## Tutoriais relacionados
 

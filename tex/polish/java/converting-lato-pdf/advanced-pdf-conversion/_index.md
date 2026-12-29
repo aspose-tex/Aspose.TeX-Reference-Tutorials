@@ -195,9 +195,9 @@ Masz teraz kompletny, gotowy do produkcji przepływ pracy dla **generowanie pdf 
 
 ---
 
-**Last Updated:** 2026-11-05  
-**Tested With:** Aspose.TeX for Java 24.11  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-11-05  
+**Testowano z:** Aspose.TeX for Java 24.11  
+**Autor:** Aspose
 
 ```java
 License license = new License();

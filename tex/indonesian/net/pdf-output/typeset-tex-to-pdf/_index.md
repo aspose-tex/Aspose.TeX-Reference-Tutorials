@@ -240,9 +240,9 @@ Dalam tutorial ini kami telah membahas semua yang Anda perlukan untuk **mengonve
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-05-25  
+**Diuji Dengan:** Aspose.TeX 24.11 for .NET  
+**Penulis:** Aspose  
 
 ```csharp
 // Finalize output ZIP archive

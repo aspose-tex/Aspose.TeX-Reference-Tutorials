@@ -148,6 +148,6 @@ Artık Aspose.TeX kullanarak **LaTeX'i PNG'ye dönüştürmeyi**, **LaTeX giriş
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.TeX 24.11 for Java  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-02-20  
+**Test Edilen:** Aspose.TeX 24.11 for Java  
+**Yazar:** Aspose  

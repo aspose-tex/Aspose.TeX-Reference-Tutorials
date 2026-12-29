@@ -148,6 +148,6 @@ By following the steps above, you now know how to **create XPS from TeX** using 
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.TeX 24.11 for .NET (latest at time of writing)  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-03-26  
+**Test Edilen:** Aspose.TeX 24.11 for .NET (latest at time of writing)  
+**Yazar:** Aspose  

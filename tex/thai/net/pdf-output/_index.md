@@ -178,6 +178,6 @@ PdfSaveOptions กำหนดค่าการตั้งค่าเอา�
 
 ---  
 
-**Last Updated:** 2026-05-15  
-**Tested With:** Aspose.TeX for .NET 24.12  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-05-15  
+**ทดสอบด้วย:** Aspose.TeX for .NET 24.12  
+**ผู้เขียน:** Aspose

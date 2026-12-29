@@ -212,9 +212,9 @@ Redo att utforska mer? Kolla in Aspose.TeX‑dokumentationen för avancerade äm
 
 ---
 
-**Last Updated:** 2026-11-05  
-**Tested With:** Aspose.TeX for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-11-05  
+**Testad med:** Aspose.TeX for Java 24.11 (latest at time of writing)  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

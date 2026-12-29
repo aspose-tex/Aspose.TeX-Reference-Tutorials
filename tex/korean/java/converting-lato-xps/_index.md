@@ -144,7 +144,7 @@ A: 렌더링 전에 `FontSettings` 클래스를 사용하여 사용자 정의 �
 
 ---
 
-**Last updated:** 2026-08-23  
+**마지막 업데이트:** 2026-08-23  
 **테스트 대상:** Aspose.TeX for Java (latest)  
 **작성자:** Aspose
 

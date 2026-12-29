@@ -142,9 +142,9 @@ A: Absolutamente. A classe `XpsSaveOptions` permite definir a qualidade da image
 **Q: O Aspose.TeX suporta a leitura de pacotes e arquivos de classe LaTeX?**  
 A: Sim. Quando você carrega um documento TeX, a biblioteca resolve as diretivas `\usepackage` e `\documentclass` automaticamente, desde que os arquivos necessários estejam acessíveis na mesma pasta ou ZIP.
 
-**Last Updated:** 2026-10-19  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**Última atualização:** 2026-10-19  
+**Testado com:** Aspose.TeX 24.11 for .NET  
+**Autor:** Aspose  
 
 ```csharp
 // Load a TeX file and export to XPS

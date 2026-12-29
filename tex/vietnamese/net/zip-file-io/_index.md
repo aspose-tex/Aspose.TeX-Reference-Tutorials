@@ -131,9 +131,9 @@ A: Nó theo mô hình per‑developer hoặc per‑server; bản dùng thử mi�
 
 ---
 
-**Last Updated:** 2026-05-30  
-**Tested With:** Aspose.TeX for .NET (latest release)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-05-30  
+**Kiểm tra với:** Aspose.TeX for .NET (latest release)  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

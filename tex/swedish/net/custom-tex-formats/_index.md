@@ -85,6 +85,6 @@ A: Ja, du kan konfigurera utdata‑renderaren för att producera PDF/A‑1b, PDF
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.TeX for .NET (latest release)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-03-26  
+**Testad med:** Aspose.TeX for .NET (latest release)  
+**Författare:** Aspose

@@ -176,9 +176,9 @@ You now have a complete, production‑ready pattern for **render latex to svg** 
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-05-25  
+**Δοκιμάστηκε με:** Aspose.TeX 24.11 for .NET  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

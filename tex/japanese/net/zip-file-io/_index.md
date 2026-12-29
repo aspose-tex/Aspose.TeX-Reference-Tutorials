@@ -130,9 +130,9 @@ Aspose.TeX for .NET が提供する ZIP ファイル処理の力を簡単に体�
 
 ---
 
-**Last Updated:** 2026-05-30  
-**Tested With:** Aspose.TeX for .NET (latest release)  
-**Author:** Aspose
+**最終更新日:** 2026-05-30  
+**テスト環境:** Aspose.TeX for .NET (latest release)  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

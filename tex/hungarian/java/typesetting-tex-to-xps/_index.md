@@ -165,9 +165,9 @@ Tanulja meg, hogyan tipográfia TeX-et XPS-re Java-ban az Aspose.TeX használat�
 **Q:** Testreszabhatom az XPS kimenetet (pl. DPI, színtér)?  
 **A:** Igen. Az API biztosítja a `RenderingOptions`‑t, ahol a konverzió előtt beállíthatja a DPI‑t, színmódot és egyéb renderelési paramétereket.
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.TeX for Java (latest release)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-09-09  
+**Tesztelve:** Aspose.TeX for Java (latest release)  
+**Szerző:** Aspose
 
 ## Kapcsolódó tutorialok
 

@@ -169,9 +169,9 @@ By following the steps above you now know **how to set metered license C#** for 
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.TeX 24.10 for .NET  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-05-25  
+**Testé avec :** Aspose.TeX 24.10 for .NET  
+**Auteur :** Aspose  
 
 ## Tutoriels associés
 

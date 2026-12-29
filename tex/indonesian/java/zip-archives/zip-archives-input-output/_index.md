@@ -197,9 +197,9 @@ A: Forum Aspose.TeX aktif dan dipantau oleh tim produk – kunjungi [here](https
 
 ---
 
-**Last Updated:** 2026-08-03  
-**Tested With:** Aspose.TeX for Java (latest release)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-08-03  
+**Diuji Dengan:** Aspose.TeX for Java (latest release)  
+**Penulis:** Aspose
 
 ```java
 // For further output to look fine. 

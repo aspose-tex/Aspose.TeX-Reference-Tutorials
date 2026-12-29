@@ -163,6 +163,6 @@ A: Aspose.TeX works with .NET 5, .NET 6, and later, as well as .NET Framewor
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**最終更新日:** 2026-03-24  
+**テスト環境:** Aspose.TeX 24.11 for .NET  
+**作者:** Aspose  

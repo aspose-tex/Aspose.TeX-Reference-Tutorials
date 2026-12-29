@@ -149,9 +149,9 @@ A: Absolutely. The `XpsSaveOptions` class lets you set image quality, embed font
 **Q: क्या Aspose.TeX LaTeX पैकेज और क्लास फ़ाइलों को पढ़ने का समर्थन करता है?**  
 A: Yes. When you load a TeX document, the library resolves `\usepackage` and `\documentclass` directives automatically, provided the required files are accessible in the same folder or ZIP.
 
-**Last Updated:** 2026-10-19  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-10-19  
+**परीक्षित संस्करण:** Aspose.TeX 24.11 for .NET  
+**लेखक:** Aspose  
 
 ```csharp
 // Load a TeX file and export to XPS

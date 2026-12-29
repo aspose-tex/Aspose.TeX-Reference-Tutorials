@@ -244,9 +244,9 @@ new TeXJob("Your Input Directory" + "hello-world.ltx", new ImageDevice(), option
 
 ---
 
-**Last updated:** 2026-10-31  
-**Tested with:** Aspose.TeX for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-10-31  
+**Тестировано с:** Aspose.TeX for Java 24.11 (latest at time of writing)  
+**Автор:** Aspose  
 
 ## Связанные руководства
 

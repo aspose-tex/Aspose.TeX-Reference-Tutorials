@@ -116,9 +116,9 @@ A: もちろんです。出力先を特定のフォルダーに指定し、カ�
 
 ---
 
-**Last Updated:** 2026-05-20  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**最終更新日:** 2026-05-20  
+**テスト環境:** Aspose.TeX 24.11 for .NET  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

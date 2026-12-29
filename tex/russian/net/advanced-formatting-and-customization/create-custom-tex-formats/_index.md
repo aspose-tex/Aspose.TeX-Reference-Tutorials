@@ -190,9 +190,9 @@ A: Да, любые файлы `.sty` или `.tex`, помещённые в к�
 
 ---
 
-**Last Updated:** 2026-10-04  
-**Tested With:** Aspose.TeX 24.11 for .NET (latest at time of writing)  
-**Author:** Aspose
+**Последнее обновление:** 2026-10-04  
+**Тестировано с:** Aspose.TeX 24.11 for .NET (latest at time of writing)  
+**Автор:** Aspose
 
 ## Связанные руководства
 

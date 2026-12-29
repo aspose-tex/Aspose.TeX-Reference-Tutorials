@@ -150,9 +150,9 @@ A: 上記のサブチュートリアルには完全なソースコードが含�
 
 ---
 
-**Last Updated:** 2026-08-29  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**最終更新日:** 2026-08-29  
+**テスト環境:** Aspose.TeX 24.11 for .NET  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

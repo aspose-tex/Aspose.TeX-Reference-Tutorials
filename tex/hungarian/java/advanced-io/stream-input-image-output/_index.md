@@ -231,9 +231,9 @@ Most már van egy teljes, vég‑től‑végig példád arra, hogyan **convert T
 
 ---
 
-**Last Updated:** 2026-11-18  
-**Tested With:** Aspose.TeX for Java 24.11  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-11-18  
+**Tesztelve:** Aspose.TeX for Java 24.11  
+**Szerző:** Aspose
 
 ```java
 byte[][] result = device.getResult();

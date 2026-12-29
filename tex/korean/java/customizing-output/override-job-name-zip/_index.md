@@ -202,9 +202,9 @@ A: 커뮤니티 지원 및 공식 지원을 위해 [Aspose.TeX 포럼](https://f
 
 ---
 
-**Last Updated:** 2026-08-23  
-**Tested With:** Aspose.TeX for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-08-23  
+**테스트 환경:** Aspose.TeX for Java 24.11 (latest at time of writing)  
+**작성자:** Aspose  
 
 ```java
 // Finalize the output ZIP archive

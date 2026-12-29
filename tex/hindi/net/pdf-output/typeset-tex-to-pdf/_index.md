@@ -224,9 +224,9 @@ A5: आप [इस लिंक](https://purchase.aspose.com/temporary-license/)
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-05-25  
+**परीक्षित संस्करण:** Aspose.TeX 24.11 for .NET  
+**लेखक:** Aspose  
 
 ```csharp
 // Finalize output ZIP archive

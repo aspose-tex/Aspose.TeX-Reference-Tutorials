@@ -195,9 +195,9 @@ Du har nu ett komplett, produktionsklart arbetsflöde för **generate pdf from l
 
 ---
 
-**Last Updated:** 2026-11-05  
-**Tested With:** Aspose.TeX for Java 24.11  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-11-05  
+**Testad med:** Aspose.TeX for Java 24.11  
+**Författare:** Aspose
 
 ```java
 License license = new License();

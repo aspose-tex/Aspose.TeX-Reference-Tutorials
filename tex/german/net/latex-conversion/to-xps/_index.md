@@ -258,9 +258,9 @@ Durch das Befolgen dieser Schritte haben Sie nun einen vollständigen, produktio
 
 ---
 
-**Last Updated:** 2026-05-20  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-05-20  
+**Getestet mit:** Aspose.TeX 24.11 for .NET  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

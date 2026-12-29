@@ -85,8 +85,8 @@ A: Ano, můžete nakonfigurovat výstupní renderér tak, aby vytvářel PDF/A�
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.TeX for .NET (latest release)  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-03-26  
+**Testováno s:** Aspose.TeX for .NET (latest release)  
+**Autor:** Aspose  
 
 ---

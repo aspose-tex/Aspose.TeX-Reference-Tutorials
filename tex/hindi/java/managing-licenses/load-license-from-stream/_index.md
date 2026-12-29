@@ -173,9 +173,9 @@ A12: लाइसेंस फ़ाइलें आमतौर पर छो�
 
 ---
 
-**Last Updated:** 2026-07-28  
-**Tested With:** Aspose.TeX for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-07-28  
+**परीक्षित संस्करण:** Aspose.TeX for Java 24.11 (latest at time of writing)  
+**लेखक:** Aspose  
 
 ## संबंधित ट्यूटोरियल
 

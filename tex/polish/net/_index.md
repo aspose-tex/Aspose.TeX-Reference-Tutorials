@@ -135,6 +135,6 @@ A: Możesz zarejestrować własne pliki formatów lub dodatkowe pakiety poprzez 
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.TeX for .NET 24.11  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-03-24  
+**Testowano z:** Aspose.TeX for .NET 24.11  
+**Autor:** Aspose

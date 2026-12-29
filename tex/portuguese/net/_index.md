@@ -122,6 +122,6 @@ Desbloqueie o potencial do Aspose.TeX para .NET com nossos tutoriais de Entrada 
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.TeX for .NET 24.11  
-**Author:** Aspose
+**Última atualização:** 2026-03-24  
+**Testado com:** Aspose.TeX for .NET 24.11  
+**Autor:** Aspose

@@ -166,9 +166,9 @@ Nyní jste viděli, jak **vykreslit latex do obrázku** pomocí Aspose.TeX pro C
 
 ---
 
-**Last Updated:** 2026-10-19  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-10-19  
+**Testováno s:** Aspose.TeX 24.11 for .NET  
+**Autor:** Aspose
 
 ## Související tutoriály
 

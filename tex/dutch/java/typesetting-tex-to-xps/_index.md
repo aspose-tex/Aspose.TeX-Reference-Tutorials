@@ -166,9 +166,9 @@ A: Ja. De API biedt `RenderingOptions` waar je DPI, kleermodus en andere renderâ
 
 ---
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.TeX for Java (latest release)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-09-09  
+**Getest met:** Aspose.TeX for Java (latest release)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

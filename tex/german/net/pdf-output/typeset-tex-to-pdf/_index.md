@@ -240,9 +240,9 @@ In this tutorial we’ve covered everything you need to **convert TeX to PDF** i
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-05-25  
+**Getestet mit:** Aspose.TeX 24.11 for .NET  
+**Autor:** Aspose  
 
 ```csharp
 // Finalize output ZIP archive

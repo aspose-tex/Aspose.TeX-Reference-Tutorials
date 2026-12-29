@@ -156,9 +156,9 @@ Erfahren Sie, wie Sie LaTeX‑Mathe‑Formeln in .NET mit Aspose.TeX als SVG ren
 
 ---
 
-**Last Updated:** 2026-08-08  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-08-08  
+**Getestet mit:** Aspose.TeX 24.11 for .NET  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

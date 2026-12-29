@@ -142,9 +142,9 @@ A: `SetLicense` 호출 후 평가 워터마크가 사라집니다. 최신 버전
 
 ---
 
-**Last Updated:** 2026-08-08  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**마지막 업데이트:** 2026-08-08  
+**테스트 환경:** Aspose.TeX 24.11 for .NET  
+**작성자:** Aspose
 
 ```csharp
 // Set license.

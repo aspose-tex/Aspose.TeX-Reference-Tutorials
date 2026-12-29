@@ -156,9 +156,9 @@ Du har nu bemästrat **java license management** för Aspose.TeX: initierat `Lic
 
 ---
 
-**Last Updated:** 2026-09-04  
-**Tested With:** Aspose.TeX for Java 24.12 (latest)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-09-04  
+**Testad med:** Aspose.TeX for Java 24.12 (latest)  
+**Författare:** Aspose  
 
 ---
 

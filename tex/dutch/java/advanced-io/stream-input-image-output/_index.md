@@ -231,9 +231,9 @@ Je hebt nu een compleet, end‑to‑end voorbeeld van hoe je **TeX naar PNG** ku
 
 ---
 
-**Last Updated:** 2026-11-18  
-**Tested With:** Aspose.TeX for Java 24.11  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-11-18  
+**Getest met:** Aspose.TeX for Java 24.11  
+**Auteur:** Aspose
 
 ```java
 byte[][] result = device.getResult();

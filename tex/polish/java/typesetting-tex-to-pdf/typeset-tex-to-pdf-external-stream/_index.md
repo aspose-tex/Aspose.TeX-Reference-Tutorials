@@ -191,9 +191,9 @@ Congratulations! You've successfully performed **java tex to pdf** conversion us
 
 ---
 
-**Last Updated:** 2026-08-03  
-**Tested With:** Aspose.TeX for Java 24.11  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-08-03  
+**Testowano z:** Aspose.TeX for Java 24.11  
+**Autor:** Aspose
 
 ## Powiązane tutoriale
 

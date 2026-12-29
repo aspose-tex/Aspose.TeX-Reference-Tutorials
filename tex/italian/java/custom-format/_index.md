@@ -213,9 +213,9 @@ Rafforza la coerenza della composizione tipografica in Java con Aspose.TeX. Crea
 
 ---
 
-**Last Updated:** 2026-07-28  
-**Tested With:** Aspose.TeX 24.12 for Java  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-07-28  
+**Testato con:** Aspose.TeX 24.12 for Java  
+**Autore:** Aspose  
 
 ## Tutorial Correlati
 

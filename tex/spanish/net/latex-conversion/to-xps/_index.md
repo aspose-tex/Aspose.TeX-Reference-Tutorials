@@ -257,9 +257,9 @@ Al seguir estos pasos, ahora tienes un flujo de trabajo completo y listo para pr
 
 ---
 
-**Last Updated:** 2026-05-20  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**Última actualización:** 2026-05-20  
+**Probado con:** Aspose.TeX 24.11 for .NET  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

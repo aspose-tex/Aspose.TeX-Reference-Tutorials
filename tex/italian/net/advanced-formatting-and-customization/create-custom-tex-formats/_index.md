@@ -189,9 +189,9 @@ Seguendo questi passaggi ora sai come **creare un formato LaTeX personalizzato**
 
 ---
 
-**Last Updated:** 2026-10-04  
-**Tested With:** Aspose.TeX 24.11 for .NET (latest at time of writing)  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-10-04  
+**Testato con:** Aspose.TeX 24.11 for .NET (latest at time of writing)  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

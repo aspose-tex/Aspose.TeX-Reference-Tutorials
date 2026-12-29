@@ -132,9 +132,9 @@ Tìm hiểu đầu vào dạng stream, đầu ra hình ảnh và đầu vào t�
 
 ---
 
-**Last Updated:** 2026-07-05  
-**Tested With:** Aspose.TeX for Java 24.11  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-07-05  
+**Kiểm tra với:** Aspose.TeX for Java 24.11  
+**Tác giả:** Aspose
 
 ## Các Hướng Dẫn Liên Quan
 

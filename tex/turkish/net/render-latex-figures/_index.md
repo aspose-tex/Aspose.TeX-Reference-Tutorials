@@ -143,9 +143,9 @@ C: Kütüphane tipik akademik denklemleri rahatça işler; çok büyük belgeler
 **S: C# latex renderı için daha fazla örnek nerede bulabilirim?**  
 C: Yukarıda bağlantılı alt‑eğitimler tam kaynak kodunu içerir ve Aspose.TeX dokümantasyonu gelişmiş senaryolar için ek kod parçacıkları sunar.
 
-**Last Updated:** 2026-08-29  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**Son Güncelleme:** 2026-08-29  
+**Test Edilen:** Aspose.TeX 24.11 for .NET  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

@@ -240,9 +240,9 @@ Trong hướng dẫn này, chúng tôi đã trình bày mọi thứ bạn cần 
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-05-25  
+**Kiểm tra với:** Aspose.TeX 24.11 for .NET  
+**Tác giả:** Aspose  
 
 ```csharp
 // Finalize output ZIP archive

@@ -125,9 +125,9 @@ Explore o Aspose.TeX para .NET, configure o licenciamento por medição sem esfo
 
 ---
 
-**Last Updated:** 2026-08-13  
-**Tested With:** Aspose.TeX for .NET (latest version)  
-**Author:** Aspose
+**Última atualização:** 2026-08-13  
+**Testado com:** Aspose.TeX for .NET (latest version)  
+**Autor:** Aspose
 
 ## Tutoriais relacionados
 

@@ -126,9 +126,9 @@ Explorez Aspose.TeX pour .NET, configurez facilement la licence à la consommati
 
 ---
 
-**Last Updated:** 2026-08-13  
-**Tested With:** Aspose.TeX for .NET (latest version)  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-08-13  
+**Testé avec :** Aspose.TeX for .NET (latest version)  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

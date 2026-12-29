@@ -196,9 +196,9 @@ A: Aspose पोर्टल से 30‑दिन का मूल्यां�
 **Q: समुदाय समर्थन कहाँ मिल सकता है?**  
 A: Aspose.TeX फ़ोरम सक्रिय है और उत्पाद टीम द्वारा मॉनिटर किया जाता है – इसे देखें [here](https://forum.aspose.com/c/tex/47)।
 
-**Last Updated:** 2026-08-03  
-**Tested With:** Aspose.TeX for Java (latest release)  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-08-03  
+**परीक्षित संस्करण:** Aspose.TeX for Java (latest release)  
+**लेखक:** Aspose
 
 ```java
 // For further output to look fine. 

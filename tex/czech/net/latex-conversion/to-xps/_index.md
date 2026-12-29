@@ -258,9 +258,9 @@ Po absolvování těchto kroků máte nyní kompletní, připravený workflow pr
 
 ---
 
-**Last Updated:** 2026-05-20  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-05-20  
+**Testováno s:** Aspose.TeX 24.11 for .NET  
+**Autor:** Aspose
 
 ## Související tutoriály
 

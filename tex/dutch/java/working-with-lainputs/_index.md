@@ -167,9 +167,9 @@ A: Absoluut. Gebruik de `save(OutputStream)`‑methode om de PDF naar een HTTP�
 **V: Welke Java‑versies worden ondersteund?**  
 A: Aspose.TeX ondersteunt Java 8 en later, inclusief Java 11, 17, en nieuwere LTS‑releases.
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.TeX latest release (2026)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-09-09  
+**Getest met:** Aspose.TeX latest release (2026)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

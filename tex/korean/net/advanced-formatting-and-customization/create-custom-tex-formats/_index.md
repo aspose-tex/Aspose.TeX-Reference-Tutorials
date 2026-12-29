@@ -188,7 +188,7 @@ A: 예, 입력 디렉터리에 배치된 모든 `.sty` 또는 `.tex` 파일이 �
 
 ---
 
-**Last Updated:** 2026-10-04  
+**마지막 업데이트:** 2026-10-04  
 **테스트 환경:** Aspose.TeX 24.11 for .NET (latest at time of writing)  
 **작성자:** Aspose
 

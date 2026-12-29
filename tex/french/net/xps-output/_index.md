@@ -126,9 +126,9 @@ R : Aspose propose des licences perpétuelles et d'abonnement. Contactez le serv
 
 ---
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-06-04  
+**Testé avec :** Aspose.TeX 24.11 for .NET  
+**Auteur :** Aspose  
 
 ## Tutoriels associés
 

@@ -165,9 +165,9 @@ Agora você viu como **renderizar LaTeX para imagem** usando Aspose.TeX para C#.
 
 ---
 
-**Last Updated:** 2026-10-19  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**Última atualização:** 2026-10-19  
+**Testado com:** Aspose.TeX 24.11 for .NET  
+**Autor:** Aspose
 
 ## Tutoriais relacionados
 

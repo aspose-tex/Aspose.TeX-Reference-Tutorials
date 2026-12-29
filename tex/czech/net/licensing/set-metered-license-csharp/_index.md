@@ -169,9 +169,9 @@ Postupem podle výše uvedených kroků nyní víte, **jak nastavit měřenou li
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.TeX 24.10 for .NET  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-05-25  
+**Testováno s:** Aspose.TeX 24.10 for .NET  
+**Autor:** Aspose  
 
 ## Související tutoriály
 

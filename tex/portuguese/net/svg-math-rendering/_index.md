@@ -156,9 +156,9 @@ Aprenda a renderizar equações matemáticas LaTeX como SVG em .NET usando Aspos
 
 ---
 
-**Last Updated:** 2026-08-08  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**Última atualização:** 2026-08-08  
+**Testado com:** Aspose.TeX 24.11 for .NET  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

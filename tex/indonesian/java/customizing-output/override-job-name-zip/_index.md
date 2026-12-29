@@ -206,9 +206,9 @@ Anda kini telah melihat cara **membuat dokumen PDF dari TeX**, mengganti nama pe
 
 ---
 
-**Last Updated:** 2026-08-23  
-**Tested With:** Aspose.TeX for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-08-23  
+**Diuji Dengan:** Aspose.TeX for Java 24.11 (latest at time of writing)  
+**Penulis:** Aspose  
 
 ```java
 // Finalize the output ZIP archive

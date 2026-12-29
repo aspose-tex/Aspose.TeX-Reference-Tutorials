@@ -139,6 +139,6 @@ Bu adımları izleyerek **LaTeX'i PNG'ye dönüştürebilir** ve **LaTeX'ten PNG
 
 ---
 
-**Last Updated:** 2026-05-05  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-05-05  
+**Test Edilen:** Aspose.TeX 24.11 for .NET  
+**Yazar:** Aspose  

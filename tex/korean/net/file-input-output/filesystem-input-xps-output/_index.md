@@ -148,6 +148,6 @@ A5: Aspose.TeX GitHub 저장소에서 샘플 프로젝트와 코드 스니펫을
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.TeX 24.11 for .NET (latest at time of writing)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-03-26  
+**테스트 환경:** Aspose.TeX 24.11 for .NET (latest at time of writing)  
+**작성자:** Aspose  

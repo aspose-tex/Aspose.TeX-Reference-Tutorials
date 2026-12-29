@@ -147,6 +147,6 @@ A5: 请浏览 Aspose.TeX 的 GitHub 仓库，获取示例项目和代码片段�
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.TeX 24.11 for .NET (latest at time of writing)  
-**Author:** Aspose  
+**最后更新：** 2026-03-26  
+**测试环境：** Aspose.TeX 24.11 for .NET (latest at time of writing)  
+**作者：** Aspose  

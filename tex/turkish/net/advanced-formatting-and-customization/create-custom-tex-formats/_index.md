@@ -189,7 +189,7 @@ Bu adımları izleyerek Aspose.TeX for .NET ile **create custom LaTeX format** d
 
 ---
 
-**Last Updated:** 2026-10-04  
+**Son Güncelleme:** 2026-10-04  
 **Test Edilen:** Aspose.TeX 24.11 for .NET (latest at time of writing)  
 **Yazar:** Aspose
 

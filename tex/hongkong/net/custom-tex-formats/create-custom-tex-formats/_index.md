@@ -185,9 +185,9 @@ Aspose.TeX for .NET 提供 **穩健且高效能的 tex 文件生成解決方案*
 
 ---
 
-**Last Updated:** 2026-10-19  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**最後更新：** 2026-10-19  
+**測試環境：** Aspose.TeX 24.11 for .NET  
+**作者：** Aspose
 
 ## 相關教學
 

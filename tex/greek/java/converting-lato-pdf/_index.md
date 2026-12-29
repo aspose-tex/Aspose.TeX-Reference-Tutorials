@@ -153,9 +153,9 @@ A: Δεν υπάρχει άμεσα στο Aspose.TeX, αλλά μπορείτε
 
 ---
 
-**Last Updated:** 2026-08-13  
-**Tested With:** Aspose.TeX for Java latest release  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-08-13  
+**Δοκιμάστηκε με:** Aspose.TeX for Java latest release  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά Μαθήματα
 

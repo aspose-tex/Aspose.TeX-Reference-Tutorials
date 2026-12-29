@@ -176,9 +176,9 @@ Most már rendelkezik egy teljes, termelés‑kész mintával a **latex renderel
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-05-25  
+**Tesztelve:** Aspose.TeX 24.11 for .NET  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

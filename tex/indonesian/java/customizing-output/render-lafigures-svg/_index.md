@@ -170,9 +170,9 @@ A: Lihat [Aspose.TeX documentation](https://reference.aspose.com/tex/java/) untu
 
 ---
 
-**Last updated:** 2026-08-23  
-**Tested with:** Aspose.TeX 24.11 for Java  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-08-23  
+**Diuji Dengan:** Aspose.TeX 24.11 for Java  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

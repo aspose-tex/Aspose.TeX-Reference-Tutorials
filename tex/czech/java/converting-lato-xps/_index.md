@@ -143,9 +143,9 @@ A: Absolutely. Replace `SaveFormat.XPS` with `SaveFormat.PDF` in the `save` call
 **Q: What if I need to change the default font family?**  
 A: Use the `FontSettings` class to specify a custom font collection before rendering.
 
-**Last updated:** 2026-08-23  
-**Tested with:** Aspose.TeX for Java (latest)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-08-23  
+**Testováno s:** Aspose.TeX for Java (latest)  
+**Autor:** Aspose
 
 ## Související tutoriály
 

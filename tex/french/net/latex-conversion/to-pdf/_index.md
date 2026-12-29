@@ -115,6 +115,6 @@ R5 : Oui, obtenez une licence temporaire [here](https://purchase.aspose.com/te
 
 ---
 
-**Last Updated:** 2026-05-05  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-05-05  
+**Testé avec :** Aspose.TeX 24.11 for .NET  
+**Auteur :** Aspose  

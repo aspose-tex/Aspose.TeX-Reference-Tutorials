@@ -195,9 +195,9 @@ Je hebt nu een volledige, productie‑klare workflow voor **generate pdf from la
 
 ---
 
-**Last Updated:** 2026-11-05  
-**Tested With:** Aspose.TeX for Java 24.11  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-11-05  
+**Getest met:** Aspose.TeX for Java 24.11  
+**Auteur:** Aspose
 
 ```java
 License license = new License();

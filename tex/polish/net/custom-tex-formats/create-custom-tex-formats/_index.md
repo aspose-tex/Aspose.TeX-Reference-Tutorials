@@ -188,9 +188,9 @@ Aspose.TeX for .NET zapewnia **solidne, wysokowydajne rozwiązanie do generowani
 
 ---
 
-**Last Updated:** 2026-10-19  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-10-19  
+**Testowano z:** Aspose.TeX 24.11 for .NET  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

@@ -182,9 +182,9 @@ A: The .NET Core version of Aspose.TeX is cross‑platform and works on Linux 
 
 ---
 
-**Last Updated:** 2026-06-24  
-**Tested With:** Aspose.TeX 24.12 for .NET  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-06-24  
+**Getest met:** Aspose.TeX 24.12 for .NET  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

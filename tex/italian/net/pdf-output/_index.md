@@ -178,6 +178,6 @@ R: Sì, imposta l'opzione `EmbedFonts` in `PdfSaveOptions` per incorporare tutti
 
 ---  
 
-**Last Updated:** 2026-05-15  
-**Tested With:** Aspose.TeX for .NET 24.12  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-05-15  
+**Testato con:** Aspose.TeX for .NET 24.12  
+**Autore:** Aspose

@@ -195,9 +195,9 @@ A: Временные лицензии предоставляются по за�
 
 ---
 
-**Last Updated:** 2026-11-05  
-**Tested With:** Aspose.TeX for Java 24.11  
-**Author:** Aspose
+**Последнее обновление:** 2026-11-05  
+**Тестировано с:** Aspose.TeX for Java 24.11  
+**Автор:** Aspose
 
 ```java
 License license = new License();

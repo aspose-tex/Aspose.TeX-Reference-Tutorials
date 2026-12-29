@@ -157,9 +157,9 @@ A9: После вызова `SetLicense` выполните функцию, от
 
 ---
 
-**Last Updated:** 2026-05-20  
-**Tested With:** Aspose.TeX for .NET 24.11  
-**Author:** Aspose
+**Последнее обновление:** 2026-05-20  
+**Тестировано с:** Aspose.TeX for .NET 24.11  
+**Автор:** Aspose
 
 ## Связанные руководства
 

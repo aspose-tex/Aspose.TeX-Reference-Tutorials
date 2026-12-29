@@ -191,9 +191,9 @@ Postępując zgodnie z tymi krokami, teraz wiesz, jak **tworzyć niestandardowe 
 
 ---
 
-**Last Updated:** 2026-10-04  
-**Tested With:** Aspose.TeX 24.11 for .NET (latest at time of writing)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-10-04  
+**Testowano z:** Aspose.TeX 24.11 for .NET (latest at time of writing)  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

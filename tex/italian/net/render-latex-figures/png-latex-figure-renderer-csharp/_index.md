@@ -138,6 +138,6 @@ Seguendo questi passaggi potrai renderizzare in modo affidabile **LaTeX in PNG**
 
 ---
 
-**Last Updated:** 2026-05-05  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-05-05  
+**Testato con:** Aspose.TeX 24.11 for .NET  
+**Autore:** Aspose  

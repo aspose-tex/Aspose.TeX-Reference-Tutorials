@@ -164,6 +164,6 @@ J: Aspose.TeX bekerja dengan .NET 5, .NET 6, dan yang lebih baru, serta .NET
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-03-24  
+**Diuji Dengan:** Aspose.TeX 24.11 for .NET  
+**Penulis:** Aspose  

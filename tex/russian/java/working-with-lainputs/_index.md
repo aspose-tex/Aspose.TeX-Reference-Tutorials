@@ -169,9 +169,9 @@ Discover a seamless guide to process LaTeX files from zip archives in Java using
 
 ---
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.TeX latest release (2026)  
-**Author:** Aspose
+**Последнее обновление:** 2026-09-09  
+**Тестировано с:** Aspose.TeX latest release (2026)  
+**Автор:** Aspose
 
 ## Связанные руководства
 

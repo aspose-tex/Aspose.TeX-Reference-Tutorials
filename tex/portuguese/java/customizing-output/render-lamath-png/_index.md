@@ -175,9 +175,9 @@ Você aprendeu **como renderizar LaTeX** e **converter LaTeX em PNG** em Java us
 
 ---
 
-**Last Updated:** 2026-08-29  
-**Tested With:** Aspose.TeX 24.11 for Java  
-**Author:** Aspose
+**Última atualização:** 2026-08-29  
+**Testado com:** Aspose.TeX 24.11 for Java  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

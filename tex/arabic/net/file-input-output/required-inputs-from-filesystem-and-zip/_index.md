@@ -211,9 +211,9 @@ new TeXJob(Path.Combine("Your Input Directory", "required-input-fs.tex"), new Im
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**آخر تحديث:** 2026-05-25  
+**تم الاختبار مع:** Aspose.TeX 24.11 for .NET  
+**المؤلف:** Aspose  
 
 ## دروس ذات صلة
 

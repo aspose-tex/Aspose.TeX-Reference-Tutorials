@@ -85,6 +85,6 @@ A: Ya, Anda dapat mengonfigurasi renderer output untuk menghasilkan PDF/A‑1b, 
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.TeX for .NET (latest release)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-03-26  
+**Diuji Dengan:** Aspose.TeX for .NET (latest release)  
+**Penulis:** Aspose

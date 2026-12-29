@@ -199,7 +199,7 @@ A: Az Aspose.TeX fórum aktív és a termékcsapat figyeli – látogassa meg [i
 
 ---
 
-**Last Updated:** 2026-08-03  
+**Utoljára frissítve:** 2026-08-03  
 **Tesztelve:** Aspose.TeX for Java (legújabb kiadás)  
 **Szerző:** Aspose
 

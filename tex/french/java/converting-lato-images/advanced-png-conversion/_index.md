@@ -241,9 +241,9 @@ Aspose.TeX pour Java permet aux développeurs Java de **convertir LaTeX en PNG**
 
 ---
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.TeX for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-09-09  
+**Testé avec :** Aspose.TeX for Java 24.11 (latest at time of writing)  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

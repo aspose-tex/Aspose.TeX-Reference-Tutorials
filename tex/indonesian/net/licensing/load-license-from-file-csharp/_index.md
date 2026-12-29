@@ -144,9 +144,9 @@ A: Setelah memanggil `SetLicense`, watermark evaluasi menghilang. Pada versi ter
 
 ---
 
-**Last Updated:** 2026-08-08  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-08-08  
+**Diuji Dengan:** Aspose.TeX 24.11 for .NET  
+**Penulis:** Aspose
 
 ```csharp
 // Set license.

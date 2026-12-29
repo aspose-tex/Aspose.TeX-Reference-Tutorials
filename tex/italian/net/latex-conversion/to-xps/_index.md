@@ -258,9 +258,9 @@ Seguendo questi passaggi, ora disponi di un flusso di lavoro completo e pronto p
 
 ---
 
-**Last Updated:** 2026-05-20  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-05-20  
+**Testato con:** Aspose.TeX 24.11 for .NET  
+**Autore:** Aspose
 
 ## Tutorial Correlati
 

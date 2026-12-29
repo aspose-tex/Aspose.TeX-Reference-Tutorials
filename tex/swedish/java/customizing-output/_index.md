@@ -157,9 +157,9 @@ Lär dig hur du renderar LaTeX‑matematiska ekvationer till SVG i Java med Aspo
 
 ---
 
-**Last Updated:** 2026-08-18  
-**Tested With:** Aspose.TeX for Java 24.11  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-08-18  
+**Testad med:** Aspose.TeX for Java 24.11  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

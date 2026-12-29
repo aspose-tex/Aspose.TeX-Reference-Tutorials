@@ -141,9 +141,9 @@ O: Dwa powyższe linki do samouczków zawierają pełne przykłady kodu, które 
 
 ---
 
-**Last Updated:** 2026-09-24  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-09-24  
+**Testowano z:** Aspose.TeX 24.11 for .NET  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

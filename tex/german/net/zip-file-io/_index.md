@@ -131,9 +131,9 @@ A: Es folgt einem pro‑Entwickler‑ oder pro‑Server‑Modell; eine kostenlos
 
 ---
 
-**Last Updated:** 2026-05-30  
-**Tested With:** Aspose.TeX for .NET (latest release)  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-05-30  
+**Getestet mit:** Aspose.TeX for .NET (latest release)  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

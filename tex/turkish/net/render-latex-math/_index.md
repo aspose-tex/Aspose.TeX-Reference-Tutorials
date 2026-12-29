@@ -148,9 +148,9 @@ Artık Aspose.TeX'i C# içinde kullanarak **LaTeX'i görsele nasıl dönüştür
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-05-25  
+**Test Edilen:** Aspose.TeX 24.11 for .NET  
+**Yazar:** Aspose  
 
 ## İlgili Eğitimler
 

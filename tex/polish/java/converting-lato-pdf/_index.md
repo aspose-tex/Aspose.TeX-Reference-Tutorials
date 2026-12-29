@@ -151,9 +151,9 @@ Poznaj zaawansowane opcje konwersji LaTeX do PDF w Javie przy użyciu Aspose.TeX
 
 ---
 
-**Last Updated:** 2026-08-13  
-**Tested With:** Aspose.TeX for Java latest release  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-08-13  
+**Testowano z:** Aspose.TeX for Java latest release  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 

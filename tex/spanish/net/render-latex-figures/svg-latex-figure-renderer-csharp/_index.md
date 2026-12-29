@@ -176,9 +176,9 @@ Ahora dispones de un patrón completo y listo para producción para **render lat
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**Última actualización:** 2026-05-25  
+**Probado con:** Aspose.TeX 24.11 for .NET  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

@@ -172,9 +172,9 @@ A5: للشراء، زر صفحة الشراء [هنا](https://purchase.aspose.c
 
 ---
 
-**Last Updated:** 2026-07-05  
-**Tested With:** Aspose.TeX for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**آخر تحديث:** 2026-07-05  
+**تم الاختبار مع:** Aspose.TeX for Java 24.12 (latest at time of writing)  
+**المؤلف:** Aspose
 
 ## الدروس ذات الصلة
 

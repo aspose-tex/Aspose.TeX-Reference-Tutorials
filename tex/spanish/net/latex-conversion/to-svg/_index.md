@@ -197,9 +197,9 @@ Siguiendo estos pasos puedes **convertir latex a svg** de forma rápida y fiable
 
 ---
 
-**Last Updated:** 2026-08-03  
-**Tested With:** Aspose.TeX 24.12 for .NET  
-**Author:** Aspose  
+**Última actualización:** 2026-08-03  
+**Probado con:** Aspose.TeX 24.12 for .NET  
+**Autor:** Aspose  
 
 ---
 

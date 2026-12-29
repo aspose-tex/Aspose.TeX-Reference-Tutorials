@@ -199,9 +199,9 @@ A lépések követésével **latex svg‑re konvertálása** gyorsan és megbíz
 
 ---
 
-**Last Updated:** 2026-08-03  
-**Tested With:** Aspose.TeX 24.12 for .NET  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-08-03  
+**Tesztelve:** Aspose.TeX 24.12 for .NET  
+**Szerző:** Aspose  
 
 ---
 

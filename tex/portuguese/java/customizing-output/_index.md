@@ -157,9 +157,9 @@ Aprenda a renderizar equações matemáticas LaTeX para SVG em Java usando o Asp
 
 ---
 
-**Last Updated:** 2026-08-18  
-**Tested With:** Aspose.TeX for Java 24.11  
-**Author:** Aspose
+**Última atualização:** 2026-08-18  
+**Testado com:** Aspose.TeX for Java 24.11  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

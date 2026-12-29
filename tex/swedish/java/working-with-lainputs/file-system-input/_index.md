@@ -147,6 +147,6 @@ Du har nu lärt dig hur du **konverterar LaTeX till PNG** med Aspose.TeX, hur du
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.TeX 24.11 for Java  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-02-20  
+**Testad med:** Aspose.TeX 24.11 for Java  
+**Författare:** Aspose  

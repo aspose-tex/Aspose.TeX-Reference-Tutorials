@@ -126,9 +126,9 @@ O: Aspose oferuje licencje wieczyste i subskrypcyjne. Skontaktuj się z działem
 
 ---
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-06-04  
+**Testowano z:** Aspose.TeX 24.11 for .NET  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 

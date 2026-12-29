@@ -188,9 +188,9 @@ A: โดยการใช้วัตถุ `OutputStream`, คุณสาม
 
 ---
 
-**Last Updated:** 2026-08-03  
-**Tested With:** Aspose.TeX for Java 24.11  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-08-03  
+**ทดสอบด้วย:** Aspose.TeX for Java 24.11  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

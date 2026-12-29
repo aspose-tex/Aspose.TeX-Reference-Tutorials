@@ -145,6 +145,6 @@ Postępując zgodnie z powyższymi krokami, teraz wiesz, jak **utworzyć XPS z T
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.TeX 24.11 for .NET (latest at time of writing)  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-03-26  
+**Testowano z:** Aspose.TeX 24.11 for .NET (latest at time of writing)  
+**Autor:** Aspose  

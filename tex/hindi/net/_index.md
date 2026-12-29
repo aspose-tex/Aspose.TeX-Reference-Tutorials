@@ -121,6 +121,6 @@ A: रेंडरिंग से पहले `TeXEngine` कॉन्फ़�
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.TeX for .NET 24.11  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-03-24  
+**परीक्षित संस्करण:** Aspose.TeX for .NET 24.11  
+**लेखक:** Aspose

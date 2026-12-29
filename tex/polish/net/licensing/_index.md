@@ -123,9 +123,9 @@ Poznaj Aspose.TeX dla .NET, skonfiguruj licencjonowanie metrowe bez wysiłku i o
 **Q:** *Czy mogę załadować licencję z zasobu osadzonego?*  
 **A:** Tak. Pobierz strumień zasobu i przekaż go do ładowarki licencji tak jak każdy inny `Stream`.
 
-**Last Updated:** 2026-08-13  
-**Tested With:** Aspose.TeX for .NET (latest version)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-08-13  
+**Testowano z:** Aspose.TeX for .NET (latest version)  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

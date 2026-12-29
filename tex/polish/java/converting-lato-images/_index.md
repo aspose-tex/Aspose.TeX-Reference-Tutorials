@@ -222,9 +222,9 @@ A: Ponownie używaj jednej instancji `PngExportOptions`, zwiększ stertę JVM w 
 
 ---
 
-**Last Updated:** 2026-10-31  
-**Tested With:** Aspose.TeX for Java 24.11 (latest)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-10-31  
+**Testowano z:** Aspose.TeX for Java 24.11 (latest)  
+**Autor:** Aspose
 
 ## Powiązane tutoriale
 

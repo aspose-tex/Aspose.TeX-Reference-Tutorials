@@ -242,9 +242,9 @@ Anda kini memiliki alur kerja lengkap dan siap produksi untuk **menghasilkan PNG
 
 ---
 
-**Last updated:** 2026-10-31  
-**Tested with:** Aspose.TeX for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-10-31  
+**Diuji Dengan:** Aspose.TeX for Java 24.11 (latest at time of writing)  
+**Penulis:** Aspose  
 
 ## Tutorial terkait
 
