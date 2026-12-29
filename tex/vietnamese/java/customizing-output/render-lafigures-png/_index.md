@@ -118,7 +118,6 @@ import com.aspose.tex.PngFigureRendererOptions;
 
 import util.Utils;
 ```
-```
 
 ## Cách generate PNG từ LaTeX bằng Aspose.TeX
 
@@ -137,7 +136,6 @@ options.setBackgroundColor(Color.WHITE);
 options.setLogStream(new ByteArrayOutputStream());
 options.showTerminal(true);
 ```
-```
 
 ### Bước 2: định nghĩa hình LaTeX  
 
@@ -149,7 +147,6 @@ String latexFigure = "\\setlength{\\unitlength}{0.8cm}\r\n" +
                     "\\thicklines\r\n" +
                     // ... (your LaTeX figure content)
                     "\\end{picture}";
-```
 ```
 
 ### Bước 3: render và lưu  
@@ -166,7 +163,6 @@ try {
         stream.close();
 }
 ```
-```
 
 ### Bước 4: kiểm tra kết quả  
 
@@ -177,7 +173,6 @@ System.out.println(options.getErrorReport());
 System.out.println();
 System.out.println("Size: " + size.getWidth() + "x" + size.getHeight());
 // ExEnd:PngLaTeXFigureRenderer
-```
 ```
 
 ## Các trường hợp sử dụng phổ biến cho việc render hình LaTeX thành PNG

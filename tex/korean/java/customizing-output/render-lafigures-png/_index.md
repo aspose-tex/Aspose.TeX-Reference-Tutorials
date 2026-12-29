@@ -117,7 +117,6 @@ import com.aspose.tex.PngFigureRendererOptions;
 
 import util.Utils;
 ```
-```
 
 ## Aspose.TeX를 사용하여 LaTeX에서 PNG를 생성하는 방법
 
@@ -137,7 +136,6 @@ options.setBackgroundColor(Color.WHITE);
 options.setLogStream(new ByteArrayOutputStream());
 options.showTerminal(true);
 ```
-```
 
 ### 2단계: LaTeX 그림 정의  
 
@@ -150,7 +148,6 @@ String latexFigure = "\\setlength{\\unitlength}{0.8cm}\r\n" +
                     "\\thicklines\r\n" +
                     // ... (your LaTeX figure content)
                     "\\end{picture}";
-```
 ```
 
 ### 3단계: 렌더링 및 저장  
@@ -168,7 +165,6 @@ try {
         stream.close();
 }
 ```
-```
 
 ### 4단계: 결과 확인  
 
@@ -180,7 +176,6 @@ System.out.println(options.getErrorReport());
 System.out.println();
 System.out.println("Size: " + size.getWidth() + "x" + size.getHeight());
 // ExEnd:PngLaTeXFigureRenderer
-```
 ```
 
 ## LaTeX 그림을 PNG로 렌더링하는 일반적인 사용 사례

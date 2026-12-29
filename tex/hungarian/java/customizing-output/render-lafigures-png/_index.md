@@ -119,7 +119,6 @@ import com.aspose.tex.PngFigureRendererOptions;
 
 import util.Utils;
 ```
-```
 
 ## Hogyan generáljunk PNG-t LaTeX-ből az Aspose.TeX használatával
 
@@ -139,7 +138,6 @@ options.setBackgroundColor(Color.WHITE);
 options.setLogStream(new ByteArrayOutputStream());
 options.showTerminal(true);
 ```
-```
 
 ### 2. lépés: a LaTeX ábra definiálása  
 
@@ -152,7 +150,6 @@ String latexFigure = "\\setlength{\\unitlength}{0.8cm}\r\n" +
                     "\\thicklines\r\n" +
                     // ... (your LaTeX figure content)
                     "\\end{picture}";
-```
 ```
 
 ### 3. lépés: renderelés és mentés  
@@ -169,7 +166,6 @@ try {
         stream.close();
 }
 ```
-```
 
 ### 4. lépés: az eredmények ellenőrzése  
 
@@ -181,7 +177,6 @@ System.out.println(options.getErrorReport());
 System.out.println();
 System.out.println("Size: " + size.getWidth() + "x" + size.getHeight());
 // ExEnd:PngLaTeXFigureRenderer
-```
 ```
 
 ## Gyakori felhasználási esetek LaTeX ábrák PNG-re rendereléséhez

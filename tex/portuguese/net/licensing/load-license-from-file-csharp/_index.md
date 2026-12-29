@@ -91,10 +91,8 @@ Para referência detalhada da API, consulte a [documentation](https://reference.
 
 Para começar a usar o Aspose.TeX, importe o namespace principal que contém as classes de licenciamento:
 
-``` 
 ```csharp
 using System;
-```
 ```
 
 ## Como carregar licença c# para Aspose.TeX
@@ -103,24 +101,20 @@ using System;
 
 ### Etapa 1: inicializar o objeto de licença
 
-``` 
 ```csharp
 // ExStart:LoadLicenseFromFile
 // Initialize license object.
 License license = new License();
-```
 ```
 
 ### Etapa 2: aplicar o arquivo de licença
 
 `SetLicense` é um método da classe `License` que carrega a licença a partir de um caminho de arquivo ou stream. Chame `SetLicense` com um caminho completo ou um stream. Usar um stream permite incorporar a licença como recurso, o que é útil para implantações em nuvem onde o acesso ao sistema de arquivos é restrito.
 
-``` 
 ```csharp
 // ExStart:LoadLicenseFromFile
 // Initialize license object.
 License license = new License();
-```
 ```
 
 > **Dica profissional:** Armazene o caminho da licença em *appsettings.json* ou em uma variável de ambiente e leia‑o em tempo de execução. Isso evita codificação fixa de caminhos absolutos e torna sua aplicação portátil entre ambientes.
@@ -158,13 +152,11 @@ A: Após chamar `SetLicense`, as marcas d'água de avaliação desaparecem. Em v
 **Testado com:** Aspose.TeX 24.11 para .NET  
 **Autor:** Aspose
 
-``` 
 ```csharp
 // Set license.
 license.SetLicense("D:\\Aspose.Total.NET.lic");
 Console.WriteLine("License set successfully.");
 // ExEnd:LoadLicenseFromFile
-```
 ```
 
 ## Tutoriais relacionados

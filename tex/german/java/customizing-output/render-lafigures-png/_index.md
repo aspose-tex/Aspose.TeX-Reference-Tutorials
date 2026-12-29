@@ -118,7 +118,6 @@ import com.aspose.tex.PngFigureRendererOptions;
 
 import util.Utils;
 ```
-```
 
 ## Wie man PNG aus LaTeX mit Aspose.TeX erzeugt
 
@@ -138,7 +137,6 @@ options.setBackgroundColor(Color.WHITE);
 options.setLogStream(new ByteArrayOutputStream());
 options.showTerminal(true);
 ```
-```
 
 ### Schritt 2: LaTeX‑Abbildung definieren  
 
@@ -151,7 +149,6 @@ String latexFigure = "\\setlength{\\unitlength}{0.8cm}\r\n" +
                     "\\thicklines\r\n" +
                     // ... (your LaTeX figure content)
                     "\\end{picture}";
-```
 ```
 
 ### Schritt 3: Rendern und speichern  
@@ -169,7 +166,6 @@ try {
         stream.close();
 }
 ```
-```
 
 ### Schritt 4: Ergebnisse prüfen  
 
@@ -181,7 +177,6 @@ System.out.println(options.getErrorReport());
 System.out.println();
 System.out.println("Size: " + size.getWidth() + "x" + size.getHeight());
 // ExEnd:PngLaTeXFigureRenderer
-```
 ```
 
 ## Häufige Anwendungsfälle für das Rendern von LaTeX‑Abbildungen zu PNG

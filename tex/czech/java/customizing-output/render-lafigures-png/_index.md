@@ -118,7 +118,6 @@ import com.aspose.tex.PngFigureRendererOptions;
 
 import util.Utils;
 ```
-```
 
 ## Jak generovat PNG z LaTeXu pomocí Aspose.TeX
 
@@ -138,7 +137,6 @@ options.setBackgroundColor(Color.WHITE);
 options.setLogStream(new ByteArrayOutputStream());
 options.showTerminal(true);
 ```
-```
 
 ### Krok 2: definování LaTeXové figury  
 
@@ -151,7 +149,6 @@ String latexFigure = "\\setlength{\\unitlength}{0.8cm}\r\n" +
                     "\\thicklines\r\n" +
                     // ... (your LaTeX figure content)
                     "\\end{picture}";
-```
 ```
 
 ### Krok 3: vykreslit a uložit  
@@ -169,7 +166,6 @@ try {
         stream.close();
 }
 ```
-```
 
 ### Krok 4: kontrola výsledků  
 
@@ -181,7 +177,6 @@ System.out.println(options.getErrorReport());
 System.out.println();
 System.out.println("Size: " + size.getWidth() + "x" + size.getHeight());
 // ExEnd:PngLaTeXFigureRenderer
-```
 ```
 
 ## Běžné případy použití pro vykreslování LaTeXových figur do PNG

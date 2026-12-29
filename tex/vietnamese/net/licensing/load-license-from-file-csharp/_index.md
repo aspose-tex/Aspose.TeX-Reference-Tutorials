@@ -92,9 +92,7 @@ Cả hai mục đều được liên kết bên dưới, và các liên kết ph
 Để bắt đầu sử dụng Aspose.TeX, nhập không gian tên chính chứa các lớp cấp phép:
 
 ```csharp
-```csharp
 using System;
-```
 ```
 
 ## Cách tải giấy phép c# cho Aspose.TeX
@@ -104,11 +102,9 @@ using System;
 ### Bước 1: khởi tạo đối tượng license
 
 ```csharp
-```csharp
 // ExStart:LoadLicenseFromFile
 // Initialize license object.
 License license = new License();
-```
 ```
 
 ### Bước 2: áp dụng tệp giấy phép
@@ -116,11 +112,9 @@ License license = new License();
 `SetLicense` là phương thức của lớp `License` dùng để tải giấy phép từ đường dẫn tệp hoặc stream. Gọi `SetLicense` với đường dẫn tệp đầy đủ hoặc một stream. Sử dụng stream cho phép bạn nhúng giấy phép như một tài nguyên, hữu ích cho các triển khai đám mây nơi truy cập hệ thống tệp bị hạn chế.
 
 ```csharp
-```csharp
 // ExStart:LoadLicenseFromFile
 // Initialize license object.
 License license = new License();
-```
 ```
 
 > **Mẹo chuyên nghiệp:** Lưu đường dẫn giấy phép trong *appsettings.json* hoặc biến môi trường và đọc nó tại thời gian chạy. Điều này tránh việc mã cứng đường dẫn tuyệt đối và giúp ứng dụng của bạn di động giữa các môi trường.
@@ -159,12 +153,10 @@ A: Sau khi gọi `SetLicense`, các watermark đánh giá sẽ biến mất. Tro
 **Author:** Aspose
 
 ```csharp
-```csharp
 // Set license.
 license.SetLicense("D:\\Aspose.Total.NET.lic");
 Console.WriteLine("License set successfully.");
 // ExEnd:LoadLicenseFromFile
-```
 ```
 
 ## Related Tutorials
