@@ -128,52 +128,55 @@ System.out.println("License set successfully.");
 | Licence non appliquée | Flux fermé avant `setLicense` | Transmettez le flux ouvert directement ; ne le fermez pas au préalable. |
 | Filigrane d’évaluation toujours présent | Fichier de licence périmé ou corrompu | Re‑téléchargez la licence la plus récente depuis votre compte Aspose. |
 
-## Questions fréquentes (supplémentaires)
-
-**Q : Puis‑je stocker la licence dans une variable d’environnement ?**  
-R : Oui. Récupérez la chaîne base‑64 depuis la variable, décodez‑la en un `ByteArrayInputStream`, puis transmettez‑la à `setLicense`.
-
-**Q : Est‑il sûr d’embarquer le fichier de licence dans le JAR ?**  
-R : C’est sûr si le JAR est protégé et n’est pas distribué publiquement. Utilisez `getResourceAsStream` pour le charger.
-
-**Q : Cette approche fonctionne‑t‑elle avec d’autres produits Aspose ?**  
-R : Le même schéma s’applique à la plupart des bibliothèques Aspose – créez un objet `License` et appelez `setLicense` avec un flux.
-
 ## FAQ
 
-### Q1 : Puis‑je utiliser Aspose.TeX for Java sans licence ?
+### Q1: Puis‑je utiliser Aspose.TeX for Java sans licence ?
 
-R1 : Oui, vous pouvez utiliser Aspose.TeX for Java sans licence, mais un filigrane sera appliqué aux sorties.
+R1: Oui, vous pouvez utiliser Aspose.TeX for Java sans licence, mais un filigrane sera appliqué aux sorties.
 
-### Q2 : Où puis‑je trouver la documentation complète d’Aspose.TeX for Java ?
+### Q2: Où puis‑je trouver la documentation complète d’Aspose.TeX for Java ?
 
-R2 : La documentation est disponible [ici](https://reference.aspose.com/tex/java/).
+R2: La documentation est disponible [ici](https://reference.aspose.com/tex/java/).
 
-### Q3 : Existe‑t‑il un essai gratuit ?
+### Q3: Existe‑t‑il un essai gratuit ?
 
-R3 : Oui, vous pouvez obtenir un essai gratuit depuis la [page des versions](https://releases.aspose.com/).
+R3: Oui, vous pouvez obtenir un essai gratuit depuis la [page des versions](https://releases.aspose.com/).
 
-### Q4 : Comment puis‑je acheter une licence ?
+### Q4: Comment puis‑je acheter une licence ?
 
-R4 : Rendez‑vous sur la [page d’achat](https://purchase.aspose.com/buy) pour acquérir une licence.
+R4: Rendez‑vous sur la [page d’achat](https://purchase.aspose.com/buy) pour acquérir une licence.
 
-### Q5 : Proposez‑vous des licences temporaires ?
+### Q5: Proposez‑vous des licences temporaires ?
 
-R5 : Oui, des licences temporaires sont disponibles [ici](https://purchase.aspose.com/temporary-license/).
+R5: Oui, des licences temporaires sont disponibles [ici](https://purchase.aspose.com/temporary-license/).
 
-## Questions fréquentes supplémentaires
+### Q6: Puis‑je stocker la licence dans une variable d’environnement ?
 
-**Q : Que se passe‑t‑il si je charge la licence plusieurs fois ?**  
-R : Les appels subséquents à `setLicense` remplacent simplement les informations de licence existantes ; il n’y a aucun impact sur les performances.
+R6: Oui. Récupérez la chaîne base‑64 depuis la variable, décodez‑la en un `ByteArrayInputStream`, puis transmettez‑la à `setLicense`.
 
-**Q : Puis‑je charger la licence depuis un partage réseau ?**  
-R : Absolument. Fournissez un `InputStream` qui lit depuis l’emplacement réseau, par exemple `Files.newInputStream(Paths.get("//server/share/license.lic"))`.
+### Q7: Est‑il sûr d’embarquer le fichier de licence dans le JAR ?
 
-**Q : Est‑il possible de valider la licence programmatiquement ?**  
-R : L’API Aspose.TeX n’expose pas de méthode de validation directe, mais si la licence est invalide, `setLicense` lèvera une exception que vous pourrez intercepter.
+R7: C’est sûr si le JAR est protégé et n’est pas distribué publiquement. Utilisez `getResourceAsStream` pour le charger.
 
-**Q : Comment gérer de gros fichiers de licence ?**  
-R : Les fichiers de licence sont généralement petits (< 10 KB). Si vous rencontrez des problèmes de mémoire, assurez‑vous d’utiliser l’approche flux comme illustré plutôt que de charger le fichier complet dans un tableau d’octets.
+### Q8: Cette approche fonctionne‑t‑elle avec d’autres produits Aspose ?
+
+R8: Le même schéma s’applique à la plupart des bibliothèques Aspose – créez un objet `License` et appelez `setLicense` avec un flux.
+
+### Q9: Que se passe‑t‑il si je charge la licence plusieurs fois ?
+
+R9: Les appels subséquents à `setLicense` remplacent simplement les informations de licence existantes ; il n’y a aucun impact sur les performances.
+
+### Q10: Puis‑je charger la licence depuis un partage réseau ?
+
+R10: Absolument. Fournissez un `InputStream` qui lit depuis l’emplacement réseau, par exemple `Files.newInputStream(Paths.get("//server/share/license.lic"))`.
+
+### Q11: Est‑il possible de valider la licence programmatiquement ?
+
+R11: L’API Aspose.TeX n’expose pas de méthode de validation directe, mais si la licence est invalide, `setLicense` lèvera une exception que vous pourrez intercepter.
+
+### Q12: Comment gérer de gros fichiers de licence ?
+
+R12: Les fichiers de licence sont généralement petits (< 10 KB). Si vous rencontrez des problèmes de mémoire, assurez‑vous d’utiliser l’approche flux comme illustré plutôt que de charger le fichier complet dans un tableau d’octets.
 
 ## Conclusion
 

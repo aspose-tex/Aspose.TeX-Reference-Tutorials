@@ -130,17 +130,6 @@ System.out.println("License set successfully.");
 | Licença não aplicada | Stream fechado antes de `setLicense` | Passe o stream aberto diretamente; não o feche antes. |
 | Marca d'água de avaliação ainda aparece | Arquivo de licença está desatualizado ou corrompido | Re‑baixe a licença mais recente da sua conta Aspose. |
 
-## Perguntas Frequentes (Adicionais)
-
-**Q: Posso armazenar a licença em uma variável de ambiente?**  
-A: Sim. Recupere a string base‑64 da variável, decodifique‑a em um `ByteArrayInputStream` e passe‑a para `setLicense`.
-
-**Q: É seguro incorporar o arquivo de licença dentro do JAR?**  
-A: É seguro se o JAR estiver protegido e não for distribuído publicamente. Use `getResourceAsStream` para carregá‑lo.
-
-**Q: Essa abordagem funciona com outros produtos Aspose?**  
-A: O padrão é idêntico para a maioria das bibliotecas Aspose – crie um objeto `License` e chame `setLicense` com um stream.
-
 ## Perguntas Frequentes
 
 ### Q1: Posso usar Aspose.TeX para Java sem uma licença?
@@ -163,19 +152,33 @@ A4: Visite a [purchase page](https://purchase.aspose.com/buy) para adquirir uma 
 
 A5: Sim, licenças temporárias podem ser obtidas [aqui](https://purchase.aspose.com/temporary-license/).
 
-## Perguntas Frequentes Adicionais
+### Q6: Posso armazenar a licença em uma variável de ambiente?
 
-**Q: O que acontece se eu carregar a licença várias vezes?**  
-A: Chamadas subsequentes a `setLicense` simplesmente substituem as informações de licença existentes; não há penalidade de desempenho.
+A6: Sim. Recupere a string base‑64 da variável, decodifique‑a em um `ByteArrayInputStream` e passe‑a para `setLicense`.
 
-**Q: Posso carregar a licença de um compartilhamento de rede?**  
-A: Absolutamente. Forneça um `InputStream` que leia da localização de rede, como `Files.newInputStream(Paths.get("//server/share/license.lic"))`.
+### Q7: É seguro incorporar o arquivo de licença dentro do JAR?
 
-**Q: É possível validar a licença programaticamente?**  
-A: A API Aspose.TeX não expõe um método direto de validação, mas se a licença for inválida, `setLicense` lançará uma exceção que você pode capturar.
+A7: É seguro se o JAR estiver protegido e não for distribuído publicamente. Use `getResourceAsStream` para carregá‑lo.
 
-**Q: Como lidar com arquivos de licença grandes?**  
-A: Arquivos de licença são tipicamente pequenos (<10 KB). Se você encontrar problemas de memória, assegure‑se de usar a abordagem de streaming mostrada em vez de carregar o arquivo inteiro em um array de bytes.
+### Q8: Essa abordagem funciona com outros produtos Aspose?
+
+A8: O padrão é idêntico para a maioria das bibliotecas Aspose – crie um objeto `License` e chame `setLicense` com um stream.
+
+### Q9: O que acontece se eu carregar a licença várias vezes?
+
+A9: Chamadas subsequentes a `setLicense` simplesmente substituem as informações de licença existentes; não há penalidade de desempenho.
+
+### Q10: Posso carregar a licença de um compartilhamento de rede?
+
+A10: Absolutamente. Forneça um `InputStream` que leia da localização de rede, como `Files.newInputStream(Paths.get("//server/share/license.lic"))`.
+
+### Q11: É possível validar a licença programaticamente?
+
+A11: A API Aspose.TeX não expõe um método direto de validação, mas se a licença for inválida, `setLicense` lançará uma exceção que você pode capturar.
+
+### Q12: Como lidar com arquivos de licença grandes?
+
+A12: Arquivos de licença são tipicamente pequenos (<10 KB). Se você encontrar problemas de memória, assegure‑se de usar a abordagem de streaming mostrada em vez de carregar o arquivo inteiro em um array de bytes.
 
 ## Conclusão
 

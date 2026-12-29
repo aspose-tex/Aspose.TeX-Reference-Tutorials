@@ -153,8 +153,6 @@ A: มี, คุณสามารถสำรวจเวอร์ชันท
 **Q: How can I obtain a temporary license for Aspose.TeX for .NET?**  
 A: คุณสามารถขอรับไลเซนส์ชั่วคราวได้ที่ [ที่นี่](https://purchase.aspose.com/temporary-license/).
 
-## คำถามที่พบบ่อยเพิ่มเติม
-
 **Q: Can I use this class in a .NET Core project?**  
 A: ได้แน่นอน—`IInputWorkingDirectory` และ `IFileCollector` เป็นแบบไม่ขึ้นกับแพลตฟอร์ม
 

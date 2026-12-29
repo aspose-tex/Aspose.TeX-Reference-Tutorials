@@ -199,29 +199,35 @@ A4: You can seek assistance and engage with the community on the [Aspose.TeX for
 
 A5: You can obtain a temporary license for testing purposes through the [temporary license request page](https://purchase.aspose.com/temporary-license/).
 
-## Frequently asked questions
+### Q6: How do I
 
-**Q: How do I **generate PDF from TeX** with custom page size?**  
+generate PDF from TeX** with custom page size?**
 **Direct answer:** Set the `PageSize` property on `PdfSaveOptions` (e.g., `options.PageSize = PageSize.A4`) before running the conversion.
 
 A: Set the `PageSize` property on `PdfSaveOptions` before running the job.
 
-**Q: Can I **export TeX to PDF** directly to a memory stream?**  
+### Q7: Can I
+
+export TeX to PDF** directly to a memory stream?**
 **Direct answer:** Yes – replace the file‑based `File.Open` call with a `MemoryStream` and pass it to `PdfDevice`; the resulting PDF bytes can then be sent over HTTP or stored in a database.
 
 A: Yes—simply replace the file‑based `File.Open` call with a `MemoryStream` and pass it to `PdfDevice`.
 
-**Q: Is it possible to **save PDF with options** like password protection?**  
+### Q8: Is it possible to
+
+save PDF with options** like password protection?**
 **Direct answer:** Use `PdfSaveOptions.EncryptionOptions` to specify a user password, owner password, and permissions before calling the typeset method.
 
 A: Absolutely. Use `PdfSaveOptions` to specify `EncryptionOptions` and define a user password.
 
-**Q: What performance can I expect for a 200‑page TeX file?**  
+### Q9: What performance can I expect for a 200‑page TeX file?
+
 **Direct answer:** On a standard 2 GHz server, Aspose.TeX processes a 200‑page document in roughly **22 seconds**, using less than **150 MB** of RAM.
 
 A: On a standard 2 GHz server, Aspose.TeX processes a 200‑page document in roughly 22 seconds, using less than 150 MB of RAM.
 
-**Q: Does Aspose.TeX support Unicode characters and right‑to‑left languages?**  
+### Q10: Does Aspose.TeX support Unicode characters and right‑to‑left languages?
+
 **Direct answer:** Yes, the engine fully supports Unicode and RTL scripts such as Arabic and Hebrew, preserving correct glyph shaping and layout.
 
 A: Yes, the engine fully supports Unicode and RTL scripts such as Arabic and Hebrew, preserving correct glyph shaping and layout.

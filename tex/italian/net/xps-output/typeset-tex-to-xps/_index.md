@@ -153,22 +153,25 @@ A4: Visita il forum di supporto di Aspose.TeX [qui](https://forum.aspose.com/c/t
 
 A5: Sì, puoi accedere a una prova gratuita [qui](https://releases.aspose.com/).
 
-## Domande frequenti
+### Q6: La libreria supporta i simboli matematici Unicode?
 
-**Q: La libreria supporta i simboli matematici Unicode?**  
-A: Sì, Aspose.TeX supporta pienamente Unicode, consentendo di renderizzare espressioni matematiche complesse senza configurazioni aggiuntive.
+A6: Sì, Aspose.TeX supporta pienamente Unicode, consentendo di renderizzare espressioni matematiche complesse senza configurazioni aggiuntive.
 
-**Q: Posso convertire più file TeX in un'unica esecuzione?**  
-A: Assolutamente. Crea un ciclo che istanzia un `TeXJob` per ogni file sorgente e riutilizza le stesse impostazioni di `XpsDevice`.
+### Q7: Posso convertire più file TeX in un'unica esecuzione?
 
-**Q: Qual è la dimensione massima del file che posso elaborare?**  
-A: Il motore può gestire file fino a **500 MB** mantenendo l'uso di memoria sotto i 200 MB grazie alla sua architettura di streaming.
+A7: Assolutamente. Crea un ciclo che istanzia un `TeXJob` per ogni file sorgente e riutilizza le stesse impostazioni di `XpsDevice`.
 
-**Q: È possibile personalizzare le dimensioni della pagina o i margini?**  
-A: Sì, le opzioni di `XpsDevice` includono proprietà per larghezza, altezza e impostazioni dei margini della pagina.
+### Q8: Qual è la dimensione massima del file che posso elaborare?
 
-**Q: È necessario installare una distribuzione TeX sul server?**  
-A: Nessuna distribuzione TeX esterna è richiesta; Aspose.TeX contiene il proprio motore di rendering.
+A8: Il motore può gestire file fino a **500 MB** mantenendo l'uso di memoria sotto i 200 MB grazie alla sua architettura di streaming.
+
+### Q9: È possibile personalizzare le dimensioni della pagina o i margini?
+
+A9: Sì, le opzioni di `XpsDevice` includono proprietà per larghezza, altezza e impostazioni dei margini della pagina.
+
+### Q10: È necessario installare una distribuzione TeX sul server?
+
+A10: Nessuna distribuzione TeX esterna è richiesta; Aspose.TeX contiene il proprio motore di rendering.
 
 ---
 

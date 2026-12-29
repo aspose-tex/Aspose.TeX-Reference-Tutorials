@@ -153,8 +153,6 @@ A: Có, bạn có thể khám phá phiên bản dùng thử miễn phí [tại �
 **Q: How can I obtain a temporary license for Aspose.TeX for .NET?**  
 A: Bạn có thể lấy giấy phép tạm thời [tại đây](https://purchase.aspose.com/temporary-license/).
 
-## Các câu hỏi thường gặp bổ sung
-
 **Q: Can I use this class in a .NET Core project?**  
 A: Chắc chắn—`IInputWorkingDirectory` và `IFileCollector` không phụ thuộc vào nền tảng.
 

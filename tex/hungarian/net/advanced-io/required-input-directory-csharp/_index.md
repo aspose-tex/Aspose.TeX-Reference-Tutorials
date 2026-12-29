@@ -152,8 +152,6 @@ A: Igen, a ingyenes próbaverziót [itt](https://releases.aspose.com/) tekinthet
 **Q: Hogyan szerezhetek ideiglenes licencet az Aspose.TeX for .NET-hez?**  
 A: Ideiglenes licencet [itt](https://purchase.aspose.com/temporary-license/) szerezhetsz.
 
-## További Gyakran Ismételt Kérdések
-
 **Q: Használhatom ezt az osztályt .NET Core projektben?**  
 A: Természetesen – a `IInputWorkingDirectory` és `IFileCollector` platformfüggetlenek.
 

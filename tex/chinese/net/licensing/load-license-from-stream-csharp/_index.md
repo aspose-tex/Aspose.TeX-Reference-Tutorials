@@ -123,33 +123,31 @@ Console.WriteLine("License set successfully.");
 ## 常见问题
 
 **Q1: 我可以在没有许可证的情况下使用 Aspose.TeX for .NET 吗？**  
-A: 不可以，使用 Aspose.TeX 的全部功能需要有效的许可证。您可以获取临时试用许可证进行测试。
+A1: 不可以，使用 Aspose.TeX 的全部功能需要有效的许可证。您可以获取临时试用许可证进行测试。
 
 **Q2: 我在哪里可以找到更多文档？**  
-A: 请参阅 [Aspose.TeX 文档](https://reference.aspose.com/tex/net/) 获取完整的指南和 API 参考。
+A2: 请参阅 [Aspose.TeX 文档](https://reference.aspose.com/tex/net/) 获取完整的指南和 API 参考。
 
 **Q3: 我如何获取支持？**  
-A: 访问 [Aspose.TeX 论坛](https://forum.aspose.com/c/tex/47) 与社区和 Aspose 支持工程师联系。
+A3: 访问 [Aspose.TeX 论坛](https://forum.aspose.com/c/tex/47) 与社区和 Aspose 支持工程师联系。
 
 **Q4: 是否提供免费试用？**  
-A: 是的，您可以在 [此处](https://releases.aspose.com/) 访问 Aspose.TeX for .NET 的免费试用。
+A4: 是的，您可以在 [此处](https://releases.aspose.com/) 访问 Aspose.TeX for .NET 的免费试用。
 
 **Q5: 我在哪里可以购买商业许可证？**  
-A: 您可以在 [此处](https://purchase.aspose.com/buy) 购买 Aspose.TeX for .NET。
+A5: 您可以在 [此处](https://purchase.aspose.com/buy) 购买 Aspose.TeX for .NET。
 
-## 常见问题（补充）
+**Q6: 我可以将许可证文件嵌入为资源吗？**  
+A6: 可以。将 `.lic` 文件添加到项目中，将其 Build Action 设置为 *Embedded Resource*，然后使用 `Assembly.GetManifestResourceStream` 获取并将流传递给 `SetLicense`。
 
-**Q: 我可以将许可证文件嵌入为资源吗？**  
-A: 可以。将 `.lic` 文件添加到项目中，将其 Build Action 设置为 *Embedded Resource*，然后使用 `Assembly.GetManifestResourceStream` 获取并将流传递给 `SetLicense`。
+**Q7: 加载许可证会影响运行时性能吗？**  
+A7: 许可证仅在启动时读取一次；后续操作以全速运行，几乎没有可测量的开销。
 
-**Q: 加载许可证会影响运行时性能吗？**  
-A: 许可证仅在启动时读取一次；后续操作以全速运行，几乎没有可测量的开销。
+**Q8: 将许可证存放在共享网络驱动器上安全吗？**  
+A8: 可以使用，但应确保共享安全，并确保只有应用程序账户拥有读取权限。
 
-**Q: 将许可证存放在共享网络驱动器上安全吗？**  
-A: 可以使用，但应确保共享安全，并确保只有应用程序账户拥有读取权限。
-
-**Q: 我如何以编程方式验证许可证已生效？**  
-A: 调用 `SetLicense` 后，执行在评估模式下被禁用的功能（例如处理大型文档）。如果未抛出异常，则说明许可证已激活。
+**Q9: 我如何以编程方式验证许可证已生效？**  
+A9: 调用 `SetLicense` 后，执行在评估模式下被禁用的功能（例如处理大型文档）。如果未抛出异常，则说明许可证已激活。
 
 ## 结论
 

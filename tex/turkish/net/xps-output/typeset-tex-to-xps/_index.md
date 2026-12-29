@@ -146,22 +146,20 @@ A4: Topluluktan yardım almak için Aspose.TeX destek forumunu [buradan](https:/
 ### Q5: Ücretsiz deneme mevcut mu?
 A5: Evet, ücretsiz denemeye [buradan](https://releases.aspose.com/) erişebilirsiniz.
 
-## Sıkça Sorulan Sorular
+### Q6: Kütüphane Unicode matematik sembollerini destekliyor mu?
+A6: Evet, Aspose.TeX Unicode'u tam olarak destekler, böylece ek yapılandırma olmadan karmaşık matematiksel ifadeleri render edebilirsiniz.
 
-**Q: Kütüphane Unicode matematik sembollerini destekliyor mu?**  
-A: Evet, Aspose.TeX Unicode'u tam olarak destekler, böylece ek yapılandırma olmadan karmaşık matematiksel ifadeleri render edebilirsiniz.
+### Q7: Tek bir çalıştırmada birden fazla TeX dosyasını dönüştürebilir miyim?
+A7: Kesinlikle. Her kaynak dosya için bir `TeXJob` oluşturan bir döngü oluşturun ve aynı `XpsDevice` ayarlarını yeniden kullanın.
 
-**Q: Tek bir çalıştırmada birden fazla TeX dosyasını dönüştürebilir miyim?**  
-A: Kesinlikle. Her kaynak dosya için bir `TeXJob` oluşturan bir döngü oluşturun ve aynı `XpsDevice` ayarlarını yeniden kullanın.
+### Q8: İşleyebileceğim maksimum dosya boyutu nedir?
+A8: Motor, akış mimarisi sayesinde bellek kullanımını 200 MB altında tutarak **500 MB**'a kadar dosyaları işleyebilir.
 
-**Q: İşleyebileceğim maksimum dosya boyutu nedir?**  
-A: Motor, akış mimarisi sayesinde bellek kullanımını 200 MB altında tutarak **500 MB**'a kadar dosyaları işleyebilir.
+### Q9: Sayfa boyutunu veya kenar boşluklarını özelleştirmenin bir yolu var mı?
+A9: Evet, `XpsDevice` seçenekleri sayfa genişliği, yüksekliği ve kenar boşluğu ayarları için özellikler içerir.
 
-**Q: Sayfa boyutunu veya kenar boşluklarını özelleştirmenin bir yolu var mı?**  
-A: Evet, `XpsDevice` seçenekleri sayfa genişliği, yüksekliği ve kenar boşluğu ayarları için özellikler içerir.
-
-**Q: Sunucuya bir TeX dağıtımı kurmam gerekiyor mu?**  
-A: Harici bir TeX dağıtımı gerekmez; Aspose.TeX kendi render motorunu içerir.
+### Q10: Sunucuya bir TeX dağıtımı kurmam gerekiyor mu?
+A10: Harici bir TeX dağıtımı gerekmez; Aspose.TeX kendi render motorunu içerir.
 
 ---
 

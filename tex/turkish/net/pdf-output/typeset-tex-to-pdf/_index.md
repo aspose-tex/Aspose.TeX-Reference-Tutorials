@@ -191,25 +191,24 @@ A4: Yardım alabilir ve toplulukla etkileşime geçebilirsiniz: [Aspose.TeX foru
 **Doğrudan cevap:** Geçici bir lisans, değerlendirme filigranını kaldırır ve otomatik test hatları için önerilir.  
 A5: Test amaçları için geçici bir lisans şu bağlantıdan alınabilir: [bu link](https://purchase.aspose.com/temporary-license/).
 
-## Sık Sorulan Sorular
-
-**S: **TeX'ten PDF oluşturma** özel sayfa boyutu ile nasıl yapılır?**  
+### Q6: TeX'ten PDF oluşturma özel sayfa boyutu ile nasıl yapılır?
 **Doğrudan cevap:** Dönüşümü çalıştırmadan önce `PdfSaveOptions` üzerindeki `PageSize` özelliğini ayarlayın (ör. `options.PageSize = PageSize.A4`).  
 A: İşi çalıştırmadan önce `PdfSaveOptions` üzerindeki `PageSize` özelliğini ayarlayın.
 
-**S: TeX'i PDF'ye doğrudan bir bellek akışına dışa aktarabilir miyim?**  
+### Q7: TeX'i PDF'ye doğrudan bir bellek akışına dışa aktarabilir miyim?
 **Doğrudan cevap:** Evet – dosya tabanlı `File.Open` çağrısını bir `MemoryStream` ile değiştirin ve `PdfDevice`'a geçirin; ortaya çıkan PDF baytları HTTP üzerinden gönderilebilir veya bir veritabanına kaydedilebilir.  
 A: Evet—dosya tabanlı `File.Open` çağrısını bir `MemoryStream` ile değiştirin ve `PdfDevice`'a geçirin.
 
-**S: Şifre koruması gibi **PDF'yi seçeneklerle kaydet** mümkün mü?**  
+### Q8: Şifre koruması gibi
+PDF'yi seçeneklerle kaydet** mümkün mü?**
 **Doğrudan cevap:** `PdfSaveOptions.EncryptionOptions` kullanarak bir kullanıcı şifresi, sahibi şifresi ve izinleri belirleyin, ardından tipografi metodunu çağırın.  
 A: Kesinlikle. `PdfSaveOptions` ile `EncryptionOptions` belirleyip bir kullanıcı şifresi tanımlayın.
 
-**S: 200 sayfalık bir TeX dosyası için ne tür bir performans bekleyebilirim?**  
+### Q9: 200 sayfalık bir TeX dosyası için ne tür bir performans bekleyebilirim?
 **Doğrudan cevap:** Standart bir 2 GHz sunucuda, Aspose.TeX 200 sayfalık bir belgeyi yaklaşık **22 saniye** içinde işler ve **150 MB**'den az RAM kullanır.  
 A: Standart bir 2 GHz sunucuda, Aspose.TeX 200 sayfalık bir belgeyi yaklaşık 22 saniye içinde işler ve 150 MB'den az RAM kullanır.
 
-**S: Aspose.TeX Unicode karakterleri ve sağ‑dan‑solu dilleri destekliyor mu?**  
+### Q10: Aspose.TeX Unicode karakterleri ve sağ‑dan‑solu dilleri destekliyor mu?
 **Doğrudan cevap:** Evet, motor Unicode ve Arapça, İbranice gibi sağ‑dan‑sol scriptleri tam olarak destekler, doğru glif şekillendirme ve yerleşimi korur.  
 A: Evet, motor Unicode ve Arapça, İbranice gibi sağ‑dan‑sol scriptleri tam olarak destekler, doğru glif şekillendirme ve yerleşimi korur.
 

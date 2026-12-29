@@ -125,33 +125,31 @@ Console.WriteLine("License set successfully.");
 ## FAQ
 
 **Q1: Apakah saya dapat menggunakan Aspose.TeX untuk .NET tanpa lisensi?**  
-A: Tidak, lisensi yang valid diperlukan untuk menggunakan semua fungsi Aspose.TeX. Anda dapat memperoleh lisensi percobaan sementara untuk pengujian.
+A1: Tidak, lisensi yang valid diperlukan untuk menggunakan semua fungsi Aspose.TeX. Anda dapat memperoleh lisensi percobaan sementara untuk pengujian.
 
 **Q2: Di mana saya dapat menemukan dokumentasi tambahan?**  
-A: Referensi ke [dokumentasi Aspose.TeX](https://reference.aspose.com/tex/net/) untuk panduan komprehensif dan referensi API.
+A2: Referensi ke [dokumentasi Aspose.TeX](https://reference.aspose.com/tex/net/) untuk panduan komprehensif dan referensi API.
 
 **Q3: Bagaimana cara mendapatkan dukungan?**  
-A: Kunjungi [forum Aspose.TeX](https://forum.aspose.com/c/tex/47) untuk terhubung dengan komunitas dan insinyur dukungan Aspose.
+A3: Kunjungi [forum Aspose.TeX](https://forum.aspose.com/c/tex/47) untuk terhubung dengan komunitas dan insinyur dukungan Aspose.
 
 **Q4: Apakah tersedia percobaan gratis?**  
-A: Ya, Anda dapat mengakses percobaan gratis Aspose.TeX untuk .NET [di sini](https://releases.aspose.com/).
+A4: Ya, Anda dapat mengakses percobaan gratis Aspose.TeX untuk .NET [di sini](https://releases.aspose.com/).
 
 **Q5: Di mana saya dapat membeli lisensi komersial?**  
-A: Anda dapat membeli Aspose.TeX untuk .NET [di sini](https://purchase.aspose.com/buy).
+A5: Anda dapat membeli Aspose.TeX untuk .NET [di sini](https://purchase.aspose.com/buy).
 
-## Pertanyaan yang Sering Diajukan (Tambahan)
+**Q6: Apakah saya dapat menyematkan file lisensi sebagai sumber daya?**  
+A6: Ya. Tambahkan file `.lic` ke proyek Anda, atur Build Action menjadi *Embedded Resource*, kemudian ambil dengan `Assembly.GetManifestResourceStream` dan berikan stream tersebut ke `SetLicense`.
 
-**Q: Apakah saya dapat menyematkan file lisensi sebagai sumber daya?**  
-A: Ya. Tambahkan file `.lic` ke proyek Anda, atur Build Action menjadi *Embedded Resource*, kemudian ambil dengan `Assembly.GetManifestResourceStream` dan berikan stream tersebut ke `SetLicense`.
+**Q7: Apakah memuat lisensi memengaruhi kinerja runtime?**  
+A7: Lisensi dibaca sekali saat startup; operasi selanjutnya berjalan dengan kecepatan penuh tanpa overhead yang dapat diukur.
 
-**Q: Apakah memuat lisensi memengaruhi kinerja runtime?**  
-A: Lisensi dibaca sekali saat startup; operasi selanjutnya berjalan dengan kecepatan penuh tanpa overhead yang dapat diukur.
+**Q8: Apakah aman menyimpan lisensi di drive jaringan bersama?**  
+A8: Itu dapat berfungsi, tetapi Anda harus mengamankan share tersebut dan memastikan hanya akun aplikasi yang memiliki izin baca.
 
-**Q: Apakah aman menyimpan lisensi di drive jaringan bersama?**  
-A: Itu dapat berfungsi, tetapi Anda harus mengamankan share tersebut dan memastikan hanya akun aplikasi yang memiliki izin baca.
-
-**Q: Bagaimana saya dapat memverifikasi secara programatik bahwa lisensi telah diterapkan?**  
-A: Setelah memanggil `SetLicense`, jalankan fitur yang dinonaktifkan dalam mode evaluasi (misalnya, memproses dokumen besar). Jika tidak ada pengecualian yang dilempar, lisensi aktif.
+**Q9: Bagaimana saya dapat memverifikasi secara programatik bahwa lisensi telah diterapkan?**  
+A9: Setelah memanggil `SetLicense`, jalankan fitur yang dinonaktifkan dalam mode evaluasi (misalnya, memproses dokumen besar). Jika tidak ada pengecualian yang dilempar, lisensi aktif.
 
 ## Kesimpulan
 

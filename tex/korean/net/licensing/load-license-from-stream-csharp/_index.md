@@ -124,33 +124,31 @@ Console.WriteLine("License set successfully.");
 ## FAQ
 
 **Q1: Aspose.TeX for .NET을 라이선스 없이 사용할 수 있나요?**  
-A: 아니요, 전체 기능을 활용하려면 유효한 라이선스가 필요합니다. 테스트용 임시 체험 라이선스를 받을 수 있습니다.
+A1: 아니요, 전체 기능을 활용하려면 유효한 라이선스가 필요합니다. 테스트용 임시 체험 라이선스를 받을 수 있습니다.
 
 **Q2: 추가 문서는 어디서 찾을 수 있나요?**  
-A: 포괄적인 가이드와 API 레퍼런스는 [Aspose.TeX documentation](https://reference.aspose.com/tex/net/)을 참고하세요.
+A2: 포괄적인 가이드와 API 레퍼런스는 [Aspose.TeX documentation](https://reference.aspose.com/tex/net/)을 참고하세요.
 
 **Q3: 지원을 받으려면 어떻게 해야 하나요?**  
-A: [Aspose.TeX forum](https://forum.aspose.com/c/tex/47)에서 커뮤니티 및 Aspose 지원 엔지니어와 연결할 수 있습니다.
+A3: [Aspose.TeX forum](https://forum.aspose.com/c/tex/47)에서 커뮤니티 및 Aspose 지원 엔지니어와 연결할 수 있습니다.
 
 **Q4: 무료 체험판이 제공되나요?**  
-A: 예, Aspose.TeX for .NET의 무료 체험판은 [here](https://releases.aspose.com/)에서 이용할 수 있습니다.
+A4: 예, Aspose.TeX for .NET의 무료 체험판은 [here](https://releases.aspose.com/)에서 이용할 수 있습니다.
 
 **Q5: 상용 라이선스는 어디서 구매하나요?**  
-A: Aspose.TeX for .NET은 [here](https://purchase.aspose.com/buy)에서 구매할 수 있습니다.
+A5: Aspose.TeX for .NET은 [here](https://purchase.aspose.com/buy)에서 구매할 수 있습니다.
 
-## 자주 묻는 질문 (추가)
+**Q6: 라이선스 파일을 리소스로 포함할 수 있나요?**  
+A6: 예. `.lic` 파일을 프로젝트에 추가하고 Build Action을 *Embedded Resource* 로 설정한 뒤 `Assembly.GetManifestResourceStream`으로 가져와 `SetLicense`에 전달하면 됩니다.
 
-**Q: 라이선스 파일을 리소스로 포함할 수 있나요?**  
-A: 예. `.lic` 파일을 프로젝트에 추가하고 Build Action을 *Embedded Resource* 로 설정한 뒤 `Assembly.GetManifestResourceStream`으로 가져와 `SetLicense`에 전달하면 됩니다.
+**Q7: 라이선스를 로드하면 런타임 성능에 영향을 줍니까?**  
+A7: 라이선스는 시작 시 한 번만 읽히며, 이후 작업은 전체 속도로 실행되어 측정 가능한 오버헤드가 없습니다.
 
-**Q: 라이선스를 로드하면 런타임 성능에 영향을 줍니까?**  
-A: 라이선스는 시작 시 한 번만 읽히며, 이후 작업은 전체 속도로 실행되어 측정 가능한 오버헤드가 없습니다.
+**Q8: 공유 네트워크 드라이브에 라이선스를 저장해도 안전한가요?**  
+A8: 작동하지만 공유 폴더를 보안하고 애플리케이션 계정에만 읽기 권한을 부여해야 합니다.
 
-**Q: 공유 네트워크 드라이브에 라이선스를 저장해도 안전한가요?**  
-A: 작동하지만 공유 폴더를 보안하고 애플리케이션 계정에만 읽기 권한을 부여해야 합니다.
-
-**Q: 프로그래밍적으로 라이선스가 적용되었는지 확인하려면 어떻게 하나요?**  
-A: `SetLicense` 호출 후 평가 모드에서 비활성화된 기능(예: 대용량 문서 처리)을 실행해 보세요. 예외가 발생하지 않으면 라이선스가 활성화된 것입니다.
+**Q9: 프로그래밍적으로 라이선스가 적용되었는지 확인하려면 어떻게 하나요?**  
+A9: `SetLicense` 호출 후 평가 모드에서 비활성화된 기능(예: 대용량 문서 처리)을 실행해 보세요. 예외가 발생하지 않으면 라이선스가 활성화된 것입니다.
 
 ## 결론
 

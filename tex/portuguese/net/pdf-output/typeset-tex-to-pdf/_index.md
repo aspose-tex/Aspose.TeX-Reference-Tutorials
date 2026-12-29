@@ -201,29 +201,35 @@ A4: Você pode buscar ajuda e interagir com a comunidade no [fórum Aspose.TeX](
 
 A5: Você pode obter uma licença temporária para testes através deste [link](https://purchase.aspose.com/temporary-license/).
 
-## Perguntas Frequentes
+### Q6: Como
 
-**Q: Como **gerar PDF a partir de TeX** com tamanho de página personalizado?**  
+gerar PDF a partir de TeX** com tamanho de página personalizado?**
 **Resposta direta:** Defina a propriedade `PageSize` em `PdfSaveOptions` (por exemplo, `options.PageSize = PageSize.A4`) antes de executar a conversão.
 
 A: Defina a propriedade `PageSize` em `PdfSaveOptions` antes de iniciar o job.
 
-**Q: Posso **exportar TeX para PDF** diretamente para um fluxo de memória?**  
+### Q7: Posso
+
+exportar TeX para PDF** diretamente para um fluxo de memória?**
 **Resposta direta:** Sim – substitua a chamada baseada em arquivo `File.Open` por um `MemoryStream` e passe‑lo ao `PdfDevice`; os bytes PDF resultantes podem então ser enviados via HTTP ou armazenados em um banco de dados.
 
 A: Sim—basta substituir a chamada baseada em arquivo `File.Open` por um `MemoryStream` e passá‑lo ao `PdfDevice`.
 
-**Q: É possível **salvar PDF com opções** como proteção por senha?**  
+### Q8: É possível
+
+salvar PDF com opções** como proteção por senha?**
 **Resposta direta:** Use `PdfSaveOptions.EncryptionOptions` para especificar uma senha de usuário, senha de proprietário e permissões antes de chamar o método de composição.
 
 A: Absolutamente. Use `PdfSaveOptions` para definir `EncryptionOptions` e especificar uma senha de usuário.
 
-**Q: Qual desempenho posso esperar para um arquivo TeX de 200 páginas?**  
+### Q9: Qual desempenho posso esperar para um arquivo TeX de 200 páginas?
+
 **Resposta direta:** Em um servidor padrão de 2 GHz, o Aspose.TeX processa um documento de 200 páginas em aproximadamente **22 segundos**, usando menos de **150 MB** de RAM.
 
 A: Em um servidor padrão de 2 GHz, o Aspose.TeX processa um documento de 200 páginas em aproximadamente 22 segundos, usando menos de 150 MB de RAM.
 
-**Q: O Aspose.TeX suporta caracteres Unicode e idiomas da direita‑para‑esquerda?**  
+### Q10: O Aspose.TeX suporta caracteres Unicode e idiomas da direita‑para‑esquerda?
+
 **Resposta direta:** Sim, o motor oferece suporte total a Unicode e scripts RTL como árabe e hebraico, preservando a forma correta dos glifos e o layout.
 
 A: Sim, o motor oferece suporte total a Unicode e scripts RTL como árabe e hebraico, preservando a forma correta dos glifos e o layout.

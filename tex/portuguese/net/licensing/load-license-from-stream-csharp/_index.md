@@ -125,33 +125,31 @@ Console.WriteLine("License set successfully.");
 ## Perguntas Frequentes
 
 **Q1: Posso usar Aspose.TeX para .NET sem uma licença?**  
-A: Não, uma licença válida é necessária para utilizar toda a funcionalidade do Aspose.TeX. Você pode obter uma licença de avaliação temporária para testes.
+A1: Não, uma licença válida é necessária para utilizar toda a funcionalidade do Aspose.TeX. Você pode obter uma licença de avaliação temporária para testes.
 
 **Q2: Onde posso encontrar documentação adicional?**  
-A: Consulte a [documentação do Aspose.TeX](https://reference.aspose.com/tex/net/) para guias abrangentes e referências de API.
+A2: Consulte a [documentação do Aspose.TeX](https://reference.aspose.com/tex/net/) para guias abrangentes e referências de API.
 
 **Q3: Como obtenho suporte?**  
-A: Visite o [fórum do Aspose.TeX](https://forum.aspose.com/c/tex/47) para conectar-se com a comunidade e engenheiros de suporte da Aspose.
+A3: Visite o [fórum do Aspose.TeX](https://forum.aspose.com/c/tex/47) para conectar-se com a comunidade e engenheiros de suporte da Aspose.
 
 **Q4: Existe uma versão de avaliação gratuita disponível?**  
-A: Sim, você pode acessar a avaliação gratuita do Aspose.TeX para .NET [aqui](https://releases.aspose.com/).
+A4: Sim, você pode acessar a avaliação gratuita do Aspose.TeX para .NET [aqui](https://releases.aspose.com/).
 
 **Q5: Onde posso comprar uma licença comercial?**  
-A: Você pode comprar o Aspose.TeX para .NET [aqui](https://purchase.aspose.com/buy).
+A5: Você pode comprar o Aspose.TeX para .NET [aqui](https://purchase.aspose.com/buy).
 
-## Perguntas Frequentes (Adicionais)
+**Q6: Posso incorporar o arquivo de licença como recurso?**  
+A6: Sim. Adicione o arquivo `.lic` ao seu projeto, defina sua Ação de Compilação como *Embedded Resource*, então recupere‑o com `Assembly.GetManifestResourceStream` e passe o stream para `SetLicense`.
 
-**Q: Posso incorporar o arquivo de licença como recurso?**  
-A: Sim. Adicione o arquivo `.lic` ao seu projeto, defina sua Ação de Compilação como *Embedded Resource*, então recupere‑o com `Assembly.GetManifestResourceStream` e passe o stream para `SetLicense`.
+**Q7: Carregar a licença afeta o desempenho em tempo de execução?**  
+A7: A licença é lida uma vez na inicialização; as operações subsequentes são executadas em velocidade total sem sobrecarga mensurável.
 
-**Q: Carregar a licença afeta o desempenho em tempo de execução?**  
-A: A licença é lida uma vez na inicialização; as operações subsequentes são executadas em velocidade total sem sobrecarga mensurável.
+**Q8: É seguro armazenar a licença em uma unidade de rede compartilhada?**  
+A8: Funciona, mas você deve proteger o compartilhamento e garantir que somente a conta da aplicação tenha permissões de leitura.
 
-**Q: É seguro armazenar a licença em uma unidade de rede compartilhada?**  
-A: Funciona, mas você deve proteger o compartilhamento e garantir que somente a conta da aplicação tenha permissões de leitura.
-
-**Q: Como posso verificar programaticamente se a licença foi aplicada?**  
-A: Após chamar `SetLicense`, invoque um recurso que está desativado no modo de avaliação (por exemplo, processar um documento grande). Se nenhuma exceção for lançada, a licença está ativa.
+**Q9: Como posso verificar programaticamente se a licença foi aplicada?**  
+A9: Após chamar `SetLicense`, invoque um recurso que está desativado no modo de avaliação (por exemplo, processar um documento grande). Se nenhuma exceção for lançada, a licença está ativa.
 
 ## Conclusão
 

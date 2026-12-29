@@ -128,52 +128,55 @@ System.out.println("License set successfully.");
 | 授權未套用 | 在 `setLicense` 之前串流已關閉 | 直接傳遞開啟的串流；不要事先關閉。 |
 | 仍顯示評估水印 | 授權檔案已過期或損壞 | 從您的 Aspose 帳戶重新下載最新授權。 |
 
-## 常見問題（額外）
-
-**Q: 我可以將授權存放在環境變數中嗎？**  
-A: 可以。從變數中取得 Base‑64 字串，解碼成 `ByteArrayInputStream`，再傳遞給 `setLicense`。
-
-**Q: 將授權檔案嵌入 JAR 中是否安全？**  
-A: 若 JAR 受保護且未公開發佈，則相對安全。使用 `getResourceAsStream` 載入即可。
-
-**Q: 此方法能否用於其他 Aspose 產品？**  
-A: 大多數 Aspose 函式庫的模式相同 – 建立 `License` 物件，並以串流呼叫 `setLicense`。
-
 ## 常見問答
 
-### Q1：我可以在沒有授權的情況下使用 Aspose.TeX for Java 嗎？
+### Q1: 我可以在沒有授權的情況下使用 Aspose.TeX for Java 嗎？
 
-A1：可以，您可以在沒有授權的情況下使用 Aspose.TeX for Java，但輸出會加上水印。
+A1: 可以，您可以在沒有授權的情況下使用 Aspose.TeX for Java，但輸出會加上水印。
 
-### Q2：在哪裡可以找到 Aspose.TeX for Java 的完整文件？
+### Q2: 在哪裡可以找到 Aspose.TeX for Java 的完整文件？
 
-A2：文件可於 [此處](https://reference.aspose.com/tex/java/) 取得。
+A2: 文件可於 [此處](https://reference.aspose.com/tex/java/) 取得。
 
-### Q3：是否提供免費試用？
+### Q3: 是否提供免費試用？
 
-A3：可以，您可從 [發佈頁面](https://releases.aspose.com/) 取得免費試用。
+A3: 可以，您可從 [發佈頁面](https://releases.aspose.com/) 取得免費試用。
 
-### Q4：如何購買授權？
+### Q4: 如何購買授權？
 
-A4：請前往 [購買頁面](https://purchase.aspose.com/buy) 取得授權。
+A4: 請前往 [購買頁面](https://purchase.aspose.com/buy) 取得授權。
 
-### Q5：是否提供臨時授權？
+### Q5: 是否提供臨時授權？
 
-A5：可以，臨時授權可於 [此處](https://purchase.aspose.com/temporary-license/) 取得。
+A5: 可以，臨時授權可於 [此處](https://purchase.aspose.com/temporary-license/) 取得。
 
-## 其他常見問題
+### Q6: 我可以將授權存放在環境變數中嗎？
 
-**Q: 若多次載入授權會發生什麼事？**  
-A: 後續呼叫 `setLicense` 只會取代現有的授權資訊，且不會產生效能損耗。
+A6: 可以。從變數中取得 Base‑64 字串，解碼成 `ByteArrayInputStream`，再傳遞給 `setLicense`。
 
-**Q: 我可以從網路共享載入授權嗎？**  
-A: 當然可以。提供一個讀取網路位置的 `InputStream`，例如 `Files.newInputStream(Paths.get("//server/share/license.lic"))`。
+### Q7: 將授權檔案嵌入 JAR 中是否安全？
 
-**Q: 是否能以程式方式驗證授權？**  
-A: Aspose.TeX API 未提供直接的驗證方法，但若授權無效，`setLicense` 會拋出例外，您可以捕捉。
+A7: 若 JAR 受保護且未公開發佈，則相對安全。使用 `getResourceAsStream` 載入即可。
 
-**Q: 如何處理大型授權檔案？**  
-A: 授權檔案通常很小（<10 KB）。若遇到記憶體問題，請確保使用如上所示的串流方式，而非一次載入整個檔案至位元組陣列。
+### Q8: 此方法能否用於其他 Aspose 產品？
+
+A8: 大多數 Aspose 函式庫的模式相同 – 建立 `License` 物件，並以串流呼叫 `setLicense`。
+
+### Q9: 若多次載入授權會發生什麼事？
+
+A9: 後續呼叫 `setLicense` 只會取代現有的授權資訊，且不會產生效能損耗。
+
+### Q10: 我可以從網路共享載入授權嗎？
+
+A10: 當然可以。提供一個讀取網路位置的 `InputStream`，例如 `Files.newInputStream(Paths.get("//server/share/license.lic"))`。
+
+### Q11: 是否能以程式方式驗證授權？
+
+A11: Aspose.TeX API 未提供直接的驗證方法，但若授權無效，`setLicense` 會拋出例外，您可以捕捉。
+
+### Q12: 如何處理大型授權檔案？
+
+A12: 授權檔案通常很小（<10 KB）。若遇到記憶體問題，請確保使用如上所示的串流方式，而非一次載入整個檔案至位元組陣列。
 
 ## 結論
 

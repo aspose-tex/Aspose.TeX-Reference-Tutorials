@@ -122,34 +122,32 @@ Console.WriteLine("License set successfully.");
 
 ## FAQ
 
-**Q1 : Puis‑je utiliser Aspose.TeX pour .NET sans licence ?**  
-R : Non, une licence valide est requise pour exploiter toutes les fonctionnalités d’Aspose.TeX. Vous pouvez obtenir une licence d’essai temporaire pour les tests.
+**Q1: Puis‑je utiliser Aspose.TeX pour .NET sans licence ?**  
+R 1: Non, une licence valide est requise pour exploiter toutes les fonctionnalités d’Aspose.TeX. Vous pouvez obtenir une licence d’essai temporaire pour les tests.
 
-**Q2 : Où puis‑je trouver une documentation supplémentaire ?**  
-R : Consultez la [documentation Aspose.TeX](https://reference.aspose.com/tex/net/) pour des guides complets et des références API.
+**Q2: Où puis‑je trouver une documentation supplémentaire ?**  
+R 2: Consultez la [documentation Aspose.TeX](https://reference.aspose.com/tex/net/) pour des guides complets et des références API.
 
-**Q3 : Comment obtenir du support ?**  
-R : Visitez le [forum Aspose.TeX](https://forum.aspose.com/c/tex/47) pour entrer en contact avec la communauté et les ingénieurs de support d’Aspose.
+**Q3: Comment obtenir du support ?**  
+R 3: Visitez le [forum Aspose.TeX](https://forum.aspose.com/c/tex/47) pour entrer en contact avec la communauté et les ingénieurs de support d’Aspose.
 
-**Q4 : Une version d’essai gratuite est‑elle disponible ?**  
-R : Oui, vous pouvez accéder à la version d’essai gratuite d’Aspose.TeX pour .NET [ici](https://releases.aspose.com/).
+**Q4: Une version d’essai gratuite est‑elle disponible ?**  
+R 4: Oui, vous pouvez accéder à la version d’essai gratuite d’Aspose.TeX pour .NET [ici](https://releases.aspose.com/).
 
-**Q5 : Où puis‑je acheter une licence commerciale ?**  
-R : Vous pouvez acheter Aspose.TeX pour .NET [ici](https://purchase.aspose.com/buy).
+**Q5: Où puis‑je acheter une licence commerciale ?**  
+R 5: Vous pouvez acheter Aspose.TeX pour .NET [ici](https://purchase.aspose.com/buy).
 
-## Questions fréquemment posées (supplémentaires)
+**Q6: Puis‑je intégrer le fichier de licence en tant que ressource ?**  
+R 6: Oui. Ajoutez le fichier `.lic` à votre projet, définissez son Action de génération sur *Embedded Resource*, puis récupérez‑le avec `Assembly.GetManifestResourceStream` et transmettez le flux à `SetLicense`.
 
-**Q : Puis‑je intégrer le fichier de licence en tant que ressource ?**  
-R : Oui. Ajoutez le fichier `.lic` à votre projet, définissez son Action de génération sur *Embedded Resource*, puis récupérez‑le avec `Assembly.GetManifestResourceStream` et transmettez le flux à `SetLicense`.
+**Q7: Le chargement de la licence affecte‑t‑il les performances d’exécution ?**  
+R 7: La licence est lue une fois au démarrage ; les opérations suivantes s’exécutent à pleine vitesse sans surcharge mesurable.
 
-**Q : Le chargement de la licence affecte‑t‑il les performances d’exécution ?**  
-R : La licence est lue une fois au démarrage ; les opérations suivantes s’exécutent à pleine vitesse sans surcharge mesurable.
+**Q8: Est‑il sûr de stocker la licence sur un lecteur réseau partagé ?**  
+R 8: Cela fonctionne, mais vous devez sécuriser le partage et vous assurer que seul le compte de l’application possède les droits de lecture.
 
-**Q : Est‑il sûr de stocker la licence sur un lecteur réseau partagé ?**  
-R : Cela fonctionne, mais vous devez sécuriser le partage et vous assurer que seul le compte de l’application possède les droits de lecture.
-
-**Q : Comment vérifier programmétiquement que la licence a été appliquée ?**  
-R : Après avoir appelé `SetLicense`, invoquez une fonctionnalité désactivée en mode d’évaluation (par ex., le traitement d’un gros document). Si aucune exception n’est levée, la licence est active.
+**Q9: Comment vérifier programmétiquement que la licence a été appliquée ?**  
+R 9: Après avoir appelé `SetLicense`, invoquez une fonctionnalité désactivée en mode d’évaluation (par ex., le traitement d’un gros document). Si aucune exception n’est levée, la licence est active.
 
 ## Conclusion
 

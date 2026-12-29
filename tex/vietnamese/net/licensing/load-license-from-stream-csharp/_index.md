@@ -125,33 +125,31 @@ Console.WriteLine("License set successfully.");
 ## Câu hỏi thường gặp
 
 **Q1: Tôi có thể sử dụng Aspose.TeX cho .NET mà không có giấy phép không?**  
-A: Không, cần có giấy phép hợp lệ để sử dụng đầy đủ chức năng của Aspose.TeX. Bạn có thể lấy giấy phép dùng thử tạm thời để thử nghiệm.
+A1: Không, cần có giấy phép hợp lệ để sử dụng đầy đủ chức năng của Aspose.TeX. Bạn có thể lấy giấy phép dùng thử tạm thời để thử nghiệm.
 
 **Q2: Tôi có thể tìm tài liệu bổ sung ở đâu?**  
-A: Tham khảo [Aspose.TeX documentation](https://reference.aspose.com/tex/net/) để có hướng dẫn chi tiết và tham chiếu API.
+A2: Tham khảo [Aspose.TeX documentation](https://reference.aspose.com/tex/net/) để có hướng dẫn chi tiết và tham chiếu API.
 
 **Q3: Làm sao tôi có thể nhận hỗ trợ?**  
-A: Truy cập [Aspose.TeX forum](https://forum.aspose.com/c/tex/47) để kết nối với cộng đồng và các kỹ sư hỗ trợ của Aspose.
+A3: Truy cập [Aspose.TeX forum](https://forum.aspose.com/c/tex/47) để kết nối với cộng đồng và các kỹ sư hỗ trợ của Aspose.
 
 **Q4: Có bản dùng thử miễn phí không?**  
-A: Có, bạn có thể truy cập bản dùng thử miễn phí của Aspose.TeX cho .NET [here](https://releases.aspose.com/).
+A4: Có, bạn có thể truy cập bản dùng thử miễn phí của Aspose.TeX cho .NET [here](https://releases.aspose.com/).
 
 **Q5: Tôi có thể mua giấy phép thương mại ở đâu?**  
-A: Bạn có thể mua Aspose.TeX cho .NET [here](https://purchase.aspose.com/buy).
+A5: Bạn có thể mua Aspose.TeX cho .NET [here](https://purchase.aspose.com/buy).
 
-## Câu hỏi thường gặp (Bổ sung)
+**Q6: Tôi có thể nhúng tệp giấy phép như một tài nguyên không?**  
+A6: Có. Thêm tệp `.lic` vào dự án, đặt Build Action thành *Embedded Resource*, sau đó lấy nó bằng `Assembly.GetManifestResourceStream` và truyền luồng này cho `SetLicense`.
 
-**Q: Tôi có thể nhúng tệp giấy phép như một tài nguyên không?**  
-A: Có. Thêm tệp `.lic` vào dự án, đặt Build Action thành *Embedded Resource*, sau đó lấy nó bằng `Assembly.GetManifestResourceStream` và truyền luồng này cho `SetLicense`.
+**Q7: Việc tải giấy phép có ảnh hưởng đến hiệu năng runtime không?**  
+A7: Giấy phép chỉ được đọc một lần khi khởi động; các thao tác sau đó chạy ở tốc độ đầy đủ mà không có overhead đáng kể.
 
-**Q: Việc tải giấy phép có ảnh hưởng đến hiệu năng runtime không?**  
-A: Giấy phép chỉ được đọc một lần khi khởi động; các thao tác sau đó chạy ở tốc độ đầy đủ mà không có overhead đáng kể.
+**Q8: Có an toàn khi lưu giấy phép trên ổ mạng chia sẻ không?**  
+A8: Có thể, nhưng bạn nên bảo mật chia sẻ và đảm bảo chỉ tài khoản ứng dụng có quyền đọc.
 
-**Q: Có an toàn khi lưu giấy phép trên ổ mạng chia sẻ không?**  
-A: Có thể, nhưng bạn nên bảo mật chia sẻ và đảm bảo chỉ tài khoản ứng dụng có quyền đọc.
-
-**Q: Làm sao tôi có thể kiểm tra chương trình rằng giấy phép đã được áp dụng?**  
-A: Sau khi gọi `SetLicense`, thực thi một tính năng bị vô hiệu trong chế độ đánh giá (ví dụ: xử lý tài liệu lớn). Nếu không có ngoại lệ, giấy phép đã hoạt động.
+**Q9: Làm sao tôi có thể kiểm tra chương trình rằng giấy phép đã được áp dụng?**  
+A9: Sau khi gọi `SetLicense`, thực thi một tính năng bị vô hiệu trong chế độ đánh giá (ví dụ: xử lý tài liệu lớn). Nếu không có ngoại lệ, giấy phép đã hoạt động.
 
 ## Kết luận
 

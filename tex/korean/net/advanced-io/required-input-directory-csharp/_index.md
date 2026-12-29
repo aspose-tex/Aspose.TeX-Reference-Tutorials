@@ -153,8 +153,6 @@ A: 예, 무료 체험 버전은 [here](https://releases.aspose.com/)에서 확�
 **Q: Aspose.TeX for .NET 임시 라이선스를 어떻게 얻나요?**  
 A: 임시 라이선스는 [here](https://purchase.aspose.com/temporary-license/)에서 획득할 수 있습니다.
 
-## Additional Frequently Asked Questions
-
 **Q: 이 클래스를 .NET Core 프로젝트에서 사용할 수 있나요?**  
 A: 물론 가능합니다—`IInputWorkingDirectory`와 `IFileCollector`는 플랫폼에 구애받지 않습니다.
 

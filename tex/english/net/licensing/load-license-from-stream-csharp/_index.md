@@ -123,33 +123,31 @@ Console.WriteLine("License set successfully.");
 ## FAQ's
 
 **Q1: Can I use Aspose.TeX for .NET without a license?**  
-A: No, a valid license is required to utilize the full functionality of Aspose.TeX. You can obtain a temporary trial license for testing.
+A1: No, a valid license is required to utilize the full functionality of Aspose.TeX. You can obtain a temporary trial license for testing.
 
 **Q2: Where can I find additional documentation?**  
-A: Refer to the [Aspose.TeX documentation](https://reference.aspose.com/tex/net/) for comprehensive guides and API references.
+A2: Refer to the [Aspose.TeX documentation](https://reference.aspose.com/tex/net/) for comprehensive guides and API references.
 
 **Q3: How do I get support?**  
-A: Visit the [Aspose.TeX forum](https://forum.aspose.com/c/tex/47) to connect with the community and Aspose support engineers.
+A3: Visit the [Aspose.TeX forum](https://forum.aspose.com/c/tex/47) to connect with the community and Aspose support engineers.
 
 **Q4: Is there a free trial available?**  
-A: Yes, you can access the free trial of Aspose.TeX for .NET [here](https://releases.aspose.com/).
+A4: Yes, you can access the free trial of Aspose.TeX for .NET [here](https://releases.aspose.com/).
 
 **Q5: Where can I purchase a commercial license?**  
-A: You can purchase Aspose.TeX for .NET [here](https://purchase.aspose.com/buy).
+A5: You can purchase Aspose.TeX for .NET [here](https://purchase.aspose.com/buy).
 
-## Frequently Asked Questions (Additional)
+**Q6: Can I embed the license file as a resource?**  
+A6: Yes. Add the `.lic` file to your project, set its Build Action to *Embedded Resource*, then retrieve it with `Assembly.GetManifestResourceStream` and pass the stream to `SetLicense`.
 
-**Q: Can I embed the license file as a resource?**  
-A: Yes. Add the `.lic` file to your project, set its Build Action to *Embedded Resource*, then retrieve it with `Assembly.GetManifestResourceStream` and pass the stream to `SetLicense`.
+**Q7: Does loading the license affect runtime performance?**  
+A7: The license is read once at startup; subsequent operations run at full speed with no measurable overhead.
 
-**Q: Does loading the license affect runtime performance?**  
-A: The license is read once at startup; subsequent operations run at full speed with no measurable overhead.
+**Q8: Is it safe to store the license on a shared network drive?**  
+A8: It works, but you should secure the share and ensure only the application account has read permissions.
 
-**Q: Is it safe to store the license on a shared network drive?**  
-A: It works, but you should secure the share and ensure only the application account has read permissions.
-
-**Q: How can I programmatically verify that the license was applied?**  
-A: After calling `SetLicense`, invoke a feature that is disabled in evaluation mode (e.g., processing a large document). If no exception is thrown, the license is active.
+**Q9: How can I programmatically verify that the license was applied?**  
+A9: After calling `SetLicense`, invoke a feature that is disabled in evaluation mode (e.g., processing a large document). If no exception is thrown, the license is active.
 
 ## Conclusion
 

@@ -200,29 +200,34 @@ A4: 支援を求めたり、コミュニティと交流したりするには [As
 
 A5: テスト目的の一時ライセンスは [このリンク](https://purchase.aspose.com/temporary-license/) から取得できます。
 
-## よくある質問
+### Q6: カスタムページサイズで
 
-**Q: カスタムページサイズで **generate PDF from TeX** を行うには？**  
+generate PDF from TeX** を行うには？**
 **Direct answer:** 変換を実行する前に `PdfSaveOptions` の `PageSize` プロパティを設定します（例: `options.PageSize = PageSize.A4`）。
 
 A: ジョブを実行する前に `PdfSaveOptions` の `PageSize` プロパティを設定してください。
 
-**Q: **export TeX to PDF** を直接メモリストリームに出力できますか？**  
+### Q7: export TeX to PDF を直接メモリストリームに出力できますか？
+
 **Direct answer:** はい – ファイルベースの `File.Open` 呼び出しを `MemoryStream` に置き換えて `PdfDevice` に渡すだけです。生成された PDF バイトは HTTP で送信したり、データベースに保存したりできます。
 
 A: はい、ファイルベースの `File.Open` 呼び出しを `MemoryStream` に置き換えて `PdfDevice` に渡すだけです。
 
-**Q: パスワード保護などの **save PDF with options** は可能ですか？**  
+### Q8: パスワード保護などの
+
+save PDF with options** は可能ですか？**
 **Direct answer:** `PdfSaveOptions.EncryptionOptions` を使用して、ユーザーパスワード、オーナーパスワード、権限を指定し、組版メソッドを呼び出す前に設定します。
 
 A: もちろんです。`PdfSaveOptions` の `EncryptionOptions` を使用してユーザーパスワードを設定してください。
 
-**Q: 200 ページの TeX ファイルのパフォーマンスはどの程度ですか？**  
+### Q9: 200 ページの TeX ファイルのパフォーマンスはどの程度ですか？
+
 **Direct answer:** 標準的な 2 GHz サーバーでは、Aspose.TeX は 200 ページの文書を約 **22 秒** で処理し、メモリ使用量は **150 MB** 未満です。
 
 A: 標準的な 2 GHz サーバーで、Aspose.TeX は 200 ページの文書を約 22 秒で処理し、150 MB 未満の RAM を使用します。
 
-**Q: Aspose.TeX は Unicode 文字と右から左への言語をサポートしていますか？**  
+### Q10: Aspose.TeX は Unicode 文字と右から左への言語をサポートしていますか？
+
 **Direct answer:** はい、エンジンは Unicode とアラビア語やヘブライ語などの RTL スクリプトを完全にサポートし、正しい字形形成とレイアウトを保持します。
 
 A: はい、エンジンは Unicode とアラビア語やヘブライ語などの RTL スクリプトを完全にサポートし、正しい字形形成とレイアウトを保持します。

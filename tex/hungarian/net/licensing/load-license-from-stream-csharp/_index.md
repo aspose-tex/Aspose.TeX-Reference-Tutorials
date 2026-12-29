@@ -125,33 +125,31 @@ Console.WriteLine("License set successfully.");
 ## Gyakran ismételt kérdések
 
 **Q1: Használhatom az Aspose.TeX for .NET-et licenc nélkül?**  
-A: Nem, érvényes licenc szükséges az Aspose.TeX teljes funkcionalitásának kihasználásához. Ideiglenes próba licencet szerezhet teszteléshez.
+A1: Nem, érvényes licenc szükséges az Aspose.TeX teljes funkcionalitásának kihasználásához. Ideiglenes próba licencet szerezhet teszteléshez.
 
 **Q2: Hol találok további dokumentációt?**  
-A: Tekintse meg az [Aspose.TeX dokumentációt](https://reference.aspose.com/tex/net/) a részletes útmutatók és API hivatkozások érdekében.
+A2: Tekintse meg az [Aspose.TeX dokumentációt](https://reference.aspose.com/tex/net/) a részletes útmutatók és API hivatkozások érdekében.
 
 **Q3: Hogyan kaphatok támogatást?**  
-A: Látogassa meg az [Aspose.TeX fórumot](https://forum.aspose.com/c/tex/47), hogy kapcsolatba léphessen a közösséggel és az Aspose támogatási mérnökeivel.
+A3: Látogassa meg az [Aspose.TeX fórumot](https://forum.aspose.com/c/tex/47), hogy kapcsolatba léphessen a közösséggel és az Aspose támogatási mérnökeivel.
 
 **Q4: Elérhető ingyenes próba?**  
-A: Igen, az Aspose.TeX for .NET ingyenes próba verzióját [itt](https://releases.aspose.com/) érheti el.
+A4: Igen, az Aspose.TeX for .NET ingyenes próba verzióját [itt](https://releases.aspose.com/) érheti el.
 
 **Q5: Hol vásárolhatok kereskedelmi licencet?**  
-A: Az Aspose.TeX for .NET licencet [itt](https://purchase.aspose.com/buy) vásárolhatja meg.
+A5: Az Aspose.TeX for .NET licencet [itt](https://purchase.aspose.com/buy) vásárolhatja meg.
 
-## Gyakran ismételt kérdések (kiegészítő)
+**Q6: Beágyazhatom a licencfájlt erőforrásként?**  
+A6: Igen. Adja hozzá a `.lic` fájlt a projektjéhez, állítsa be a Build Action-t *Embedded Resource*-ra, majd szerezze meg a `Assembly.GetManifestResourceStream` segítségével, és adja át a streamet a `SetLicense`-nek.
 
-**Q: Beágyazhatom a licencfájlt erőforrásként?**  
-A: Igen. Adja hozzá a `.lic` fájlt a projektjéhez, állítsa be a Build Action-t *Embedded Resource*-ra, majd szerezze meg a `Assembly.GetManifestResourceStream` segítségével, és adja át a streamet a `SetLicense`-nek.
+**Q7: Befolyásolja a licenc betöltése a futásidejű teljesítményt?**  
+A7: A licencet egyszer olvassák be indításkor; a későbbi műveletek teljes sebességgel futnak mérhető többletterhelés nélkül.
 
-**Q: Befolyásolja a licenc betöltése a futásidejű teljesítményt?**  
-A: A licencet egyszer olvassák be indításkor; a későbbi műveletek teljes sebességgel futnak mérhető többletterhelés nélkül.
+**Q8: Biztonságos-e a licencet megosztott hálózati meghajtón tárolni?**  
+A8: Működik, de biztosítani kell a megosztás védelmét, és csak az alkalmazás fiókjának legyen olvasási jogosultsága.
 
-**Q: Biztonságos-e a licencet megosztott hálózati meghajtón tárolni?**  
-A: Működik, de biztosítani kell a megosztás védelmét, és csak az alkalmazás fiókjának legyen olvasási jogosultsága.
-
-**Q: Hogyan ellenőrizhetem programozottan, hogy a licenc alkalmazva lett?**  
-A: A `SetLicense` meghívása után indítson el egy olyan funkciót, amely kiértékelési módban le van tiltva (pl. nagy dokumentum feldolgozása). Ha nincs kivétel, a licenc aktív.
+**Q9: Hogyan ellenőrizhetem programozottan, hogy a licenc alkalmazva lett?**  
+A9: A `SetLicense` meghívása után indítson el egy olyan funkciót, amely kiértékelési módban le van tiltva (pl. nagy dokumentum feldolgozása). Ha nincs kivétel, a licenc aktív.
 
 ## Következtetés
 

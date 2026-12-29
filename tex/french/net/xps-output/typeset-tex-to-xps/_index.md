@@ -130,37 +130,35 @@ Dans ce tutoriel, nous avons couvert tout ce que vous devez savoir **comment con
 
 ## FAQ
 
-### Q1 : Aspose.TeX compatible avec .NET Core ?
-R1 : Oui, Aspose.TeX est entièrement compatible avec .NET Core.
+### Q1: Aspose.TeX compatible avec .NET Core ?
+R1: Oui, Aspose.TeX est entièrement compatible avec .NET Core.
 
-### Q2 : Puis‑je utiliser Aspose.TeX pour des projets commerciaux ?
-R2 : Absolument ! Aspose.TeX est disponible à la fois pour un usage commercial et personnel.
+### Q2: Puis‑je utiliser Aspose.TeX pour des projets commerciaux ?
+R2: Absolument ! Aspose.TeX est disponible à la fois pour un usage commercial et personnel.
 
-### Q3 : Où puis‑je trouver des exemples et ressources supplémentaires ?
-R3 : Explorez la documentation Aspose.TeX [ici](https://reference.aspose.com/tex/net/) pour plus d’exemples et de ressources détaillées.
+### Q3: Où puis‑je trouver des exemples et ressources supplémentaires ?
+R3: Explorez la documentation Aspose.TeX [ici](https://reference.aspose.com/tex/net/) pour plus d’exemples et de ressources détaillées.
 
-### Q4 : Comment obtenir du support pour Aspose.TeX ?
-R4 : Visitez le forum de support Aspose.TeX [ici](https://forum.aspose.com/c/tex/47) pour obtenir de l’aide de la communauté.
+### Q4: Comment obtenir du support pour Aspose.TeX ?
+R4: Visitez le forum de support Aspose.TeX [ici](https://forum.aspose.com/c/tex/47) pour obtenir de l’aide de la communauté.
 
-### Q5 : Un essai gratuit est‑il disponible ?
-R5 : Oui, vous pouvez accéder à un essai gratuit [ici](https://releases.aspose.com/).
+### Q5: Un essai gratuit est‑il disponible ?
+R5: Oui, vous pouvez accéder à un essai gratuit [ici](https://releases.aspose.com/).
 
-## Questions fréquemment posées
+### Q6: La bibliothèque prend‑elle en charge les symboles mathématiques Unicode ?
+R6: Oui, Aspose.TeX prend pleinement en charge Unicode, vous permettant de rendre des expressions mathématiques complexes sans configuration supplémentaire.
 
-**Q : La bibliothèque prend‑elle en charge les symboles mathématiques Unicode ?**  
-R : Oui, Aspose.TeX prend pleinement en charge Unicode, vous permettant de rendre des expressions mathématiques complexes sans configuration supplémentaire.
+### Q7: Puis‑je convertir plusieurs fichiers TeX en une seule exécution ?
+R7: Absolument. Créez une boucle qui instancie un `TeXJob` pour chaque fichier source et réutilisez les mêmes paramètres `XpsDevice`.
 
-**Q : Puis‑je convertir plusieurs fichiers TeX en une seule exécution ?**  
-R : Absolument. Créez une boucle qui instancie un `TeXJob` pour chaque fichier source et réutilisez les mêmes paramètres `XpsDevice`.
+### Q8: Quelle est la taille maximale de fichier que je peux traiter ?
+R8: Le moteur peut gérer des fichiers jusqu’à **500 Mo** tout en maintenant l’utilisation de la mémoire sous 200 Mo grâce à son architecture en flux.
 
-**Q : Quelle est la taille maximale de fichier que je peux traiter ?**  
-R : Le moteur peut gérer des fichiers jusqu’à **500 Mo** tout en maintenant l’utilisation de la mémoire sous 200 Mo grâce à son architecture en flux.
+### Q9: Existe‑t‑il un moyen de personnaliser la taille de la page ou les marges ?
+R9: Oui, les options du `XpsDevice` incluent des propriétés pour la largeur, la hauteur et les paramètres de marge de la page.
 
-**Q : Existe‑t‑il un moyen de personnaliser la taille de la page ou les marges ?**  
-R : Oui, les options du `XpsDevice` incluent des propriétés pour la largeur, la hauteur et les paramètres de marge de la page.
-
-**Q : Dois‑je installer une distribution TeX sur le serveur ?**  
-R : Aucune distribution TeX externe n’est requise ; Aspose.TeX contient son propre moteur de rendu.
+### Q10: Dois‑je installer une distribution TeX sur le serveur ?
+R10: Aucune distribution TeX externe n’est requise ; Aspose.TeX contient son propre moteur de rendu.
 
 ---
 

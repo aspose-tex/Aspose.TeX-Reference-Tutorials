@@ -125,33 +125,31 @@ Console.WriteLine("License set successfully.");
 ## Vanliga frågor
 
 **Q1: Kan jag använda Aspose.TeX för .NET utan licens?**  
-A: Nej, en giltig licens krävs för att utnyttja hela funktionaliteten i Aspose.TeX. Du kan få en tillfällig provlicens för testning.
+A1: Nej, en giltig licens krävs för att utnyttja hela funktionaliteten i Aspose.TeX. Du kan få en tillfällig provlicens för testning.
 
 **Q2: Var kan jag hitta ytterligare dokumentation?**  
-A: Se [Aspose.TeX-dokumentationen](https://reference.aspose.com/tex/net/) för omfattande guider och API‑referenser.
+A2: Se [Aspose.TeX-dokumentationen](https://reference.aspose.com/tex/net/) för omfattande guider och API‑referenser.
 
 **Q3: Hur får jag support?**  
-A: Besök [Aspose.TeX‑forumet](https://forum.aspose.com/c/tex/47) för att komma i kontakt med communityn och Aspose‑supportingenjörer.
+A3: Besök [Aspose.TeX‑forumet](https://forum.aspose.com/c/tex/47) för att komma i kontakt med communityn och Aspose‑supportingenjörer.
 
 **Q4: Finns det en gratis provversion?**  
-A: Ja, du kan komma åt den kostnadsfria provversionen av Aspose.TeX för .NET [här](https://releases.aspose.com/).
+A4: Ja, du kan komma åt den kostnadsfria provversionen av Aspose.TeX för .NET [här](https://releases.aspose.com/).
 
 **Q5: Var kan jag köpa en kommersiell licens?**  
-A: Du kan köpa Aspose.TeX för .NET [här](https://purchase.aspose.com/buy).
+A5: Du kan köpa Aspose.TeX för .NET [här](https://purchase.aspose.com/buy).
 
-## Vanliga frågor (ytterligare)
+**Q6: Kan jag bädda in licensfilen som en resurs?**  
+A6: Ja. Lägg till `.lic`‑filen i ditt projekt, sätt dess Build Action till *Embedded Resource*, hämta den sedan med `Assembly.GetManifestResourceStream` och skicka strömmen till `SetLicense`.
 
-**Q: Kan jag bädda in licensfilen som en resurs?**  
-A: Ja. Lägg till `.lic`‑filen i ditt projekt, sätt dess Build Action till *Embedded Resource*, hämta den sedan med `Assembly.GetManifestResourceStream` och skicka strömmen till `SetLicense`.
+**Q7: Påverkar inläsning av licensen körprestanda?**  
+A7: Licensen läses en gång vid start; efterföljande operationer körs med full hastighet utan märkbar overhead.
 
-**Q: Påverkar inläsning av licensen körprestanda?**  
-A: Licensen läses en gång vid start; efterföljande operationer körs med full hastighet utan märkbar overhead.
+**Q8: Är det säkert att lagra licensen på en delad nätverksenhet?**  
+A8: Det fungerar, men du bör säkra delningen och säkerställa att endast applikationskontot har läsåtkomst.
 
-**Q: Är det säkert att lagra licensen på en delad nätverksenhet?**  
-A: Det fungerar, men du bör säkra delningen och säkerställa att endast applikationskontot har läsåtkomst.
-
-**Q: Hur kan jag programatiskt verifiera att licensen har tillämpats?**  
-A: Efter att ha anropat `SetLicense`, anropa en funktion som är inaktiverad i utvärderingsläget (t.ex. bearbeta ett stort dokument). Om inget undantag kastas är licensen aktiv.
+**Q9: Hur kan jag programatiskt verifiera att licensen har tillämpats?**  
+A9: Efter att ha anropat `SetLicense`, anropa en funktion som är inaktiverad i utvärderingsläget (t.ex. bearbeta ett stort dokument). Om inget undantag kastas är licensen aktiv.
 
 ## Slutsats
 

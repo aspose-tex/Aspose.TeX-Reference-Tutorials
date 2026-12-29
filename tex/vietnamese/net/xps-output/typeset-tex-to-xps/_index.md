@@ -146,22 +146,20 @@ A4: Truy cập diễn đàn hỗ trợ Aspose.TeX [here](https://forum.aspose.co
 ### Câu 5: Có bản dùng thử miễn phí không?
 A5: Có, bạn có thể truy cập bản dùng thử miễn phí [here](https://releases.aspose.com/).
 
-## Các câu hỏi thường gặp
+### Câu 6: Thư viện có hỗ trợ ký hiệu toán học Unicode không?
+A6: Có, Aspose.TeX hỗ trợ đầy đủ Unicode, cho phép bạn render các biểu thức toán học phức tạp mà không cần cấu hình thêm.
 
-**Q: Thư viện có hỗ trợ ký hiệu toán học Unicode không?**  
-A: Có, Aspose.TeX hỗ trợ đầy đủ Unicode, cho phép bạn render các biểu thức toán học phức tạp mà không cần cấu hình thêm.
+### Câu 7: Tôi có thể chuyển đổi nhiều tệp TeX trong một lần chạy không?
+A7: Chắc chắn. Tạo một vòng lặp khởi tạo `TeXJob` cho mỗi tệp nguồn và tái sử dụng cùng các cài đặt `XpsDevice`.
 
-**Q: Tôi có thể chuyển đổi nhiều tệp TeX trong một lần chạy không?**  
-A: Chắc chắn. Tạo một vòng lặp khởi tạo `TeXJob` cho mỗi tệp nguồn và tái sử dụng cùng các cài đặt `XpsDevice`.
+### Câu 8: Kích thước tệp tối đa tôi có thể xử lý là bao nhiêu?
+A8: Engine có thể xử lý các tệp lên tới **500 MB** trong khi giữ mức sử dụng bộ nhớ dưới 200 MB nhờ kiến trúc streaming.
 
-**Q: Kích thước tệp tối đa tôi có thể xử lý là bao nhiêu?**  
-A: Engine có thể xử lý các tệp lên tới **500 MB** trong khi giữ mức sử dụng bộ nhớ dưới 200 MB nhờ kiến trúc streaming.
+### Câu 9: Có cách nào tùy chỉnh kích thước trang hoặc lề không?
+A9: Có, các tùy chọn của `XpsDevice` bao gồm các thuộc tính cho chiều rộng trang, chiều cao và cài đặt lề.
 
-**Q: Có cách nào tùy chỉnh kích thước trang hoặc lề không?**  
-A: Có, các tùy chọn của `XpsDevice` bao gồm các thuộc tính cho chiều rộng trang, chiều cao và cài đặt lề.
-
-**Q: Tôi có cần cài đặt một bản phân phối TeX trên máy chủ không?**  
-A: Không cần bản phân phối TeX bên ngoài; Aspose.TeX đã bao gồm engine render riêng.
+### Câu 10: Tôi có cần cài đặt một bản phân phối TeX trên máy chủ không?
+A10: Không cần bản phân phối TeX bên ngoài; Aspose.TeX đã bao gồm engine render riêng.
 
 ---
 

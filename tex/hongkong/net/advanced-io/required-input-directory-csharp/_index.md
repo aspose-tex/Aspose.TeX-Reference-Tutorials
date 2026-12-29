@@ -152,8 +152,6 @@ A: 有，您可以在[此處](https://releases.aspose.com/)探索免費試用版
 **Q: 我要如何取得 Aspose.TeX for .NET 的臨時授權？**  
 A: 可於[此處](https://purchase.aspose.com/temporary-license/)取得臨時授權。
 
-## 其他常見問與答
-
 **Q: 這個類別能在 .NET Core 專案中使用嗎？**  
 A: 當然可以——`IInputWorkingDirectory` 與 `IFileCollector` 為平台無關的介面。
 

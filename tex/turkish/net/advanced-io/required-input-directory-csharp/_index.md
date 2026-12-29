@@ -152,8 +152,6 @@ C: Evet, ücretsiz deneme sürümünü [burada](https://releases.aspose.com/) in
 **S: Aspose.TeX for .NET için geçici lisans nasıl alınır?**  
 C: Geçici bir lisansı [buradan](https://purchase.aspose.com/temporary-license/) edinebilirsiniz.
 
-## Ek Sıkça Sorulan Sorular
-
 **S: Bu sınıfı bir .NET Core projesinde kullanabilir miyim?**  
 C: Kesinlikle—`IInputWorkingDirectory` ve `IFileCollector` platformdan bağımsızdır.
 

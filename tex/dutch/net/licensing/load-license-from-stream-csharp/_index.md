@@ -125,33 +125,31 @@ Console.WriteLine("License set successfully.");
 ## Veelgestelde vragen
 
 **Q1: Kan ik Aspose.TeX voor .NET gebruiken zonder een licentie?**  
-A: Nee, een geldige licentie is vereist om de volledige functionaliteit van Aspose.TeX te benutten. U kunt een tijdelijke proeflicentie verkrijgen voor testdoeleinden.
+A1: Nee, een geldige licentie is vereist om de volledige functionaliteit van Aspose.TeX te benutten. U kunt een tijdelijke proeflicentie verkrijgen voor testdoeleinden.
 
 **Q2: Waar kan ik aanvullende documentatie vinden?**  
-A: Raadpleeg de [Aspose.TeX documentation](https://reference.aspose.com/tex/net/) voor uitgebreide handleidingen en API‑referenties.
+A2: Raadpleeg de [Aspose.TeX documentation](https://reference.aspose.com/tex/net/) voor uitgebreide handleidingen en API‑referenties.
 
 **Q3: Hoe krijg ik ondersteuning?**  
-A: Bezoek het [Aspose.TeX forum](https://forum.aspose.com/c/tex/47) om in contact te komen met de community en Aspose‑support engineers.
+A3: Bezoek het [Aspose.TeX forum](https://forum.aspose.com/c/tex/47) om in contact te komen met de community en Aspose‑support engineers.
 
 **Q4: Is er een gratis proefversie beschikbaar?**  
-A: Ja, u kunt de gratis proefversie van Aspose.TeX voor .NET [hier](https://releases.aspose.com/) verkrijgen.
+A4: Ja, u kunt de gratis proefversie van Aspose.TeX voor .NET [hier](https://releases.aspose.com/) verkrijgen.
 
 **Q5: Waar kan ik een commerciële licentie aanschaffen?**  
-A: U kunt Aspose.TeX voor .NET [hier](https://purchase.aspose.com/buy) aanschaffen.
+A5: U kunt Aspose.TeX voor .NET [hier](https://purchase.aspose.com/buy) aanschaffen.
 
-## Veelgestelde vragen (aanvullend)
+**Q6: Kan ik het licentiebestand als resource embedden?**  
+A6: Ja. Voeg het `.lic`‑bestand toe aan uw project, stel de Build Action in op *Embedded Resource*, haal het vervolgens op met `Assembly.GetManifestResourceStream` en geef de stream door aan `SetLicense`.
 
-**Q: Kan ik het licentiebestand als resource embedden?**  
-A: Ja. Voeg het `.lic`‑bestand toe aan uw project, stel de Build Action in op *Embedded Resource*, haal het vervolgens op met `Assembly.GetManifestResourceStream` en geef de stream door aan `SetLicense`.
+**Q7: Heeft het laden van de licentie invloed op de runtime‑prestaties?**  
+A7: De licentie wordt één keer bij het opstarten gelezen; daaropvolgende bewerkingen draaien op volle snelheid zonder merkbare overhead.
 
-**Q: Heeft het laden van de licentie invloed op de runtime‑prestaties?**  
-A: De licentie wordt één keer bij het opstarten gelezen; daaropvolgende bewerkingen draaien op volle snelheid zonder merkbare overhead.
+**Q8: Is het veilig om de licentie op een gedeelde netwerkschijf op te slaan?**  
+A8: Het werkt, maar u dient de share te beveiligen en ervoor te zorgen dat alleen het applicatie‑account leesrechten heeft.
 
-**Q: Is het veilig om de licentie op een gedeelde netwerkschijf op te slaan?**  
-A: Het werkt, maar u dient de share te beveiligen en ervoor te zorgen dat alleen het applicatie‑account leesrechten heeft.
-
-**Q: Hoe kan ik programmatisch verifiëren dat de licentie is toegepast?**  
-A: Roep na `SetLicense` een functie aan die in de evaluatiemodus is uitgeschakeld (bijv. het verwerken van een groot document). Als er geen uitzondering wordt gegooid, is de licentie actief.
+**Q9: Hoe kan ik programmatisch verifiëren dat de licentie is toegepast?**  
+A9: Roep na `SetLicense` een functie aan die in de evaluatiemodus is uitgeschakeld (bijv. het verwerken van een groot document). Als er geen uitzondering wordt gegooid, is de licentie actief.
 
 ## Conclusie
 

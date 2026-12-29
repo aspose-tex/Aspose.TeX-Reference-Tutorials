@@ -201,29 +201,35 @@ A4: Puoi richiedere assistenza e interagire con la community sul [forum Aspose.T
 
 A5: Puoi ottenere una licenza temporanea per scopi di test tramite [questo link](https://purchase.aspose.com/temporary-license/).
 
-## Domande frequenti
+### Q6: Come
 
-**D: Come **generare PDF da TeX** con dimensione pagina personalizzata?**  
+generare PDF da TeX** con dimensione pagina personalizzata?**
 **Risposta diretta:** Imposta la proprietà `PageSize` su `PdfSaveOptions` (ad es., `options.PageSize = PageSize.A4`) prima di avviare la conversione.
 
 A: Imposta la proprietà `PageSize` su `PdfSaveOptions` prima di avviare il job.
 
-**D: Posso **esportare TeX in PDF** direttamente su uno stream di memoria?**  
+### Q7: Posso
+
+esportare TeX in PDF** direttamente su uno stream di memoria?**
 **Risposta diretta:** Sì – sostituisci la chiamata basata su file `File.Open` con un `MemoryStream` e passalo a `PdfDevice`; i byte PDF risultanti possono poi essere inviati via HTTP o salvati in un database.
 
 A: Sì—basta sostituire la chiamata basata su file `File.Open` con un `MemoryStream` e passarlo a `PdfDevice`.
 
-**D: È possibile **salvare PDF con opzioni** come la protezione tramite password?**  
+### Q8: È possibile
+
+salvare PDF con opzioni** come la protezione tramite password?**
 **Risposta diretta:** Usa `PdfSaveOptions.EncryptionOptions` per specificare una password utente, una password proprietario e i permessi prima di chiamare il metodo di typesetting.
 
 A: Assolutamente. Usa `PdfSaveOptions` per specificare `EncryptionOptions` e definire una password utente.
 
-**D: Che prestazioni posso aspettarmi per un file TeX di 200 pagine?**  
+### Q9: Che prestazioni posso aspettarmi per un file TeX di 200 pagine?
+
 **Risposta diretta:** Su un server standard da 2 GHz, Aspose.TeX elabora un documento di 200 pagine in circa **22 secondi**, consumando meno di **150 MB** di RAM.
 
 A: Su un server standard da 2 GHz, Aspose.TeX elabora un documento di 200 pagine in circa 22 secondi, usando meno di 150 MB di RAM.
 
-**D: Aspose.TeX supporta caratteri Unicode e lingue da destra a sinistra?**  
+### Q10: Aspose.TeX supporta caratteri Unicode e lingue da destra a sinistra?
+
 **Risposta diretta:** Sì, il motore supporta pienamente Unicode e script RTL come arabo e ebraico, preservando la corretta formazione dei glifi e il layout.
 
 A: Sì, il motore supporta pienamente Unicode e script RTL come arabo e ebraico, preservando la corretta formazione dei glifi e il layout.

@@ -147,22 +147,20 @@ A4: Látogassa meg az Aspose.TeX támogatási fórumot [itt](https://forum.aspos
 ### Q5: Elérhető ingyenes próba?
 A5: Igen, ingyenes próbát érhet el [itt](https://releases.aspose.com/).
 
-## Gyakran Feltett Kérdések
+### Q6: Támogatja a könyvtár a Unicode matematikai szimbólumokat?
+A6: Igen, az Aspose.TeX teljes mértékben támogatja a Unicode-ot, lehetővé téve összetett matematikai kifejezések renderelését további konfiguráció nélkül.
 
-**Q: Támogatja a könyvtár a Unicode matematikai szimbólumokat?**  
-A: Igen, az Aspose.TeX teljes mértékben támogatja a Unicode-ot, lehetővé téve összetett matematikai kifejezések renderelését további konfiguráció nélkül.
+### Q7: Konvertálhatok több TeX fájlt egyetlen futtatás során?
+A7: Természetesen. Hozzon létre egy ciklust, amely minden forrásfájlhoz egy `TeXJob` példányt hoz létre, és újra felhasználja ugyanazt az `XpsDevice` beállítást.
 
-**Q: Konvertálhatok több TeX fájlt egyetlen futtatás során?**  
-A: Természetesen. Hozzon létre egy ciklust, amely minden forrásfájlhoz egy `TeXJob` példányt hoz létre, és újra felhasználja ugyanazt az `XpsDevice` beállítást.
+### Q8: Mi a maximális fájlméret, amit feldolgozhatok?
+A8: A motor akár **500 MB**-ig terjedő fájlokat is képes kezelni, miközben a memóriahasználat 200 MB alatt marad streaming architektúrájának köszönhetően.
 
-**Q: Mi a maximális fájlméret, amit feldolgozhatok?**  
-A: A motor akár **500 MB**-ig terjedő fájlokat is képes kezelni, miközben a memóriahasználat 200 MB alatt marad streaming architektúrájának köszönhetően.
+### Q9: Van mód az oldal méretének vagy margóinak testreszabására?
+A9: Igen, az `XpsDevice` beállítások tartalmaznak tulajdonságokat az oldal szélességéhez, magasságához és a margók beállításához.
 
-**Q: Van mód az oldal méretének vagy margóinak testreszabására?**  
-A: Igen, az `XpsDevice` beállítások tartalmaznak tulajdonságokat az oldal szélességéhez, magasságához és a margók beállításához.
-
-**Q: Szükséges TeX disztribúciót telepíteni a szerveren?**  
-A: Nem szükséges külső TeX disztribúció; az Aspose.TeX saját renderelő motorral rendelkezik.
+### Q10: Szükséges TeX disztribúciót telepíteni a szerveren?
+A10: Nem szükséges külső TeX disztribúció; az Aspose.TeX saját renderelő motorral rendelkezik.
 
 ---
 

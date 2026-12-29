@@ -153,22 +153,25 @@ A4: Odwiedź forum wsparcia Aspose.TeX [tutaj](https://forum.aspose.com/c/tex/47
 
 A5: Tak, możesz uzyskać dostęp do darmowej wersji próbnej [tutaj](https://releases.aspose.com/).
 
-## Najczęściej zadawane pytania
+### P6: Czy biblioteka obsługuje symbole matematyczne Unicode?
 
-**P: Czy biblioteka obsługuje symbole matematyczne Unicode?**  
-O: Tak, Aspose.TeX w pełni obsługuje Unicode, umożliwiając renderowanie złożonych wyrażeń matematycznych bez dodatkowej konfiguracji.
+A6: Tak, Aspose.TeX w pełni obsługuje Unicode, umożliwiając renderowanie złożonych wyrażeń matematycznych bez dodatkowej konfiguracji.
 
-**P: Czy mogę konwertować wiele plików TeX w jednym uruchomieniu?**  
-O: Absolutnie. Utwórz pętlę, która tworzy `TeXJob` dla każdego pliku źródłowego i ponownie użyj tych samych ustawień `XpsDevice`.
+### P7: Czy mogę konwertować wiele plików TeX w jednym uruchomieniu?
 
-**P: Jaki jest maksymalny rozmiar pliku, który mogę przetworzyć?**  
-O: Silnik może obsłużyć pliki do **500 MB**, utrzymując zużycie pamięci poniżej 200 MB dzięki architekturze strumieniowej.
+A7: Absolutnie. Utwórz pętlę, która tworzy `TeXJob` dla każdego pliku źródłowego i ponownie użyj tych samych ustawień `XpsDevice`.
 
-**P: Czy istnieje możliwość dostosowania rozmiaru strony lub marginesów?**  
-O: Tak, opcje `XpsDevice` zawierają właściwości określające szerokość, wysokość strony oraz ustawienia marginesów.
+### P8: Jaki jest maksymalny rozmiar pliku, który mogę przetworzyć?
 
-**P: Czy muszę instalować dystrybucję TeX na serwerze?**  
-O: Nie wymagana jest zewnętrzna dystrybucja TeX; Aspose.TeX zawiera własny silnik renderujący.
+A8: Silnik może obsłużyć pliki do **500 MB**, utrzymując zużycie pamięci poniżej 200 MB dzięki architekturze strumieniowej.
+
+### P9: Czy istnieje możliwość dostosowania rozmiaru strony lub marginesów?
+
+A9: Tak, opcje `XpsDevice` zawierają właściwości określające szerokość, wysokość strony oraz ustawienia marginesów.
+
+### P10: Czy muszę instalować dystrybucję TeX na serwerze?
+
+A10: Nie wymagana jest zewnętrzna dystrybucja TeX; Aspose.TeX zawiera własny silnik renderujący.
 
 ---
 

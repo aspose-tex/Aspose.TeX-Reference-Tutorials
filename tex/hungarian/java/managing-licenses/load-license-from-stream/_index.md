@@ -128,17 +128,6 @@ System.out.println("License set successfully.");
 | Licenc nem alkalmazva | A streamet a `setLicense` előtt lezárták | Adja át a nyitott streamet közvetlenül; ne zárja be előre. |
 | Értékelési vízjel továbbra is megjelenik | A licencfájl elavult vagy sérült | Töltse le újra a legfrissebb licencet az Aspose fiókjából. |
 
-## Gyakran ismételt kérdések (további)
-
-**K: Tárolhatom a licencet környezeti változóban?**  
-V: Igen. Hozza ki a base‑64 karakterláncot a változóból, dekódolja egy `ByteArrayInputStream`‑be, és adja át a `setLicense`‑nek.
-
-**K: Biztonságos-e a licencfájlt a JAR‑ba ágyazni?**  
-V: Biztonságos, ha a JAR védett és nem kerül nyilvános terjesztésre. Használja a `getResourceAsStream`‑t a betöltéshez.
-
-**K: Ez a megközelítés működik más Aspose termékekkel is?**  
-V: A minta azonos a legtöbb Aspose könyvtárnál – hozza létre a `License` objektumot, és hívja a `setLicense`‑t streammel.
-
 ## GYIK
 
 ### K1: Használhatom az Aspose.TeX for Java‑t licenc nélkül?
@@ -161,19 +150,33 @@ V4: Látogassa meg a [vásárlási oldalt](https://purchase.aspose.com/buy) a li
 
 V5: Igen, ideiglenes licencek igényelhetők [itt](https://purchase.aspose.com/temporary-license/).
 
-## További gyakran ismételt kérdések
+### K6: Tárolhatom a licencet környezeti változóban?
 
-**K: Mi történik, ha többször betöltöm a licencet?**  
-V: A `setLicense` későbbi hívásai egyszerűen felülírják a meglévő licencinformációt; nincs teljesítménybeli hátrány.
+V6: Igen. Hozza ki a base‑64 karakterláncot a változóból, dekódolja egy `ByteArrayInputStream`‑be, és adja át a `setLicense`‑nek.
 
-**K: Betölthetem a licencet hálózati megosztásból?**  
-V: Teljesen igen. Biztosítson egy `InputStream`‑et, amely a hálózati helyről olvas, például `Files.newInputStream(Paths.get("//server/share/license.lic"))`.
+### K7: Biztonságos-e a licencfájlt a JAR‑ba ágyazni?
 
-**K: Lehet programozottan ellenőrizni a licencet?**  
-V: Az Aspose.TeX API nem biztosít közvetlen ellenőrző metódust, de ha a licenc érvénytelen, a `setLicense` kivételt dob, amelyet el lehet kapni.
+V7: Biztonságos, ha a JAR védett és nem kerül nyilvános terjesztésre. Használja a `getResourceAsStream`‑t a betöltéshez.
 
-**K: Hogyan kezeljem a nagy licencfájlokat?**  
-V: A licencfájlok általában kicsik (<10 KB). Ha memória‑problémákba ütközik, használja a stream‑alapú megközelítést, ahogy itt bemutattuk, a teljes fájl bájt‑tömbbe való betöltése helyett.
+### K8: Ez a megközelítés működik más Aspose termékekkel is?
+
+V8: A minta azonos a legtöbb Aspose könyvtárnál – hozza létre a `License` objektumot, és hívja a `setLicense`‑t streammel.
+
+### K9: Mi történik, ha többször betöltöm a licencet?
+
+V9: A `setLicense` későbbi hívásai egyszerűen felülírják a meglévő licencinformációt; nincs teljesítménybeli hátrány.
+
+### K10: Betölthetem a licencet hálózati megosztásból?
+
+V10: Teljesen igen. Biztosítson egy `InputStream`‑et, amely a hálózati helyről olvas, például `Files.newInputStream(Paths.get("//server/share/license.lic"))`.
+
+### K11: Lehet programozottan ellenőrizni a licencet?
+
+V11: Az Aspose.TeX API nem biztosít közvetlen ellenőrző metódust, de ha a licenc érvénytelen, a `setLicense` kivételt dob, amelyet el lehet kapni.
+
+### K12: Hogyan kezeljem a nagy licencfájlokat?
+
+V12: A licencfájlok általában kicsik (<10 KB). Ha memória‑problémákba ütközik, használja a stream‑alapú megközelítést, ahogy itt bemutattuk, a teljes fájl bájt‑tömbbe való betöltése helyett.
 
 ## Összegzés
 

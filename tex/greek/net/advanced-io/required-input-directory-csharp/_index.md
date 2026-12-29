@@ -153,8 +153,6 @@ public void Dispose()
 **Ε: Πώς μπορώ να αποκτήσω προσωρινή άδεια για το Aspose.TeX for .NET;**  
 Α: Μπορείτε να αποκτήσετε προσωρινή άδεια [εδώ](https://purchase.aspose.com/temporary-license/).
 
-## Πρόσθετες Συχνές Ερωτήσεις
-
 **Ε: Μπορώ να χρησιμοποιήσω αυτήν την κλάση σε έργο .NET Core;**  
 Α: Απολύτως—`IInputWorkingDirectory` και `IFileCollector` είναι ανεξάρτητα από την πλατφόρμα.
 

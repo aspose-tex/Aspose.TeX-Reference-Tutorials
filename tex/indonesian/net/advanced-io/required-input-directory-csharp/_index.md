@@ -153,8 +153,6 @@ J: Ya, Anda dapat menjelajahi versi percobaan gratis [di sini](https://releases.
 **T: Bagaimana cara memperoleh lisensi sementara untuk Aspose.TeX untuk .NET?**  
 J: Anda dapat memperoleh lisensi sementara [di sini](https://purchase.aspose.com/temporary-license/).
 
-## Pertanyaan Tambahan yang Sering Diajukan
-
 **T: Bisakah saya menggunakan kelas ini dalam proyek .NET Core?**  
 J: Tentu—`IInputWorkingDirectory` dan `IFileCollector` bersifat platform‑agnostik.
 

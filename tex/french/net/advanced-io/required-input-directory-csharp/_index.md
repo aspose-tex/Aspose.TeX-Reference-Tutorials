@@ -153,16 +153,14 @@ R : Oui, vous pouvez explorer la version d’essai gratuite [ici](https://rele
 **Q : Comment obtenir une licence temporaire pour Aspose.TeX pour .NET ?**  
 R : Vous pouvez acquérir une licence temporaire [ici](https://purchase.aspose.com/temporary-license/).
 
-## Questions fréquemment posées supplémentaires
+**Q: Puis‑je utiliser cette classe dans un projet .NET Core ?**  
+R: Absolument — `IInputWorkingDirectory` et `IFileCollector` sont indépendants de la plateforme.
 
-**Q : Puis‑je utiliser cette classe dans un projet .NET Core ?**  
-R : Absolument — `IInputWorkingDirectory` et `IFileCollector` sont indépendants de la plateforme.
+**Q: Dois‑je enregistrer manuellement le répertoire auprès d’Aspose.TeX ?**  
+R: Oui, transmettez une instance de `RequiredInputDirectory` au constructeur `TeXDocument` ou à l’appel d’API approprié.
 
-**Q : Dois‑je enregistrer manuellement le répertoire auprès d’Aspose.TeX ?**  
-R : Oui, transmettez une instance de `RequiredInputDirectory` au constructeur `TeXDocument` ou à l’appel d’API approprié.
-
-**Q : Quelles versions de .NET sont prises en charge ?**  
-R : Aspose.TeX fonctionne avec .NET 5, .NET 6 et les versions ultérieures, ainsi qu’avec .NET Framework 4.6.2+.
+**Q: Quelles versions de .NET sont prises en charge ?**  
+R: Aspose.TeX fonctionne avec .NET 5, .NET 6 et les versions ultérieures, ainsi qu’avec .NET Framework 4.6.2+.
 
 ---
 

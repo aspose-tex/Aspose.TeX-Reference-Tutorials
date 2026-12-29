@@ -153,22 +153,25 @@ A4: Bezoek het Aspose.TeX‑ondersteuningsforum [hier](https://forum.aspose.com/
 
 A5: Ja, je kunt een gratis proefversie [hier](https://releases.aspose.com/) krijgen.
 
-## Veelgestelde vragen
+### Q6: Ondersteunt de bibliotheek Unicode‑wiskundesymbolen?
 
-**Q: Ondersteunt de bibliotheek Unicode‑wiskundesymbolen?**  
-A: Ja, Aspose.TeX ondersteunt Unicode volledig, waardoor je complexe wiskundige uitdrukkingen kunt renderen zonder extra configuratie.
+A6: Ja, Aspose.TeX ondersteunt Unicode volledig, waardoor je complexe wiskundige uitdrukkingen kunt renderen zonder extra configuratie.
 
-**Q: Kan ik meerdere TeX‑bestanden in één keer converteren?**  
-A: Absoluut. Maak een lus die voor elk bronbestand een `TeXJob` instantiateert en hergebruik dezelfde `XpsDevice`‑instellingen.
+### Q7: Kan ik meerdere TeX‑bestanden in één keer converteren?
 
-**Q: Wat is de maximale bestandsgrootte die ik kan verwerken?**  
-A: De engine kan bestanden tot **500 MB** aan, terwijl het geheugenverbruik onder 200 MB blijft dankzij de streaming‑architectuur.
+A7: Absoluut. Maak een lus die voor elk bronbestand een `TeXJob` instantiateert en hergebruik dezelfde `XpsDevice`‑instellingen.
 
-**Q: Is er een manier om paginagrootte of marges aan te passen?**  
-A: Ja, de `XpsDevice`‑opties bevatten eigenschappen voor paginabreedte, -hoogte en marge‑instellingen.
+### Q8: Wat is de maximale bestandsgrootte die ik kan verwerken?
 
-**Q: Moet ik een TeX‑distributie op de server installeren?**  
-A: Er is geen externe TeX‑distributie vereist; Aspose.TeX bevat zijn eigen renderengine.
+A8: De engine kan bestanden tot **500 MB** aan, terwijl het geheugenverbruik onder 200 MB blijft dankzij de streaming‑architectuur.
+
+### Q9: Is er een manier om paginagrootte of marges aan te passen?
+
+A9: Ja, de `XpsDevice`‑opties bevatten eigenschappen voor paginabreedte, -hoogte en marge‑instellingen.
+
+### Q10: Moet ik een TeX‑distributie op de server installeren?
+
+A10: Er is geen externe TeX‑distributie vereist; Aspose.TeX bevat zijn eigen renderengine.
 
 ---
 

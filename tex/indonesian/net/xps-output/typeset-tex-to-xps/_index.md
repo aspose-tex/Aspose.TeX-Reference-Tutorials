@@ -146,22 +146,20 @@ A4: Kunjungi forum dukungan Aspose.TeX [di sini](https://forum.aspose.com/c/tex/
 ### Q5: Apakah ada percobaan gratis yang tersedia?
 A5: Ya, Anda dapat mengakses percobaan gratis [di sini](https://releases.aspose.com/).
 
-## Pertanyaan yang Sering Diajukan
+### Q6: Apakah library mendukung simbol matematika Unicode?
+A6: Ya, Aspose.TeX sepenuhnya mendukung Unicode, memungkinkan Anda merender ekspresi matematika kompleks tanpa konfigurasi tambahan.
 
-**Q: Apakah library mendukung simbol matematika Unicode?**  
-A: Ya, Aspose.TeX sepenuhnya mendukung Unicode, memungkinkan Anda merender ekspresi matematika kompleks tanpa konfigurasi tambahan.
+### Q7: Bisakah saya mengonversi beberapa file TeX dalam satu kali jalankan?
+A7: Tentu saja. Buat loop yang menginstansiasi `TeXJob` untuk setiap file sumber dan gunakan kembali pengaturan `XpsDevice` yang sama.
 
-**Q: Bisakah saya mengonversi beberapa file TeX dalam satu kali jalankan?**  
-A: Tentu saja. Buat loop yang menginstansiasi `TeXJob` untuk setiap file sumber dan gunakan kembali pengaturan `XpsDevice` yang sama.
+### Q8: Berapa ukuran file maksimum yang dapat saya proses?
+A8: Mesin dapat menangani file hingga **500 MB** sambil menjaga penggunaan memori di bawah 200 MB berkat arsitektur streaming‑nya.
 
-**Q: Berapa ukuran file maksimum yang dapat saya proses?**  
-A: Mesin dapat menangani file hingga **500 MB** sambil menjaga penggunaan memori di bawah 200 MB berkat arsitektur streaming‑nya.
+### Q9: Apakah ada cara untuk menyesuaikan ukuran halaman atau margin?
+A9: Ya, opsi `XpsDevice` mencakup properti untuk lebar halaman, tinggi, dan pengaturan margin.
 
-**Q: Apakah ada cara untuk menyesuaikan ukuran halaman atau margin?**  
-A: Ya, opsi `XpsDevice` mencakup properti untuk lebar halaman, tinggi, dan pengaturan margin.
-
-**Q: Apakah saya perlu menginstal distribusi TeX di server?**  
-A: Tidak diperlukan distribusi TeX eksternal; Aspose.TeX memiliki mesin renderingnya sendiri.
+### Q10: Apakah saya perlu menginstal distribusi TeX di server?
+A10: Tidak diperlukan distribusi TeX eksternal; Aspose.TeX memiliki mesin renderingnya sendiri.
 
 ---
 

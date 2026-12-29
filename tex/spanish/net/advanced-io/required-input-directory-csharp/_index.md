@@ -153,8 +153,6 @@ R: Sí, puedes explorar la versión de prueba gratuita [aquí](https://releases.
 **P: ¿Cómo puedo obtener una licencia temporal para Aspose.TeX para .NET?**  
 R: Puedes adquirir una licencia temporal [aquí](https://purchase.aspose.com/temporary-license/).
 
-## Preguntas frecuentes adicionales
-
 **P: ¿Puedo usar esta clase en un proyecto .NET Core?**  
 R: Absolutamente—`IInputWorkingDirectory` e `IFileCollector` son independientes de la plataforma.
 
