@@ -176,11 +176,11 @@ A: De uitgebreide documentatie is te vinden op de **API reference documentation*
 
 ### Aanvullende Q&A
 
-**Q: Kan ik PDF outputten in plaats van XPS?**  
-A: Absoluut. Vervang `new XpsDevice()` door `new PdfDevice()` en pas het output‑pad dienovereenkomstig aan.
+### Kan ik PDF outputten in plaats van XPS?
+Absoluut. Vervang `new XpsDevice()` door `new PdfDevice()` en pas het output‑pad dienovereenkomstig aan.
 
-**Q: Moet ik het formaatbestand na elke wijziging opnieuw compileren?**  
-A: Ja. Elke wijziging aan macro's of engine‑instellingen vereist het opnieuw uitvoeren van `tex -ini` om een nieuw `.fmt`‑bestand te genereren.
+### Moet ik het formaatbestand na elke wijziging opnieuw compileren?
+Ja. Elke wijziging aan macro's of engine‑instellingen vereist het opnieuw uitvoeren van `tex -ini` om een nieuw `.fmt`‑bestand te genereren.
 
 ## Conclusie
 

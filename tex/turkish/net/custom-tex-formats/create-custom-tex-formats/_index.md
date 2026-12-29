@@ -176,11 +176,11 @@ A: Kapsamlı dokümantasyon **API reference documentation** adresinde barındır
 
 ### Ek Soru & Cevap
 
-**Q: XPS yerine PDF çıktısı alabilir miyim?**  
-A: Kesinlikle. `new XpsDevice()` ifadesini `new PdfDevice()` ile değiştirin ve çıktı yolunu buna göre ayarlayın.
+### XPS yerine PDF çıktısı alabilir miyim?
+Kesinlikle. `new XpsDevice()` ifadesini `new PdfDevice()` ile değiştirin ve çıktı yolunu buna göre ayarlayın.
 
-**Q: Her değişiklikten sonra format dosyasını yeniden derlemem gerekiyor mu?**  
-A: Evet. Makrolarda veya motor ayarlarında yapılan herhangi bir değişiklik, yeni bir `.fmt` dosyası oluşturmak için `tex -ini` komutunun yeniden çalıştırılmasını gerektirir.
+### Her değişiklikten sonra format dosyasını yeniden derlemem gerekiyor mu?
+Evet. Makrolarda veya motor ayarlarında yapılan herhangi bir değişiklik, yeni bir `.fmt` dosyası oluşturmak için `tex -ini` komutunun yeniden çalıştırılmasını gerektirir.
 
 ## Sonuç
 

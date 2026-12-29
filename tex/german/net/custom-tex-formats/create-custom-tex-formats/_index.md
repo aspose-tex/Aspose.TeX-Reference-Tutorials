@@ -176,11 +176,11 @@ A: Die umfassende Dokumentation ist auf der **API‑Referenz‑Dokumentationssei
 
 ### Zusätzliche Fragen & Antworten
 
-**Q: Kann ich PDF statt XPS ausgeben?**  
-A: Absolut. Ersetzen Sie `new XpsDevice()` durch `new PdfDevice()` und passen Sie den Ausgabepfad entsprechend an.
+### Kann ich PDF statt XPS ausgeben?
+Absolut. Ersetzen Sie `new XpsDevice()` durch `new PdfDevice()` und passen Sie den Ausgabepfad entsprechend an.
 
-**Q: Muss ich die Formatdatei nach jeder Änderung neu kompilieren?**  
-A: Ja. Jede Änderung an Makros oder Engine‑Einstellungen erfordert das erneute Ausführen von `tex -ini`, um eine neue `.fmt`‑Datei zu erzeugen.
+### Muss ich die Formatdatei nach jeder Änderung neu kompilieren?
+Ja. Jede Änderung an Makros oder Engine‑Einstellungen erfordert das erneute Ausführen von `tex -ini`, um eine neue `.fmt`‑Datei zu erzeugen.
 
 ## Fazit
 

@@ -175,11 +175,11 @@ A: Den omfattande dokumentationen finns på **API reference documentation** (htt
 
 ### Ytterligare Q&A
 
-**Q: Kan jag outputa PDF istället för XPS?**  
-A: Absolut. Byt ut `new XpsDevice()` mot `new PdfDevice()` och justera utdata‑sökvägen därefter.
+### Kan jag outputa PDF istället för XPS?
+Absolut. Byt ut `new XpsDevice()` mot `new PdfDevice()` och justera utdata‑sökvägen därefter.
 
-**Q: Måste jag kompilera om formatfilen efter varje ändring?**  
-A: Ja. Alla ändringar i makron eller motorinställningar kräver att du kör `tex -ini` igen för att generera en ny `.fmt`‑fil.
+### Måste jag kompilera om formatfilen efter varje ändring?
+Ja. Alla ändringar i makron eller motorinställningar kräver att du kör `tex -ini` igen för att generera en ny `.fmt`‑fil.
 
 ## Slutsats
 

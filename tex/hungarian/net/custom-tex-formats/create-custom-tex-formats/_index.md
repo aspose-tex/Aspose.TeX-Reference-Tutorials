@@ -175,11 +175,11 @@ A: A részletes dokumentáció a **API referencia dokumentációban** érhető e
 
 ### További kérdések és válaszok
 
-**Q: Kimenetként PDF-et használhatok XPS helyett?**  
-A: Természetesen. Cserélje a `new XpsDevice()`‑t `new PdfDevice()`‑re, és ennek megfelelően módosítsa a kimeneti útvonalat.
+### Kimenetként PDF-et használhatok XPS helyett?
+Természetesen. Cserélje a `new XpsDevice()`‑t `new PdfDevice()`‑re, és ennek megfelelően módosítsa a kimeneti útvonalat.
 
-**Q: Minden módosítás után újra kell fordítanom a formátumfájlt?**  
-A: Igen. Bármely makró vagy motorbeállítás módosítása megköveteli a `tex -ini` újrafuttatását egy friss `.fmt` fájl generálásához.
+### Minden módosítás után újra kell fordítanom a formátumfájlt?
+Igen. Bármely makró vagy motorbeállítás módosítása megköveteli a `tex -ini` újrafuttatását egy friss `.fmt` fájl generálásához.
 
 ## Következtetés
 

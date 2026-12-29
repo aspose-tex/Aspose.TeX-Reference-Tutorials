@@ -170,11 +170,11 @@ A: Tài liệu đầy đủ được lưu trữ trên **tài liệu tham chiếu
 
 ### Câu hỏi bổ sung
 
-**Q: Tôi có thể xuất PDF thay vì XPS không?**  
-A: Chắc chắn. Thay `new XpsDevice()` bằng `new PdfDevice()` và điều chỉnh đường dẫn đầu ra cho phù hợp.
+### Tôi có thể xuất PDF thay vì XPS không?
+Chắc chắn. Thay `new XpsDevice()` bằng `new PdfDevice()` và điều chỉnh đường dẫn đầu ra cho phù hợp.
 
-**Q: Tôi có cần biên dịch lại tệp định dạng sau mỗi thay đổi không?**  
-A: Có. Bất kỳ thay đổi nào đối với macro hoặc cài đặt engine đều yêu cầu chạy lại `tex -ini` để tạo tệp `.fmt` mới.
+### Tôi có cần biên dịch lại tệp định dạng sau mỗi thay đổi không?
+Có. Bất kỳ thay đổi nào đối với macro hoặc cài đặt engine đều yêu cầu chạy lại `tex -ini` để tạo tệp `.fmt` mới.
 
 ## Kết luận
 Aspose.TeX cho .NET cung cấp một **giải pháp mạnh mẽ, hiệu năng cao cho việc tạo tài liệu tex**, cho phép bạn **tạo định dạng tex tùy chỉnh**, thiết lập **thư mục đầu vào tex**, và xuất ra bất kỳ thiết bị hỗ trợ nào. Áp dụng các bước trên vào pipeline CI/CD của bạn, tự động hoá việc tạo báo cáo quy mô lớn, hoặc xây dựng một engine xuất bản tùy chỉnh đáp ứng tiêu chuẩn thương hiệu của tổ chức.

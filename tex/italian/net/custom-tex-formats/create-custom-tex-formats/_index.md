@@ -177,11 +177,11 @@ R: La documentazione completa è ospitata nella **documentazione di riferimento 
 
 ### Domande aggiuntive
 
-**D: Posso generare PDF invece di XPS?**  
-R: Assolutamente. Sostituisci `new XpsDevice()` con `new PdfDevice()` e adatta il percorso di output di conseguenza.
+### Posso generare PDF invece di XPS?
+Assolutamente. Sostituisci `new XpsDevice()` con `new PdfDevice()` e adatta il percorso di output di conseguenza.
 
-**D: Devo ricompilare il file di formato dopo ogni modifica?**  
-R: Sì. Qualsiasi modifica a macro o impostazioni del motore richiede di rieseguire `tex -ini` per generare un nuovo file `.fmt`.
+### Devo ricompilare il file di formato dopo ogni modifica?
+Sì. Qualsiasi modifica a macro o impostazioni del motore richiede di rieseguire `tex -ini` per generare un nuovo file `.fmt`.
 
 ## Conclusione
 

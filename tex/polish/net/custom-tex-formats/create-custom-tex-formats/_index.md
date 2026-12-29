@@ -176,11 +176,11 @@ A: Kompleksowa dokumentacja jest dostępna w **dokumentacji referencyjnej API** 
 
 ### Dodatkowe Pytania i Odpowiedzi
 
-**Q: Czy mogę wyjść w formacie PDF zamiast XPS?**  
-A: Oczywiście. Zamień `new XpsDevice()` na `new PdfDevice()` i odpowiednio dostosuj ścieżkę wyjścia.
+### Czy mogę wyjść w formacie PDF zamiast XPS?
+Oczywiście. Zamień `new XpsDevice()` na `new PdfDevice()` i odpowiednio dostosuj ścieżkę wyjścia.
 
-**Q: Czy muszę ponownie kompilować plik formatu po każdej zmianie?**  
-A: Tak. Każda modyfikacja makr lub ustawień silnika wymaga ponownego uruchomienia `tex -ini`, aby wygenerować nowy plik `.fmt`.
+### Czy muszę ponownie kompilować plik formatu po każdej zmianie?
+Tak. Każda modyfikacja makr lub ustawień silnika wymaga ponownego uruchomienia `tex -ini`, aby wygenerować nowy plik `.fmt`.
 
 ## Podsumowanie
 

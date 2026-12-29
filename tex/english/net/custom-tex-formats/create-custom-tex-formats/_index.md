@@ -178,11 +178,11 @@ A: The comprehensive documentation is hosted on the **API reference documentatio
 
 ### Additional Q&A
 
-**Q: Can I output PDF instead of XPS?**  
-A: Absolutely. Replace `new XpsDevice()` with `new PdfDevice()` and adjust the output path accordingly.
+### Can I output PDF instead of XPS?
+Absolutely. Replace `new XpsDevice()` with `new PdfDevice()` and adjust the output path accordingly.
 
-**Q: Do I need to re‑compile the format file after every change?**  
-A: Yes. Any modification to macros or engine settings requires re‑running `tex -ini` to generate a fresh `.fmt` file.
+### Do I need to re‑compile the format file after every change?
+Yes. Any modification to macros or engine settings requires re‑running `tex -ini` to generate a fresh `.fmt` file.
 
 ## Conclusion
 

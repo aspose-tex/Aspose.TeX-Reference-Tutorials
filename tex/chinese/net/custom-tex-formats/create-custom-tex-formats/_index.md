@@ -171,11 +171,11 @@ A: 完整文档托管在 **API 参考文档** (https://reference.aspose.com/tex/
 
 ### 其他问答
 
-**Q: 我可以输出 PDF 而不是 XPS 吗？**  
-A: 当然。将 `new XpsDevice()` 替换为 `new PdfDevice()` 并相应调整输出路径。
+### 我可以输出 PDF 而不是 XPS 吗？
+当然。将 `new XpsDevice()` 替换为 `new PdfDevice()` 并相应调整输出路径。
 
-**Q: 每次更改后我需要重新编译格式文件吗？**  
-A: 是的。对宏或引擎设置的任何修改都需要重新运行 `tex -ini` 以生成新的 `.fmt` 文件。
+### 每次更改后我需要重新编译格式文件吗？
+是的。对宏或引擎设置的任何修改都需要重新运行 `tex -ini` 以生成新的 `.fmt` 文件。
 
 ## 结论
 

@@ -174,11 +174,11 @@ J: Dokumentasi lengkap tersedia di **dokumentasi referensi API** (https://refere
 
 ### Tambahan Q&A
 
-**T: Bisakah saya menghasilkan PDF alih-alih XPS?**  
-J: Tentu saja. Ganti `new XpsDevice()` dengan `new PdfDevice()` dan sesuaikan jalur outputnya.
+### Bisakah saya menghasilkan PDF alih-alih XPS?
+Tentu saja. Ganti `new XpsDevice()` dengan `new PdfDevice()` dan sesuaikan jalur outputnya.
 
-**T: Apakah saya harus meng‑kompilasi ulang file format setelah setiap perubahan?**  
-J: Ya. Setiap modifikasi makro atau pengaturan mesin memerlukan menjalankan kembali `tex -ini` untuk menghasilkan file `.fmt` yang baru.
+### Apakah saya harus meng‑kompilasi ulang file format setelah setiap perubahan?
+Ya. Setiap modifikasi makro atau pengaturan mesin memerlukan menjalankan kembali `tex -ini` untuk menghasilkan file `.fmt` yang baru.
 
 ## Kesimpulan
 
