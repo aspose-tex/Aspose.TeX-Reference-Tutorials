@@ -78,7 +78,7 @@ weight: 15
 
 如果您需要为网页、文档或科学报告 **render latex to svg**，那么您来对地方了。在本教程中，我们将逐步演示如何使用 Aspose.TeX Java API 将 LaTeX 数学公式转换为清晰、可伸缩的 SVG 文件。无论您是在构建桌面应用、服务器端服务，还是交互式教学工具，下面的步骤都能让您仅用几行 Java 代码 **generate SVG from LaTeX**。
 
-## 常见问题快速解答
+## 快速答案
 - **需要的库是什么？** Aspose.TeX for Java.  
 - **我可以将 LaTeX 公式导出为 SVG 吗？** 是的 – API 直接渲染为 SVG.  
 - **生产环境需要许可证吗？** 临时许可证可用于测试；商业使用需购买正式许可证.  

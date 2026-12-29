@@ -49,7 +49,7 @@ weight: 11
 
 # 将 LaTeX 渲染为图像 – 将 TeX 转换为 PNG（C#）
 
-## 常见问题快速解答
+## 快速答案
 - **Aspose.TeX 的作用是什么？** 它解析 TeX 源并将其渲染为多种格式，包括 PNG。  
 - **是否可以在不写入磁盘文件的情况下将 TeX 转换为 PNG？** 可以——您可以通过 `MemoryStream` 提供 TeX 并直接捕获 PNG 字节。  
 - **支持哪些 .NET 版本？** 所有现代 .NET 版本（Framework 4.6+、.NET Core 3.1+、.NET 5/6）。  
