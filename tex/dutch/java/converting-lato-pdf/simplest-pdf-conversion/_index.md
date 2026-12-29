@@ -221,6 +221,6 @@ Klaar om meer te ontdekken? Bekijk de Aspose.TeX‑documentatie voor geavanceerd
 
 ## Gerelateerde tutorials
 
-- [Java PDF genereren vanuit LaTeX: Geavanceerde conversie‑opties met Aspose.TeX](../../../../java/converting-lato-pdf/advanced-pdf-conversion/)
-- [Hoe Aspose.TeX licentie te laden in Java – Stapsgewijze handleiding](../../../../java/managing-licenses/)
-- [Hoe PDF te genereren vanuit TeX in Java – Java PDF conversie](../../../../java/typesetting-tex-to-pdf/)
+- [Java PDF genereren vanuit LaTeX: Geavanceerde conversie‑opties met Aspose.TeX](../../../java/converting-lato-pdf/advanced-pdf-conversion/)
+- [Hoe Aspose.TeX licentie te laden in Java – Stapsgewijze handleiding](../../../java/managing-licenses/)
+- [Hoe PDF te genereren vanuit TeX in Java – Java PDF conversie](../../../java/typesetting-tex-to-pdf/)

@@ -220,6 +220,6 @@ new TeXJob("Your Input Directory" + "hello-world.ltx", new PdfDevice(), options)
 
 ## Связанные руководства
 
-- [Java генерировать PDF из LaTeX: расширенные параметры конвертации с Aspose.TeX](../../../../java/converting-lato-pdf/advanced-pdf-conversion/)
-- [Как загрузить лицензию Aspose.TeX в Java – пошаговое руководство](../../../../java/managing-licenses/)
-- [Как сгенерировать PDF из TeX в Java – конвертация PDF в Java](../../../../java/typesetting-tex-to-pdf/)
+- [Java генерировать PDF из LaTeX: расширенные параметры конвертации с Aspose.TeX](../../../java/converting-lato-pdf/advanced-pdf-conversion/)
+- [Как загрузить лицензию Aspose.TeX в Java – пошаговое руководство](../../../java/managing-licenses/)
+- [Как сгенерировать PDF из TeX в Java – конвертация PDF в Java](../../../java/typesetting-tex-to-pdf/)

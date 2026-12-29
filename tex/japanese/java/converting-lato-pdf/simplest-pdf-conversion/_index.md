@@ -218,6 +218,6 @@ new TeXJob("Your Input Directory" + "hello-world.ltx", new PdfDevice(), options)
 
 ## 関連チュートリアル
 
-- [Java で LaTeX から PDF を生成: Aspose.TeX を使用した高度な変換オプション](../../../../java/converting-lato-pdf/advanced-pdf-conversion/)
-- [Java で Aspose.TeX ライセンスをロードする方法 – ステップバイステップガイド](../../../../java/managing-licenses/)
-- [Java で TeX から PDF を生成する方法 – Java PDF 変換](../../../../java/typesetting-tex-to-pdf/)
+- [Java で LaTeX から PDF を生成: Aspose.TeX を使用した高度な変換オプション](../../../java/converting-lato-pdf/advanced-pdf-conversion/)
+- [Java で Aspose.TeX ライセンスをロードする方法 – ステップバイステップガイド](../../../java/managing-licenses/)
+- [Java で TeX から PDF を生成する方法 – Java PDF 変換](../../../java/typesetting-tex-to-pdf/)

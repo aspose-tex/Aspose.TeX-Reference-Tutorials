@@ -220,6 +220,6 @@ Daha fazlasını keşfetmeye hazır mısınız? Özel makrolar, çok sayfalı be
 
 ## İlgili Öğreticiler
 
-- [Java'da LaTeX'ten PDF Oluşturma: Aspose.TeX ile Gelişmiş Dönüşüm Seçenekleri](../../../../java/converting-lato-pdf/advanced-pdf-conversion/)
-- [Java'da Aspose.TeX Lisansını Yükleme – Adım Adım Kılavuz](../../../../java/managing-licenses/)
-- [Java'da TeX'ten PDF Oluşturma – Java PDF Dönüşümü](../../../../java/typesetting-tex-to-pdf/)
+- [Java'da LaTeX'ten PDF Oluşturma: Aspose.TeX ile Gelişmiş Dönüşüm Seçenekleri](../../../java/converting-lato-pdf/advanced-pdf-conversion/)
+- [Java'da Aspose.TeX Lisansını Yükleme – Adım Adım Kılavuz](../../../java/managing-licenses/)
+- [Java'da TeX'ten PDF Oluşturma – Java PDF Dönüşümü](../../../java/typesetting-tex-to-pdf/)

@@ -219,6 +219,6 @@ En este tutorial cubrimos todo lo que necesitas para realizar **conversión java
 
 ## Tutoriales relacionados
 
-- [Java generar PDF desde LaTeX: Opciones avanzadas de conversión con Aspose.TeX](../../../../java/converting-lato-pdf/advanced-pdf-conversion/)
-- [Cómo cargar la licencia Aspose.TeX en Java – Guía paso a paso](../../../../java/managing-licenses/)
-- [Cómo generar PDF desde TeX en Java – Conversión PDF Java](../../../../java/typesetting-tex-to-pdf/)
+- [Java generar PDF desde LaTeX: Opciones avanzadas de conversión con Aspose.TeX](../../../java/converting-lato-pdf/advanced-pdf-conversion/)
+- [Cómo cargar la licencia Aspose.TeX en Java – Guía paso a paso](../../../java/managing-licenses/)
+- [Cómo generar PDF desde TeX en Java – Conversión PDF Java](../../../java/typesetting-tex-to-pdf/)

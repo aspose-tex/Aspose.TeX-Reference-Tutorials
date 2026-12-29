@@ -217,6 +217,6 @@ new TeXJob("Your Input Directory" + "hello-world.ltx", new PdfDevice(), options)
 
 ## 相關教學
 
-- [Java 從 LaTeX 產生 PDF：使用 Aspose.TeX 的進階轉換選項](../../../../java/converting-lato-pdf/advanced-pdf-conversion/)
-- [如何在 Java 中載入 Aspose.TeX 授權 – 步驟說明指南](../../../../java/managing-licenses/)
-- [如何在 Java 中從 TeX 產生 PDF – Java PDF 轉換](../../../../java/typesetting-tex-to-pdf/)
+- [Java 從 LaTeX 產生 PDF：使用 Aspose.TeX 的進階轉換選項](../../../java/converting-lato-pdf/advanced-pdf-conversion/)
+- [如何在 Java 中載入 Aspose.TeX 授權 – 步驟說明指南](../../../java/managing-licenses/)
+- [如何在 Java 中從 TeX 產生 PDF – Java PDF 轉換](../../../java/typesetting-tex-to-pdf/)
