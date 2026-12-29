@@ -38,7 +38,7 @@ schemas:
     text: If your project contains multiple TeX sources, you can fetch them all at
       once. This call returns an array of file names that match the given extension.
   - name: Close the Input Directory
-    text: Always release resources after processing to avoid memory leaks. CODE_BLOCK_PLACEHOLDER_6_END
+    text: Always release resources after processing to avoid memory leaks.
 - type: FAQPage
   questions:
   - question: What does “set input directory java” mean?
@@ -143,8 +143,6 @@ inputDirectory.close();
 
 ### Step 5: Close the Input Directory
 Always release resources after processing to avoid memory leaks.
-
-CODE_BLOCK_PLACEHOLDER_6_END
 
 ## How to read tex files using Aspose.TeX?
 

@@ -34,7 +34,7 @@ schemas:
     text: If your project contains multiple TeX sources, you can fetch them all at
       once. This call returns an array of file names that match the given extension.
   - name: Close the Input Directory
-    text: Always release resources after processing to avoid memory leaks. CODE_BLOCK_PLACEHOLDER_6_END
+    text: Always release resources after processing to avoid memory leaks.
   type: HowTo
 - questions:
   - answer: It tells Aspose.TeX where to look for all TeX source files and related
@@ -144,8 +144,6 @@ inputDirectory.close();
 
 ### Krok 5: Zavřít vstupní adresář
 Vždy uvolněte zdroje po zpracování, aby nedošlo k únikům paměti.
-
-CODE_BLOCK_PLACEHOLDER_6_END
 
 ## Jak číst tex soubory pomocí Aspose.TeX?
 
