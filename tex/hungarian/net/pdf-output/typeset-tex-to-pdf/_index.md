@@ -204,25 +204,22 @@ A4: Segítséget kérhet és részt vehet a közösségben az [Aspose.TeX fórum
 
 A5: Ideiglenes licencet tesztelési célokra szerezhet [ezen a linken](https://purchase.aspose.com/temporary-license/).
 
-### Q6: Hogyan
+### Q6: Hogyan generate PDF from TeX-t generálok egyedi oldalmérettel?
 
-generate PDF from TeX**-t generálok egyedi oldalmérettel?**
 
 **Direct answer:** Állítsa be a `PageSize` tulajdonságot a `PdfSaveOptions`-on (pl. `options.PageSize = PageSize.A4`) a konverzió futtatása előtt.
 
 A: Állítsa be a `PageSize` tulajdonságot a `PdfSaveOptions`-on a feladat futtatása előtt.
 
-### Q7: Exportálhatom a
+### Q7: Exportálhatom a export TeX to PDF-t közvetlenül memória stream-be?
 
-export TeX to PDF**-t közvetlenül memória stream-be?**
 
 **Direct answer:** Igen – cserélje le a fájl‑alapú `File.Open` hívást egy `MemoryStream`-re, és adja át a `PdfDevice`-nek; a kapott PDF bájtok ezután HTTP-n keresztül küldhetők vagy adatbázisban tárolhatók.
 
 A: Igen—egyszerűen cserélje le a fájl‑alapú `File.Open` hívást egy `MemoryStream`-re, és adja át a `PdfDevice`-nek.
 
-### Q8: Lehetséges
+### Q8: Lehetséges save PDF with options jelszóvédelemmel?
 
-save PDF with options** jelszóvédelemmel?**
 
 **Direct answer:** Használja a `PdfSaveOptions.EncryptionOptions`-t a felhasználói jelszó, tulajdonosi jelszó és jogosultságok megadásához a szedő metódus meghívása előtt.
 

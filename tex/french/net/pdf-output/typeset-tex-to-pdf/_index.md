@@ -199,23 +199,20 @@ A4 : Vous pouvez obtenir de l’aide et interagir avec la communauté sur le [
 
 A5 : Vous pouvez obtenir une licence temporaire à des fins de test via [ce lien](https://purchase.aspose.com/temporary-license/).
 
-### Q6: Comment
+### Q6: Comment générer un PDF à partir de TeX avec une taille de page personnalisée ?
 
-générer un PDF à partir de TeX** avec une taille de page personnalisée ?**
 **Réponse directe :** Définissez la propriété `PageSize` sur `PdfSaveOptions` (par ex., `options.PageSize = PageSize.A4`) avant d’exécuter la conversion.
 
 A : Définissez la propriété `PageSize` sur `PdfSaveOptions` avant d’exécuter le travail.
 
-### Q7: Puis‑je
+### Q7: Puis‑je exporter TeX en PDF directement vers un flux mémoire ?
 
-exporter TeX en PDF** directement vers un flux mémoire ?**
 **Réponse directe :** Oui – remplacez l’appel basé sur fichier `File.Open` par un `MemoryStream` et transmettez‑le à `PdfDevice` ; les octets PDF résultants peuvent alors être envoyés via HTTP ou stockés dans une base de données.
 
 A : Oui—remplacez simplement l’appel basé sur fichier `File.Open` par un `MemoryStream` et transmettez‑le à `PdfDevice`.
 
-### Q8: Est‑il possible de
+### Q8: Est‑il possible de enregistrer le PDF avec des options comme la protection par mot de passe ?
 
-enregistrer le PDF avec des options** comme la protection par mot de passe ?**
 **Réponse directe :** Utilisez `PdfSaveOptions.EncryptionOptions` pour spécifier un mot de passe utilisateur, un mot de passe propriétaire et les permissions avant d’appeler la méthode de composition.
 
 A : Absolument. Utilisez `PdfSaveOptions` pour spécifier `EncryptionOptions` et définir un mot de passe utilisateur.

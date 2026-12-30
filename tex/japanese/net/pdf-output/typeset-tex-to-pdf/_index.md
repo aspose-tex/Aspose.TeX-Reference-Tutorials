@@ -200,9 +200,8 @@ A4: 支援を求めたり、コミュニティと交流したりするには [As
 
 A5: テスト目的の一時ライセンスは [このリンク](https://purchase.aspose.com/temporary-license/) から取得できます。
 
-### Q6: カスタムページサイズで
+### Q6: カスタムページサイズで generate PDF from TeX を行うには？
 
-generate PDF from TeX** を行うには？**
 **Direct answer:** 変換を実行する前に `PdfSaveOptions` の `PageSize` プロパティを設定します（例: `options.PageSize = PageSize.A4`）。
 
 A: ジョブを実行する前に `PdfSaveOptions` の `PageSize` プロパティを設定してください。
@@ -213,9 +212,8 @@ A: ジョブを実行する前に `PdfSaveOptions` の `PageSize` プロパテ�
 
 A: はい、ファイルベースの `File.Open` 呼び出しを `MemoryStream` に置き換えて `PdfDevice` に渡すだけです。
 
-### Q8: パスワード保護などの
+### Q8: パスワード保護などの save PDF with options は可能ですか？
 
-save PDF with options** は可能ですか？**
 **Direct answer:** `PdfSaveOptions.EncryptionOptions` を使用して、ユーザーパスワード、オーナーパスワード、権限を指定し、組版メソッドを呼び出す前に設定します。
 
 A: もちろんです。`PdfSaveOptions` の `EncryptionOptions` を使用してユーザーパスワードを設定してください。

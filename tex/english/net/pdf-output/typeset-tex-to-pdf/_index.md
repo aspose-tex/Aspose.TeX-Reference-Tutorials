@@ -199,23 +199,20 @@ A4: You can seek assistance and engage with the community on the [Aspose.TeX for
 
 A5: You can obtain a temporary license for testing purposes through the [temporary license request page](https://purchase.aspose.com/temporary-license/).
 
-### Q6: How do I
+### Q6: How do I generate PDF from TeX with custom page size?
 
-generate PDF from TeX** with custom page size?**
 **Direct answer:** Set the `PageSize` property on `PdfSaveOptions` (e.g., `options.PageSize = PageSize.A4`) before running the conversion.
 
 A: Set the `PageSize` property on `PdfSaveOptions` before running the job.
 
-### Q7: Can I
+### Q7: Can I export TeX to PDF directly to a memory stream?
 
-export TeX to PDF** directly to a memory stream?**
 **Direct answer:** Yes – replace the file‑based `File.Open` call with a `MemoryStream` and pass it to `PdfDevice`; the resulting PDF bytes can then be sent over HTTP or stored in a database.
 
 A: Yes—simply replace the file‑based `File.Open` call with a `MemoryStream` and pass it to `PdfDevice`.
 
-### Q8: Is it possible to
+### Q8: Is it possible to save PDF with options like password protection?
 
-save PDF with options** like password protection?**
 **Direct answer:** Use `PdfSaveOptions.EncryptionOptions` to specify a user password, owner password, and permissions before calling the typeset method.
 
 A: Absolutely. Use `PdfSaveOptions` to specify `EncryptionOptions` and define a user password.

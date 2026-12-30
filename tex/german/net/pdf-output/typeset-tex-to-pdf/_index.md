@@ -201,23 +201,20 @@ A4: You can seek assistance and engage with the community on the [Aspose.TeX for
 
 A5: You can obtain a temporary license for testing purposes through [this link](https://purchase.aspose.com/temporary-license/).
 
-### Q6: Wie erstelle ich
+### Q6: Wie erstelle ich PDF aus TeX mit benutzerdefinierter Seitengröße?
 
-PDF aus TeX** mit benutzerdefinierter Seitengröße?**
 **Direct answer:** Set the `PageSize` property on `PdfSaveOptions` (e.g., `options.PageSize = PageSize.A4`) before running the conversion.
 
 A: Set the `PageSize` property on `PdfSaveOptions` before running the job.
 
-### Q7: Kann ich
+### Q7: Kann ich TeX nach PDF direkt in einen Memory‑Stream exportieren?
 
-TeX nach PDF** direkt in einen Memory‑Stream exportieren?**
 **Direct answer:** Yes – replace the file‑based `File.Open` call with a `MemoryStream` and pass it to `PdfDevice`; the resulting PDF bytes can then be sent over HTTP or stored in a database.
 
 A: Yes—simply replace the file‑based `File.Open` call with a `MemoryStream` and pass it to `PdfDevice`.
 
-### Q8: Ist es möglich,
+### Q8: Ist es möglich, PDF mit Optionen wie Passwortschutz zu speichern?
 
-PDF mit Optionen** wie Passwortschutz zu speichern?**
 **Direct answer:** Use `PdfSaveOptions.EncryptionOptions` to specify a user password, owner password, and permissions before calling the typeset method.
 
 A: Absolutely. Use `PdfSaveOptions` to specify `EncryptionOptions` and define a user password.

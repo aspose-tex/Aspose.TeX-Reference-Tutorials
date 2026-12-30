@@ -200,9 +200,8 @@ A4: 지원 및 커뮤니티와의 교류는 [Aspose.TeX forum](https://forum.asp
 
 A5: 테스트용 임시 라이선스는 [this link](https://purchase.aspose.com/temporary-license/)에서 얻을 수 있습니다.
 
-### Q6: 커스텀 페이지 크기로
+### Q6: 커스텀 페이지 크기로 generate PDF from TeX하려면 어떻게 하나요?
 
-generate PDF from TeX**하려면 어떻게 하나요?**
 **Direct answer:** 변환을 실행하기 전에 `PdfSaveOptions`의 `PageSize` 속성을 설정합니다(예: `options.PageSize = PageSize.A4`).  
 
 A: 변환 전에 `PdfSaveOptions`의 `PageSize` 속성을 설정합니다.

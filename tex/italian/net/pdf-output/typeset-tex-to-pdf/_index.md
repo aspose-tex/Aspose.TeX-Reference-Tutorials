@@ -201,23 +201,20 @@ A4: Puoi richiedere assistenza e interagire con la community sul [forum Aspose.T
 
 A5: Puoi ottenere una licenza temporanea per scopi di test tramite [questo link](https://purchase.aspose.com/temporary-license/).
 
-### Q6: Come
+### Q6: Come generare PDF da TeX con dimensione pagina personalizzata?
 
-generare PDF da TeX** con dimensione pagina personalizzata?**
 **Risposta diretta:** Imposta la proprietà `PageSize` su `PdfSaveOptions` (ad es., `options.PageSize = PageSize.A4`) prima di avviare la conversione.
 
 A: Imposta la proprietà `PageSize` su `PdfSaveOptions` prima di avviare il job.
 
-### Q7: Posso
+### Q7: Posso esportare TeX in PDF direttamente su uno stream di memoria?
 
-esportare TeX in PDF** direttamente su uno stream di memoria?**
 **Risposta diretta:** Sì – sostituisci la chiamata basata su file `File.Open` con un `MemoryStream` e passalo a `PdfDevice`; i byte PDF risultanti possono poi essere inviati via HTTP o salvati in un database.
 
 A: Sì—basta sostituire la chiamata basata su file `File.Open` con un `MemoryStream` e passarlo a `PdfDevice`.
 
-### Q8: È possibile
+### Q8: È possibile salvare PDF con opzioni come la protezione tramite password?
 
-salvare PDF con opzioni** come la protezione tramite password?**
 **Risposta diretta:** Usa `PdfSaveOptions.EncryptionOptions` per specificare una password utente, una password proprietario e i permessi prima di chiamare il metodo di typesetting.
 
 A: Assolutamente. Usa `PdfSaveOptions` per specificare `EncryptionOptions` e definire una password utente.

@@ -201,23 +201,20 @@ A4: Anda dapat mencari bantuan dan berinteraksi dengan komunitas di [forum Aspos
 
 A5: Anda dapat memperoleh lisensi sementara untuk tujuan pengujian melalui [tautan ini](https://purchase.aspose.com/temporary-license/).
 
-### Q6: Bagaimana cara
+### Q6: Bagaimana cara generate PDF from TeX dengan ukuran halaman khusus?
 
-generate PDF from TeX** dengan ukuran halaman khusus?**
 **Jawaban langsung:** Atur properti `PageSize` pada `PdfSaveOptions` (misalnya, `options.PageSize = PageSize.A4`) sebelum menjalankan konversi.
 
 A: Atur properti `PageSize` pada `PdfSaveOptions` sebelum menjalankan pekerjaan.
 
-### Q7: Bisakah saya
+### Q7: Bisakah saya export TeX to PDF langsung ke aliran memori?
 
-export TeX to PDF** langsung ke aliran memori?**
 **Jawaban langsung:** Ya – ganti pemanggilan berbasis file `File.Open` dengan `MemoryStream` dan berikan ke `PdfDevice`; byte PDF yang dihasilkan kemudian dapat dikirim lewat HTTP atau disimpan di basis data.
 
 A: Ya—cukup ganti pemanggilan berbasis file `File.Open` dengan `MemoryStream` dan berikan ke `PdfDevice`.
 
-### Q8: Apakah memungkinkan untuk
+### Q8: Apakah memungkinkan untuk save PDF with options seperti proteksi kata sandi?
 
-save PDF with options** seperti proteksi kata sandi?**
 **Jawaban langsung:** Gunakan `PdfSaveOptions.EncryptionOptions` untuk menentukan kata sandi pengguna, kata sandi pemilik, dan izin sebelum memanggil metode typeset.
 
 A: Tentu saja. Gunakan `PdfSaveOptions` untuk menentukan `EncryptionOptions` dan menetapkan kata sandi pengguna.
