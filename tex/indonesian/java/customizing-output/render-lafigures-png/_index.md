@@ -101,7 +101,6 @@ Anda mendapatkan **manfaat terukur**: Aspose.TeX mendukung lebih dari 50 paket L
 
 Impor berikut memberi Anda akses ke renderer dan kelas opsi terkait.  
 ```java
-// ```java
 package com.aspose.tex.PngLaTeXFigureRenderer;
 
 import java.awt.Color;
@@ -125,7 +124,6 @@ Muat sumber LaTeX Anda, konfigurasikan rendering, dan tulis PNG—semua dalam ti
 Buat objek `PngFigureRendererOptions` dan tentukan DPI, skala, warna latar belakang, serta pernyataan preamble yang diperlukan.  
 
 ```java
-// ```java
 PngFigureRendererOptions options = new PngFigureRendererOptions();
 options.setResolution(96);
 options.setPreamble("\\usepackage{pict2e}");
@@ -140,7 +138,6 @@ options.showTerminal(true);
 Simpan kode LaTeX yang ingin Anda render dalam `String` Java. Ganti placeholder dengan gambar LaTeX yang valid—persamaan, diagram sirkuit, atau gambar khusus berfungsi secara identik.
 
 ```java
-// ```java
 String latexFigure = "\\setlength{\\unitlength}{0.8cm}\r\n" +
                     "\\begin{picture}(6,5)\r\n" +
                     "\\thicklines\r\n" +
@@ -153,7 +150,6 @@ String latexFigure = "\\setlength{\\unitlength}{0.8cm}\r\n" +
 Kelas `PngFigureRenderer` melakukan rendering aktual dari sumber LaTeX ke gambar PNG. Variabel `size` menerima dimensi gambar yang dihasilkan.  
 
 ```java
-// ```java
 final OutputStream stream = new FileOutputStream("Your Output Directory" + "text-and-formula.png");
 try {
     new PngFigureRenderer().render(latexFigure, stream, options, size);
@@ -168,7 +164,6 @@ try {
 Setelah rendering, periksa `ByteArrayOutputStream` untuk log kompilasi dan verifikasi dimensi gambar untuk memastikan output memenuhi harapan kualitas Anda.
 
 ```java
-// ```java
 System.out.println(options.getErrorReport());
 System.out.println();
 System.out.println("Size: " + size.getWidth() + "x" + size.getHeight());

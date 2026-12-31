@@ -100,7 +100,6 @@ Você obtém **benefícios quantificados**: Aspose.TeX suporta mais de 50 pacote
 
 As importações a seguir dão acesso ao renderizador e às suas classes de opções.  
 ```java
-// ```java
 package com.aspose.tex.PngLaTeXFigureRenderer;
 
 import java.awt.Color;
@@ -124,7 +123,6 @@ Carregue seu código-fonte LaTeX, configure a renderização e escreva o PNG —
 Crie um objeto `PngFigureRendererOptions` e defina DPI, escala, cor de fundo e quaisquer declarações de preâmbulo necessárias.  
 
 ```java
-// ```java
 PngFigureRendererOptions options = new PngFigureRendererOptions();
 options.setResolution(96);
 options.setPreamble("\\usepackage{pict2e}");
@@ -139,7 +137,6 @@ options.showTerminal(true);
 Armazene o código LaTeX que deseja renderizar em uma `String` Java. Substitua o placeholder por qualquer figura LaTeX válida — equações, diagramas de circuito ou desenhos personalizados funcionam da mesma forma.
 
 ```java
-// ```java
 String latexFigure = "\\setlength{\\unitlength}{0.8cm}\r\n" +
                     "\\begin{picture}(6,5)\r\n" +
                     "\\thicklines\r\n" +
@@ -153,7 +150,6 @@ A classe `PngFigureRenderer` realiza a renderização real do código-fonte LaTe
 A variável `size` recebe as dimensões da imagem gerada.  
 
 ```java
-// ```java
 final OutputStream stream = new FileOutputStream("Your Output Directory" + "text-and-formula.png");
 try {
     new PngFigureRenderer().render(latexFigure, stream, options, size);
@@ -168,7 +164,6 @@ try {
 Após a renderização, examine o `ByteArrayOutputStream` para logs de compilação e verifique as dimensões da imagem para garantir que a saída atenda às suas expectativas de qualidade.
 
 ```java
-// ```java
 System.out.println(options.getErrorReport());
 System.out.println();
 System.out.println("Size: " + size.getWidth() + "x" + size.getHeight());

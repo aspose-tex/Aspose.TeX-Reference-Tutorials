@@ -99,7 +99,6 @@ Java 애플리케이션 내에서 **generate PNG from LaTeX**가 필요하다면
 
 다음 import 구문을 사용하면 렌더러와 옵션 클래스를 사용할 수 있습니다.  
 ```java
-// ```java
 package com.aspose.tex.PngLaTeXFigureRenderer;
 
 import java.awt.Color;
@@ -123,7 +122,6 @@ LaTeX 소스를 로드하고, 렌더링을 구성한 뒤 PNG를 작성합니다�
 `PngFigureRendererOptions` 객체를 생성하고 DPI, 스케일링, 배경색 및 필요한 전처리 구문을 정의합니다.  
 
 ```java
-// ```java
 PngFigureRendererOptions options = new PngFigureRendererOptions();
 options.setResolution(96);
 options.setPreamble("\\usepackage{pict2e}");
@@ -138,7 +136,6 @@ options.showTerminal(true);
 렌더링하려는 LaTeX 코드를 Java `String`에 저장합니다. 자리표시자를 유효한 LaTeX 그림(수식, 회로도, 사용자 정의 도면 등)으로 교체하면 동일하게 동작합니다.
 
 ```java
-// ```java
 String latexFigure = "\\setlength{\\unitlength}{0.8cm}\r\n" +
                     "\\begin{picture}(6,5)\r\n" +
                     "\\thicklines\r\n" +
@@ -152,7 +149,6 @@ String latexFigure = "\\setlength{\\unitlength}{0.8cm}\r\n" +
 `size` 변수는 생성된 이미지의 차원을 받습니다.  
 
 ```java
-// ```java
 final OutputStream stream = new FileOutputStream("Your Output Directory" + "text-and-formula.png");
 try {
     new PngFigureRenderer().render(latexFigure, stream, options, size);
@@ -167,7 +163,6 @@ try {
 렌더링 후 `ByteArrayOutputStream`을 확인하여 컴파일 로그를 살펴보고, 이미지 차원을 검증하여 출력이 품질 기대에 부합하는지 확인합니다.
 
 ```java
-// ```java
 System.out.println(options.getErrorReport());
 System.out.println();
 System.out.println("Size: " + size.getWidth() + "x" + size.getHeight());

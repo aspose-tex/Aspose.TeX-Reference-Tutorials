@@ -101,7 +101,6 @@ weight: 12
 
 निम्नलिखित इम्पोर्ट्स आपको रेंडरर और उसकी विकल्प क्लासेज़ तक पहुँच प्रदान करते हैं।  
 ```java
-// ```java
 package com.aspose.tex.PngLaTeXFigureRenderer;
 
 import java.awt.Color;
@@ -125,7 +124,6 @@ import util.Utils;
 `PngFigureRendererOptions` ऑब्जेक्ट बनाएं और DPI, स्केलिंग, बैकग्राउंड रंग, तथा आवश्यक प्रीऐम्बल स्टेटमेंट्स को परिभाषित करें।  
 
 ```java
-// ```java
 PngFigureRendererOptions options = new PngFigureRendererOptions();
 options.setResolution(96);
 options.setPreamble("\\usepackage{pict2e}");
@@ -140,7 +138,6 @@ options.showTerminal(true);
 जिस LaTeX कोड को आप रेंडर करना चाहते हैं उसे एक जावा `String` में संग्रहित करें। प्लेसहोल्डर को किसी भी वैध LaTeX चित्र से बदलें—समीकरण, सर्किट डायग्राम, या कस्टम ड्रॉइंग समान रूप से काम करेंगे।  
 
 ```java
-// ```java
 String latexFigure = "\\setlength{\\unitlength}{0.8cm}\r\n" +
                     "\\begin{picture}(6,5)\r\n" +
                     "\\thicklines\r\n" +
@@ -154,7 +151,6 @@ String latexFigure = "\\setlength{\\unitlength}{0.8cm}\r\n" +
 `size` वेरिएबल उत्पन्न छवि के आयाम प्राप्त करता है।  
 
 ```java
-// ```java
 final OutputStream stream = new FileOutputStream("Your Output Directory" + "text-and-formula.png");
 try {
     new PngFigureRenderer().render(latexFigure, stream, options, size);
@@ -169,7 +165,6 @@ try {
 रेंडरिंग के बाद, `ByteArrayOutputStream` में संकलन लॉग देखें और इमेज के आयाम सत्यापित करें ताकि आउटपुट आपकी गुणवत्ता अपेक्षाओं को पूरा करे।  
 
 ```java
-// ```java
 System.out.println(options.getErrorReport());
 System.out.println();
 System.out.println("Size: " + size.getWidth() + "x" + size.getHeight());

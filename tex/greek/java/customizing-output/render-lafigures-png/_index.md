@@ -102,7 +102,6 @@ weight: 12
 
 Οι παρακάτω εισαγωγές σας δίνουν πρόσβαση στον renderer και τις κλάσεις επιλογών του.  
 ```java
-// ```java
 package com.aspose.tex.PngLaTeXFigureRenderer;
 
 import java.awt.Color;
@@ -126,7 +125,6 @@ import util.Utils;
 Δημιουργήστε ένα αντικείμενο `PngFigureRendererOptions` και ορίστε DPI, κλίμακα, χρώμα φόντου και τυχόν απαιτούμενες δηλώσεις preamble.  
 
 ```java
-// ```java
 PngFigureRendererOptions options = new PngFigureRendererOptions();
 options.setResolution(96);
 options.setPreamble("\\usepackage{pict2e}");
@@ -141,7 +139,6 @@ options.showTerminal(true);
 Αποθηκεύστε τον κώδικα LaTeX που θέλετε να αποδώσετε σε ένα Java `String`. Αντικαταστήστε το placeholder με οποιαδήποτε έγκυρη φιγούρα LaTeX—εξισώσεις, διαγράμματα κυκλωμάτων ή προσαρμοσμένα σχέδια λειτουργούν ταυτόσημα.
 
 ```java
-// ```java
 String latexFigure = "\\setlength{\\unitlength}{0.8cm}\r\n" +
                     "\\begin{picture}(6,5)\r\n" +
                     "\\thicklines\r\n" +
@@ -155,7 +152,6 @@ String latexFigure = "\\setlength{\\unitlength}{0.8cm}\r\n" +
 Η μεταβλητή `size` λαμβάνει τις διαστάσεις της παραγόμενης εικόνας.  
 
 ```java
-// ```java
 final OutputStream stream = new FileOutputStream("Your Output Directory" + "text-and-formula.png");
 try {
     new PngFigureRenderer().render(latexFigure, stream, options, size);
@@ -170,7 +166,6 @@ try {
 Μετά την απόδοση, εξετάστε το `ByteArrayOutputStream` για logs σύνθεσης και επαληθεύστε τις διαστάσεις της εικόνας ώστε να διασφαλίσετε ότι το αποτέλεσμα πληροί τις προσδοκίες ποιότητάς σας.
 
 ```java
-// ```java
 System.out.println(options.getErrorReport());
 System.out.println();
 System.out.println("Size: " + size.getWidth() + "x" + size.getHeight());

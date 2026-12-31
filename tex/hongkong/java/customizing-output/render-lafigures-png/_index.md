@@ -97,7 +97,6 @@ weight: 12
 
 以下的匯入讓您可以使用渲染器及其選項類別。  
 ```java
-// ```java
 package com.aspose.tex.PngLaTeXFigureRenderer;
 
 import java.awt.Color;
@@ -121,7 +120,6 @@ import util.Utils;
 建立 `PngFigureRendererOptions` 物件，並定義 DPI、縮放、背景色以及任何必要的前置語句。  
 
 ```java
-// ```java
 PngFigureRendererOptions options = new PngFigureRendererOptions();
 options.setResolution(96);
 options.setPreamble("\\usepackage{pict2e}");
@@ -136,7 +134,6 @@ options.showTerminal(true);
 將您想要渲染的 LaTeX 程式碼存入 Java `String`。將佔位符替換為任何有效的 LaTeX 圖形——方程式、電路圖或自訂繪圖皆可。  
 
 ```java
-// ```java
 String latexFigure = "\\setlength{\\unitlength}{0.8cm}\r\n" +
                     "\\begin{picture}(6,5)\r\n" +
                     "\\thicklines\r\n" +
@@ -150,7 +147,6 @@ String latexFigure = "\\setlength{\\unitlength}{0.8cm}\r\n" +
 `size` 變數會接收產生圖像的尺寸。  
 
 ```java
-// ```java
 final OutputStream stream = new FileOutputStream("Your Output Directory" + "text-and-formula.png");
 try {
     new PngFigureRenderer().render(latexFigure, stream, options, size);
@@ -165,7 +161,6 @@ try {
 渲染完成後，檢查 `ByteArrayOutputStream` 中的編譯日誌，並驗證圖像尺寸，以確保輸出符合您的品質期望。  
 
 ```java
-// ```java
 System.out.println(options.getErrorReport());
 System.out.println();
 System.out.println("Size: " + size.getWidth() + "x" + size.getHeight());
