@@ -100,7 +100,6 @@ Získáte **kvantifikovatelné výhody**: Aspose.TeX podporuje více než 50 LaT
 
 Následující importy vám umožní přístup k rendereru a jeho třídám s možnostmi.  
 ```java
-// ```java
 package com.aspose.tex.PngLaTeXFigureRenderer;
 
 import java.awt.Color;
@@ -124,7 +123,6 @@ Načtěte svůj LaTeXový zdroj, nakonfigurujte vykreslování a zapište PNG 
 Vytvořte objekt `PngFigureRendererOptions` a definujte DPI, škálování, barvu pozadí a případné preambulové příkazy.  
 
 ```java
-// ```java
 PngFigureRendererOptions options = new PngFigureRendererOptions();
 options.setResolution(96);
 options.setPreamble("\\usepackage{pict2e}");
@@ -139,7 +137,6 @@ options.showTerminal(true);
 Uložte LaTeXový kód, který chcete vykreslit, do Java `String`. Nahraďte zástupný text libovolnou platnou LaTeXovou figurou – rovnice, schémata obvodů nebo vlastní kresby fungují stejně.  
 
 ```java
-// ```java
 String latexFigure = "\\setlength{\\unitlength}{0.8cm}\r\n" +
                     "\\begin{picture}(6,5)\r\n" +
                     "\\thicklines\r\n" +
@@ -153,7 +150,6 @@ Třída `PngFigureRenderer` provádí skutečné vykreslení LaTeXového zdroje 
 Proměnná `size` získá rozměry vygenerovaného obrázku.  
 
 ```java
-// ```java
 final OutputStream stream = new FileOutputStream("Your Output Directory" + "text-and-formula.png");
 try {
     new PngFigureRenderer().render(latexFigure, stream, options, size);
@@ -168,7 +164,6 @@ try {
 Po vykreslení prozkoumejte `ByteArrayOutputStream` pro logy kompilace a ověřte rozměry obrázku, aby výstup splňoval vaše požadavky na kvalitu.  
 
 ```java
-// ```java
 System.out.println(options.getErrorReport());
 System.out.println();
 System.out.println("Size: " + size.getWidth() + "x" + size.getHeight());

@@ -101,7 +101,6 @@ Generate PNG from LaTeX in Java означает преобразование р
 
 Следующие импорты предоставляют доступ к рендереру и его классам параметров.  
 ```java
-// ```java
 package com.aspose.tex.PngLaTeXFigureRenderer;
 
 import java.awt.Color;
@@ -125,7 +124,6 @@ import util.Utils;
 Создайте объект `PngFigureRendererOptions` и задайте DPI, масштаб, цвет фона и любые необходимые команды преамбулы.  
 
 ```java
-// ```java
 PngFigureRendererOptions options = new PngFigureRendererOptions();
 options.setResolution(96);
 options.setPreamble("\\usepackage{pict2e}");
@@ -140,7 +138,6 @@ options.showTerminal(true);
 Сохраните код LaTeX, который хотите отрендерить, в Java‑строке `String`. Замените заполнитель любой действительной фигурой LaTeX — уравнения, схемы цепей или пользовательские рисунки работают одинаково.
 
 ```java
-// ```java
 String latexFigure = "\\setlength{\\unitlength}{0.8cm}\r\n" +
                     "\\begin{picture}(6,5)\r\n" +
                     "\\thicklines\r\n" +
@@ -153,7 +150,6 @@ String latexFigure = "\\setlength{\\unitlength}{0.8cm}\r\n" +
 Класс `PngFigureRenderer` выполняет фактический рендеринг LaTeX‑источника в PNG‑изображение. Переменная `size` получает размеры сгенерированного изображения.  
 
 ```java
-// ```java
 final OutputStream stream = new FileOutputStream("Your Output Directory" + "text-and-formula.png");
 try {
     new PngFigureRenderer().render(latexFigure, stream, options, size);
@@ -168,7 +164,6 @@ try {
 После рендеринга проверьте `ByteArrayOutputStream` на наличие журналов компиляции и убедитесь в размерах изображения, чтобы убедиться, что результат соответствует вашим требованиям к качеству.
 
 ```java
-// ```java
 System.out.println(options.getErrorReport());
 System.out.println();
 System.out.println("Size: " + size.getWidth() + "x" + size.getHeight());

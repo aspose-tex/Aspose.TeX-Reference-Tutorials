@@ -99,7 +99,6 @@ weight: 12
 
 การนำเข้าต่อไปนี้ทำให้คุณเข้าถึงเรนเดอร์และคลาสตัวเลือกของมัน  
 ```java
-// ```java
 package com.aspose.tex.PngLaTeXFigureRenderer;
 
 import java.awt.Color;
@@ -123,7 +122,6 @@ import util.Utils;
 สร้างอ็อบเจกต์ `PngFigureRendererOptions` แล้วกำหนด DPI, การสเกล, สีพื้นหลัง, และคำสั่ง preamble ที่จำเป็น  
 
 ```java
-// ```java
 PngFigureRendererOptions options = new PngFigureRendererOptions();
 options.setResolution(96);
 options.setPreamble("\\usepackage{pict2e}");
@@ -138,7 +136,6 @@ options.showTerminal(true);
 เก็บโค้ด LaTeX ที่ต้องการเรนเดอร์ใน `String` ของ Java แทนที่ตัวแปรตำแหน่งด้วยรูป LaTeX ใดก็ได้—สมการ, แผนภาพวงจร, หรือการวาดแบบกำหนดเองทำงานเช่นเดียวกัน  
 
 ```java
-// ```java
 String latexFigure = "\\setlength{\\unitlength}{0.8cm}\r\n" +
                     "\\begin{picture}(6,5)\r\n" +
                     "\\thicklines\r\n" +
@@ -152,7 +149,6 @@ String latexFigure = "\\setlength{\\unitlength}{0.8cm}\r\n" +
 ตัวแปร `size` จะรับค่าขนาดของภาพที่สร้างขึ้น  
 
 ```java
-// ```java
 final OutputStream stream = new FileOutputStream("Your Output Directory" + "text-and-formula.png");
 try {
     new PngFigureRenderer().render(latexFigure, stream, options, size);
@@ -167,7 +163,6 @@ try {
 หลังการเรนเดอร์ ให้ตรวจสอบ `ByteArrayOutputStream` สำหรับบันทึกการคอมไพล์และยืนยันขนาดภาพเพื่อให้แน่ใจว่าผลลัพธ์ตรงตามความคาดหวังด้านคุณภาพ  
 
 ```java
-// ```java
 System.out.println(options.getErrorReport());
 System.out.println();
 System.out.println("Size: " + size.getWidth() + "x" + size.getHeight());

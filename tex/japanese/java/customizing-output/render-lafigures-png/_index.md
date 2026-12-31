@@ -97,7 +97,6 @@ Java アプリケーション内で **generate PNG from LaTeX** が必要な場�
 
 以下のインポートでレンダラとオプション クラスにアクセスできます。  
 ```java
-// ```java
 package com.aspose.tex.PngLaTeXFigureRenderer;
 
 import java.awt.Color;
@@ -121,7 +120,6 @@ LaTeX ソースを読み込み、レンダリングを設定し、PNG を書き�
 `PngFigureRendererOptions` オブジェクトを作成し、DPI、スケール、背景色、必要なプリアンブル文を定義します。  
 
 ```java
-// ```java
 PngFigureRendererOptions options = new PngFigureRendererOptions();
 options.setResolution(96);
 options.setPreamble("\\usepackage{pict2e}");
@@ -136,7 +134,6 @@ options.showTerminal(true);
 Java の `String` にレンダリングしたい LaTeX コードを格納します。プレースホルダーを任意の有効な LaTeX 図（数式、回路図、カスタム描画など）に置き換えてください。
 
 ```java
-// ```java
 String latexFigure = "\\setlength{\\unitlength}{0.8cm}\r\n" +
                     "\\begin{picture}(6,5)\r\n" +
                     "\\thicklines\r\n" +
@@ -150,7 +147,6 @@ String latexFigure = "\\setlength{\\unitlength}{0.8cm}\r\n" +
 `size` 変数には生成された画像の寸法が格納されます。  
 
 ```java
-// ```java
 final OutputStream stream = new FileOutputStream("Your Output Directory" + "text-and-formula.png");
 try {
     new PngFigureRenderer().render(latexFigure, stream, options, size);
@@ -165,7 +161,6 @@ try {
 レンダリング後、`ByteArrayOutputStream` のコンパイル ログを確認し、画像サイズが期待通りか検証してください。
 
 ```java
-// ```java
 System.out.println(options.getErrorReport());
 System.out.println();
 System.out.println("Size: " + size.getWidth() + "x" + size.getHeight());

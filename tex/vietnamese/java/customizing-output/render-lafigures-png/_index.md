@@ -100,7 +100,6 @@ Bạn nhận được **quantified benefits**: Aspose.TeX hỗ trợ hơn 50 gó
 
 Các import sau đây cho phép bạn truy cập vào renderer và các lớp tùy chọn của nó.  
 ```java
-// ```java
 package com.aspose.tex.PngLaTeXFigureRenderer;
 
 import java.awt.Color;
@@ -123,7 +122,6 @@ Tải nguồn LaTeX của bạn, cấu hình render, và ghi PNG — tất cả 
 
 Tạo một đối tượng `PngFigureRendererOptions` và xác định DPI, tỷ lệ, màu nền, và bất kỳ câu lệnh preamble nào cần thiết.  
 ```java
-// ```java
 PngFigureRendererOptions options = new PngFigureRendererOptions();
 options.setResolution(96);
 options.setPreamble("\\usepackage{pict2e}");
@@ -137,7 +135,6 @@ options.showTerminal(true);
 
 Lưu mã LaTeX bạn muốn render trong một `String` của Java. Thay thế placeholder bằng bất kỳ hình LaTeX hợp lệ nào — phương trình, sơ đồ mạch, hoặc bản vẽ tùy chỉnh đều hoạt động tương tự.  
 ```java
-// ```java
 String latexFigure = "\\setlength{\\unitlength}{0.8cm}\r\n" +
                     "\\begin{picture}(6,5)\r\n" +
                     "\\thicklines\r\n" +
@@ -150,7 +147,6 @@ String latexFigure = "\\setlength{\\unitlength}{0.8cm}\r\n" +
 Lớp `PngFigureRenderer` thực hiện việc render thực tế của nguồn LaTeX thành ảnh PNG.  
 Biến `size` nhận kích thước của ảnh được tạo.  
 ```java
-// ```java
 final OutputStream stream = new FileOutputStream("Your Output Directory" + "text-and-formula.png");
 try {
     new PngFigureRenderer().render(latexFigure, stream, options, size);
@@ -164,7 +160,6 @@ try {
 
 Sau khi render, kiểm tra `ByteArrayOutputStream` để xem log biên dịch và xác nhận kích thước ảnh để đảm bảo đầu ra đáp ứng yêu cầu chất lượng của bạn.  
 ```java
-// ```java
 System.out.println(options.getErrorReport());
 System.out.println();
 System.out.println("Size: " + size.getWidth() + "x" + size.getHeight());

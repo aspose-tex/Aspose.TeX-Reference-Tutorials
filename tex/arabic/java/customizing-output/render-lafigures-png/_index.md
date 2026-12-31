@@ -99,7 +99,6 @@ weight: 12
 
 الاستيرادات التالية تمنحك الوصول إلى عارض الرسومات وفئات الخيارات الخاصة به.  
 ```java
-// ```java
 package com.aspose.tex.PngLaTeXFigureRenderer;
 
 import java.awt.Color;
@@ -123,7 +122,6 @@ import util.Utils;
 أنشئ كائن `PngFigureRendererOptions` وحدد DPI، المقياس، لون الخلفية، وأي بيانات تمهيدية مطلوبة.  
 
 ```java
-// ```java
 PngFigureRendererOptions options = new PngFigureRendererOptions();
 options.setResolution(96);
 options.setPreamble("\\usepackage{pict2e}");
@@ -138,7 +136,6 @@ options.showTerminal(true);
 احفظ كود LaTeX الذي ترغب في تقديمه في `String` جافا. استبدل العنصر النائب بأي شكل LaTeX صالح — المعادلات، مخططات الدوائر، أو الرسومات المخصصة تعمل بنفس الطريقة.  
 
 ```java
-// ```java
 String latexFigure = "\\setlength{\\unitlength}{0.8cm}\r\n" +
                     "\\begin{picture}(6,5)\r\n" +
                     "\\thicklines\r\n" +
@@ -151,7 +148,6 @@ String latexFigure = "\\setlength{\\unitlength}{0.8cm}\r\n" +
 فئة `PngFigureRenderer` تقوم بالتقديم الفعلي لمصدر LaTeX إلى صورة PNG. المتغير `size` يستقبل أبعاد الصورة المولدة.  
 
 ```java
-// ```java
 final OutputStream stream = new FileOutputStream("Your Output Directory" + "text-and-formula.png");
 try {
     new PngFigureRenderer().render(latexFigure, stream, options, size);
@@ -166,7 +162,6 @@ try {
 بعد التقديم، افحص `ByteArrayOutputStream` للحصول على سجلات التجميع وتحقق من أبعاد الصورة لضمان أن الناتج يطابق توقعات الجودة.  
 
 ```java
-// ```java
 System.out.println(options.getErrorReport());
 System.out.println();
 System.out.println("Size: " + size.getWidth() + "x" + size.getHeight());

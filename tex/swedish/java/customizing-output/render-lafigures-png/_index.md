@@ -100,7 +100,6 @@ Du får **quantified benefits**: Aspose.TeX stöder över 50 LaTeX‑paket, kan 
 
 Följande import‑satser ger dig åtkomst till renderaren och dess alternativklasser.  
 ```java
-// ```java
 package com.aspose.tex.PngLaTeXFigureRenderer;
 
 import java.awt.Color;
@@ -124,7 +123,6 @@ Läs in din LaTeX‑källa, konfigurera rendering och skriv PNG‑filen — allt
 Skapa ett `PngFigureRendererOptions`‑objekt och definiera DPI, skala, bakgrundsfärg samt eventuella nödvändiga preambel‑satser.  
 
 ```java
-// ```java
 PngFigureRendererOptions options = new PngFigureRendererOptions();
 options.setResolution(96);
 options.setPreamble("\\usepackage{pict2e}");
@@ -139,7 +137,6 @@ options.showTerminal(true);
 Spara LaTeX‑koden du vill rendera i en Java‑`String`. Ersätt platshållaren med någon giltig LaTeX‑figur — ekvationer, kretsdiagram eller anpassade teckningar fungerar på samma sätt.
 
 ```java
-// ```java
 String latexFigure = "\\setlength{\\unitlength}{0.8cm}\r\n" +
                     "\\begin{picture}(6,5)\r\n" +
                     "\\thicklines\r\n" +
@@ -152,7 +149,6 @@ String latexFigure = "\\setlength{\\unitlength}{0.8cm}\r\n" +
 `PngFigureRenderer`‑klassen utför den faktiska renderingen av LaTeX‑källan till en PNG‑bild. Variabeln `size` får bildens dimensioner.  
 
 ```java
-// ```java
 final OutputStream stream = new FileOutputStream("Your Output Directory" + "text-and-formula.png");
 try {
     new PngFigureRenderer().render(latexFigure, stream, options, size);
@@ -167,7 +163,6 @@ try {
 Efter renderingen, granska `ByteArrayOutputStream` för kompileringsloggar och verifiera bildens dimensioner för att säkerställa att resultatet uppfyller dina kvalitetskrav.
 
 ```java
-// ```java
 System.out.println(options.getErrorReport());
 System.out.println();
 System.out.println("Size: " + size.getWidth() + "x" + size.getHeight());

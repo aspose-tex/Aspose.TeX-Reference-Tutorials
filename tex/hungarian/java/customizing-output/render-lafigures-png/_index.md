@@ -101,7 +101,6 @@ Megkapja a **mérhető előnyöket**: az Aspose.TeX több mint 50 LaTeX csomagot
 
 A következő importok hozzáférést biztosítanak a renderelőhöz és annak opció osztályaihoz.  
 ```java
-// ```java
 package com.aspose.tex.PngLaTeXFigureRenderer;
 
 import java.awt.Color;
@@ -125,7 +124,6 @@ Töltse be a LaTeX forrását, konfigurálja a renderelést, és írja ki a PNG-
 Hozzon létre egy `PngFigureRendererOptions` objektumot, és adja meg a DPI-t, a méretezést, a háttérszínt, valamint a szükséges preambulum állításokat.  
 
 ```java
-// ```java
 PngFigureRendererOptions options = new PngFigureRendererOptions();
 options.setResolution(96);
 options.setPreamble("\\usepackage{pict2e}");
@@ -140,7 +138,6 @@ options.showTerminal(true);
 Tárolja a renderelni kívánt LaTeX kódot egy Java `String`‑ben. Cserélje ki a helyőrzőt bármely érvényes LaTeX ábrára – egyenletek, áramköri diagramok vagy egyedi rajzok is ugyanúgy működnek.
 
 ```java
-// ```java
 String latexFigure = "\\setlength{\\unitlength}{0.8cm}\r\n" +
                     "\\begin{picture}(6,5)\r\n" +
                     "\\thicklines\r\n" +
@@ -153,7 +150,6 @@ String latexFigure = "\\setlength{\\unitlength}{0.8cm}\r\n" +
 A `PngFigureRenderer` osztály végzi a LaTeX forrás tényleges renderelését PNG képpé. A `size` változó megkapja a generált kép méreteit.  
 
 ```java
-// ```java
 final OutputStream stream = new FileOutputStream("Your Output Directory" + "text-and-formula.png");
 try {
     new PngFigureRenderer().render(latexFigure, stream, options, size);
@@ -168,7 +164,6 @@ try {
 Renderelés után vizsgálja meg a `ByteArrayOutputStream`‑et a fordítási naplókért, és ellenőrizze a kép méreteit, hogy a kimenet megfeleljen a minőségi elvárásainak.
 
 ```java
-// ```java
 System.out.println(options.getErrorReport());
 System.out.println();
 System.out.println("Size: " + size.getWidth() + "x" + size.getHeight());
