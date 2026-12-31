@@ -77,10 +77,6 @@ url: /pl/java/managing-licenses/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak załadować licencję Aspose.TeX w Javie – przewodnik krok po kroku
 
 ## Wprowadzenie
@@ -238,10 +234,3 @@ A: Ponownie utwórz obiekt `License` i wywołaj `setLicense` ponownie; nowa lice
 - [Zarządzanie licencjami Java: Jak ustawić licencję z pliku](/tex/java/managing-licenses/load-license-from-file/)
 - [Załaduj licencję ze strumienia](/tex/java/managing-licenses/load-license-from-stream/)
 - [Ustaw licencję rozliczaną dla Aspose.TeX w Javie](/tex/java/managing-licenses/set-metered-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

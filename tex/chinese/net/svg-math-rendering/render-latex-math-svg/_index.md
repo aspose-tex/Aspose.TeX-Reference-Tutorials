@@ -36,10 +36,6 @@ url: /zh/net/svg-math-rendering/render-latex-math-svg/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 LaTeX 转换为 SVG（.NET 使用 Aspose.TeX）
 
 ## 介绍
@@ -181,27 +177,21 @@ A: 可从[此处](https://purchase.aspose.com/temporary-license/)获取临时许
 **Q: 文档中是否有示例教程？**  
 A: 是的，您可以在 [Aspose.TeX 文档](https://reference.aspose.com/tex/net/) 中查看更多示例。
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 结论
 
 您现在已经学习了如何使用 Aspose.TeX for .NET **convert LaTeX to SVG**。此工作流使您能够 **render LaTeX as SVG**、**generate SVG from LaTeX**，以及 **output LaTeX equation SVG**，具备精确的样式和即时的可伸缩性——非常适合任何需要高质量数学图形的应用程序。
 
 ---
 
-**Last Updated:** 2026-05-15  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**最后更新：** 2026-05-15  
+**测试环境：** Aspose.TeX 24.11 for .NET  
+**作者：** Aspose
 
 ## 相关教程
 
 - [在 .NET 中将 LaTeX 转换为 PDF、PNG、SVG 和 XPS](/tex/net/latex-conversion/)
 - [使用 Aspose.TeX 将 LaTeX 渲染为 SVG (C#)](/tex/net/render-latex-figures/svg-latex-figure-renderer-csharp/)
 - [使用 Aspose.TeX 渲染 LaTeX 数学](/tex/net/render-latex-math/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```csharp
 // Show other results.

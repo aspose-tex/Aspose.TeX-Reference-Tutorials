@@ -80,10 +80,6 @@ url: /nl/java/custom-format/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creëer TeX-indeling in Java met Aspose.TeX
 
 ## Inleiding
@@ -219,15 +215,8 @@ Verbeter de consistentie van opmaak in Java met Aspose.TeX. Maak moeiteloos aang
 **Getest met:** Aspose.TeX 24.12 voor Java  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Hoe een aangepaste TeX‑indeling te maken en TeX te zetten in Java](/tex/java/custom-tex-formats/typesetting-custom-tex-formats/)
 - [Hoe een indeling te maken - TeX‑indelingen voor consistente opmaak in Java](/tex/java/custom-format/creating-custom-formats/)
 - [PDF‑document maken Java – Aangepaste TeX‑indelingen](/tex/java/custom-tex-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

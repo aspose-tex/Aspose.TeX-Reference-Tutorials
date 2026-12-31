@@ -74,10 +74,6 @@ url: /fr/net/latex-conversion/to-svg/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir LaTeX en SVG dans .NET avec Aspose.TeX – Guide facile
 
 ## Introduction
@@ -197,21 +193,14 @@ En suivant ces étapes, vous pouvez **convertir latex en svg** rapidement et de 
 
 ---
 
-**Last Updated:** 2026-08-03  
-**Tested With:** Aspose.TeX 24.12 for .NET  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-08-03  
+**Testé avec :** Aspose.TeX 24.12 for .NET  
+**Auteur :** Aspose  
 
 ---
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Tutoriels associés
 
 - [latex en pdf .net – 2 méthodes faciles avec Aspose.TeX](/tex/net/latex-conversion/to-pdf/)
 - [Convertir LaTeX en PNG dans .NET avec Aspose.TeX](/tex/net/latex-conversion/to-png/)
 - [Rendre LaTeX en SVG avec Aspose.TeX (C#)](/tex/net/render-latex-figures/svg-latex-figure-renderer-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

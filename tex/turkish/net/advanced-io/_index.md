@@ -62,10 +62,6 @@ url: /tr/net/advanced-io/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.TeX for .NET'te TeX giriş dizinini yapılandırma
 
 Aspose.TeX for .NET, tam özellikli TeX işleme yeteneğini doğrudan C# uygulamalarınıza yerleştirmenizi sağlar. Bu öğreticide **TeX giriş dizinini yapılandırmayı**, LaTeX içeriğini akışlardan beslemeyi ve dosya sistemine dokunmadan görüntüler eklemeyi öğreneceksiniz. Motorun `.tex` dosyalarını ve kaynakları nerede aradığını kesin bir şekilde kontrol etmeniz gerekiyorsa, doğru yerdesiniz.
@@ -154,10 +150,3 @@ Yukarıdaki iki öğretici bağlantı, hata yönetimi ve performans ipuçları d
 - [Aspose.TeX API Kullanarak TeX Dosya Akışı Al (C#) Gerekli Giriş Dizinini Kullanma](/tex/net/advanced-io/required-input-directory-csharp/)
 - [Dosya Sistemleri ile TeX'ten XPS Oluşturma – Aspose.TeX for .NET](/tex/net/file-input-output/filesystem-input-xps-output/)
 - [Aspose.TeX for .NET Kullanarak LaTeX'i PNG'ye Dönüştür – Dosya Sistemi ve ZIP Girişlerini İşleme](/tex/net/file-input-output/required-inputs-from-filesystem-and-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

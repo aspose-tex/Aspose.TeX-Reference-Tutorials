@@ -88,10 +88,6 @@ url: /sv/java/advanced-io/stream-input-image-output/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera TeX till PNG med strömindata och terminalhantering i Java
 
 ## Introduktion
@@ -247,10 +243,3 @@ byte[][] result = device.getResult();
 - [Hur man laddar Aspose.TeX‑licens i Java – Steg‑för‑steg‑guide](/tex/java/managing-licenses/)
 - [Konvertera TeX till PDF, åsidosätt jobbnamn och skriv terminalutdata till ZIP i Java](/tex/java/customizing-output/override-job-name-zip/)
 - [Konvertera LaTeX till PNG – Hantera LaTeX‑indatafiler från filsystem i Java](/tex/java/working-with-lainputs/file-system-input/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

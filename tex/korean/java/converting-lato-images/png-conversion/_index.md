@@ -78,10 +78,6 @@ url: /ko/java/converting-lato-images/png-conversion/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose.TeX를 사용하여 LaTeX를 PNG로 생성하기
 
 ## 소개
@@ -246,19 +242,12 @@ A: 예. 파일 목록을 반복하면서 각 파일에 대해 새로운 `TeXJob`
 
 ---
 
-**Last updated:** 2026-10-31  
-**Tested with:** Aspose.TeX for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-10-31  
+**테스트 환경:** Aspose.TeX for Java 24.11 (latest at time of writing)  
+**작성자:** Aspose  
 
 ## 관련 튜토리얼
 
 - [Java에서 Aspose.TeX 라이선스 로드 방법 – 단계별 가이드](/tex/java/managing-licenses/)
 - [LaTeX를 PNG로 변환 - Aspose.TeX for Java 고급 옵션](/tex/java/converting-lato-images/advanced-png-conversion/)
 - [Aspose.TeX for Java를 사용하여 TeX에서 이미지 생성](/tex/java/advanced-io/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

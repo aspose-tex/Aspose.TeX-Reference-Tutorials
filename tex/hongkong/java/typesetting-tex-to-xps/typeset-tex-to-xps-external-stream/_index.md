@@ -50,10 +50,6 @@ url: /zh-hant/java/typesetting-tex-to-xps/typeset-tex-to-xps-external-stream/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用外部串流將 TeX 轉換為 XPS
 
 ## 介紹
@@ -211,10 +207,3 @@ A: 可以，您可在 [temporary license request page](https://purchase.aspose.c
 - [將 TeX 排版為 PDF（外部串流）](/tex/java/typesetting-tex-to-pdf/typeset-tex-to-pdf-external-stream/)
 - [在 Java 中使用串流輸入與終端處理將 TeX 轉換為 PNG](/tex/java/advanced-io/stream-input-image-output/)
 - [如何讀取 TeX – 設定輸入目錄的 Java 指南（使用 Aspose.TeX for Java）](/tex/java/advanced-io/required-input-directory/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

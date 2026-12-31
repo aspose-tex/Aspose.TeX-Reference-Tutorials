@@ -47,10 +47,6 @@ url: /cs/java/customizing-output/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render latex as svg: přizpůsobení výstupu TeX v Aspose.TeX pro Java
 
 ## Úvod
@@ -169,10 +165,3 @@ Naučte se vykreslovat LaTeX matematické rovnice do SVG v Javě pomocí Aspose.
 - [Převod TeX na PDF, Přepsání názvu úlohy a zápis výstupu terminálu do ZIP v Javě](/tex/java/customizing-output/override-job-name-zip/)
 - [Jak zachytit výstup konzole a přepsat název úlohy v Javě](/tex/java/customizing-output/override-job-name-disk/)
 - [Jak používat ZIP archivy pro vstup a výstup v Aspose.TeX Java](/tex/java/zip-archives/zip-archives-input-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

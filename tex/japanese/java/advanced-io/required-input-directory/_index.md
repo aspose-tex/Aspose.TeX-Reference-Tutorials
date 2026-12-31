@@ -34,7 +34,7 @@ schemas:
     text: If your project contains multiple TeX sources, you can fetch them all at
       once. This call returns an array of file names that match the given extension.
   - name: Close the Input Directory
-    text: Always release resources after processing to avoid memory leaks. CODE_BLOCK_PLACEHOLDER_6_END
+    text: Always release resources after processing to avoid memory leaks.
   type: HowTo
 - questions:
   - answer: It tells Aspose.TeX where to look for all TeX source files and related
@@ -55,10 +55,6 @@ title: TeX の読み取り方法 – Set Input Directory Java ガイド (Aspose.
 url: /ja/java/advanced-io/required-input-directory/
 weight: 10
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 入力ディレクトリの設定 Java – Aspose.TeX for Java ガイド
 
@@ -145,8 +141,6 @@ inputDirectory.close();
 ### 手順 5: 入力ディレクトリを閉じる
 処理後は常にリソースを解放し、メモリリークを防ぎます。
 
-CODE_BLOCK_PLACEHOLDER_6_END
-
 ## Aspose.TeX を使用して tex ファイルを読む方法
 
 **how to read tex** ファイルを読むには、`RequiredInputDirectory` インスタンスで `getFile` を呼び出して `java.io.InputStream` を取得します。そのストリームを TeX パーサーやカスタム処理ロジックに渡します。このアプローチは単一ファイルでもバッチでも機能し、事前に設定したディレクトリを尊重します。
@@ -186,11 +180,3 @@ A5: 購入は [こちらのページ](https://purchase.aspose.com/buy) から行
 - [Read ZIP File Java with Aspose.TeX – Complete Guide](/tex/java/zip-archives/)
 - [Convert LaTeX to PNG – Handle LaTeX Input Files from File Systems in Java](/tex/java/working-with-lainputs/file-system-input/)
 - [How to Load Aspose.TeX License in Java – Step‑by‑Step Guide](/tex/java/managing-licenses/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ url: /vi/net/file-input-output/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo XPS với Aspose.TeX – nhập và xuất tệp
 
 ## Giới thiệu
@@ -151,11 +147,6 @@ Khám phá Aspose.TeX cho .NET, một thư viện mạnh mẽ cho việc xử l�
 **Kiểm tra với:** Aspose.TeX 24.11 cho .NET  
 **Tác giả:** Aspose  
 
-
-
-
-
-
 ```csharp
 // Load a TeX file and export to XPS
 var loadOptions = new LoadOptions();
@@ -168,11 +159,3 @@ doc.Save("sample.xps", SaveFormat.Xps);
 - [How to Convert TeX to XPS in .NET with Aspose.TeX](/tex/net/xps-output/typeset-tex-to-xps/)
 - [Create XPS document C# – LaTeX to XPS with Aspose.TeX](/tex/net/latex-conversion/to-xps/)
 - [Get TeX File Stream (C#) Using Aspose.TeX API Required Input Directory](/tex/net/advanced-io/required-input-directory-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

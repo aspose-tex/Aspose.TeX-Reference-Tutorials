@@ -9,10 +9,6 @@ url: /cs/net/custom-tex-formats/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit vlastní formáty TeX pomocí Aspose.TeX pro .NET
 
 ## Úvod
@@ -87,17 +83,10 @@ A: Zkompilovaný formát má obvykle několik megabajtů; udržujte definice mak
 **Q: Podporuje Aspose.TeX PDF/A nebo jiné standardy souladu?**  
 A: Ano, můžete nakonfigurovat výstupní renderér tak, aby vytvářel PDF/A‑1b, PDF/A‑2u a další formáty souladu.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.TeX for .NET (latest release)  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-03-26  
+**Testováno s:** Aspose.TeX for .NET (latest release)  
+**Autor:** Aspose  
 
 ---

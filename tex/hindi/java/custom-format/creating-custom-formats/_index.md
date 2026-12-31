@@ -72,10 +72,6 @@ url: /hi/java/custom-format/creating-custom-formats/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TeX से PDF कैसे जनरेट करें और Java में फॉर्मेट बनाएं
 
 TeX से PDF जनरेट करना एक सामान्य आवश्यकता है जब आपको Java‑आधारित पाइपलाइन में उच्च‑गुणवत्ता वाले वैज्ञानिक या गणितीय दस्तावेज़ों की आवश्यकता होती है। इस ट्यूटोरियल में आप सीखेंगे कि Aspose.TeX के साथ **कस्टम TeX फॉर्मेट बनाएं**, **TeX इनपुट और आउटपुट डायरेक्टरी सेट करें**, और अंत में **TeX से PDF जनरेट करें** एक दोहराने योग्य, प्रदर्शनकारी तरीके से। अंत तक आपके पास एक पुन: उपयोग योग्य `.fmt` फ़ाइल होगी जो प्रत्येक दस्तावेज़ के लिए समान शैली की गारंटी देती है।
@@ -207,10 +203,3 @@ options.getTerminalOut().getWriter().newLine();
 - [कस्टम Tex फॉर्मेट टाइपसेटिंग](/tex/java/custom-tex-formats/typesetting-custom-tex-formats/)
 - [TeX पढ़ना – इनपुट डायरेक्टरी सेट करना Java गाइड Aspose.TeX for Java के साथ](/tex/java/advanced-io/required-input-directory/)
 - [Java में TeX को XPS में बदलना – चरण‑दर‑चरण गाइड](/tex/java/typesetting-tex-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

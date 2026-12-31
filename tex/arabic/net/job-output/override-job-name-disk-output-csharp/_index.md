@@ -37,10 +37,6 @@ url: /ar/net/job-output/override-job-name-disk-output-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التقاط مخرجات وحدة التحكم C# – تجاوز اسم المهمة وكتابة إلى القرص
 
 في هذا الدرس خطوة بخطوة ستكتشف **كيفية التقاط مخرجات وحدة التحكم C#** عند استخدام Aspose.TeX لـ .NET. من خلال تجاوز اسم المهمة وتوجيه تدفق الطرفية إلى ملف، ستحصل على تسمية ملفات حتمية، تجميع سجلات سهل، وأساس قوي لأنابيب CI/CD أو سيناريوهات المعالجة الدفعية.
@@ -182,11 +178,3 @@ A: الوثائق متاحة [هنا](https://reference.aspose.com/tex/net/).
 - [تحويل TeX إلى PDF وتجاوز اسم المهمة – كتابة المخرجات إلى ZIP (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
 - [مدخلات ومخرجات Aspose.TeX المتقدمة](/tex/net/advanced-io/)
 - [تحديد دليل الإدخال المطلوب لـ Aspose.TeX (C#)](/tex/net/advanced-io/required-input-directory-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

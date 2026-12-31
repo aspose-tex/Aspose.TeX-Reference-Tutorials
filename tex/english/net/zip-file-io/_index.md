@@ -39,10 +39,6 @@ schemas:
       for evaluation.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Zip Archive and Read ZIP Files with Aspose.TeX
 
 ## Introduction
@@ -163,11 +159,3 @@ A: It follows a per‑developer or per‑server model; a free trial is available
 - [Create XPS Document with Aspose.TeX – File Input and Output](../file-input-output/)
 - [How to Convert TeX PDF Using Zip Files with Aspose.TeX for .NET](./zip-files-aspose-tex/)
 - [Convert LaTeX to PNG – Work with Filesystem & ZIP Inputs in Aspose.TeX for .NET](../file-input-output/required-inputs-from-filesystem-and-zip/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

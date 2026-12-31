@@ -11,10 +11,6 @@ url: /ru/java/working-with-lainputs/file-system-input/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование LaTeX в PNG – работа с файлами LaTeX из файловой системы в Java
 
 Если вам нужно **преобразовать LaTeX в PNG**, работая с файлами, хранящимися в локальной файловой системе, вы попали в нужное место. В этом руководстве мы пройдем весь процесс — от настройки необходимых каталогов до рендеринга документа LaTeX в изображение PNG — используя библиотеку **Aspose.TeX** для Java. К концу вы сможете **сохранить LaTeX как PNG**, указать каталог ввода LaTeX и интегрировать конвертацию в любой Java‑проект.
@@ -154,10 +150,3 @@ new TeXJob("Your Input Directory" + "required-input-fs.tex", new ImageDevice(), 
 **Последнее обновление:** 2026-02-20  
 **Тестировано с:** Aspose.TeX 24.11 for Java  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

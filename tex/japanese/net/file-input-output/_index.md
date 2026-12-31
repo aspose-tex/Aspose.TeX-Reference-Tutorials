@@ -51,10 +51,6 @@ url: /ja/net/file-input-output/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.TeXでXPSを作成する方法 – ファイル入力と出力
 
 ## はじめに
@@ -148,11 +144,6 @@ A: はい。TeX ドキュメントをロードすると、ライブラリは `\u
 **テスト環境:** Aspose.TeX 24.11 for .NET  
 **作者:** Aspose  
 
-
-
-
-
-
 ```csharp
 // Load a TeX file and export to XPS
 var loadOptions = new LoadOptions();
@@ -165,11 +156,3 @@ doc.Save("sample.xps", SaveFormat.Xps);
 - [Aspose.TeX を使用した .NET での TeX から XPS への変換方法](/tex/net/xps-output/typeset-tex-to-xps/)
 - [C# で XPS ドキュメントを作成 – Aspose.TeX を使用した LaTeX から XPS への変換](/tex/net/latex-conversion/to-xps/)
 - [Aspose.TeX API を使用した TeX ファイルストリーム取得 (C#) – 必要な入力ディレクトリ](/tex/net/advanced-io/required-input-directory-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

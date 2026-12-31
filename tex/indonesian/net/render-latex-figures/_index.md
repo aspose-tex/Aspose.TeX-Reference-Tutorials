@@ -63,10 +63,6 @@ url: /id/net/render-latex-figures/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat grafik latex c# dengan Aspose.TeX
 
 ## Pendahuluan
@@ -158,11 +154,3 @@ A: Sub‑tutorial yang ditautkan di atas berisi kode sumber lengkap, dan dokumen
 - [Render LaTeX ke PNG dengan Aspose.TeX (C#)](/tex/net/render-latex-figures/png-latex-figure-renderer-csharp/)
 - [Cara Render LaTeX ke SVG menggunakan Aspose.TeX FigureRenderer (C#)](/tex/net/render-latex-figures/svg-latex-figure-renderer-csharp/)
 - [Konversi PDF LaTeX Aspose.TeX di .NET – 2 Metode Mudah](/tex/net/latex-conversion/to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

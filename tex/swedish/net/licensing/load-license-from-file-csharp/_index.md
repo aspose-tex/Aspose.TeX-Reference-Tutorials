@@ -46,10 +46,6 @@ url: /sv/net/licensing/load-license-from-file-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ladda Aspose.TeX-licens i C# – load aspose.tex license
 
 ## Introduktion
@@ -162,11 +158,3 @@ Console.WriteLine("License set successfully.");
 - [Load Aspose.TeX License – Manage Aspose.TeX Licenses](/tex/net/licensing/)
 - [How to Load License from Stream in Aspose.TeX (C#)](/tex/net/licensing/load-license-from-stream-csharp/)
 - [How to Set License for Aspose.TeX (C#)](/tex/net/licensing/set-metered-license-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

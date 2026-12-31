@@ -46,10 +46,6 @@ url: /hi/net/licensing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.TeX लाइसेंस लोड करें – Aspose.TeX लाइसेंस प्रबंधित करें
 
 ## परिचय
@@ -139,9 +135,3 @@ Aspose.TeX for .NET का अन्वेषण करें, मीटरड �
 - [लाइसेंस लोड करें C# – फ़ाइल से Aspose.TeX लाइसेंस लोड करें](/tex/net/licensing/load-license-from-file-csharp/)
 - [Aspose.TeX में स्ट्रीम से लाइसेंस कैसे लोड करें (C#)](/tex/net/licensing/load-license-from-stream-csharp/)
 - [Aspose.TeX के लिए लाइसेंस कैसे सेट करें (C#)](/tex/net/licensing/set-metered-license-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

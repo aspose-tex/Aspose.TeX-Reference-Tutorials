@@ -36,10 +36,6 @@ url: /ja/net/licensing/load-license-from-stream-csharp/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ストリームから Aspose.TeX のライセンスを設定する方法 (C#)
 
 ## はじめに
@@ -127,33 +123,31 @@ Console.WriteLine("License set successfully.");
 ## FAQ
 
 **Q1: Aspose.TeX for .NET をライセンスなしで使用できますか？**  
-A: いいえ、Aspose.TeX の全機能を利用するには有効なライセンスが必要です。テスト用の一時トライアルライセンスを取得できます。
+A1: いいえ、Aspose.TeX の全機能を利用するには有効なライセンスが必要です。テスト用の一時トライアルライセンスを取得できます。
 
 **Q2: 追加のドキュメントはどこで見つけられますか？**  
-A: 詳細なガイドと API リファレンスは [Aspose.TeX documentation](https://reference.aspose.com/tex/net/) を参照してください。
+A2: 詳細なガイドと API リファレンスは [Aspose.TeX documentation](https://reference.aspose.com/tex/net/) を参照してください。
 
 **Q3: サポートはどのように受けられますか？**  
-A: [Aspose.TeX forum](https://forum.aspose.com/c/tex/47) でコミュニティや Aspose のサポートエンジニアとつながれます。
+A3: [Aspose.TeX forum](https://forum.aspose.com/c/tex/47) でコミュニティや Aspose のサポートエンジニアとつながれます。
 
 **Q4: 無料トライアルはありますか？**  
-A: はい、Aspose.TeX for .NET の無料トライアルは [here](https://releases.aspose.com/) からアクセスできます。
+A4: はい、Aspose.TeX for .NET の無料トライアルは [here](https://releases.aspose.com/) からアクセスできます。
 
 **Q5: 商用ライセンスはどこで購入できますか？**  
-A: Aspose.TeX for .NET の購入は [here](https://purchase.aspose.com/buy) から可能です。
+A5: Aspose.TeX for .NET の購入は [here](https://purchase.aspose.com/buy) から可能です。
 
-## 追加のよくある質問
+**Q6: ライセンスファイルをリソースとして埋め込めますか？**  
+A6: はい。`.lic` ファイルをプロジェクトに追加し、ビルドアクションを *Embedded Resource* に設定して、`Assembly.GetManifestResourceStream` で取得し、`SetLicense` に渡します。
 
-**Q: ライセンスファイルをリソースとして埋め込めますか？**  
-A: はい。`.lic` ファイルをプロジェクトに追加し、ビルドアクションを *Embedded Resource* に設定して、`Assembly.GetManifestResourceStream` で取得し、`SetLicense` に渡します。
+**Q7: ライセンスのロードは実行時パフォーマンスに影響しますか？**  
+A7: ライセンスは起動時に一度だけ読み込まれ、その後の操作はオーバーヘッドなしでフルスピードで実行されます。
 
-**Q: ライセンスのロードは実行時パフォーマンスに影響しますか？**  
-A: ライセンスは起動時に一度だけ読み込まれ、その後の操作はオーバーヘッドなしでフルスピードで実行されます。
+**Q8: 共有ネットワークドライブにライセンスを保存しても安全ですか？**  
+A8: 動作はしますが、共有フォルダーを保護し、アプリケーションアカウントだけが読み取り権限を持つようにしてください。
 
-**Q: 共有ネットワークドライブにライセンスを保存しても安全ですか？**  
-A: 動作はしますが、共有フォルダーを保護し、アプリケーションアカウントだけが読み取り権限を持つようにしてください。
-
-**Q: プログラムからライセンスが適用されたかどうかを確認する方法は？**  
-A: `SetLicense` 呼び出し後に、評価版で無効化されている機能（例: 大きなドキュメントの処理）を実行します。例外が発生しなければライセンスは有効です。
+**Q9: プログラムからライセンスが適用されたかどうかを確認する方法は？**  
+A9: `SetLicense` 呼び出し後に、評価版で無効化されている機能（例: 大きなドキュメントの処理）を実行します。例外が発生しなければライセンスは有効です。
 
 ## 結論
 
@@ -170,9 +164,3 @@ A: `SetLicense` 呼び出し後に、評価版で無効化されている機能�
 - [C# でライセンスをロード – ファイルから Aspose.TeX ライセンスをロード](/tex/net/licensing/load-license-from-file-csharp/)
 - [Aspose.TeX ライセンスのロード – Aspose.TeX ライセンスの管理](/tex/net/licensing/)
 - [Aspose.TeX のライセンス設定方法 (C#)](/tex/net/licensing/set-metered-license-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

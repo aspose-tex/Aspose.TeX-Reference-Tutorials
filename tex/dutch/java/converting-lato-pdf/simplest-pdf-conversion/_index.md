@@ -70,10 +70,6 @@ url: /nl/java/converting-lato-pdf/simplest-pdf-conversion/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # LaTeX PDF naar Java converteren met Aspose.TeX in Java-toepassingen
 
 ## Inleiding
@@ -225,13 +221,6 @@ Klaar om meer te ontdekken? Bekijk de Aspose.TeX‑documentatie voor geavanceerd
 
 ## Gerelateerde tutorials
 
-- [Java PDF genereren vanuit LaTeX: Geavanceerde conversie‑opties met Aspose.TeX](../../../../java/converting-lato-pdf/advanced-pdf-conversion/)
-- [Hoe Aspose.TeX licentie te laden in Java – Stapsgewijze handleiding](../../../../java/managing-licenses/)
-- [Hoe PDF te genereren vanuit TeX in Java – Java PDF conversie](../../../../java/typesetting-tex-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+- [Java PDF genereren vanuit LaTeX: Geavanceerde conversie‑opties met Aspose.TeX](../../../java/converting-lato-pdf/advanced-pdf-conversion/)
+- [Hoe Aspose.TeX licentie te laden in Java – Stapsgewijze handleiding](../../../java/managing-licenses/)
+- [Hoe PDF te genereren vanuit TeX in Java – Java PDF conversie](../../../java/typesetting-tex-to-pdf/)

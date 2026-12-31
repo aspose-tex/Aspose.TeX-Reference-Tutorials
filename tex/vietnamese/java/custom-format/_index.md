@@ -81,10 +81,6 @@ url: /vi/java/custom-format/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Định Dạng TeX trong Java với Aspose.TeX
 
 ## Giới thiệu
@@ -220,15 +216,8 @@ Nâng cao tính nhất quán trong việc đánh máy tài liệu Java với Asp
 **Kiểm tra với:** Aspose.TeX 24.12 cho Java  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [How to Create Custom TeX Format and Typeset TeX in Java](/tex/java/custom-tex-formats/typesetting-custom-tex-formats/)
 - [How to Create Format - TeX Formats for Consistent Typesetting in Java](/tex/java/custom-format/creating-custom-formats/)
 - [Create PDF Document Java – Custom TeX Formats](/tex/java/custom-tex-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -66,10 +66,6 @@ url: /zh-hant/java/converting-lato-pdf/simplest-pdf-conversion/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 應用程式中使用 Aspose.TeX 轉換 LaTeX PDF
 
 ## 介紹
@@ -215,19 +211,12 @@ new TeXJob("Your Input Directory" + "hello-world.ltx", new PdfDevice(), options)
 
 ---
 
-**Last Updated:** 2026-11-05  
-**Tested With:** Aspose.TeX for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**最後更新：** 2026-11-05  
+**測試環境：** Aspose.TeX for Java 24.11 (latest at time of writing)  
+**作者：** Aspose  
 
 ## 相關教學
 
-- [Java 從 LaTeX 產生 PDF：使用 Aspose.TeX 的進階轉換選項](../../../../java/converting-lato-pdf/advanced-pdf-conversion/)
-- [如何在 Java 中載入 Aspose.TeX 授權 – 步驟說明指南](../../../../java/managing-licenses/)
-- [如何在 Java 中從 TeX 產生 PDF – Java PDF 轉換](../../../../java/typesetting-tex-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+- [Java 從 LaTeX 產生 PDF：使用 Aspose.TeX 的進階轉換選項](../../../java/converting-lato-pdf/advanced-pdf-conversion/)
+- [如何在 Java 中載入 Aspose.TeX 授權 – 步驟說明指南](../../../java/managing-licenses/)
+- [如何在 Java 中從 TeX 產生 PDF – Java PDF 轉換](../../../java/typesetting-tex-to-pdf/)

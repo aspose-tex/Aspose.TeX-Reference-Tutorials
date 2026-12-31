@@ -72,10 +72,6 @@ url: /pt/net/advanced-formatting-and-customization/create-custom-tex-formats/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar formato LaTeX personalizado com Aspose.TeX para .NET
 
 ## Introdução
@@ -203,11 +199,3 @@ Seguindo estas etapas, você agora sabe como **criar arquivos de formato LaTeX p
 - [Como criar formatos TeX personalizados com Asprose.TeX para .NET](/tex/net/custom-tex-formats/)
 - [Aprenda como converter TeX para PDF em .NET usando Aspose.TeX](/tex/net/pdf-output/typeset-tex-to-pdf/)
 - [Formatação avançada e personalização](/tex/net/advanced-formatting-and-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

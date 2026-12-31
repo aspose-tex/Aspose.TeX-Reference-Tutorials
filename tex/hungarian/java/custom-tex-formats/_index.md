@@ -63,10 +63,6 @@ url: /hu/java/custom-tex-formats/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk PDF-et Java-ban egyedi TeX formátumokkal az Aspose.TeX használatával
 
 ## Bevezetés
@@ -169,11 +165,3 @@ A: Természetesen. Töltse be a formátumokat sorozatosan, vagy egyesítse őket
 - [Tipográfia egyedi Tex formátumok](/tex/java/custom-tex-formats/typesetting-custom-tex-formats/)
 - [Egyedi formátumok létrehozása](/tex/java/custom-format/creating-custom-formats/)
 - [Tipográfia Tex PDF-re](/tex/java/typesetting-tex-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /sv/net/custom-tex-formats/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar anpassade TeX-format med Aspose.TeX för .NET
 
 ## Introduktion
@@ -87,15 +83,8 @@ A: Det kompilerade formatet är vanligtvis några megabyte; håll makrodefinitio
 **Q: Stöder Aspose.TeX PDF/A eller andra efterlevnadsstandarder?**  
 A: Ja, du kan konfigurera utdata‑renderaren för att producera PDF/A‑1b, PDF/A‑2u och andra efterlevnadsformat.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.TeX for .NET (latest release)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-03-26  
+**Testad med:** Aspose.TeX for .NET (latest release)  
+**Författare:** Aspose

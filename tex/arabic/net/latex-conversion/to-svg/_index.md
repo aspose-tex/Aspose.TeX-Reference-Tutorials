@@ -73,10 +73,6 @@ url: /ar/net/latex-conversion/to-svg/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل LaTeX إلى SVG في .NET باستخدام Aspose.TeX – دليل سهل
 
 ## مقدمة
@@ -200,21 +196,14 @@ new TeXJob(Path.Combine("Your Input Directory", "hello-world.ltx"), new SvgDevic
 
 ---
 
-**Last Updated:** 2026-08-03  
-**Tested With:** Aspose.TeX 24.12 for .NET  
-**Author:** Aspose  
+**آخر تحديث:** 2026-08-03  
+**تم الاختبار مع:** Aspose.TeX 24.12 for .NET  
+**المؤلف:** Aspose  
 
 ---
-
-{{< blocks/products/products-backtop-button >}}
 
 ## دروس ذات صلة
 
 - [latex إلى pdf .net – طريقتان سهلتان مع Aspose.TeX](/tex/net/latex-conversion/to-pdf/)
 - [تحويل LaTeX إلى PNG في .NET باستخدام Aspose.TeX](/tex/net/latex-conversion/to-png/)
 - [عرض LaTeX إلى SVG باستخدام Aspose.TeX (C#)](/tex/net/render-latex-figures/svg-latex-figure-renderer-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

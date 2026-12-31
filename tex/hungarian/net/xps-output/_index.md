@@ -42,10 +42,6 @@ url: /hu/net/xps-output/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS dokumentum létrehozása .NET – Munka az XPS kimenettel
 
 ## Bevezetés
@@ -134,15 +130,8 @@ A: Az Aspose örökös és előfizetéses licenceket kínál. Lépj kapcsolatba 
 **Tesztelve:** Aspose.TeX 24.11 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [XPS dokumentum létrehozása Aspose.TeX‑szel – Fájl bemenet és kimenet](/tex/net/file-input-output/)
 - [Lépésről‑lépésre PDF kimenet Aspose.TeX for .NET használatával](/tex/net/pdf-output/)
 - [Hogyan írj kimenetet – Az Aspose.TeX feladat kimenetének vezérlése](/tex/net/job-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

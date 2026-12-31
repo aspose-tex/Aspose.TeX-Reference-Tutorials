@@ -38,10 +38,6 @@ url: /tr/net/licensing/load-license-from-stream-csharp/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Akıştan Aspose.TeX (C#) İçin Lisans Nasıl Ayarlanır
 
 ## Giriş
@@ -129,33 +125,31 @@ Console.WriteLine("License set successfully.");
 ## SSS
 
 **S1: Aspose.TeX for .NET'i lisans olmadan kullanabilir miyim?**  
-C: Hayır, tam işlevselliği kullanmak için geçerli bir lisans gereklidir. Test amaçlı geçici bir deneme lisansı alabilirsiniz.
+C1: Hayır, tam işlevselliği kullanmak için geçerli bir lisans gereklidir. Test amaçlı geçici bir deneme lisansı alabilirsiniz.
 
 **S2: Ek dokümantasyonu nerede bulabilirim?**  
-C: Kapsamlı kılavuzlar ve API referansları için [Aspose.TeX documentation](https://reference.aspose.com/tex/net/) adresine bakın.
+C2: Kapsamlı kılavuzlar ve API referansları için [Aspose.TeX documentation](https://reference.aspose.com/tex/net/) adresine bakın.
 
 **S3: Destek nasıl alınır?**  
-C: Topluluk ve Aspose destek mühendisleriyle iletişime geçmek için [Aspose.TeX forum](https://forum.aspose.com/c/tex/47) adresini ziyaret edin.
+C3: Topluluk ve Aspose destek mühendisleriyle iletişime geçmek için [Aspose.TeX forum](https://forum.aspose.com/c/tex/47) adresini ziyaret edin.
 
 **S4: Ücretsiz deneme mevcut mu?**  
-C: Evet, Aspose.TeX for .NET'in ücretsiz denemesine [buradan](https://releases.aspose.com/) erişebilirsiniz.
+C4: Evet, Aspose.TeX for .NET'in ücretsiz denemesine [buradan](https://releases.aspose.com/) erişebilirsiniz.
 
 **S5: Ticari lisansı nereden satın alabilirim?**  
-C: Aspose.TeX for .NET'i [buradan](https://purchase.aspose.com/buy) satın alabilirsiniz.
+C5: Aspose.TeX for .NET'i [buradan](https://purchase.aspose.com/buy) satın alabilirsiniz.
 
-## Sıkça Sorulan Sorular (Ek)
+**S6: Lisans dosyasını bir kaynak olarak gömebilir miyim?**  
+C6: Evet. `.lic` dosyasını projenize ekleyin, Derleme Eylemini *Embedded Resource* olarak ayarlayın, ardından `Assembly.GetManifestResourceStream` ile alın ve akışı `SetLicense`'e geçirin.
 
-**S: Lisans dosyasını bir kaynak olarak gömebilir miyim?**  
-C: Evet. `.lic` dosyasını projenize ekleyin, Derleme Eylemini *Embedded Resource* olarak ayarlayın, ardından `Assembly.GetManifestResourceStream` ile alın ve akışı `SetLicense`'e geçirin.
+**S7: Lisansı yüklemek çalışma zamanı performansını etkiler mi?**  
+C7: Lisans, başlangıçta bir kez okunur; sonraki işlemler ölçülebilir bir ek yük olmadan tam hızda çalışır.
 
-**S: Lisansı yüklemek çalışma zamanı performansını etkiler mi?**  
-C: Lisans, başlangıçta bir kez okunur; sonraki işlemler ölçülebilir bir ek yük olmadan tam hızda çalışır.
+**S8: Lisansı paylaşılan bir ağ sürücüsünde saklamak güvenli mi?**  
+C8: Çalışır, ancak paylaşıma güvenlik eklemeli ve yalnızca uygulama hesabının okuma iznine sahip olduğundan emin olmalısınız.
 
-**S: Lisansı paylaşılan bir ağ sürücüsünde saklamak güvenli mi?**  
-C: Çalışır, ancak paylaşıma güvenlik eklemeli ve yalnızca uygulama hesabının okuma iznine sahip olduğundan emin olmalısınız.
-
-**S: Lisansın uygulandığını programlı olarak nasıl doğrularım?**  
-C: `SetLicense` çağrısından sonra, değerlendirme modunda devre dışı bırakılmış bir özelliği (ör. büyük bir belge işleme) çalıştırın. Herhangi bir istisna atılmazsa lisans aktiftir.
+**S9: Lisansın uygulandığını programlı olarak nasıl doğrularım?**  
+C9: `SetLicense` çağrısından sonra, değerlendirme modunda devre dışı bırakılmış bir özelliği (ör. büyük bir belge işleme) çalıştırın. Herhangi bir istisna atılmazsa lisans aktiftir.
 
 ## Sonuç
 
@@ -172,9 +166,3 @@ Artık C# kullanarak bir akıştan Aspose.TeX için **lisansın nasıl ayarlanac
 - [Lisansı Yükle C# – Aspose.TeX Lisansını Dosyadan Yükle](/tex/net/licensing/load-license-from-file-csharp/)
 - [Aspose.TeX Lisansını Yükle – Aspose.TeX Lisanslarını Yönet](/tex/net/licensing/)
 - [Aspose.TeX (C#) İçin Lisans Nasıl Ayarlanır](/tex/net/licensing/set-metered-license-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

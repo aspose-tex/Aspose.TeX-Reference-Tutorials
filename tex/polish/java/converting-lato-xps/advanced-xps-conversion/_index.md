@@ -68,10 +68,6 @@ url: /pl/java/converting-lato-xps/advanced-xps-conversion/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przekonwertować LaTeX na XPS w Javie przy użyciu Aspose.TeX
 
 ## Wprowadzenie
@@ -214,15 +210,8 @@ Masz teraz kompletny, gotowy do produkcji przykład, który pokazuje **jak konwe
 **Testowano z:** Aspose.TeX 24.11 for Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Jak załadować licencję Aspose.TeX w Javie – przewodnik krok po kroku](/tex/java/managing-licenses/)
 - [Java generowanie PDF z LaTeX: Zaawansowane opcje konwersji z Aspose.TeX](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [java tworzenie faktur do druku – konwertuj LaTeX na XPS w Javie](/tex/java/converting-lato-xps/simple-xps-conversion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

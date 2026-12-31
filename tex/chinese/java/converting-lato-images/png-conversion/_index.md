@@ -78,10 +78,6 @@ url: /zh/java/converting-lato-images/png-conversion/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中使用 Aspose.TeX 从 LaTeX 生成 PNG
 
 ## 介绍
@@ -253,10 +249,3 @@ A: 可以。遍历文件列表，为每个文件实例化新的 `TeXJob`，并�
 - [如何在 Java 中加载 Aspose.TeX 许可证 – 步骤指南](/tex/java/managing-licenses/)
 - [将 LaTeX 转换为 PNG - 使用 Aspose.TeX for Java 的高级选项](/tex/java/converting-lato-images/advanced-png-conversion/)
 - [使用 Aspose.TeX for Java 从 TeX 生成图像](/tex/java/advanced-io/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

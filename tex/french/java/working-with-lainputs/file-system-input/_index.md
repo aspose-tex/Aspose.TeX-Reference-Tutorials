@@ -11,10 +11,6 @@ url: /fr/java/working-with-lainputs/file-system-input/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir LaTeX en PNG – Gérer les fichiers d’entrée LaTeX depuis le système de fichiers en Java
 
 Si vous devez **convertir LaTeX en PNG** tout en travaillant avec des fichiers stockés sur un système de fichiers local, vous êtes au bon endroit. Dans ce tutoriel, nous parcourrons l’ensemble du processus — de la création des répertoires nécessaires au rendu d’un document LaTeX sous forme d’image PNG — en utilisant la bibliothèque Java **Aspose.TeX**. À la fin, vous pourrez **enregistrer LaTeX en PNG**, spécifier le répertoire d’entrée LaTeX et intégrer la conversion dans n’importe quel projet Java.
@@ -149,13 +145,6 @@ Vous avez maintenant appris comment **convertir LaTeX en PNG** avec Aspose.TeX, 
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.TeX 24.11 for Java  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Dernière mise à jour :** 2026-02-20  
+**Testé avec :** Aspose.TeX 24.11 for Java  
+**Auteur :** Aspose  

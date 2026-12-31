@@ -76,10 +76,6 @@ url: /zh-hant/java/working-with-lainputs/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中從 LaTeX 產生 PDF
 
 ## 介紹
@@ -179,11 +175,3 @@ A: Aspose.TeX 支援 Java 8 及以上版本，包括 Java 11、17 以及更新�
 - [如何使用 Aspose.TeX for Java 將 LaTeX 轉換為影像](/tex/java/advanced-io/)
 - [在 Java 中建立 PDF 文件 – 自訂 TeX 格式](/tex/java/custom-tex-formats/)
 - [如何讀取 TeX – 使用 Aspose.TeX for Java 設定輸入目錄的 Java 指南](/tex/java/advanced-io/required-input-directory/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

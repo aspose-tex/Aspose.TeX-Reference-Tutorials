@@ -41,10 +41,6 @@ url: /sv/net/xps-output/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa XPS-dokument .NET – Arbeta med XPS-utdata
 
 ## Introduktion
@@ -133,15 +129,8 @@ A: Aspose erbjuder eviga och prenumerationslicenser. Kontakta försäljning för
 **Testat med:** Aspose.TeX 24.11 for .NET  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Skapa XPS-dokument med Aspose.TeX – Filinmatning och utdata](/tex/net/file-input-output/)
 - [Steg för steg PDF‑utdata med Aspose.TeX för .NET](/tex/net/pdf-output/)
 - [Hur man skriver utdata – Kontrollera Aspose.TeX jobb‑utdata](/tex/net/job-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

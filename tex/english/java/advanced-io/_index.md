@@ -53,10 +53,6 @@ schemas:
     answer: Yes, Aspose.TeX handles UTF‑8 encoded TeX files out of the box.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Convert LaTeX to Images with Aspose.TeX for Java
 
 If you need to **how to convert latex** into ready‑to‑use pictures for web pages, reports, or mobile apps, this tutorial shows you the exact steps with Aspose.TeX for Java. You’ll learn how to point the processor at a custom input folder, render PNG, SVG, or PDF output, and keep memory usage low by streaming large documents.
@@ -140,16 +136,8 @@ Learn stream input, image output, and terminal input in Java using Aspose.TeX. A
 **Tested With:** Aspose.TeX for Java 24.11  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Set Input Directory Java – Guide with Aspose.TeX for Java](/tex/java/advanced-io/required-input-directory/)
 - [How to Convert TeX to PNG with Stream Input and Terminal Handling in Java](/tex/java/advanced-io/stream-input-image-output/)
 - [Convert LaTeX to PNG - Advanced Options with Aspose.TeX for Java](/tex/java/converting-lato-images/advanced-png-conversion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -35,7 +35,7 @@ schemas:
     text: If your project contains multiple TeX sources, you can fetch them all at
       once. This call returns an array of file names that match the given extension.
   - name: Close the Input Directory
-    text: Always release resources after processing to avoid memory leaks. CODE_BLOCK_PLACEHOLDER_6_END
+    text: Always release resources after processing to avoid memory leaks.
   type: HowTo
 - questions:
   - answer: It tells Aspose.TeX where to look for all TeX source files and related
@@ -57,10 +57,6 @@ title: Comment lire TeX – Guide Java pour définir le répertoire d'entrée av
 url: /fr/java/advanced-io/required-input-directory/
 weight: 10
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Définir le répertoire d'entrée Java – Guide avec Aspose.TeX pour Java
 
@@ -147,8 +143,6 @@ inputDirectory.close();
 ### Étape 5 : Fermer le répertoire d'entrée
 Libérez toujours les ressources après le traitement pour éviter les fuites de mémoire.
 
-CODE_BLOCK_PLACEHOLDER_6_END
-
 ## Comment lire les fichiers tex avec Aspose.TeX ?
 
 Pour **how to read tex** les fichiers, appelez simplement `getFile` sur votre instance `RequiredInputDirectory` afin d'obtenir un `java.io.InputStream`. Passez ce flux au parseur TeX ou à toute logique de traitement personnalisée. Cette approche fonctionne à la fois pour les scénarios à fichier unique et en lot, et elle respecte le répertoire que vous avez configuré précédemment.
@@ -189,11 +183,3 @@ A5 : Pour acheter, visitez la page d’achat [here](https://purchase.aspose.co
 - [Lire le fichier ZIP Java avec Aspose.TeX – Guide complet](/tex/java/zip-archives/)
 - [Convertir LaTeX en PNG – Gérer les fichiers d’entrée LaTeX depuis les systèmes de fichiers en Java](/tex/java/working-with-lainputs/file-system-input/)
 - [Comment charger la licence Aspose.TeX en Java – Guide étape par étape](/tex/java/managing-licenses/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

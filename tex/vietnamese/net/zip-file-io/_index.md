@@ -41,10 +41,6 @@ url: /vi/net/zip-file-io/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Tệp Zip và Đọc Tệp ZIP với Aspose.TeX
 
 ## Giới thiệu
@@ -135,20 +131,12 @@ A: Nó theo mô hình per‑developer hoặc per‑server; bản dùng thử mi�
 
 ---
 
-**Last Updated:** 2026-05-30  
-**Tested With:** Aspose.TeX for .NET (latest release)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-05-30  
+**Kiểm tra với:** Aspose.TeX for .NET (latest release)  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 
 - [Tạo tài liệu XPS với Aspose.TeX – Nhập và Xuất Tệp](/tex/net/file-input-output/)
 - [Cách chuyển đổi PDF TeX bằng Tệp Zip với Aspose.TeX cho .NET](/tex/net/zip-file-io/zip-files-aspose-tex/)
 - [Chuyển LaTeX sang PNG – Làm việc với Hệ thống Tập tin & Đầu vào ZIP trong Aspose.TeX cho .NET](/tex/net/file-input-output/required-inputs-from-filesystem-and-zip/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

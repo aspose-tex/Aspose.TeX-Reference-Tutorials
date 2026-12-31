@@ -40,10 +40,6 @@ url: /ko/net/xps-output/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS 문서 .NET 만들기 – XPS 출력 작업
 
 ## 소개
@@ -132,15 +128,8 @@ A: Aspose는 영구 라이선스와 구독 라이선스를 제공합니다. 대�
 **테스트 대상:** Aspose.TeX 24.11 for .NET  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.TeX로 XPS 문서 만들기 – 파일 입력 및 출력](/tex/net/file-input-output/)
 - [.NET용 Aspose.TeX를 사용한 단계별 PDF 출력](/tex/net/pdf-output/)
 - [출력 작성 방법 - Aspose.TeX 작업 출력 제어](/tex/net/job-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

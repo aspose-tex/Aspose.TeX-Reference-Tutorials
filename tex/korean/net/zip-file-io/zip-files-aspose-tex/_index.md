@@ -74,10 +74,6 @@ url: /ko/net/zip-file-io/zip-files-aspose-tex/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.TeX for .NET에서 ZIP 파일 사용하기
 
 ## 소개
@@ -228,17 +224,11 @@ A: 테스트 용도로 임시 라이선스를 받으려면 [this link](https://p
 **테스트 대상:** Aspose.TeX 24.11 for .NET  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.TeX for .NET을 사용하여 ZIP 파일 읽는 방법](/tex/net/zip-file-io/)
 - [TeX를 PDF로 변환하고 작업 이름 재정의 – 출력 ZIP에 쓰기 (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
 - [latex to pdf .net – Aspose.TeX를 이용한 2가지 쉬운 방법](/tex/net/latex-conversion/to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```csharp
 using Aspose.TeX.IO;

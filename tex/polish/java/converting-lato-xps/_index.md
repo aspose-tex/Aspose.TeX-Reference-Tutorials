@@ -69,10 +69,6 @@ url: /pl/java/converting-lato-xps/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak konwertować XPS: Konwertuj LaTeX do XPS w Javie
 
 ## Wprowadzenie
@@ -158,11 +154,3 @@ A: Użyj klasy `FontSettings`, aby określić własną kolekcję czcionek przed 
 - [Java generowanie PDF z LaTeX: Zaawansowane opcje konwersji z Aspose.TeX](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [Jak załadować licencję Aspose.TeX w Javie – przewodnik krok po kroku](/tex/java/managing-licenses/)
 - [java latex do svg: Dostosowywanie wyjścia TeX w Aspose.TeX dla Javy](/tex/java/customizing-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

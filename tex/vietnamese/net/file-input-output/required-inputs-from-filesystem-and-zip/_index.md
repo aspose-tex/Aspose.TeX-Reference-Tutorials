@@ -67,10 +67,6 @@ url: /vi/net/file-input-output/required-inputs-from-filesystem-and-zip/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển LaTeX sang PNG – Làm việc với Hệ thống Tập tin & Đầu vào ZIP trong Aspose.TeX cho .NET
 
 ## Giới thiệu
@@ -218,16 +214,8 @@ Bạn đã học cách **chuyển LaTeX sang PNG**, **lưu LaTeX dưới dạng 
 **Kiểm tra với:** Aspose.TeX 24.11 cho .NET  
 **Tác giả:** Aspose  
 
-
 ## Hướng dẫn liên quan
 
 - [Specify Required Input Directory for Aspose.TeX (C#)](/tex/net/advanced-io/required-input-directory-csharp/)
 - [How to Read Zip Files Using Aspose.TeX for .NET](/tex/net/zip-file-io/)
 - [Create SVG from LaTeX in .NET with Aspose.TeX – Easy Guide](/tex/net/latex-conversion/to-svg/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /zh/java/working-with-lainputs/file-system-input/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 LaTeX 转换为 PNG – 在 Java 中处理来自文件系统的 LaTeX 输入文件
 
 如果您需要在处理本地文件系统中存储的文件时 **将 LaTeX 转换为 PNG**，您来对地方了。在本教程中，我们将完整演示整个过程——从设置所需目录到使用 **Aspose.TeX** Java 库将 LaTeX 文档渲染为 PNG 图像——完成后，您将能够 **将 LaTeX 保存为 PNG**，指定 LaTeX 输入目录，并将转换集成到任何 Java 项目中。
@@ -150,10 +146,3 @@ A: 购买选项可在 [here](https://purchase.aspose.com/buy) 查看。
 **最后更新：** 2026-02-20  
 **测试环境：** Aspose.TeX 24.11 for Java  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

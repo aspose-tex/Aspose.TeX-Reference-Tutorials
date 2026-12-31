@@ -79,10 +79,6 @@ url: /cs/java/working-with-lainputs/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generovat PDF z LaTeXu v Javě
 
 ## Úvod
@@ -186,11 +182,3 @@ A: Aspose.TeX podporuje Javu 8 a novější, včetně Java 11, 17 a novějších
 - [Jak převést LaTeX na obrázky s Aspose.TeX for Java](/tex/java/advanced-io/)
 - [Vytvořit PDF dokument v Javě – Vlastní TeX formáty](/tex/java/custom-tex-formats/)
 - [Jak číst TeX – Nastavit vstupní adresář v Java průvodci s Aspose.TeX for Java](/tex/java/advanced-io/required-input-directory/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

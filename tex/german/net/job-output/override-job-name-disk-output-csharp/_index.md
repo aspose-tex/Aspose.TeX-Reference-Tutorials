@@ -40,10 +40,6 @@ url: /de/net/job-output/override-job-name-disk-output-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Konsolenausgabe in C# erfasst – Jobnamen überschreiben & auf Festplatte schreiben
 
 In diesem Schritt‑für‑Schritt‑Tutorial erfahren Sie **wie man Konsolenausgabe in C# erfasst** bei der Verwendung von Aspose.TeX für .NET. Durch das Überschreiben des Jobnamens und das Weiterleiten des Terminal‑Streams in eine Datei erhalten Sie deterministische Dateinamen, einfache Log‑Aggregation und eine solide Grundlage für CI/CD‑Pipelines oder Batch‑Verarbeitungsszenarien.
@@ -185,11 +181,3 @@ Sie haben nun ein vollständiges, produktionsreifes Muster für **wie man Konsol
 - [TeX nach PDF konvertieren und Jobnamen überschreiben – Ausgabe in ZIP schreiben (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
 - [Erweiterte Aspose.TeX Eingabe und Ausgabe](/tex/net/advanced-io/)
 - [Erforderliches Eingabeverzeichnis für Aspose.TeX festlegen (C#)](/tex/net/advanced-io/required-input-directory-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

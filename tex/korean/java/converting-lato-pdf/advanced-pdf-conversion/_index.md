@@ -81,10 +81,6 @@ url: /ko/java/converting-lato-pdf/advanced-pdf-conversion/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 LaTeX로 PDF 생성하기 – 고급 옵션
 
 ## 소개
@@ -198,16 +194,9 @@ A: 라이선스 포털 [Aspose.TeX temporary license portal](https://purchase.as
 
 ---
 
-**Last Updated:** 2026-11-05  
-**Tested With:** Aspose.TeX for Java 24.11  
-**Author:** Aspose
-
-
-
-
-
-
-
+**마지막 업데이트:** 2026-11-05  
+**테스트 환경:** Aspose.TeX for Java 24.11  
+**작성자:** Aspose
 
 ```java
 License license = new License();
@@ -284,11 +273,3 @@ if (pdfStream != null)
 - [Simplest Pdf Conversion](/tex/java/converting-lato-pdf/simplest-pdf-conversion/)
 - [Typesetting Tex To Pdf](/tex/java/typesetting-tex-to-pdf/)
 - [Customizing Output](/tex/java/customizing-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

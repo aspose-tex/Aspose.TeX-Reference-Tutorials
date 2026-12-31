@@ -9,10 +9,6 @@ url: /el/net/advanced-io/required-input-directory-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη Ροής Αρχείου C# σε Aspose.TeX Required Input Directory
 
 ## Εισαγωγή
@@ -157,8 +153,6 @@ public void Dispose()
 **Ε: Πώς μπορώ να αποκτήσω προσωρινή άδεια για το Aspose.TeX for .NET;**  
 Α: Μπορείτε να αποκτήσετε προσωρινή άδεια [εδώ](https://purchase.aspose.com/temporary-license/).
 
-## Πρόσθετες Συχνές Ερωτήσεις
-
 **Ε: Μπορώ να χρησιμοποιήσω αυτήν την κλάση σε έργο .NET Core;**  
 Α: Απολύτως—`IInputWorkingDirectory` και `IFileCollector` είναι ανεξάρτητα από την πλατφόρμα.
 
@@ -173,10 +167,3 @@ public void Dispose()
 **Τελευταία ενημέρωση:** 2026-03-24  
 **Δοκιμασμένο με:** Aspose.TeX 24.11 for .NET  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

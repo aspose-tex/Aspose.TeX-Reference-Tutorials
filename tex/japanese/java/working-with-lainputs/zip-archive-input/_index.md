@@ -76,10 +76,6 @@ url: /ja/java/working-with-lainputs/zip-archive-input/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zip アーカイブから LaTeX を PNG に変換する Java
 
 ## はじめに
@@ -248,10 +244,3 @@ A: 評価目的で [temporary license](https://purchase.aspose.com/temporary-lic
 - [LaTeX を PNG に変換 – Java のファイルシステムから LaTeX 入力ファイルを扱う](/tex/java/working-with-lainputs/file-system-input/)
 - [Aspose.TeX を使用した Java の ZIP アーカイブ作成 – 完全ガイド](/tex/java/zip-archives/)
 - [Aspose.TeX for Java で LaTeX を画像に変換する方法](/tex/java/advanced-io/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

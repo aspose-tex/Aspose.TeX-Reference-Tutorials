@@ -46,10 +46,6 @@ url: /tr/net/licensing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.TeX lisansını yükle – Aspose.TeX lisanslarını yönetin
 
 ## Giriş
@@ -128,18 +124,12 @@ Aspose.TeX for .NET'i keşfedin, ölçümlü lisanslamayı zahmetsizce kurun ve 
 **Q:** *Lisansı gömülü bir kaynaktan yükleyebilir miyim?*  
 **A:** Evet. Kaynak akışını alın ve diğer `Stream` gibi lisans yükleyicisine geçirin.
 
-**Last Updated:** 2026-08-13  
-**Tested With:** Aspose.TeX for .NET (latest version)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-08-13  
+**Test Edilen:** Aspose.TeX for .NET (latest version)  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 
 - [Lisansı Yükle C# – Aspose.TeX Lisansını Dosyadan Yükle](/tex/net/licensing/load-license-from-file-csharp/)
 - [Aspose.TeX'te Akıştan Lisans Nasıl Yüklenir (C#)](/tex/net/licensing/load-license-from-stream-csharp/)
 - [Aspose.TeX için Lisans Nasıl Ayarlanır (C#)](/tex/net/licensing/set-metered-license-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

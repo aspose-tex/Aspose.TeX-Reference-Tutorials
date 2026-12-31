@@ -52,10 +52,6 @@ url: /vi/java/typesetting-tex-to-xps/typeset-tex-to-xps-external-stream/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi TeX sang XPS trong Java bằng luồng bên ngoài
 
 ## Giới thiệu
@@ -203,10 +199,3 @@ Chúc mừng! Bạn vừa học được **cách chuyển đổi TeX** sang tài
 - [Định dạng Tex sang Pdf bằng luồng bên ngoài](/tex/java/typesetting-tex-to-pdf/typeset-tex-to-pdf-external-stream/)
 - [Chuyển đổi TeX sang PNG với đầu vào luồng và xử lý terminal trong Java](/tex/java/advanced-io/stream-input-image-output/)
 - [Cách đọc TeX – Đặt thư mục đầu vào Hướng dẫn Java với Aspose.TeX for Java](/tex/java/advanced-io/required-input-directory/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

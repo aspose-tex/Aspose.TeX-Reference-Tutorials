@@ -37,10 +37,6 @@ url: /th/net/pdf-output/typeset-tex-to-pdf/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง TeX เป็น PDF ใน .NET
 
 ## บทนำ
@@ -205,29 +201,32 @@ A4: คุณสามารถขอความช่วยเหลือแ�
 
 A5: คุณสามารถรับไลเซนส์ชั่วคราวสำหรับการทดสอบผ่าน [this link](https://purchase.aspose.com/temporary-license/).
 
-## คำถามที่พบบ่อย (เพิ่มเติม)
+### Q6: ฉันจะ สร้าง PDF จาก TeX ด้วยขนาดหน้าที่กำหนดเองได้อย่างไร?
 
-**ถาม:** ฉันจะ **สร้าง PDF จาก TeX** ด้วยขนาดหน้าที่กำหนดเองได้อย่างไร?  
 **คำตอบโดยตรง:** Set the `PageSize` property on `PdfSaveOptions` (e.g., `options.PageSize = PageSize.A4`) before running the conversion.
 
 A: ตั้งค่า `PageSize` บน `PdfSaveOptions` (เช่น `options.PageSize = PageSize.A4`) ก่อนทำการแปลง.
 
-**ถาม:** ฉันสามารถ **ส่งออก TeX เป็น PDF** โดยตรงไปยัง memory stream ได้หรือไม่?  
+### Q7: ฉันสามารถ ส่งออก TeX เป็น PDF โดยตรงไปยัง memory stream ได้หรือไม่?
+
 **คำตอบโดยตรง:** Yes – replace the file‑based `File.Open` call with a `MemoryStream` and pass it to `PdfDevice`; the resulting PDF bytes can then be sent over HTTP or stored in a database.
 
 A: ใช่—เพียงแทนที่การเรียก `File.Open` ที่ใช้ไฟล์ด้วย `MemoryStream` แล้วส่งต่อให้ `PdfDevice`; ไบต์ PDF ที่ได้สามารถส่งผ่าน HTTP หรือเก็บในฐานข้อมูลได้.
 
-**ถาม:** สามารถ **บันทึก PDF ด้วยตัวเลือก** เช่น การป้องกันด้วยรหัสผ่านได้หรือไม่?  
+### Q8: สามารถ บันทึก PDF ด้วยตัวเลือก เช่น การป้องกันด้วยรหัสผ่านได้หรือไม่?
+
 **คำตอบโดยตรง:** Use `PdfSaveOptions.EncryptionOptions` to specify a user password, owner password, and permissions before calling the typeset method.
 
 A: ใช้ `PdfSaveOptions.EncryptionOptions` เพื่อกำหนดรหัสผ่านผู้ใช้, รหัสผ่านเจ้าของ, และสิทธิ์ต่าง ๆ ก่อนเรียกเมธอด typeset.
 
-**ถาม:** ฉันคาดว่าจะได้ประสิทธิภาพเช่นไรสำหรับไฟล์ TeX ขนาด 200 หน้า?  
+### Q9: ฉันคาดว่าจะได้ประสิทธิภาพเช่นไรสำหรับไฟล์ TeX ขนาด 200 หน้า?
+
 **คำตอบโดยตรง:** On a standard 2 GHz server, Aspose.TeX processes a 200‑page document in roughly **22 seconds**, using less than **150 MB** of RAM.
 
 A: บนเซิร์ฟเวอร์มาตรฐาน 2 GHz, Aspose.TeX ประมวลผลเอกสาร 200 หน้าในประมาณ 22 วินาที, ใช้หน่วยความจำต่ำกว่า 150 MB.
 
-**ถาม:** Aspose.TeX รองรับอักขระ Unicode และภาษาขวาไปซ้ายหรือไม่?  
+### Q10: Aspose.TeX รองรับอักขระ Unicode และภาษาขวาไปซ้ายหรือไม่?
+
 **คำตอบโดยตรง:** Yes, the engine fully supports Unicode and RTL scripts such as Arabic and Hebrew, preserving correct glyph shaping and layout.
 
 A: ใช่, เอนจินรองรับ Unicode และสคริปต์ RTL เช่น ภาษาอาหรับและฮีบรูอย่างเต็มที่, รักษาการจัดรูปแบบและการวางตัวอักษรที่ถูกต้อง.
@@ -252,11 +251,3 @@ In this tutorial we’ve covered everything you need to **convert TeX to PDF** i
 - [latex เป็น pdf .net – 2 วิธีง่ายด้วย Aspose.TeX](/tex/net/latex-conversion/to-pdf/)
 - [วิธีแปลง TeX เป็น XPS Output ด้วย Aspose.TeX for .NET](/tex/net/xps-output/)
 - [แปลง TeX เป็น PDF และแทนที่ชื่อ Job – เขียนผลลัพธ์เป็น ZIP (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

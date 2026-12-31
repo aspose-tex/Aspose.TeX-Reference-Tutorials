@@ -60,10 +60,6 @@ url: /zh/net/advanced-io/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.TeX for .NET 中配置 TeX 输入目录
 
 Aspose.TeX for .NET 让您能够将完整功能的 TeX 处理直接嵌入到 C# 应用程序中。在本教程中，您将学习如何**配置 TeX 输入目录**、从流中提供 LaTeX 内容，以及在不触及文件系统的情况下添加图像。如果您需要精确控制引擎查找 `.tex` 文件和资源的位置，您来对地方了。
@@ -157,10 +153,3 @@ A: 上面的两个教程链接包含完整的代码示例，详细演示了每�
 - [使用 Aspose.TeX API 获取 TeX 文件流 (C#) 所需输入目录](/tex/net/advanced-io/required-input-directory-csharp/)
 - [使用文件系统从 TeX 创建 XPS – Aspose.TeX for .NET](/tex/net/file-input-output/filesystem-input-xps-output/)
 - [使用 Aspose.TeX for .NET 将 LaTeX 转换为 PNG – 处理文件系统和 ZIP 输入](/tex/net/file-input-output/required-inputs-from-filesystem-and-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

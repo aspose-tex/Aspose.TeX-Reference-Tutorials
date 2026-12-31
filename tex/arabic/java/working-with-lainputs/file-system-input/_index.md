@@ -10,10 +10,6 @@ url: /ar/java/working-with-lainputs/file-system-input/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل LaTeX إلى PNG – معالجة ملفات إدخال LaTeX من أنظمة الملفات في Java
 
 إذا كنت بحاجة إلى **تحويل LaTeX إلى PNG** أثناء العمل مع ملفات مخزنة على نظام ملفات محلي، فقد وصلت إلى المكان الصحيح. في هذا البرنامج التعليمي سنستعرض العملية بالكامل — من إعداد الأدلة المطلوبة إلى تحويل مستند LaTeX إلى صورة PNG — باستخدام مكتبة **Aspose.TeX** لجافا. في النهاية، ستتمكن من **حفظ LaTeX كـ PNG**، وتحديد دليل إدخال LaTeX، ودمج التحويل في أي مشروع جافا.
@@ -153,10 +149,3 @@ new TeXJob("Your Input Directory" + "required-input-fs.tex", new ImageDevice(), 
 **آخر تحديث:** 2026-02-20  
 **تم الاختبار مع:** Aspose.TeX 24.11 لجافا  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -81,10 +81,6 @@ url: /cs/java/converting-lato-pdf/advanced-pdf-conversion/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generovat pdf z latex v Javě – pokročilé možnosti
 
 ## Úvod
@@ -202,13 +198,6 @@ Nyní máte kompletní, produkčně připravený workflow pro **generate pdf fro
 **Testováno s:** Aspose.TeX for Java 24.11  
 **Autor:** Aspose
 
-
-
-
-
-
-
-
 ```java
 License license = new License();
 license.setLicense("Aspose.TeX.lic");
@@ -284,11 +273,3 @@ if (pdfStream != null)
 - [Nejjednodušší konverze PDF](/tex/java/converting-lato-pdf/simplest-pdf-conversion/)
 - [Sazba Tex do PDF](/tex/java/typesetting-tex-to-pdf/)
 - [Přizpůsobení výstupu](/tex/java/customizing-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

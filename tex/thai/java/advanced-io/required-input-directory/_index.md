@@ -34,7 +34,7 @@ schemas:
     text: If your project contains multiple TeX sources, you can fetch them all at
       once. This call returns an array of file names that match the given extension.
   - name: Close the Input Directory
-    text: Always release resources after processing to avoid memory leaks. CODE_BLOCK_PLACEHOLDER_6_END
+    text: Always release resources after processing to avoid memory leaks.
   type: HowTo
 - questions:
   - answer: It tells Aspose.TeX where to look for all TeX source files and related
@@ -55,10 +55,6 @@ title: วิธีอ่าน TeX – ตั้งค่าไดเรกท�
 url: /th/java/advanced-io/required-input-directory/
 weight: 10
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # ตั้งค่าไดเรกทอรีอินพุต Java – คู่มือกับ Aspose.TeX สำหรับ Java
 
@@ -145,8 +141,6 @@ inputDirectory.close();
 ### ขั้นตอนที่ 5: ปิดไดเรกทอรีอินพุต
 ควรปล่อยทรัพยากรหลังการประมวลผลเสมอเพื่อหลีกเลี่ยงการรั่วไหลของหน่วยความจำ.
 
-CODE_BLOCK_PLACEHOLDER_6_END
-
 ## วิธีอ่านไฟล์ tex ด้วย Aspose.TeX?
 
 เพื่อ **how to read tex** ไฟล์, เพียงเรียก `getFile` บนอินสแตนซ์ `RequiredInputDirectory` ของคุณเพื่อรับ `java.io.InputStream`. ส่งสตรีมนั้นไปยังพาร์เซอร์ TeX หรือโลจิกการประมวลผลที่กำหนดเอง วิธีนี้ทำงานได้ทั้งกรณีไฟล์เดียวและแบบชุด, และเคารพไดเรกทอรีที่คุณตั้งค่าไว้ก่อนหน้า.
@@ -178,20 +172,12 @@ A5: To buy, visit the purchase page [here](https://purchase.aspose.com/buy).
 
 ---
 
-**Last Updated:** 2026-07-05  
-**Tested With:** Aspose.TeX for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-07-05  
+**ทดสอบด้วย:** Aspose.TeX for Java 24.12 (latest at time of writing)  
+**ผู้เขียน:** Aspose
 
 ## บทเรียนที่เกี่ยวข้อง
 
 - [Read ZIP File Java with Aspose.TeX – Complete Guide](/tex/java/zip-archives/)
 - [Convert LaTeX to PNG – Handle LaTeX Input Files from File Systems in Java](/tex/java/working-with-lainputs/file-system-input/)
 - [How to Load Aspose.TeX License in Java – Step‑by‑Step Guide](/tex/java/managing-licenses/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

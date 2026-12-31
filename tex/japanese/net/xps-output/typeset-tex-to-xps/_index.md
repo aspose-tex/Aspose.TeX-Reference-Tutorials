@@ -36,10 +36,6 @@ url: /ja/net/xps-output/typeset-tex-to-xps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NETでAspose.TeXを使用してTeXをXPSに変換する方法
 
 ## はじめに
@@ -156,22 +152,25 @@ A4: コミュニティから支援を受けられる Aspose.TeX サポートフ�
 
 A5: はい、無料トライアルは [here](https://releases.aspose.com/) から入手できます。
 
-## よくある質問
+### Q6: ライブラリはUnicode数式記号をサポートしていますか？
 
-**Q: ライブラリはUnicode数式記号をサポートしていますか？**  
-A: はい、Aspose.TeX は Unicode を完全にサポートしており、追加設定なしで複雑な数式をレンダリングできます。
+A6: はい、Aspose.TeX は Unicode を完全にサポートしており、追加設定なしで複雑な数式をレンダリングできます。
 
-**Q: 複数の TeX ファイルを一括で変換できますか？**  
-A: もちろん可能です。各ソースファイルに対して `TeXJob` をインスタンス化し、同じ `XpsDevice` 設定を再利用するループを作成してください。
+### Q7: 複数の TeX ファイルを一括で変換できますか？
 
-**Q: 処理できる最大ファイルサイズはどれくらいですか？**  
-A: ストリーミング アーキテクチャにより、メモリ使用量を 200 MB 未満に抑えつつ **500 MB** までのファイルを処理できます。
+A7: もちろん可能です。各ソースファイルに対して `TeXJob` をインスタンス化し、同じ `XpsDevice` 設定を再利用するループを作成してください。
 
-**Q: ページサイズや余白をカスタマイズできますか？**  
-A: はい、`XpsDevice` のオプションにはページ幅、ページ高さ、余白設定用のプロパティが含まれています。
+### Q8: 処理できる最大ファイルサイズはどれくらいですか？
 
-**Q: サーバーに TeX ディストリビューションをインストールする必要がありますか？**  
-A: いいえ、外部の TeX ディストリビューションは不要です。Aspose.TeX には独自のレンダリングエンジンが組み込まれています。
+A8: ストリーミング アーキテクチャにより、メモリ使用量を 200 MB 未満に抑えつつ **500 MB** までのファイルを処理できます。
+
+### Q9: ページサイズや余白をカスタマイズできますか？
+
+A9: はい、`XpsDevice` のオプションにはページ幅、ページ高さ、余白設定用のプロパティが含まれています。
+
+### Q10: サーバーに TeX ディストリビューションをインストールする必要がありますか？
+
+A10: いいえ、外部の TeX ディストリビューションは不要です。Aspose.TeX には独自のレンダリングエンジンが組み込まれています。
 
 ---
 
@@ -179,14 +178,8 @@ A: いいえ、外部の TeX ディストリビューションは不要です。
 **テスト環境:** Aspose.TeX 24.11 for .NET  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.TeX を使用して .NET で TeX を PDF に変換する方法](/tex/net/pdf-output/typeset-tex-to-pdf/)
 - [Aspose.TeX で .NET の LaTeX を PNG に変換する](/tex/net/latex-conversion/to-png/)
 - [高度な Aspose.TeX 入出力](/tex/net/advanced-io/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

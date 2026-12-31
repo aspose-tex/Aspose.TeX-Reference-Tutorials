@@ -81,10 +81,6 @@ url: /ko/java/converting-lato-images/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 LaTeX를 투명 PNG 이미지로 내보내는 방법
 
 ## 소개
@@ -231,10 +227,3 @@ A: 단일 `PngExportOptions` 인스턴스를 재사용하고, 필요하면 JVM �
 - [Java에서 라이선스 설정 및 LaTeX에서 PNG 생성 방법](/tex/java/converting-lato-images/png-conversion/)
 - [Aspose.TeX를 사용하여 Java에서 LaTeX를 PNG로 렌더링하는 방법](/tex/java/customizing-output/render-lamath-png/)
 - [Java에서 스트림 입력 및 터미널 처리를 사용해 TeX를 PNG로 변환하는 방법](/tex/java/advanced-io/stream-input-image-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

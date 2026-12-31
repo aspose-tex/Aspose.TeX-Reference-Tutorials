@@ -72,10 +72,6 @@ url: /vi/java/customizing-output/override-job-name-disk/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ghi đầu ra terminal vào tệp và ghi đè tên công việc trong Java
 
 ## Giới thiệu
@@ -214,10 +210,3 @@ Khi công việc hoàn thành, bạn sẽ thấy một tệp có tên `overridde
 - [Chuyển đổi TeX sang PDF, Ghi đè Tên Công việc và Ghi Đầu ra Terminal vào ZIP trong Java](/tex/java/customizing-output/override-job-name-zip/)
 - [Cách Sử dụng Tệp ZIP cho Đầu vào và Đầu ra trong Aspose.TeX Java](/tex/java/zip-archives/zip-archives-input-output/)
 - [Cách Chuyển đổi TeX sang PNG với Đầu vào Dòng và Xử lý Terminal trong Java](/tex/java/advanced-io/stream-input-image-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

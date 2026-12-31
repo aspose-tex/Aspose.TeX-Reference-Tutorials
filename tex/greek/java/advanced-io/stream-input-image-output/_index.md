@@ -89,10 +89,6 @@ url: /el/java/advanced-io/stream-input-image-output/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή TeX σε PNG με είσοδο ροής και διαχείριση τερματικού σε Java
 
 ## Εισαγωγή
@@ -248,10 +244,3 @@ byte[][] result = device.getResult();
 - [Πώς να φορτώσετε την άδεια Aspose.TeX σε Java – Οδηγός βήμα‑βήμα](/tex/java/managing-licenses/)
 - [Μετατροπή TeX σε PDF, Παράκαμψη ονόματος εργασίας και εγγραφή εξόδου τερματικού σε ZIP σε Java](/tex/java/customizing-output/override-job-name-zip/)
 - [Μετατροπή LaTeX σε PNG – Διαχείριση αρχείων εισόδου LaTeX από συστήματα αρχείων σε Java](/tex/java/working-with-lainputs/file-system-input/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

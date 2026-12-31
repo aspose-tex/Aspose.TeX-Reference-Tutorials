@@ -56,10 +56,6 @@ url: /ar/net/custom-tex-formats/create-custom-tex-formats/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مستندات tex مع تنسيق في .NET
 
 في تطوير .NET الحديث، **إنشاء مستندات tex** هو طريقة قوية لإنتاج مخرجات مطبوعة عالية الجودة دون الاعتماد على تثبيتات LaTeX الخارجية. توفر لك Aspose.TeX for .NET تحكمًا كاملاً: يمكنك **إنشاء تنسيق tex مخصص**، وتوجيه المحرك إلى مجلد إدخال مخصص، وتصدير إلى XPS أو PDF أو PNG أو غيرها من الأجهزة — كل ذلك من خلال كود C# بسيط.
@@ -173,31 +169,23 @@ A: الوثائق الشاملة مستضافة على **وثائق مرجع API
 
 ### أسئلة وإجابات إضافية
 
-**س: هل يمكنني إخراج PDF بدلاً من XPS؟**  
-A: بالتأكيد. استبدل `new XpsDevice()` بـ `new PdfDevice()` وعدّل مسار الإخراج وفقًا لذلك.
+### هل يمكنني إخراج PDF بدلاً من XPS؟
+بالتأكيد. استبدل `new XpsDevice()` بـ `new PdfDevice()` وعدّل مسار الإخراج وفقًا لذلك.
 
-**س: هل أحتاج إلى إعادة تجميع ملف التنسيق بعد كل تعديل؟**  
-A: نعم. أي تعديل على الماكرو أو إعدادات المحرك يتطلب تشغيل `tex -ini` مرة أخرى لإنشاء ملف `.fmt` جديد.
+### هل أحتاج إلى إعادة تجميع ملف التنسيق بعد كل تعديل؟
+نعم. أي تعديل على الماكرو أو إعدادات المحرك يتطلب تشغيل `tex -ini` مرة أخرى لإنشاء ملف `.fmt` جديد.
 
 ## الخلاصة
 توفر Aspose.TeX for .NET **حلًا قويًا وعالي الأداء لإنشاء مستندات tex**، مما يتيح لك **إنشاء تنسيق tex مخصص**، وتعيين **دليل إدخال tex**، والإخراج إلى أي جهاز مدعوم. دمج الخطوات السابقة في خط أنابيب CI/CD الخاص بك، أتمتة توليد التقارير على نطاق واسع، أو بناء محرك نشر مخصص يلبي معايير العلامة التجارية لمؤسستك.
 
 ---
 
-**Last Updated:** 2026-10-19  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**آخر تحديث:** 2026-10-19  
+**تم الاختبار مع:** Aspose.TeX 24.11 for .NET  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 
 - [الحصول على تدفق ملف TeX (C#) باستخدام Aspose.TeX API دليل الإدخال المطلوب](/tex/net/advanced-io/required-input-directory-csharp/)
 - [كيفية إنشاء PDF باستخدام Aspose.TeX for .NET – خطوة بخطوة](/tex/net/pdf-output/)
 - [كيفية إنشاء مستند XPS في .NET – تحويل TeX إلى مخرجات XPS باستخدام Aspose.TeX for .NET](/tex/net/xps-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

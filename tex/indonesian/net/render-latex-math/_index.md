@@ -52,10 +52,6 @@ url: /id/net/render-latex-math/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengonversi LaTeX ke Gambar dengan Aspose.TeX
 
 ## Pendahuluan
@@ -152,18 +148,12 @@ Anda kini memiliki pendekatan lengkap dan siap produksi untuk **cara mengonversi
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-05-25  
+**Diuji Dengan:** Aspose.TeX 24.11 for .NET  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 
 - [Buat SVG dari LaTeX di .NET dengan Aspose.TeX – Panduan Mudah](/tex/net/latex-conversion/to-svg/)
 - [latex ke pdf .net – 2 Metode Mudah dengan Aspose.TeX](/tex/net/latex-conversion/to-pdf/)
 - [Buat Desain LaTeX Unik dengan Aspose.TeX untuk .NET](/tex/net/advanced-formatting-and-customization/create-custom-tex-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

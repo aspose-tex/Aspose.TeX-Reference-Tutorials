@@ -46,10 +46,6 @@ url: /zh/java/converting-lato-xps/simple-xps-conversion/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 逐步转换 – Java 创建可打印发票：LaTeX 到 XPS 格式
 
 ## 介绍
@@ -231,10 +227,3 @@ A: 完整的 API 文档位于 [Aspose.TeX Java reference](https://reference.aspo
 - [How to Convert LaTeX to XPS in Java with Aspose.TeX](/tex/java/converting-lato-xps/advanced-xps-conversion/)
 - [Java generate PDF from LaTeX: Advanced Conversion Options with Aspose.TeX](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [How to Load Aspose.TeX License in Java – Step‑by‑Step Guide](/tex/java/managing-licenses/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -64,10 +64,6 @@ url: /es/net/advanced-io/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurar el directorio de entrada TeX en Aspose.TeX para .NET
 
 Aspose.TeX for .NET le permite incrustar procesamiento TeX con todas sus funciones directamente en sus aplicaciones C#. En este tutorial aprenderá cómo **configurar el directorio de entrada TeX**, alimentar contenido LaTeX desde flujos, y agregar imágenes sin tocar el sistema de archivos. Si necesita un control preciso sobre dónde el motor busca archivos `.tex` y recursos, está en el lugar correcto.
@@ -156,10 +152,3 @@ A: Los dos enlaces de tutoriales anteriores contienen ejemplos de código comple
 - [Obtener flujo de archivo TeX (C#) usando la API de Aspose.TeX (Directorio de entrada requerido)](/tex/net/advanced-io/required-input-directory-csharp/)
 - [Crear XPS a partir de TeX con sistemas de archivos – Aspose.TeX para .NET](/tex/net/file-input-output/filesystem-input-xps-output/)
 - [Convertir LaTeX a PNG usando Aspose.TeX para .NET – Procesar entradas de sistema de archivos y ZIP](/tex/net/file-input-output/required-inputs-from-filesystem-and-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

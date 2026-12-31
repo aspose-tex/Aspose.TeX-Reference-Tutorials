@@ -52,10 +52,6 @@ url: /ar/net/file-input-output/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء XPS باستخدام Aspose.TeX – إدخال وإخراج الملفات
 
 ## مقدمة
@@ -149,11 +145,6 @@ Aspose.TeX هي مكتبة .NET تقوم بتحليل مصدر TeX/LaTeX وتو�
 **تم الاختبار مع:** Aspose.TeX 24.11 for .NET  
 **المؤلف:** Aspose  
 
-
-
-
-
-
 ```csharp
 // Load a TeX file and export to XPS
 var loadOptions = new LoadOptions();
@@ -166,11 +157,3 @@ doc.Save("sample.xps", SaveFormat.Xps);
 - [كيفية تحويل TeX إلى XPS في .NET باستخدام Aspose.TeX](/tex/net/xps-output/typeset-tex-to-xps/)
 - [إنشاء مستند XPS C# – من LaTeX إلى XPS باستخدام Aspose.TeX](/tex/net/latex-conversion/to-xps/)
 - [الحصول على تدفق ملف TeX (C#) باستخدام Aspose.TeX API دليل الإدخال المطلوب](/tex/net/advanced-io/required-input-directory-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

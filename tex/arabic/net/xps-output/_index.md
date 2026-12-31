@@ -41,10 +41,6 @@ url: /ar/net/xps-output/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند XPS .NET – العمل مع مخرجات XPS
 
 ## مقدمة
@@ -133,15 +129,8 @@ XPS (XML Paper Specification) هو تنسيق مستند مفتوح وثابت �
 **تم الاختبار مع:** Aspose.TeX 24.11 for .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [إنشاء مستند XPS باستخدام Aspose.TeX – إدخال وإخراج الملفات](/tex/net/file-input-output/)
 - [إخراج PDF خطوة بخطوة باستخدام Aspose.TeX for .NET](/tex/net/pdf-output/)
 - [كيفية كتابة المخرجات - التحكم في مخرجات مهمة Aspose.TeX](/tex/net/job-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

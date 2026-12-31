@@ -57,10 +57,6 @@ url: /ru/net/custom-tex-formats/create-custom-tex-formats/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выполнять генерацию tex‑документов с форматом в .NET
 
 В современном .NET‑разработке **генерация tex‑документов** — это мощный способ создавать высококачественный наборный вывод без необходимости внешних установок LaTeX. Aspose.TeX for .NET предоставляет полный контроль: вы можете **создать пользовательский tex‑формат**, указать движку специальную входную папку и экспортировать в XPS, PDF, PNG или другие устройства — всё из простого кода C#.
@@ -179,11 +175,11 @@ A: Полная документация размещена в **докумен�
 
 ### Дополнительные вопросы и ответы
 
-**Q: Могу ли я выводить PDF вместо XPS?**  
-A: Конечно. Замените `new XpsDevice()` на `new PdfDevice()` и соответственно измените путь вывода.
+### Могу ли я выводить PDF вместо XPS?
+Конечно. Замените `new XpsDevice()` на `new PdfDevice()` и соответственно измените путь вывода.
 
-**Q: Нужно ли перекомпилировать файл формата после каждого изменения?**  
-A: Да. Любое изменение макросов или настроек движка требует повторного запуска `tex -ini` для создания нового файла `.fmt`.
+### Нужно ли перекомпилировать файл формата после каждого изменения?
+Да. Любое изменение макросов или настроек движка требует повторного запуска `tex -ini` для создания нового файла `.fmt`.
 
 ## Заключение
 
@@ -191,20 +187,12 @@ Aspose.TeX for .NET предоставляет **надёжное, высоко�
 
 ---
 
-**Last Updated:** 2026-10-19  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**Последнее обновление:** 2026-10-19  
+**Тестировано с:** Aspose.TeX 24.11 for .NET  
+**Автор:** Aspose
 
 ## Связанные руководства
 
 - [Получить поток TeX‑файла (C#) с использованием Aspose.TeX API Требуемый каталог входных файлов](/tex/net/advanced-io/required-input-directory-csharp/)
 - [Как создать PDF с помощью Aspose.TeX for .NET – пошагово](/tex/net/pdf-output/)
 - [Как создать документ XPS в .NET – конвертировать TeX в XPS с помощью Aspose.TeX for .NET](/tex/net/xps-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

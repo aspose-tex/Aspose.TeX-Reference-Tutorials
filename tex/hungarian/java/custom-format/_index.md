@@ -82,10 +82,6 @@ url: /hu/java/custom-format/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TeX formátum létrehozása Java-ban az Aspose.TeX segítségével
 
 ## Bevezetés
@@ -220,15 +216,8 @@ Növelje a tipográfiai konzisztenciát Java-ban az Aspose.TeX segítségével. 
 **Tesztelve a következővel:** Aspose.TeX 24.12 for Java  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan hozzunk létre egyéni TeX formátumot és tipográfiázzuk a TeX-et Java-ban](/tex/java/custom-tex-formats/typesetting-custom-tex-formats/)
 - [Hogyan hozzunk létre formátumot – TeX formátumok a konzisztens tipográfiához Java-ban](/tex/java/custom-format/creating-custom-formats/)
 - [PDF dokumentum létrehozása Java – egyéni TeX formátumok](/tex/java/custom-tex-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

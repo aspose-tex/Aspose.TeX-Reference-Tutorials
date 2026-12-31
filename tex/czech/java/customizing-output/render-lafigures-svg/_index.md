@@ -53,10 +53,6 @@ url: /cs/java/customizing-output/render-lafigures-svg/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak renderovat latex do svg v Javě s Aspose.TeX
 
 Renderování LaTeX obrázků v Java aplikaci může působit zastrašujícím dojmem, ale **jak renderovat latex** do SVG je jednodušší, než si možná myslíte. Ať už potřebujete škálovatelnou grafiku pro vědecké zprávy, interaktivní webové dashboardy nebo tisknutelné PDF, převod LaTeXu přímo do SVG vám poskytne ostré, rozlišením nezávislé obrázky, které vypadají skvěle v jakékoli velikosti. Tento tutoriál také ukazuje, jak stejný engine může **převést latex na png**, když je vyžadován rastrový formát.
@@ -183,11 +179,3 @@ A: Odkazujte na [Aspose.TeX documentation](https://reference.aspose.com/tex/java
 - [Jak renderovat LaTeX do SVG v Javě](/tex/java/customizing-output/render-lamath-svg/)
 - [Jak renderovat LaTeX do PNG v Javě s Aspose.TeX](/tex/java/customizing-output/render-lamath-png/)
 - [Jak načíst licenci Aspose.TeX v Javě – krok za krokem průvodce](/tex/java/managing-licenses/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

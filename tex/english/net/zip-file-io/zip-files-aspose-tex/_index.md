@@ -73,10 +73,6 @@ schemas:
       a temporary license for testing purposes.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Using Zip Files with Aspose.TeX for .NET
 
 ## Introduction
@@ -227,23 +223,14 @@ A: Visit [this link](https://purchase.aspose.com/temporary-license/) to get a te
 **Tested With:** Aspose.TeX 24.11 for .NET  
 **Author:** Aspose  
 
-
-
 ## Related Tutorials
 
-- [How to Read Zip Files Using Aspose.TeX for .NET]({{< relref "/net/zip-file-io/" >}})
-- [Convert TeX to PDF and Override Job Name – Write Output to ZIP (C#)]({{< relref "/net/job-output/override-job-name-zip-output-csharp/" >}})
-- [latex to pdf .net – 2 Easy Methods with Aspose.TeX]({{< relref "/net/latex-conversion/to-pdf/" >}})
+- [How to Read Zip Files Using Aspose.TeX for .NET](../)
+- [Convert TeX to PDF and Override Job Name – Write Output to ZIP (C#)](../../job-output/override-job-name-zip-output-csharp/)
+- [latex to pdf .net – 2 Easy Methods with Aspose.TeX](../../latex-conversion/to-pdf/)
 
 ```csharp
 using Aspose.TeX.IO;
 using Aspose.TeX.Presentation.Pdf;
 using System.IO;
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

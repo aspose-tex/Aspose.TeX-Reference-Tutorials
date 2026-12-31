@@ -40,10 +40,6 @@ url: /fr/net/job-output/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment écrire la sortie aspose.tex – Contrôler la sortie du travail Aspose.TeX
 
 ## Introduction
@@ -124,20 +120,12 @@ Apprenez à remplacer les noms de travail et à écrire la sortie du terminal da
 
 ---
 
-**Last Updated:** 2026-05-20  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-05-20  
+**Testé avec :** Aspose.TeX 24.11 for .NET  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 
 - [Capturer la sortie console C# – Remplacer le nom du travail & écrire la sortie sur le disque](/tex/net/job-output/override-job-name-disk-output-csharp/)
 - [Convertir TeX en PDF et remplacer le nom du travail – Écrire la sortie dans un ZIP (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
 - [Sortie PDF étape par étape avec Aspose.TeX pour .NET](/tex/net/pdf-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

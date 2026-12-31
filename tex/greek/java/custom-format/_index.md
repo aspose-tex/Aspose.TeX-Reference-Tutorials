@@ -81,10 +81,6 @@ url: /el/java/custom-format/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία μορφής TeX σε Java με Aspose.TeX
 
 ## Εισαγωγή
@@ -219,15 +215,8 @@ weight: 24
 **Δοκιμή με:** Aspose.TeX 24.12 for Java  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Tutorials
 
 - [Πώς να δημιουργήσετε προσαρμοσμένη μορφή TeX και να τυπογραφείτε TeX σε Java](/tex/java/custom-tex-formats/typesetting-custom-tex-formats/)
 - [Πώς να δημιουργήσετε μορφή - Μορφές TeX για συνεπή τυπογραφία σε Java](/tex/java/custom-format/creating-custom-formats/)
 - [Δημιουργία PDF εγγράφου Java – Προσαρμοσμένες μορφές TeX](/tex/java/custom-tex-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

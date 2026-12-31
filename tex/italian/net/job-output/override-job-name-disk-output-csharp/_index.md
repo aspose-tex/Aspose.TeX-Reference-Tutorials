@@ -40,10 +40,6 @@ url: /it/net/job-output/override-job-name-disk-output-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come catturare l'output della console C# – Sovrascrivere il nome del lavoro e scrivere su disco
 
 In questo tutorial passo‑per‑passo scoprirai **come catturare l'output della console C#** quando utilizzi Aspose.TeX per .NET. Sovrascrivendo il nome del lavoro e indirizzando il flusso del terminale a un file, ottieni una denominazione dei file deterministica, una facile aggregazione dei log e una solida base per pipeline CI/CD o scenari di elaborazione batch.
@@ -185,11 +181,3 @@ Ora disponi di un modello completo, pronto per la produzione, su **come catturar
 - [Converti TeX in PDF e sovrascrivi il nome del lavoro – Scrivi l'output in ZIP (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
 - [Input e output avanzati di Aspose.TeX](/tex/net/advanced-io/)
 - [Specificare la cartella di input richiesta per Aspose.TeX (C#)](/tex/net/advanced-io/required-input-directory-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

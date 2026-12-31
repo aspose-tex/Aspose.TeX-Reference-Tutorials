@@ -67,10 +67,6 @@ url: /vi/net/pdf-output/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo PDF với Aspose.TeX cho .NET – Từng Bước  
 
 ## Giới thiệu  
@@ -174,18 +170,11 @@ A: Bật tính năng ghi log của thư viện để ghi lại thông tin phân 
 **Q: Có thể nhúng phông chữ vào PDF được tạo không?**  
 A: Có, đặt tùy chọn `EmbedFonts` trong `PdfSaveOptions` để nhúng tất cả phông chữ đã sử dụng.  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách ghi đầu ra - Kiểm soát Job Output của Aspose.TeX](/tex/net/job-output/)
 - [Chuyển LaTeX sang PNG trong .NET với Aspose.TeX](/tex/net/latex-conversion/to-png/)
 - [Input và Output nâng cao của Aspose.TeX](/tex/net/advanced-io/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---  
 

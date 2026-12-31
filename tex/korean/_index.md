@@ -50,10 +50,6 @@ url: /ko/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # LaTeX를 PDF로 변환하기 – Aspose.TeX 문서 처리 튜토리얼
 
 이 포괄적인 허브에서는 Aspose.TeX 라이브러리를 사용하여 **LaTeX를 PDF로 변환**하는 방법과 방정식을 PNG, SVG 또는 XPS로 렌더링하는 방법을 확인할 수 있습니다. .NET 데스크톱 도구, Java 마이크로서비스 또는 클라우드‑네이티브 API를 구축하든, 아래 가이드는 기본 변환부터 고급 TeX 포맷팅 및 배치 처리까지 모든 단계를 안내합니다. 모든 튜토리얼은 .NET과 Java 모두에 대해 동기화되어 있어 프로젝트에 맞는 스택을 선택할 수 있습니다.
@@ -78,9 +74,8 @@ Aspose.TeX는 스트리밍 모드 덕분에 메모리 사용량을 **50 MB** �
 Aspose.TeX는 LaTeX 소스에서 직접 **PDF, PNG, SVG 및 XPS**를 출력할 수 있습니다. 또한 중간 DVI 스트림을 추출하여 사용자 정의 후처리를 할 수 있습니다. 모든 출력 형식은 벡터 품질을 유지하고 글꼴을 포함하여 브라우저와 프린터 전반에 걸쳐 일관된 렌더링을 보장합니다.
 
 ## .NET용 Aspose.TeX 튜토리얼
-{{% alert color="primary" %}}
-Aspose.TeX for .NET의 무한한 가능성을 발견하십시오. 고급 TeX 포맷팅부터 원활한 LaTeX 변환(PDF, PNG, SVG, XPS), 파일 처리, 라이선스 관리 등까지, 우리의 가이드는 Aspose.TeX의 전체 잠재력을 활용하도록 돕습니다. .NET 개발 역량을 손쉽게 향상시키고 정밀한 문서 처리를 구현하십시오. 즐거운 코딩 되세요!
-{{% /alert %}}
+> [!NOTE]
+> Aspose.TeX for .NET의 무한한 가능성을 발견하십시오. 고급 TeX 포맷팅부터 원활한 LaTeX 변환(PDF, PNG, SVG, XPS), 파일 처리, 라이선스 관리 등까지, 우리의 가이드는 Aspose.TeX의 전체 잠재력을 활용하도록 돕습니다. .NET 개발 역량을 손쉽게 향상시키고 정밀한 문서 처리를 구현하십시오. 즐거운 코딩 되세요!
 
 다음은 유용한 리소스에 대한 링크입니다:
 - [고급 TeX 포맷팅 및 사용자 정의](./net/advanced-formatting-and-customization/)
@@ -98,9 +93,8 @@ Aspose.TeX for .NET의 무한한 가능성을 발견하십시오. 고급 TeX 포
 - [ZIP 파일 입력 및 출력](./net/zip-file-io/)
 
 ## Java용 Aspose.TeX 튜토리얼
-{{% alert color="primary" %}}
-Aspose.TeX for Java와 함께 변혁적인 여정을 시작하십시오. 문서 처리의 원활한 통합과 최적화가 현실이 됩니다. 우리의 포괄적인 튜토리얼은 LaTeX를 PDF, XPS 및 이미지로 변환하고, 맞춤 TeX 포맷 생성 및 Java에서의 고급 I/O를 다룹니다. 강력한 기능을 활용하고 단계별 안내를 통해 Java 프로젝트를 한층 끌어올리세요.
-{{% /alert %}}
+> [!NOTE]
+> Aspose.TeX for Java와 함께 변혁적인 여정을 시작하십시오. 문서 처리의 원활한 통합과 최적화가 현실이 됩니다. 우리의 포괄적인 튜토리얼은 LaTeX를 PDF, XPS 및 이미지로 변환하고, 맞춤 TeX 포맷 생성 및 Java에서의 고급 I/O를 다룹니다. 강력한 기능을 활용하고 단계별 안내를 통해 Java 프로젝트를 한층 끌어올리세요.
 
 다음은 유용한 리소스에 대한 링크입니다:
 - [Java에서 LaTeX를 PDF로 변환](./java/converting-lato-pdf/)
@@ -138,10 +132,3 @@ A: 예, API는 상세 로그와 `DebugMode` 플래그를 제공합니다. `Debug
 **마지막 업데이트:** 2026-10-25  
 **테스트 환경:** Aspose.TeX 2026.1 (최신 안정 버전)  
 **작성자:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

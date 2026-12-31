@@ -52,10 +52,6 @@ url: /ar/net/render-latex-math/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل LaTeX إلى صورة باستخدام Aspose.TeX
 
 ## مقدمة
@@ -152,18 +148,12 @@ Aspose.TeX لـ .NET أداة قوية تفتح لك عالمًا من الإم�
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**آخر تحديث:** 2026-05-25  
+**تم الاختبار مع:** Aspose.TeX 24.11 for .NET  
+**المؤلف:** Aspose  
 
 ## الدروس ذات الصلة
 
 - [إنشاء SVG من LaTeX في .NET باستخدام Aspose.TeX – دليل سهل](/tex/net/latex-conversion/to-svg/)
 - [latex إلى pdf .net – طريقتان سهلتان مع Aspose.TeX](/tex/net/latex-conversion/to-pdf/)
 - [إنشاء تصاميم LaTeX فريدة باستخدام Aspose.TeX لـ .NET](/tex/net/advanced-formatting-and-customization/create-custom-tex-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

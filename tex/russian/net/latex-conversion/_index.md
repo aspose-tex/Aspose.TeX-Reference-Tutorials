@@ -57,10 +57,6 @@ url: /ru/net/latex-conversion/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование LaTeX в PDF, PNG, SVG и XPS
 
 ## Введение
@@ -189,15 +185,8 @@ document.Save("output.xps");
 **Тестировано с:** Aspose.TeX для .NET (последний релиз)  
 **Автор:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Похожие руководства
 
 - [latex to pdf .net – 2 Easy Methods with Aspose.TeX](/tex/net/latex-conversion/to-pdf/)
 - [Convert LaTeX to PNG in .NET with Aspose.TeX](/tex/net/latex-conversion/to-png/)
 - [Create SVG from LaTeX in .NET with Aspose.TeX – Easy Guide](/tex/net/latex-conversion/to-svg/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

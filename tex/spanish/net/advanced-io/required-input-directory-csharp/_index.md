@@ -9,10 +9,6 @@ url: /es/net/advanced-io/required-input-directory-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener flujo de archivo C# en Aspose.TeX – Directorio de Entrada Requerido
 
 ## Introducción
@@ -157,8 +153,6 @@ R: Sí, puedes explorar la versión de prueba gratuita [aquí](https://releases.
 **P: ¿Cómo puedo obtener una licencia temporal para Aspose.TeX para .NET?**  
 R: Puedes adquirir una licencia temporal [aquí](https://purchase.aspose.com/temporary-license/).
 
-## Preguntas frecuentes adicionales
-
 **P: ¿Puedo usar esta clase en un proyecto .NET Core?**  
 R: Absolutamente—`IInputWorkingDirectory` e `IFileCollector` son independientes de la plataforma.
 
@@ -173,10 +167,3 @@ R: Aspose.TeX funciona con .NET 5, .NET 6 y versiones posteriores, así como
 **Última actualización:** 2026-03-24  
 **Probado con:** Aspose.TeX 24.11 para .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

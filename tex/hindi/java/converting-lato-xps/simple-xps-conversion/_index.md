@@ -47,10 +47,6 @@ url: /hi/java/converting-lato-xps/simple-xps-conversion/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्टेप बाय स्टेप कन्वर्ज़न – जावा प्रिंटेबल इनवॉइस बनाना: LaTeX से XPS फ़ॉर्मेट
 
 ## परिचय
@@ -233,9 +229,3 @@ new TeXJob(new XpsDevice(), options).run();
 - [जावा में Aspose.TeX के साथ LaTeX को XPS में कैसे कन्वर्ट करें](/tex/java/converting-lato-xps/advanced-xps-conversion/)
 - [जावा में LaTeX से PDF जनरेट करना: Aspose.TeX के साथ उन्नत कन्वर्ज़न विकल्प](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [जावा में Aspose.TeX लाइसेंस कैसे लोड करें – स्टेप‑बाय‑स्टेप गाइड](/tex/java/managing-licenses/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

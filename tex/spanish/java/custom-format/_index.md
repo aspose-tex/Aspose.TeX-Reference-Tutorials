@@ -81,10 +81,6 @@ url: /es/java/custom-format/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear formato TeX en Java con Aspose.TeX
 
 ## Introducción
@@ -220,15 +216,8 @@ Mejora la consistencia de la maquetación en Java con Aspose.TeX. Crea formatos 
 **Probado con:** Aspose.TeX 24.12 for Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales relacionados
 
 - [Cómo crear formato TeX personalizado y maquetar TeX en Java](/tex/java/custom-tex-formats/typesetting-custom-tex-formats/)
 - [Cómo crear formato - Formatos TeX para una maquetación consistente en Java](/tex/java/custom-format/creating-custom-formats/)
 - [Crear documento PDF Java – Formatos TeX personalizados](/tex/java/custom-tex-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

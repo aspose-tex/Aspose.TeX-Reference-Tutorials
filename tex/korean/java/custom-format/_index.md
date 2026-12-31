@@ -79,10 +79,6 @@ url: /ko/java/custom-format/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose.TeX로 TeX 포맷 만들기
 
 ## 소개
@@ -216,14 +212,8 @@ Aspose.TeX를 사용해 Java에서 조판 일관성을 향상시키세요. 맞�
 **테스트 환경:** Aspose.TeX 24.12 for Java  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Java에서 맞춤 TeX 포맷을 만들고 TeX를 조판하는 방법](/tex/java/custom-tex-formats/typesetting-custom-tex-formats/)
 - [Java에서 일관된 조판을 위한 TeX 포맷 만들기](/tex/java/custom-format/creating-custom-formats/)
 - [Java PDF 문서 만들기 – 맞춤 TeX 포맷](/tex/java/custom-tex-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

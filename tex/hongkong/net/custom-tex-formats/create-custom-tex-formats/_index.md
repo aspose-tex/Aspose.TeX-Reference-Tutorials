@@ -54,10 +54,6 @@ url: /zh-hant/net/custom-tex-formats/create-custom-tex-formats/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 .NET 中使用格式生成 tex 文件
 
 在現代 .NET 開發中，**tex 文件生成**是一種強大的方式，可在不依賴外部 LaTeX 安裝的情況下產生高品質的排版輸出。Aspose.TeX for .NET 為您提供完整控制：您可以**建立自訂 tex 格式**、將引擎指向專用的輸入資料夾，並匯出為 XPS、PDF、PNG 或其他裝置——全部透過簡單的 C# 程式碼完成。
@@ -177,11 +173,11 @@ A：完整文件託管於 **API 參考文件** (https://reference.aspose.com/tex
 
 ### 其他問答
 
-**Q：我可以輸出 PDF 而非 XPS 嗎？**  
-A：當然可以。將 `new XpsDevice()` 替換為 `new PdfDevice()`，並相應調整輸出路徑。
+### 我可以輸出 PDF 而非 XPS 嗎？
+當然可以。將 `new XpsDevice()` 替換為 `new PdfDevice()`，並相應調整輸出路徑。
 
-**Q：每次變更後都需要重新編譯格式檔嗎？**  
-A：是的。任何對巨集或引擎設定的修改，都必須重新執行 `tex -ini` 以產生新的 `.fmt` 檔案。
+### 每次變更後都需要重新編譯格式檔嗎？
+是的。任何對巨集或引擎設定的修改，都必須重新執行 `tex -ini` 以產生新的 `.fmt` 檔案。
 
 ## 結論
 
@@ -189,20 +185,12 @@ Aspose.TeX for .NET 提供 **穩健且高效能的 tex 文件生成解決方案*
 
 ---
 
-**Last Updated:** 2026-10-19  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**最後更新：** 2026-10-19  
+**測試環境：** Aspose.TeX 24.11 for .NET  
+**作者：** Aspose
 
 ## 相關教學
 
 - [取得 TeX 檔案串流 (C#) 使用 Aspose.TeX API 必要的輸入目錄](/tex/net/advanced-io/required-input-directory-csharp/)
 - [如何使用 Aspose.TeX for .NET 建立 PDF – 步驟說明](/tex/net/pdf-output/)
 - [如何在 .NET 建立 XPS 文件 – 使用 Aspose.TeX for .NET 將 TeX 轉換為 XPS 輸出](/tex/net/xps-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

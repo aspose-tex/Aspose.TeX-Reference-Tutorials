@@ -65,10 +65,6 @@ url: /zh/net/file-input-output/required-inputs-from-filesystem-and-zip/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 LaTeX 转换为 PNG – 在 Aspose.TeX for .NET 中使用文件系统和 ZIP 输入
 
 ## 介绍
@@ -217,15 +213,8 @@ Aspose.TeX 可以读取包含 `.tex` 文件以及所有必需的 `.sty`、字体
 **测试环境：** Aspose.TeX 24.11 for .NET  
 **作者：** Aspose  
 
-
 ## 相关教程
 
 - [为 Aspose.TeX 指定必需的输入目录 (C#)](/tex/net/advanced-io/required-input-directory-csharp/)
 - [使用 Aspose.TeX for .NET 读取 Zip 文件的方法](/tex/net/zip-file-io/)
 - [在 .NET 中使用 Aspose.TeX 将 LaTeX 创建为 SVG – 简易指南](/tex/net/latex-conversion/to-svg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

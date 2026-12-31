@@ -63,10 +63,6 @@ url: /hi/java/custom-tex-formats/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में कस्टम TeX फ़ॉर्मेट्स का उपयोग करके Aspose.TeX के साथ PDF कैसे जेनरेट करें
 
 ## परिचय
@@ -165,10 +161,3 @@ In the tutorial [Java में कस्टम TeX फ़ॉर्मेट्�
 - [कस्टम Tex फ़ॉर्मेट्स के साथ टाइपसेटिंग](/tex/java/custom-tex-formats/typesetting-custom-tex-formats/)
 - [कस्टम फ़ॉर्मेट्स बनाना](/tex/java/custom-format/creating-custom-formats/)
 - [Tex को Pdf में टाइपसेटिंग](/tex/java/typesetting-tex-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

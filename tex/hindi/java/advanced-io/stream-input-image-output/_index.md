@@ -89,10 +89,6 @@ url: /hi/java/advanced-io/stream-input-image-output/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्ट्रीम इनपुट और टर्मिनल हैंडलिंग के साथ जावा में TeX को PNG में बदलें
 
 ## परिचय
@@ -248,10 +244,3 @@ byte[][] result = device.getResult();
 - [जावा में Aspose.TeX लाइसेंस लोड करने का तरीका – चरण‑दर‑चरण गाइड](/tex/java/managing-licenses/)
 - [जावा में TeX को PDF में बदलें, जॉब नाम ओवरराइड करें और टर्मिनल आउटपुट को ZIP में लिखें](/tex/java/customizing-output/override-job-name-zip/)
 - [LaTeX को PNG में बदलें – जावा में फ़ाइल सिस्टम से LaTeX इनपुट फ़ाइलों को संभालें](/tex/java/working-with-lainputs/file-system-input/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

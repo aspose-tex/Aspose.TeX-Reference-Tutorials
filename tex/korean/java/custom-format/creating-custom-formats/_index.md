@@ -72,10 +72,6 @@ url: /ko/java/custom-format/creating-custom-formats/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 TeX로 PDF 생성 및 포맷 만들기
 
 TeX에서 PDF를 생성하는 것은 Java 기반 파이프라인에서 고품질 과학·수학 문서가 필요할 때 흔히 요구되는 작업입니다. 이 튜토리얼에서는 Aspose.TeX를 사용해 **맞춤 TeX 포맷을 생성하고**, **TeX 입력 및 출력 디렉터리를 설정한 뒤**, **TeX에서 PDF를 생성**하는 방법을 단계별·성능 최적화된 방식으로 알아봅니다. 최종적으로 재사용 가능한 `.fmt` 파일을 확보하여 처리하는 모든 문서에 동일한 스타일을 보장할 수 있습니다.
@@ -209,11 +205,3 @@ A: [Aspose.TeX 포럼](https://forum.aspose.com/c/tex/47)에서 지원을 요청
 - [맞춤 Tex 포맷 조판](/tex/java/custom-tex-formats/typesetting-custom-tex-formats/)
 - [TeX 읽기 – 입력 디렉터리 설정 Java 가이드 with Aspose.TeX for Java](/tex/java/advanced-io/required-input-directory/)
 - [Java에서 TeX를 XPS로 변환 – 단계별 가이드](/tex/java/typesetting-tex-to-xps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

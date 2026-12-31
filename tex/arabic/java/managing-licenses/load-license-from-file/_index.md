@@ -50,10 +50,6 @@ url: /ar/java/managing-licenses/load-license-from-file/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة تراخيص Java: كيفية تعيين الترخيص من ملف
 
 ## مقدمة
@@ -168,10 +164,3 @@ A: الوثائق متاحة على [official documentation page](https://refere
 - [تعيين ترخيص مقنن لـ Aspose.TeX في Java](/tex/java/managing-licenses/set-metered-license/)
 - [تحميل الترخيص من تدفق](/tex/java/managing-licenses/load-license-from-stream/)
 - [إدارة التراخيص](/tex/java/managing-licenses/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

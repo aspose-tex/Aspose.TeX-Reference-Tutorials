@@ -47,10 +47,6 @@ url: /cs/java/managing-licenses/load-license-from-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načtení licence Aspose TeX ze streamu v Javě
 
 ## Úvod
@@ -193,15 +189,8 @@ Máte otázky nebo potřebujete pomoc? Navštivte [Aspose.TeX Forum](https://for
 **Testováno s:** Aspose.TeX for Java 24.11 (nejnovější v době psaní)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak načíst licenci Aspose.TeX v Javě – krok za krokem průvodce](/tex/java/managing-licenses/)
 - [Nastavit měřenou licenci pro Aspose.TeX v Javě](/tex/java/managing-licenses/set-metered-license/)
 - [Vytvořit PDF z TeX v Javě – externí stream sazba](/tex/java/typesetting-tex-to-pdf/typeset-tex-to-pdf-external-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

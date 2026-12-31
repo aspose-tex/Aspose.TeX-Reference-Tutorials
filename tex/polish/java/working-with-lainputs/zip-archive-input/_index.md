@@ -78,10 +78,6 @@ url: /pl/java/working-with-lainputs/zip-archive-input/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertowanie LaTeX do PNG z archiwów ZIP w Javie
 
 ## Wprowadzenie
@@ -238,19 +234,12 @@ Opanowanie procesu **convert latex to png** z archiwów zip w Javie jest cenną 
 
 ---
 
-**Last Updated:** 2026-09-14  
-**Tested With:** Aspose.TeX for Java 24.11  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-09-14  
+**Testowano z:** Aspose.TeX for Java 24.11  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 
 - [Konwertowanie LaTeX do PNG – Obsługa plików wejściowych LaTeX z systemu plików w Javie](/tex/java/working-with-lainputs/file-system-input/)
 - [Utworzenie archiwum ZIP w Javie z Aspose.TeX – Kompletny przewodnik](/tex/java/zip-archives/)
 - [Jak konwertować LaTeX na obrazy przy użyciu Aspose.TeX for Java](/tex/java/advanced-io/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

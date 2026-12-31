@@ -8,10 +8,6 @@ url: /zh-hant/net/custom-tex-formats/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.TeX for .NET 建立 TeX 自訂格式
 
 ## 簡介
@@ -85,13 +81,6 @@ A: 編譯格式通常只有數 MB；請保持巨集定義簡潔，以免產生�
 
 **Q: Aspose.TeX 是否支援 PDF/A 或其他合規標準？**  
 A: 支援，你可以設定輸出渲染器產生 PDF/A‑1b、PDF/A‑2u 以及其他合規格式。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -58,10 +58,6 @@ url: /it/net/custom-tex-formats/create-custom-tex-formats/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come generare documenti tex con formato in .NET
 
 In modern .NET development, **tex document generation** è un modo potente per produrre output tipografico di alta qualità senza dipendere da installazioni esterne di LaTeX. Aspose.TeX for .NET ti offre il controllo completo: puoi **creare un formato tex personalizzato**, indicare al motore una cartella di input dedicata e esportare in XPS, PDF, PNG o altri dispositivi—tutto da codice C# semplice.
@@ -181,11 +177,11 @@ R: La documentazione completa è ospitata nella **documentazione di riferimento 
 
 ### Domande aggiuntive
 
-**D: Posso generare PDF invece di XPS?**  
-R: Assolutamente. Sostituisci `new XpsDevice()` con `new PdfDevice()` e adatta il percorso di output di conseguenza.
+### Posso generare PDF invece di XPS?
+Assolutamente. Sostituisci `new XpsDevice()` con `new PdfDevice()` e adatta il percorso di output di conseguenza.
 
-**D: Devo ricompilare il file di formato dopo ogni modifica?**  
-R: Sì. Qualsiasi modifica a macro o impostazioni del motore richiede di rieseguire `tex -ini` per generare un nuovo file `.fmt`.
+### Devo ricompilare il file di formato dopo ogni modifica?
+Sì. Qualsiasi modifica a macro o impostazioni del motore richiede di rieseguire `tex -ini` per generare un nuovo file `.fmt`.
 
 ## Conclusione
 
@@ -202,11 +198,3 @@ Aspose.TeX for .NET offre una **soluzione robusta e ad alte prestazioni per la g
 - [Ottieni lo stream del file TeX (C#) usando Aspose.TeX API – Cartella di input richiesta](/tex/net/advanced-io/required-input-directory-csharp/)
 - [Come creare PDF con Aspose.TeX for .NET – Passo dopo passo](/tex/net/pdf-output/)
 - [Come creare documento XPS .NET – Converti TeX in output XPS con Aspose.TeX for .NET](/tex/net/xps-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

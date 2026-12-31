@@ -71,10 +71,6 @@ url: /hu/java/typesetting-tex-to-xps/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A TeX fájlok lépésről lépésre történő XPS-re konvertálása Java-ban
 
 ## Bevezetés
@@ -169,20 +165,12 @@ Tanulja meg, hogyan tipográfia TeX-et XPS-re Java-ban az Aspose.TeX használat�
 **Q:** Testreszabhatom az XPS kimenetet (pl. DPI, színtér)?  
 **A:** Igen. Az API biztosítja a `RenderingOptions`‑t, ahol a konverzió előtt beállíthatja a DPI‑t, színmódot és egyéb renderelési paramétereket.
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.TeX for Java (latest release)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-09-09  
+**Tesztelve:** Aspose.TeX for Java (latest release)  
+**Szerző:** Aspose
 
 ## Kapcsolódó tutorialok
 
 - [Egyszerű XPS konverzió](/tex/java/converting-lato-xps/simple-xps-conversion/)
 - [Haladó XPS konverzió](/tex/java/converting-lato-xps/advanced-xps-conversion/)
 - [Tipográfia Tex PDF-re külső stream használatával](/tex/java/typesetting-tex-to-pdf/typeset-tex-to-pdf-external-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

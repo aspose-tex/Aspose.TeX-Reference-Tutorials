@@ -71,10 +71,6 @@ url: /th/java/customizing-output/override-job-name-disk/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เขียนผลลัพธ์ของเทอร์มินัลไปยังไฟล์และแทนที่ชื่องานใน Java
 
 ## บทนำ
@@ -213,11 +209,3 @@ job.run();
 - [แปลง TeX เป็น PDF, แทนที่ชื่องานและเขียนผลลัพธ์เทอร์มินัลเป็น ZIP ใน Java](/tex/java/customizing-output/override-job-name-zip/)
 - [วิธีใช้ไฟล์ ZIP สำหรับอินพุตและเอาต์พุตใน Aspose.TeX Java](/tex/java/zip-archives/zip-archives-input-output/)
 - [วิธีแปลง TeX เป็น PNG ด้วย Stream Input และการจัดการเทอร์มินัลใน Java](/tex/java/advanced-io/stream-input-image-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

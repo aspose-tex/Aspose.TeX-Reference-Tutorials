@@ -45,10 +45,6 @@ url: /zh/java/managing-licenses/load-license-from-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从流中加载 Aspose TeX 许可证（Java）
 
 ## 介绍
@@ -132,52 +128,55 @@ System.out.println("License set successfully.");
 | 许可证未应用 | `setLicense` 前流已关闭 | 直接传递打开的流；不要提前关闭它。 |
 | 仍然出现评估水印 | 许可证文件已过期或损坏 | 从您的 Aspose 账户重新下载最新许可证。 |
 
-## 常见问题（附加）
-
-**Q: 可以将许可证存储在环境变量中吗？**  
-A: 是的。从变量中检索 Base‑64 字符串，将其解码为 `ByteArrayInputStream`，并传递给 `setLicense`。
-
-**Q: 将许可证文件嵌入 JAR 中安全吗？**  
-A: 如果 JAR 受保护且未公开分发，则是安全的。使用 `getResourceAsStream` 加载它。
-
-**Q: 这种方法适用于其他 Aspose 产品吗？**  
-A: 对于大多数 Aspose 库，模式相同——创建 `License` 对象并使用流调用 `setLicense`。
-
 ## 常见问答
 
-### Q1：可以在没有许可证的情况下使用 Aspose.TeX for Java 吗？
+### Q1: 可以在没有许可证的情况下使用 Aspose.TeX for Java 吗？
 
-A1：是的，您可以在没有许可证的情况下使用 Aspose.TeX for Java，但输出会被加上水印。
+A1: 是的，您可以在没有许可证的情况下使用 Aspose.TeX for Java，但输出会被加上水印。
 
-### Q2：在哪里可以找到 Aspose.TeX for Java 的完整文档？
+### Q2: 在哪里可以找到 Aspose.TeX for Java 的完整文档？
 
-A2：文档可在 [此处](https://reference.aspose.com/tex/java/) 获取。
+A2: 文档可在 [此处](https://reference.aspose.com/tex/java/) 获取。
 
-### Q3：是否提供免费试用？
+### Q3: 是否提供免费试用？
 
-A3：是的，您可以从 [发布页面](https://releases.aspose.com/) 获取免费试用。
+A3: 是的，您可以从 [发布页面](https://releases.aspose.com/) 获取免费试用。
 
-### Q4：如何购买许可证？
+### Q4: 如何购买许可证？
 
-A4：请访问 [购买页面](https://purchase.aspose.com/buy) 购买许可证。
+A4: 请访问 [购买页面](https://purchase.aspose.com/buy) 购买许可证。
 
-### Q5：是否提供临时许可证？
+### Q5: 是否提供临时许可证？
 
-A5：是的，临时许可证可在 [此处](https://purchase.aspose.com/temporary-license/) 获取。
+A5: 是的，临时许可证可在 [此处](https://purchase.aspose.com/temporary-license/) 获取。
 
-## 附加常见问题
+### Q6: 可以将许可证存储在环境变量中吗？
 
-**Q: 多次加载许可证会怎样？**  
-A: 后续对 `setLicense` 的调用仅会替换现有的许可证信息；不会产生性能惩罚。
+A6: 是的。从变量中检索 Base‑64 字符串，将其解码为 `ByteArrayInputStream`，并传递给 `setLicense`。
 
-**Q: 可以从网络共享加载许可证吗？**  
-A: 完全可以。提供一个从网络位置读取的 `InputStream`，例如 `Files.newInputStream(Paths.get("//server/share/license.lic"))`。
+### Q7: 将许可证文件嵌入 JAR 中安全吗？
 
-**Q: 可以以编程方式验证许可证吗？**  
-A: Aspose.TeX API 未提供直接的验证方法，但如果许可证无效，`setLicense` 将抛出异常，您可以捕获它。
+A7: 如果 JAR 受保护且未公开分发，则是安全的。使用 `getResourceAsStream` 加载它。
 
-**Q: 如何处理大型许可证文件？**  
-A: 许可证文件通常很小 (<10 KB)。如果遇到内存问题，请确保使用如上所示的流式方式，而不是将整个文件加载到字节数组中。
+### Q8: 这种方法适用于其他 Aspose 产品吗？
+
+A8: 对于大多数 Aspose 库，模式相同——创建 `License` 对象并使用流调用 `setLicense`。
+
+### Q9: 多次加载许可证会怎样？
+
+A9: 后续对 `setLicense` 的调用仅会替换现有的许可证信息；不会产生性能惩罚。
+
+### Q10: 可以从网络共享加载许可证吗？
+
+A10: 完全可以。提供一个从网络位置读取的 `InputStream`，例如 `Files.newInputStream(Paths.get("//server/share/license.lic"))`。
+
+### Q11: 可以以编程方式验证许可证吗？
+
+A11: Aspose.TeX API 未提供直接的验证方法，但如果许可证无效，`setLicense` 将抛出异常，您可以捕获它。
+
+### Q12: 如何处理大型许可证文件？
+
+A12: 许可证文件通常很小 (<10 KB)。如果遇到内存问题，请确保使用如上所示的流式方式，而不是将整个文件加载到字节数组中。
 
 ## 结论
 
@@ -191,15 +190,8 @@ A: 许可证文件通常很小 (<10 KB)。如果遇到内存问题，请确保
 **测试环境:** Aspose.TeX for Java 24.11 (latest at time of writing)  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [如何在 Java 中加载 Aspose.TeX 许可证 – 步骤指南](/tex/java/managing-licenses/)
 - [在 Java 中为 Aspose.TeX 设置计量许可证](/tex/java/managing-licenses/set-metered-license/)
 - [在 Java 中从 TeX 创建 PDF – 外部流排版](/tex/java/typesetting-tex-to-pdf/typeset-tex-to-pdf-external-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

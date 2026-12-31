@@ -41,10 +41,6 @@ url: /th/net/xps-output/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร XPS .NET – ทำงานกับผลลัพธ์ XPS
 
 ## บทนำ
@@ -133,15 +129,8 @@ A: Aspose มีไลเซนส์แบบถาวรและแบบส�
 **ทดสอบด้วย:** Aspose.TeX 24.11 for .NET  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [สร้างเอกสาร XPS ด้วย Aspose.TeX – การป้อนและส่งออกไฟล์](/tex/net/file-input-output/)
 - [PDF Output ทีละขั้นตอนโดยใช้ Aspose.TeX for .NET](/tex/net/pdf-output/)
 - [วิธีเขียนผลลัพธ์ - ควบคุมผลลัพธ์งานของ Aspose.TeX](/tex/net/job-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

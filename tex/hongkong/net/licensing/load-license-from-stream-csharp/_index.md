@@ -36,10 +36,6 @@ url: /zh-hant/net/licensing/load-license-from-stream-csharp/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.TeX (C#) 中從 Stream 設定授權
 
 ## 簡介
@@ -127,33 +123,31 @@ Console.WriteLine("License set successfully.");
 ## 常見問答
 
 **Q1: 可以在沒有授權的情況下使用 Aspose.TeX for .NET 嗎？**  
-A: 不行，必須擁有有效授權才能使用 Aspose.TeX 的全部功能。您可以取得暫時的試用授權進行測試。
+A1: 不行，必須擁有有效授權才能使用 Aspose.TeX 的全部功能。您可以取得暫時的試用授權進行測試。
 
 **Q2: 哪裡可以找到更多文件？**  
-A: 請參考 [Aspose.TeX 文件](https://reference.aspose.com/tex/net/) 以取得完整指南與 API 參考。
+A2: 請參考 [Aspose.TeX 文件](https://reference.aspose.com/tex/net/) 以取得完整指南與 API 參考。
 
 **Q3: 如何取得支援？**  
-A: 前往 [Aspose.TeX 論壇](https://forum.aspose.com/c/tex/47) 與社群及 Aspose 支援工程師聯繫。
+A3: 前往 [Aspose.TeX 論壇](https://forum.aspose.com/c/tex/47) 與社群及 Aspose 支援工程師聯繫。
 
 **Q4: 有免費試用版嗎？**  
-A: 有，您可在 [此處](https://releases.aspose.com/) 取得 Aspose.TeX for .NET 的免費試用版。
+A4: 有，您可在 [此處](https://releases.aspose.com/) 取得 Aspose.TeX for .NET 的免費試用版。
 
 **Q5: 哪裡可以購買商業授權？**  
-A: 您可在 [此處](https://purchase.aspose.com/buy) 購買 Aspose.TeX for .NET。
+A5: 您可在 [此處](https://purchase.aspose.com/buy) 購買 Aspose.TeX for .NET。
 
-## 其他常見問題
+**Q6: 可以將授權檔嵌入為資源嗎？**  
+A6: 可以。將 `.lic` 檔案加入專案，將 Build Action 設為 *Embedded Resource*，然後使用 `Assembly.GetManifestResourceStream` 取得 Stream 並傳給 `SetLicense`。
 
-**Q: 可以將授權檔嵌入為資源嗎？**  
-A: 可以。將 `.lic` 檔案加入專案，將 Build Action 設為 *Embedded Resource*，然後使用 `Assembly.GetManifestResourceStream` 取得 Stream 並傳給 `SetLicense`。
+**Q7: 載入授權會影響執行效能嗎？**  
+A7: 授權僅在啟動時讀取一次；之後的操作皆以完整速度執行，幾乎沒有可測量的開銷。
 
-**Q: 載入授權會影響執行效能嗎？**  
-A: 授權僅在啟動時讀取一次；之後的操作皆以完整速度執行，幾乎沒有可測量的開銷。
+**Q8: 將授權存放在共享網路磁碟上是否安全？**  
+A8: 可行，但請確保共享資料夾已受保護，且僅允許應用程式帳號具有讀取權限。
 
-**Q: 將授權存放在共享網路磁碟上是否安全？**  
-A: 可行，但請確保共享資料夾已受保護，且僅允許應用程式帳號具有讀取權限。
-
-**Q: 如何以程式方式驗證授權已套用？**  
-A: 呼叫 `SetLicense` 後，執行一項在評估模式下會被停用的功能（例如處理大型文件）。若未拋出例外，即表示授權已生效。
+**Q9: 如何以程式方式驗證授權已套用？**  
+A9: 呼叫 `SetLicense` 後，執行一項在評估模式下會被停用的功能（例如處理大型文件）。若未拋出例外，即表示授權已生效。
 
 ## 結論
 
@@ -170,9 +164,3 @@ A: 呼叫 `SetLicense` 後，執行一項在評估模式下會被停用的功能
 - [Load License C# – Load Aspose.TeX License from File](/tex/net/licensing/load-license-from-file-csharp/)
 - [Load Aspose.TeX License – Manage Aspose.TeX Licenses](/tex/net/licensing/)
 - [How to Set License for Aspose.TeX (C#)](/tex/net/licensing/set-metered-license-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -40,10 +40,6 @@ url: /pl/net/job-output/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać wyjście aspose.tex – Kontrola wyjścia zadania Aspose.TeX
 
 ## Wprowadzenie
@@ -121,20 +117,12 @@ A: Absolutnie. Kierując wyjście do określonego folderu i używając własnej 
 
 ---
 
-**Last Updated:** 2026-05-20  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-05-20  
+**Testowano z:** Aspose.TeX 24.11 for .NET  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 
 - [Przechwyć wyjście konsoli C# – Nadpisz nazwę zadania i zapisz wyjście na dysk](/tex/net/job-output/override-job-name-disk-output-csharp/)
 - [Konwertuj TeX do PDF i nadpisz nazwę zadania – Zapisz wyjście do ZIP (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
 - [Krok po kroku wyjście PDF przy użyciu Aspose.TeX dla .NET](/tex/net/pdf-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

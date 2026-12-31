@@ -12,10 +12,6 @@ url: /hu/java/working-with-lainputs/file-system-input/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # LaTeX konvertálása PNG‑re – LaTeX bemeneti fájlok kezelése fájlrendszerekből Java‑ban
 
 Ha **LaTeX‑t PNG‑re kell konvertálni** helyi fájlrendszeren tárolt fájlokkal dolgozva, jó helyen jársz. Ebben az útmutatóban végigvezetünk a teljes folyamaton – a szükséges könyvtárak létrehozásától a LaTeX dokumentum PNG képpé rendereléséig – a **Aspose.TeX** Java könyvtár használatával. A végére képes leszel **LaTeX‑t PNG‑ként menteni**, megadni a LaTeX bemeneti könyvtárát, és a konverziót bármely Java projektbe integrálni.
@@ -150,13 +146,6 @@ Most már megtanultad, hogyan **konvertálj LaTeX‑t PNG‑re** az Aspose.TeX s
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.TeX 24.11 for Java  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Utoljára frissítve:** 2026-02-20  
+**Tesztelve:** Aspose.TeX 24.11 for Java  
+**Szerző:** Aspose  

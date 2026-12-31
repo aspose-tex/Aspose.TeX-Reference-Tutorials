@@ -74,10 +74,6 @@ url: /vi/java/custom-format/creating-custom-formats/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo PDF từ TeX và tạo định dạng trong Java
 
 Việc tạo PDF từ TeX là một yêu cầu phổ biến khi bạn cần các tài liệu khoa học hoặc toán học chất lượng cao trong quy trình dựa trên Java. Trong hướng dẫn này, bạn sẽ khám phá cách **tạo một định dạng TeX tùy chỉnh** với Aspose.TeX, **đặt thư mục đầu vào và đầu ra của TeX**, và cuối cùng **tạo PDF từ TeX** một cách lặp lại và hiệu suất. Khi kết thúc, bạn sẽ có một tệp `.fmt` có thể tái sử dụng, đảm bảo kiểu dáng giống hệt cho mọi tài liệu bạn xử lý.
@@ -209,11 +205,3 @@ Bây giờ bạn đã có một công thức hoàn chỉnh, sẵn sàng cho môi
 - [Định dạng TeX tùy chỉnh](/tex/java/custom-tex-formats/typesetting-custom-tex-formats/)
 - [Cách đọc TeX – Hướng dẫn đặt thư mục đầu vào Java với Aspose.TeX for Java](/tex/java/advanced-io/required-input-directory/)
 - [Cách chuyển TeX sang XPS trong Java – Hướng dẫn từng bước](/tex/java/typesetting-tex-to-xps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

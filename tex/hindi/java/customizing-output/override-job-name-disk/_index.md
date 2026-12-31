@@ -72,10 +72,6 @@ url: /hi/java/customizing-output/override-job-name-disk/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # टर्मिनल आउटपुट को फ़ाइल में लिखें और जावा में जॉब नाम को ओवरराइड करें
 
 ## परिचय
@@ -212,11 +208,3 @@ A: सीधे [Aspose.TeX buying page](https://purchase.aspose.com/buy) से
 - [जावा में TeX को PDF में बदलें, जॉब नाम ओवरराइड करें और टर्मिनल आउटपुट को ZIP में लिखें](/tex/java/customizing-output/override-job-name-zip/)
 - [Aspose.TeX Java में इनपुट और आउटपुट के लिए ZIP आर्काइव्स का उपयोग कैसे करें](/tex/java/zip-archives/zip-archives-input-output/)
 - [जावा में स्ट्रीम इनपुट और टर्मिनल हैंडलिंग के साथ TeX को PNG में कैसे बदलें](/tex/java/advanced-io/stream-input-image-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ url: /zh-hant/net/xps-output/typeset-tex-to-xps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 .NET 中使用 Aspose.TeX 將 TeX 轉換為 XPS
 
 ## 介紹
@@ -134,37 +130,35 @@ new TeXJob("hello-world", new XpsDevice(stream), options).Run();
 
 ## 常見問題
 
-### Q1：Aspose.TeX 是否相容於 .NET Core？
-A1：是的，Aspose.TeX 完全相容於 .NET Core。
+### Q1: Aspose.TeX 是否相容於 .NET Core？
+A1: 是的，Aspose.TeX 完全相容於 .NET Core。
 
-### Q2：我可以在商業專案中使用 Aspose.TeX 嗎？
-A2：絕對可以！Aspose.TeX 可用於商業與個人用途。
+### Q2: 我可以在商業專案中使用 Aspose.TeX 嗎？
+A2: 絕對可以！Aspose.TeX 可用於商業與個人用途。
 
-### Q3：在哪裡可以找到更多範例與資源？
-A3：請前往 Aspose.TeX 文件說明 [here](https://reference.aspose.com/tex/net/) 取得更多範例與詳細資源。
+### Q3: 在哪裡可以找到更多範例與資源？
+A3: 請前往 Aspose.TeX 文件說明 [here](https://reference.aspose.com/tex/net/) 取得更多範例與詳細資源。
 
-### Q4：如何取得 Aspose.TeX 的支援？
-A4：請造訪 Aspose.TeX 支援論壇 [here](https://forum.aspose.com/c/tex/47) 以獲得社群協助。
+### Q4: 如何取得 Aspose.TeX 的支援？
+A4: 請造訪 Aspose.TeX 支援論壇 [here](https://forum.aspose.com/c/tex/47) 以獲得社群協助。
 
-### Q5：是否提供免費試用？
-A5：是的，您可於 [here](https://releases.aspose.com/) 取得免費試用。
+### Q5: 是否提供免費試用？
+A5: 是的，您可於 [here](https://releases.aspose.com/) 取得免費試用。
 
-## 常見問答
+### Q6: 此函式庫是否支援 Unicode 數學符號？
+A6: 是的，Aspose.TeX 完全支援 Unicode，讓您能在不需額外設定的情況下渲染複雜的數學表達式。
 
-**Q: 此函式庫是否支援 Unicode 數學符號？**  
-A: 是的，Aspose.TeX 完全支援 Unicode，讓您能在不需額外設定的情況下渲染複雜的數學表達式。
+### Q7: 我可以在一次執行中轉換多個 TeX 檔案嗎？
+A7: 當然可以。建立迴圈為每個來源檔案實例化 `TeXJob`，並重複使用相同的 `XpsDevice` 設定。
 
-**Q: 我可以在一次執行中轉換多個 TeX 檔案嗎？**  
-A: 當然可以。建立迴圈為每個來源檔案實例化 `TeXJob`，並重複使用相同的 `XpsDevice` 設定。
+### Q8: 我能處理的最大檔案大小是多少？
+A8: 引擎可處理最高 **500 MB** 的檔案，且因串流架構，記憶體使用量維持在 200 MB 以下。
 
-**Q: 我能處理的最大檔案大小是多少？**  
-A: 引擎可處理最高 **500 MB** 的檔案，且因串流架構，記憶體使用量維持在 200 MB 以下。
+### Q9: 有辦法自訂頁面尺寸或邊距嗎？
+A9: 有，`XpsDevice` 的選項包含頁寬、頁高與邊距設定屬性。
 
-**Q: 有辦法自訂頁面尺寸或邊距嗎？**  
-A: 有，`XpsDevice` 的選項包含頁寬、頁高與邊距設定屬性。
-
-**Q: 需要在伺服器上安裝 TeX 發行版嗎？**  
-A: 不需要外部的 TeX 發行版；Aspose.TeX 內建自己的渲染引擎。
+### Q10: 需要在伺服器上安裝 TeX 發行版嗎？
+A10: 不需要外部的 TeX 發行版；Aspose.TeX 內建自己的渲染引擎。
 
 ---
 
@@ -172,15 +166,8 @@ A: 不需要外部的 TeX 發行版；Aspose.TeX 內建自己的渲染引擎。
 **測試環境：** Aspose.TeX 24.11 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何在 .NET 中使用 Aspose.TeX 將 TeX 轉換為 PDF](/tex/net/pdf-output/typeset-tex-to-pdf/)
 - [在 .NET 中使用 Aspose.TeX 將 LaTeX 轉換為 PNG](/tex/net/latex-conversion/to-png/)
 - [進階 Aspose.TeX 輸入與輸出](/tex/net/advanced-io/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

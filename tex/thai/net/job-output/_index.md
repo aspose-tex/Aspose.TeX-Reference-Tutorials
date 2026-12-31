@@ -39,10 +39,6 @@ url: /th/net/job-output/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเขียนผลลัพธ์ aspose.tex – ควบคุมผลลัพธ์งาน Aspose.TeX
 
 ## บทนำ
@@ -119,20 +115,12 @@ A: แน่นอน. การกำหนดโฟลเดอร์ผลล
 
 ---
 
-**Last Updated:** 2026-05-20  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-05-20  
+**ทดสอบด้วย:** Aspose.TeX 24.11 for .NET  
+**ผู้เขียน:** Aspose
 
 ## บทเรียนที่เกี่ยวข้อง
 
 - [Capture Console Output C# – Override Job Name & Write Output to Disk](/tex/net/job-output/override-job-name-disk-output-csharp/)
 - [Convert TeX to PDF and Override Job Name – Write Output to ZIP (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
 - [Step by Step PDF Output Using Aspose.TeX for .NET](/tex/net/pdf-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

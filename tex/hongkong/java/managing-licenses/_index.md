@@ -74,10 +74,6 @@ url: /zh-hant/java/managing-licenses/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中載入 aspose tex 授權 – 逐步指南
 
 ## 簡介
@@ -235,10 +231,3 @@ A: 重新實例化 `License` 物件並再次呼叫 `setLicense`；新授權會�
 - [Java 授權管理：如何從檔案設定授權](/tex/java/managing-licenses/load-license-from-file/)
 - [從串流載入授權](/tex/java/managing-licenses/load-license-from-stream/)
 - [為 Aspose.TeX 在 Java 設定計量授權](/tex/java/managing-licenses/set-metered-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

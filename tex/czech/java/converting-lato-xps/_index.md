@@ -69,10 +69,6 @@ url: /cs/java/converting-lato-xps/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést XPS: Převod LaTeX na XPS v Javě
 
 ## Úvod
@@ -147,20 +143,12 @@ A: Absolutely. Replace `SaveFormat.XPS` with `SaveFormat.PDF` in the `save` call
 **Q: What if I need to change the default font family?**  
 A: Use the `FontSettings` class to specify a custom font collection before rendering.
 
-**Last updated:** 2026-08-23  
-**Tested with:** Aspose.TeX for Java (latest)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-08-23  
+**Testováno s:** Aspose.TeX for Java (latest)  
+**Autor:** Aspose
 
 ## Související tutoriály
 
 - [Java generování PDF z LaTeX: Pokročilé možnosti převodu s Aspose.TeX](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [Jak načíst licenci Aspose.TeX v Javě – krok za krokem průvodce](/tex/java/managing-licenses/)
 - [java latex na svg: Přizpůsobení výstupu TeX v Aspose.TeX pro Java](/tex/java/customizing-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

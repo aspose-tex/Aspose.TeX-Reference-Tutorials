@@ -52,10 +52,6 @@ url: /sv/java/typesetting-tex-to-xps/typeset-tex-to-xps-external-stream/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man konverterar TeX till XPS i Java med extern ström
 
 ## Introduktion
@@ -214,10 +210,3 @@ Grattis! Du har just lärt dig **hur man konverterar TeX** till ett XPS‑dokume
 - [Typsätt Tex till Pdf extern ström](/tex/java/typesetting-tex-to-pdf/typeset-tex-to-pdf-external-stream/)
 - [Konvertera TeX till PNG med ströminmatning och terminalhantering i Java](/tex/java/advanced-io/stream-input-image-output/)
 - [Hur man läser TeX – Ange inmatningskatalog Java‑guide med Aspose.TeX for Java](/tex/java/advanced-io/required-input-directory/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

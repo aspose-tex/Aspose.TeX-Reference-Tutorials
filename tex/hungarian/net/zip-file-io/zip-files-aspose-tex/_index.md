@@ -75,10 +75,6 @@ url: /hu/net/zip-file-io/zip-files-aspose-tex/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ZIP fájlok használata az Aspose.TeX for .NET‑vel
 
 ## Bevezetés
@@ -229,18 +225,11 @@ A konverzió befejezése után zárja le és fejezze be a kimeneti ZIP archívum
 **Tesztelve:** Aspose.TeX 24.11 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan olvassunk ZIP fájlokat az Aspose.TeX for .NET‑el](/tex/net/zip-file-io/)
 - [TeX konvertálása PDF‑re és a feladat nevének felülírása – Kimenet írása ZIP‑be (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
 - [latex to pdf .net – 2 egyszerű módszer az Aspose.TeX‑szel](/tex/net/latex-conversion/to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```csharp
 using Aspose.TeX.IO;

@@ -76,10 +76,6 @@ url: /ko/java/working-with-lainputs/zip-archive-input/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Zip 아카이브의 LaTeX를 PNG로 변환
 
 ## 소개
@@ -246,10 +242,3 @@ Java에서 zip 아카이브의 **convert latex to png** 과정을 마스터하�
 - [LaTeX를 PNG로 변환 – Java에서 파일 시스템의 LaTeX 입력 파일 처리](/tex/java/working-with-lainputs/file-system-input/)
 - [Aspose.TeX를 사용한 Java에서 ZIP 아카이브 만들기 – 완전 가이드](/tex/java/zip-archives/)
 - [Aspose.TeX for Java로 LaTeX를 이미지로 변환하는 방법](/tex/java/advanced-io/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

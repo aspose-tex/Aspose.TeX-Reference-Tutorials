@@ -50,10 +50,6 @@ url: /nl/net/svg-math-rendering/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Genereer SVG vanuit LaTeX: Wiskundige weergave met SVG
 
 ## Introductie
@@ -160,20 +156,12 @@ A: Ja—u kunt door een collectie LaTeX‑strings itereren en elke renderen naar
 
 ---
 
-**Last Updated:** 2026-08-08  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-08-08  
+**Getest met:** Aspose.TeX 24.11 for .NET  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 
 - [SVG maken vanuit LaTeX in .NET met Aspose.TeX – Eenvoudige gids](/tex/net/latex-conversion/to-svg/)
 - [LaTeX renderen naar SVG met Aspose.TeX (C#)](/tex/net/render-latex-figures/svg-latex-figure-renderer-csharp/)
 - [LaTeX‑wiskunde renderen met Aspose.TeX](/tex/net/render-latex-math/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ url: /ru/net/xps-output/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание XPS Document .NET – Работа с XPS Output
 
 ## Введение
@@ -133,15 +129,8 @@ A: Aspose предлагает бессрочные и подписные лиц
 **Тестировано с:** Aspose.TeX 24.11 for .NET  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Создать XPS Document с Aspose.TeX – ввод и вывод файлов](/tex/net/file-input-output/)
 - [Пошаговый вывод PDF с использованием Aspose.TeX for .NET](/tex/net/pdf-output/)
 - [Как записать вывод — управление выводом задания Aspose.TeX](/tex/net/job-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

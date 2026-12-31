@@ -45,10 +45,6 @@ url: /ru/net/licensing/set-metered-license-csharp/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить лицензию с оплатой за использование C# для Aspose.TeX
 
 ## Введение
@@ -177,16 +173,8 @@ A: Да, при условии, что сервис может достичь к
 **Тестировано с:** Aspose.TeX 24.10 for .NET  
 **Автор:** Aspose  
 
-
 ## Связанные руководства
 
 - [Загрузить лицензию C# – загрузить лицензию Aspose.TeX из файла](/tex/net/licensing/load-license-from-file-csharp/)
 - [Как загрузить лицензию из потока в Aspose.TeX (C#)](/tex/net/licensing/load-license-from-stream-csharp/)
 - [Загрузить лицензию Aspose.TeX – Управление лицензиями Aspose.TeX](/tex/net/licensing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

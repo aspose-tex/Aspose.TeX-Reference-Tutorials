@@ -48,10 +48,6 @@ url: /ar/java/customizing-output/render-lamath-png/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل LaTeX إلى PNG في Java
 
 إذا كنت تبحث عن **كيفية عرض LaTeX** داخل تطبيق Java، فإن Aspose.TeX for Java يوفّر لك طريقة نظيفة وجاهزة للترخيص **لتحويل LaTeX إلى PNG** دون الحاجة لتثبيت توزيعة TeX كاملة. خلال الدقائق القليلة القادمة سنقوم بإعداد المشروع، تعديل خيارات العرض، وإنتاج PNG عالي الجودة يمكنك تضمينه في التقارير، صفحات الويب، أو واجهات المستخدم المكتبية.
@@ -188,11 +184,3 @@ System.out.println("Size: " + size.getWidth() + "x" + size.getHeight());
 - [تحويل LaTeX إلى PNG - خيارات متقدمة مع Aspose.TeX for Java](/tex/java/converting-lato-images/advanced-png-conversion/)
 - [كيفية عرض latex إلى svg في Java باستخدام Aspose.TeX](/tex/java/customizing-output/render-lafigures-svg/)
 - [تحويل LaTeX إلى PNG – معالجة ملفات إدخال LaTeX من أنظمة الملفات في Java](/tex/java/working-with-lainputs/file-system-input/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

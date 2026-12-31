@@ -35,10 +35,6 @@ url: /hi/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में ज़िप आर्काइव कैसे बनाएं और LaTeX को PDF में बदलें
 
 ## परिचय
@@ -141,7 +137,7 @@ Aspose.TeX का उपयोग करके जावा में LaTeX क�
 ### [जावा में कस्टम TeX फ़ॉर्मेट निर्माण](./custom-format/)
 Aspose.TeX के साथ जावा में टाइपसेटिंग स्थिरता को बढ़ाएँ। सहज और कुशल दस्तावेज़ फ़ॉर्मेटिंग के लिए कस्टम TeX फ़ॉर्मेट बनाने पर हमारे ट्यूटोरियल में डुबकी लगाएँ।
 
-### [Aspose.TeX for Java में लाइसेंस प्रबंधन](./manage​ing-licenses/)
+### [Aspose.TeX for Java में लाइसेंस प्रबंधन](./managing-licenses/)
 Aspose.TeX for Java की क्षमता को अनलॉक करें! लाइसेंस को आसानी से प्रबंधित करना सीखें - फ़ाइल, स्ट्रीम से लोड करें, या हमारे चरण‑दर‑चरण ट्यूटोरियल के साथ मीटर लाइसेंस सेटअप करें।
 
 ### [Aspose.TeX for Java में TeX आउटपुट को कस्टमाइज़ करना](./customizing-output/)
@@ -187,10 +183,3 @@ A: हाँ, आप `extractEntry("path/to/file.tex")` कॉल करके �
 - [Aspose.TeX for Java के साथ LaTeX को PNG में बदलना - उन्नत विकल्प](/tex/java/converting-lato-images/advanced-png-conversion/)
 - [Aspose.TeX के साथ जावा में LaTeX को XPS में बदलने का तरीका](/tex/java/converting-lato-xps/advanced-xps-conversion/)
 - [Aspose.TeX जावा में इनपुट और आउटपुट के लिए ZIP आर्काइव्स का उपयोग](/tex/java/zip-archives/zip-archives-input-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

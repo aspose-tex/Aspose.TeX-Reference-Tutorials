@@ -50,10 +50,6 @@ url: /cs/java/customizing-output/override-job-name-zip/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit PDF dokument z TeX a zabalit logy do ZIP v Javě
 
 ## Úvod
@@ -214,13 +210,6 @@ Nyní jste viděli, jak **create PDF document from TeX**, přepsat název úlohy
 **Testováno s:** Aspose.TeX for Java 24.11 (latest at time of writing)  
 **Autor:** Aspose  
 
-
-
-
-
-
-
-
 ```java
 // Finalize the output ZIP archive
 ((OutputZipDirectory) options.getOutputWorkingDirectory()).finish();
@@ -231,11 +220,3 @@ Nyní jste viděli, jak **create PDF document from TeX**, přepsat název úlohy
 - [Vytvořit ZIP archiv v Javě s Aspose.TeX – Kompletní průvodce](/tex/java/zip-archives/)
 - [Java generovat PDF z LaTeX: Pokročilé možnosti konverze s Aspose.TeX](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [Jak načíst licenci Aspose.TeX v Javě – krok za krokem](/tex/java/managing-licenses/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

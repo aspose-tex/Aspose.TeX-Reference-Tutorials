@@ -38,10 +38,6 @@ url: /de/net/licensing/load-license-from-stream-csharp/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man die Lizenz aus einem Stream in Aspose.TeX (C#) setzt
 
 ## Einführung
@@ -126,33 +122,31 @@ Console.WriteLine("License set successfully.");
 ## FAQ
 
 **F1: Kann ich Aspose.TeX für .NET ohne Lizenz verwenden?**  
-A: Nein, eine gültige Lizenz ist erforderlich, um die volle Funktionalität von Aspose.TeX zu nutzen. Sie können eine temporäre Testlizenz für Tests erhalten.
+A1: Nein, eine gültige Lizenz ist erforderlich, um die volle Funktionalität von Aspose.TeX zu nutzen. Sie können eine temporäre Testlizenz für Tests erhalten.
 
 **F2: Wo finde ich zusätzliche Dokumentation?**  
-A: Siehe die [Aspose.TeX Dokumentation](https://reference.aspose.com/tex/net/) für umfassende Anleitungen und API‑Referenzen.
+A2: Siehe die [Aspose.TeX Dokumentation](https://reference.aspose.com/tex/net/) für umfassende Anleitungen und API‑Referenzen.
 
 **F3: Wie erhalte ich Support?**  
-A: Besuchen Sie das [Aspose.TeX‑Forum](https://forum.aspose.com/c/tex/47), um mit der Community und den Support‑Ingenieuren von Aspose in Kontakt zu treten.
+A3: Besuchen Sie das [Aspose.TeX‑Forum](https://forum.aspose.com/c/tex/47), um mit der Community und den Support‑Ingenieuren von Aspose in Kontakt zu treten.
 
 **F4: Gibt es eine kostenlose Testversion?**  
-A: Ja, Sie können die kostenlose Testversion von Aspose.TeX für .NET [hier](https://releases.aspose.com/) nutzen.
+A4: Ja, Sie können die kostenlose Testversion von Aspose.TeX für .NET [hier](https://releases.aspose.com/) nutzen.
 
 **F5: Wo kann ich eine kommerzielle Lizenz erwerben?**  
-A: Sie können Aspose.TeX für .NET [hier](https://purchase.aspose.com/buy) erwerben.
+A5: Sie können Aspose.TeX für .NET [hier](https://purchase.aspose.com/buy) erwerben.
 
-## Häufig gestellte Fragen (Zusätzlich)
+**F6: Kann ich die Lizenzdatei als Ressource einbetten?**  
+A6: Ja. Fügen Sie die `.lic`‑Datei zu Ihrem Projekt hinzu, setzen Sie die Build‑Aktion auf *Embedded Resource* und rufen Sie sie mit `Assembly.GetManifestResourceStream` ab, um den Stream an `SetLicense` zu übergeben.
 
-**F: Kann ich die Lizenzdatei als Ressource einbetten?**  
-A: Ja. Fügen Sie die `.lic`‑Datei zu Ihrem Projekt hinzu, setzen Sie die Build‑Aktion auf *Embedded Resource* und rufen Sie sie mit `Assembly.GetManifestResourceStream` ab, um den Stream an `SetLicense` zu übergeben.
+**F7: Beeinflusst das Laden der Lizenz die Laufzeit‑Performance?**  
+A7: Die Lizenz wird einmal beim Start gelesen; nachfolgende Vorgänge laufen mit voller Geschwindigkeit ohne messbaren Mehraufwand.
 
-**F: Beeinflusst das Laden der Lizenz die Laufzeit‑Performance?**  
-A: Die Lizenz wird einmal beim Start gelesen; nachfolgende Vorgänge laufen mit voller Geschwindigkeit ohne messbaren Mehraufwand.
+**F8: Ist es sicher, die Lizenz auf einem freigegebenen Netzlaufwerk zu speichern?**  
+A8: Es funktioniert, Sie sollten jedoch das Laufwerk sichern und sicherstellen, dass nur das Anwendungskonto Lesezugriff hat.
 
-**F: Ist es sicher, die Lizenz auf einem freigegebenen Netzlaufwerk zu speichern?**  
-A: Es funktioniert, Sie sollten jedoch das Laufwerk sichern und sicherstellen, dass nur das Anwendungskonto Lesezugriff hat.
-
-**F: Wie kann ich programmgesteuert überprüfen, ob die Lizenz angewendet wurde?**  
-A: Rufen Sie nach dem Aufruf von `SetLicense` eine Funktion auf, die im Evaluierungsmodus deaktiviert ist (z. B. die Verarbeitung eines großen Dokuments). Wenn keine Ausnahme ausgelöst wird, ist die Lizenz aktiv.
+**F9: Wie kann ich programmgesteuert überprüfen, ob die Lizenz angewendet wurde?**  
+A9: Rufen Sie nach dem Aufruf von `SetLicense` eine Funktion auf, die im Evaluierungsmodus deaktiviert ist (z. B. die Verarbeitung eines großen Dokuments). Wenn keine Ausnahme ausgelöst wird, ist die Lizenz aktiv.
 
 ## Fazit
 
@@ -169,9 +163,3 @@ Sie wissen jetzt, **wie man die Lizenz** für Aspose.TeX aus einem Stream mit C#
 - [Lizenz laden C# – Aspose.TeX‑Lizenz aus Datei laden](/tex/net/licensing/load-license-from-file-csharp/)
 - [Aspose.TeX‑Lizenz laden – Aspose.TeX‑Lizenzen verwalten](/tex/net/licensing/)
 - [Wie man die Lizenz für Aspose.TeX (C#) setzt](/tex/net/licensing/set-metered-license-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

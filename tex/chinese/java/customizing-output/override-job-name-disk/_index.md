@@ -70,10 +70,6 @@ url: /zh/java/customizing-output/override-job-name-disk/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将终端输出写入文件并在 Java 中覆盖作业名称
 
 ## 介绍
@@ -203,20 +199,12 @@ job.run();
 
 ---
 
-**Last Updated:** 2026-08-18  
-**Tested With:** Aspose.TeX 24.11 for Java  
-**Author:** Aspose
+**最后更新：** 2026-08-18  
+**测试环境：** Aspose.TeX 24.11 for Java  
+**作者：** Aspose
 
 ## 相关教程
 
 - [在 Java 中将 TeX 转换为 PDF、覆盖作业名称并将终端输出写入 ZIP](/tex/java/customizing-output/override-job-name-zip/)
 - [在 Aspose.TeX Java 中如何使用 ZIP 档案进行输入和输出](/tex/java/zip-archives/zip-archives-input-output/)
 - [在 Java 中使用流输入和终端处理将 TeX 转换为 PNG](/tex/java/advanced-io/stream-input-image-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

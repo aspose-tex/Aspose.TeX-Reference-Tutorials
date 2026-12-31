@@ -69,10 +69,6 @@ url: /vi/java/customizing-output/render-lafigures-png/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo PNG từ LaTeX trong Java
 
 ## Giới thiệu
@@ -118,7 +114,6 @@ import com.aspose.tex.PngFigureRendererOptions;
 
 import util.Utils;
 ```
-```
 
 ## Cách generate PNG từ LaTeX bằng Aspose.TeX
 
@@ -137,7 +132,6 @@ options.setBackgroundColor(Color.WHITE);
 options.setLogStream(new ByteArrayOutputStream());
 options.showTerminal(true);
 ```
-```
 
 ### Bước 2: định nghĩa hình LaTeX  
 
@@ -149,7 +143,6 @@ String latexFigure = "\\setlength{\\unitlength}{0.8cm}\r\n" +
                     "\\thicklines\r\n" +
                     // ... (your LaTeX figure content)
                     "\\end{picture}";
-```
 ```
 
 ### Bước 3: render và lưu  
@@ -166,7 +159,6 @@ try {
         stream.close();
 }
 ```
-```
 
 ### Bước 4: kiểm tra kết quả  
 
@@ -177,7 +169,6 @@ System.out.println(options.getErrorReport());
 System.out.println();
 System.out.println("Size: " + size.getWidth() + "x" + size.getHeight());
 // ExEnd:PngLaTeXFigureRenderer
-```
 ```
 
 ## Các trường hợp sử dụng phổ biến cho việc render hình LaTeX thành PNG
@@ -226,11 +217,3 @@ A: Bạn có thể lặp qua một tập hợp các chuỗi LaTeX, tái sử d�
 - [Java tạo PDF từ LaTeX: Tùy chọn chuyển đổi nâng cao với Aspose.TeX](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [Cách render latex sang svg trong Java với Aspose.TeX](/tex/java/customizing-output/render-lafigures-svg/)
 - [Cách sử dụng ZIP Archives cho Input và Output trong Aspose.TeX Java](/tex/java/zip-archives/zip-archives-input-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

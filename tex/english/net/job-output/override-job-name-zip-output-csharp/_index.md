@@ -63,10 +63,6 @@ schemas:
     answer: Roughly 10–15 minutes once the environment is set up.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Convert TeX to PDF and Override Job Name – Write Output to ZIP (C#)
 
 In this tutorial you’ll learn **how to convert tex to pdf** while also overriding the job name and capturing the terminal output inside a ZIP archive. Aspose.TeX for .NET makes it straightforward to generate PDF from TeX, giving you full control over job configuration and output handling. Whether you’re automating report generation or building a TeX‑based publishing pipeline, the steps below will get you from a plain TeX source to a ready‑to‑use PDF file stored in a ZIP container.
@@ -204,15 +200,8 @@ You now have a complete, production‑ready example that **converts TeX to PDF**
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [How to Write Output - Control Aspose.TeX Job Output](/tex/net/job-output/)
 - [Capture Console Output C# – Override Job Name & Write Output to Disk](/tex/net/job-output/override-job-name-disk-output-csharp/)
 - [Step by Step PDF Output Using Aspose.TeX for .NET](/tex/net/pdf-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

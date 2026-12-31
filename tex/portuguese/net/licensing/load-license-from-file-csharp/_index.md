@@ -48,10 +48,6 @@ url: /pt/net/licensing/load-license-from-file-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Carregar licença Aspose.TeX em C# – load aspose.tex license
 
 ## Introdução
@@ -91,10 +87,8 @@ Para referência detalhada da API, consulte a [documentation](https://reference.
 
 Para começar a usar o Aspose.TeX, importe o namespace principal que contém as classes de licenciamento:
 
-``` 
 ```csharp
 using System;
-```
 ```
 
 ## Como carregar licença c# para Aspose.TeX
@@ -103,24 +97,20 @@ using System;
 
 ### Etapa 1: inicializar o objeto de licença
 
-``` 
 ```csharp
 // ExStart:LoadLicenseFromFile
 // Initialize license object.
 License license = new License();
-```
 ```
 
 ### Etapa 2: aplicar o arquivo de licença
 
 `SetLicense` é um método da classe `License` que carrega a licença a partir de um caminho de arquivo ou stream. Chame `SetLicense` com um caminho completo ou um stream. Usar um stream permite incorporar a licença como recurso, o que é útil para implantações em nuvem onde o acesso ao sistema de arquivos é restrito.
 
-``` 
 ```csharp
 // ExStart:LoadLicenseFromFile
 // Initialize license object.
 License license = new License();
-```
 ```
 
 > **Dica profissional:** Armazene o caminho da licença em *appsettings.json* ou em uma variável de ambiente e leia‑o em tempo de execução. Isso evita codificação fixa de caminhos absolutos e torna sua aplicação portátil entre ambientes.
@@ -158,13 +148,11 @@ A: Após chamar `SetLicense`, as marcas d'água de avaliação desaparecem. Em v
 **Testado com:** Aspose.TeX 24.11 para .NET  
 **Autor:** Aspose
 
-``` 
 ```csharp
 // Set license.
 license.SetLicense("D:\\Aspose.Total.NET.lic");
 Console.WriteLine("License set successfully.");
 // ExEnd:LoadLicenseFromFile
-```
 ```
 
 ## Tutoriais relacionados
@@ -172,11 +160,3 @@ Console.WriteLine("License set successfully.");
 - [Load Aspose.TeX License – Manage Aspose.TeX Licenses](/tex/net/licensing/)
 - [How to Load License from Stream in Aspose.TeX (C#)](/tex/net/licensing/load-license-from-stream-csharp/)
 - [How to Set License for Aspose.TeX (C#)](/tex/net/licensing/set-metered-license-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

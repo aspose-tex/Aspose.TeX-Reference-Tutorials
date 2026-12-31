@@ -38,10 +38,6 @@ url: /hu/net/xps-output/typeset-tex-to-xps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk TeX-et XPS-re .NET-ben az Aspose.TeX segítségével
 
 ## Bevezetés
@@ -151,22 +147,20 @@ A4: Látogassa meg az Aspose.TeX támogatási fórumot [itt](https://forum.aspos
 ### Q5: Elérhető ingyenes próba?
 A5: Igen, ingyenes próbát érhet el [itt](https://releases.aspose.com/).
 
-## Gyakran Feltett Kérdések
+### Q6: Támogatja a könyvtár a Unicode matematikai szimbólumokat?
+A6: Igen, az Aspose.TeX teljes mértékben támogatja a Unicode-ot, lehetővé téve összetett matematikai kifejezések renderelését további konfiguráció nélkül.
 
-**Q: Támogatja a könyvtár a Unicode matematikai szimbólumokat?**  
-A: Igen, az Aspose.TeX teljes mértékben támogatja a Unicode-ot, lehetővé téve összetett matematikai kifejezések renderelését további konfiguráció nélkül.
+### Q7: Konvertálhatok több TeX fájlt egyetlen futtatás során?
+A7: Természetesen. Hozzon létre egy ciklust, amely minden forrásfájlhoz egy `TeXJob` példányt hoz létre, és újra felhasználja ugyanazt az `XpsDevice` beállítást.
 
-**Q: Konvertálhatok több TeX fájlt egyetlen futtatás során?**  
-A: Természetesen. Hozzon létre egy ciklust, amely minden forrásfájlhoz egy `TeXJob` példányt hoz létre, és újra felhasználja ugyanazt az `XpsDevice` beállítást.
+### Q8: Mi a maximális fájlméret, amit feldolgozhatok?
+A8: A motor akár **500 MB**-ig terjedő fájlokat is képes kezelni, miközben a memóriahasználat 200 MB alatt marad streaming architektúrájának köszönhetően.
 
-**Q: Mi a maximális fájlméret, amit feldolgozhatok?**  
-A: A motor akár **500 MB**-ig terjedő fájlokat is képes kezelni, miközben a memóriahasználat 200 MB alatt marad streaming architektúrájának köszönhetően.
+### Q9: Van mód az oldal méretének vagy margóinak testreszabására?
+A9: Igen, az `XpsDevice` beállítások tartalmaznak tulajdonságokat az oldal szélességéhez, magasságához és a margók beállításához.
 
-**Q: Van mód az oldal méretének vagy margóinak testreszabására?**  
-A: Igen, az `XpsDevice` beállítások tartalmaznak tulajdonságokat az oldal szélességéhez, magasságához és a margók beállításához.
-
-**Q: Szükséges TeX disztribúciót telepíteni a szerveren?**  
-A: Nem szükséges külső TeX disztribúció; az Aspose.TeX saját renderelő motorral rendelkezik.
+### Q10: Szükséges TeX disztribúciót telepíteni a szerveren?
+A10: Nem szükséges külső TeX disztribúció; az Aspose.TeX saját renderelő motorral rendelkezik.
 
 ---
 
@@ -174,15 +168,8 @@ A: Nem szükséges külső TeX disztribúció; az Aspose.TeX saját renderelő m
 **Tesztelve ezzel:** Aspose.TeX 24.11 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [Hogyan konvertáljunk TeX-et PDF-re .NET-ben az Aspose.TeX használatával](/tex/net/pdf-output/typeset-tex-to-pdf/)
 - [LaTeX konvertálása PNG-re .NET-ben az Aspose.TeX segítségével](/tex/net/latex-conversion/to-png/)
 - [Haladó Aspose.TeX bemenet és kimenet](/tex/net/advanced-io/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

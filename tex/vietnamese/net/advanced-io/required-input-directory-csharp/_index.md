@@ -9,10 +9,6 @@ url: /vi/net/advanced-io/required-input-directory-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy Luồng Tập Tin C# trong Aspose.TeX Thư Mục Đầu Vào Yêu Cầu
 
 ## Giới thiệu
@@ -157,8 +153,6 @@ A: Có, bạn có thể khám phá phiên bản dùng thử miễn phí [tại �
 **Q: How can I obtain a temporary license for Aspose.TeX for .NET?**  
 A: Bạn có thể lấy giấy phép tạm thời [tại đây](https://purchase.aspose.com/temporary-license/).
 
-## Các câu hỏi thường gặp bổ sung
-
 **Q: Can I use this class in a .NET Core project?**  
 A: Chắc chắn—`IInputWorkingDirectory` và `IFileCollector` không phụ thuộc vào nền tảng.
 
@@ -170,13 +164,6 @@ A: Aspose.TeX hỗ trợ .NET 5, .NET 6 và các phiên bản sau, cũng nh�
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Cập nhật lần cuối:** 2026-03-24  
+**Kiểm tra với:** Aspose.TeX 24.11 for .NET  
+**Tác giả:** Aspose  

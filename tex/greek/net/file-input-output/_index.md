@@ -53,10 +53,6 @@ url: /el/net/file-input-output/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε XPS με Aspose.TeX – εισαγωγή & εξαγωγή αρχείων
 
 ## Εισαγωγή
@@ -148,14 +144,9 @@ weight: 22
 
 ---
 
-**Last Updated:** 2026-10-19  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
-
-
-
-
-
+**Τελευταία ενημέρωση:** 2026-10-19  
+**Δοκιμάστηκε με:** Aspose.TeX 24.11 for .NET  
+**Συγγραφέας:** Aspose  
 
 ```csharp
 // Load a TeX file and export to XPS
@@ -169,11 +160,3 @@ doc.Save("sample.xps", SaveFormat.Xps);
 - [Πώς να Μετατρέψετε TeX σε XPS σε .NET με Aspose.TeX](/tex/net/xps-output/typeset-tex-to-xps/)
 - [Δημιουργία εγγράφου XPS C# – LaTeX σε XPS με Aspose.TeX](/tex/net/latex-conversion/to-xps/)
 - [Λήψη Ροής Αρχείου TeX (C#) Χρησιμοποιώντας το API Aspose.TeX – Απαιτούμενος Κατάλογος Εισόδου](/tex/net/advanced-io/required-input-directory-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

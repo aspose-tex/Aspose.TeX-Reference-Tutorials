@@ -80,10 +80,6 @@ url: /id/java/working-with-lainputs/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghasilkan PDF dari LaTeX di Java
 
 ## Pendahuluan
@@ -187,10 +183,3 @@ A: Aspose.TeX mendukung Java 8 dan yang lebih baru, termasuk Java 11, 17, dan ri
 - [Cara Mengonversi LaTeX ke Gambar dengan Aspose.TeX untuk Java](/tex/java/advanced-io/)
 - [Buat Dokumen PDF Java – Format TeX Kustom](/tex/java/custom-tex-formats/)
 - [Cara Membaca TeX – Atur Direktori Input Panduan Java dengan Aspose.TeX untuk Java](/tex/java/advanced-io/required-input-directory/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

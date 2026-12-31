@@ -72,10 +72,6 @@ url: /ru/java/customizing-output/override-job-name-disk/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Записать вывод терминала в файл и переопределить имя задания в Java
 
 ## Введение
@@ -214,11 +210,3 @@ A: Приобретите лицензию напрямую на [страниц
 - [Конвертировать TeX в PDF, переопределить имя задания и записать вывод терминала в ZIP в Java](/tex/java/customizing-output/override-job-name-zip/)
 - [Как использовать ZIP‑архивы для ввода и вывода в Aspose.TeX Java](/tex/java/zip-archives/zip-archives-input-output/)
 - [Как конвертировать TeX в PNG с потоковым вводом и обработкой терминала в Java](/tex/java/advanced-io/stream-input-image-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ url: /pl/net/job-output/override-job-name-disk-output-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przechwycić wyjście konsoli w C# – nadpisanie nazwy zadania i zapis na dysk
 
 W tym samouczku krok po kroku odkryjesz **jak przechwycić wyjście konsoli w C#** przy użyciu Aspose.TeX dla .NET. Nadpisując nazwę zadania i kierując strumień terminala do pliku, uzyskasz deterministyczne nazewnictwo plików, łatwą agregację logów oraz solidną podstawę dla potoków CI/CD lub scenariuszy przetwarzania wsadowego.
@@ -182,11 +178,3 @@ Masz teraz kompletny, gotowy do produkcji wzorzec **jak przechwycić wyjście ko
 - [Konwertuj TeX do PDF i nadpisz nazwę zadania – zapisz wyjście do ZIP (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
 - [Zaawansowane wejście i wyjście Aspose.TeX](/tex/net/advanced-io/)
 - [Określ wymagany katalog wejściowy dla Aspose.TeX (C#)](/tex/net/advanced-io/required-input-directory-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

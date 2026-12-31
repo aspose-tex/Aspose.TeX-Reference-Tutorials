@@ -67,10 +67,6 @@ url: /nl/net/job-output/override-job-name-zip-output-csharp/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe TeX naar PDF converteren en de taaknaam overschrijven – Output naar ZIP schrijven (C#)
 
 ## Snelle antwoorden
@@ -206,15 +202,8 @@ Je hebt nu een volledig, productie‑klaar voorbeeld dat **TeX naar PDF converte
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Hoe output schrijven - Aspose.TeX-taakoutput beheren](/tex/net/job-output/)
 - [Console‑output vastleggen C# – Taaknaam overschrijven & output naar schijf schrijven](/tex/net/job-output/override-job-name-disk-output-csharp/)
 - [Stap‑voor‑stap PDF‑output met Aspose.TeX voor .NET](/tex/net/pdf-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

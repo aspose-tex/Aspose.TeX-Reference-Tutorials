@@ -62,10 +62,6 @@ url: /th/net/advanced-io/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กำหนดค่าไดเรกทอรีอินพุต TeX ใน Aspose.TeX สำหรับ .NET
 
 Aspose.TeX for .NET ให้คุณฝังการประมวลผล TeX แบบเต็มคุณลักษณะโดยตรงในแอปพลิเคชัน C# ของคุณ ในบทแนะนำนี้คุณจะได้เรียนรู้วิธี **กำหนดค่าไดเรกทอรีอินพุต TeX**, ป้อนเนื้อหา LaTeX จากสตรีม, และเพิ่มรูปภาพโดยไม่ต้องสัมผัสระบบไฟล์ หากคุณต้องการควบคุมอย่างแม่นยำว่าตัวประมวลผลมองหาไฟล์ `.tex` และทรัพยากรที่ไหน คุณมาถูกที่แล้ว
@@ -154,11 +150,3 @@ A: ลิงก์บทแนะนำสองลิงก์ด้านบ�
 - [รับสตรีมไฟล์ TeX (C#) โดยใช้ Aspose.TeX API ไดเรกทอรีอินพุตที่จำเป็น](/tex/net/advanced-io/required-input-directory-csharp/)
 - [สร้าง XPS จาก TeX ด้วย Filesystems – Aspose.TeX for .NET](/tex/net/file-input-output/filesystem-input-xps-output/)
 - [แปลง LaTeX เป็น PNG ด้วย Aspose.TeX for .NET – ประมวลผลไฟล์ระบบและอินพุต ZIP](/tex/net/file-input-output/required-inputs-from-filesystem-and-zip/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

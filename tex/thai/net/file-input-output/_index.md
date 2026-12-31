@@ -52,10 +52,6 @@ url: /th/net/file-input-output/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง XPS ด้วย Aspose.TeX – การรับเข้าและส่งออกไฟล์
 
 ## บทนำ
@@ -161,11 +157,3 @@ doc.Save("sample.xps", SaveFormat.Xps);
 - [วิธีแปลง TeX เป็น XPS ใน .NET ด้วย Aspose.TeX](/tex/net/xps-output/typeset-tex-to-xps/)
 - [สร้างเอกสาร XPS C# – LaTeX ไปยัง XPS ด้วย Aspose.TeX](/tex/net/latex-conversion/to-xps/)
 - [รับสตรีมไฟล์ TeX (C#) ด้วย Aspose.TeX API ไดเรกทอรีอินพุตที่ต้องการ](/tex/net/advanced-io/required-input-directory-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

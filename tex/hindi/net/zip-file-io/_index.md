@@ -41,10 +41,6 @@ url: /hi/net/zip-file-io/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.TeX के साथ Zip आर्काइव बनाएं और ZIP फ़ाइलें पढ़ें
 
 ## परिचय
@@ -144,10 +140,3 @@ A: यह प्रति‑डेवलपर या प्रति‑सर�
 - [Aspose.TeX के साथ XPS दस्तावेज़ बनाएं – फ़ाइल इनपुट और आउटपुट](/tex/net/file-input-output/)
 - [Aspose.TeX for .NET के साथ Zip फ़ाइलों का उपयोग करके TeX PDF कैसे कन्वर्ट करें](/tex/net/zip-file-io/zip-files-aspose-tex/)
 - [LaTeX को PNG में बदलें – Aspose.TeX for .NET में फ़ाइलसिस्टम और ZIP इनपुट के साथ काम करना](/tex/net/file-input-output/required-inputs-from-filesystem-and-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

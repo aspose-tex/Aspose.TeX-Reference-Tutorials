@@ -64,10 +64,6 @@ url: /hu/net/render-latex-figures/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan készítsünk LaTeX grafikákat C#-ban az Aspose.TeX segítségével
 
 ## Bevezetés
@@ -157,10 +153,3 @@ A: A fent hivatkozott al‑tutorialok teljes forráskódot tartalmaznak, és az 
 - [LaTeX renderelése PNG‑be az Aspose.TeX‑szel (C#)](/tex/net/render-latex-figures/png-latex-figure-renderer-csharp/)
 - [LaTeX renderelése SVG‑be az Aspose.TeX FigureRenderer használatával (C#)](/tex/net/render-latex-figures/svg-latex-figure-renderer-csharp/)
 - [Aspose.TeX LaTeX PDF konverzió .NET‑ben – 2 egyszerű módszer](/tex/net/latex-conversion/to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ url: /it/net/job-output/override-job-name-zip-output-csharp/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come convertire TeX in PDF e sovrascrivere il nome del lavoro – Scrivere l'output in ZIP (C#)
 
 In questo tutorial imparerai **come convertire tex in pdf** sovrascrivendo anche il nome del lavoro e catturando l'output del terminale all'interno di un archivio ZIP. Aspose.TeX per .NET rende semplice generare PDF da TeX, offrendoti il pieno controllo sulla configurazione del lavoro e sulla gestione dell'output. Che tu stia automatizzando la generazione di report o costruendo una pipeline di pubblicazione basata su TeX, i passaggi seguenti ti porteranno da un semplice sorgente TeX a un file PDF pronto all'uso, memorizzato in un contenitore ZIP.
@@ -208,15 +204,8 @@ Ora disponi di un esempio completo, pronto per la produzione, che **converte TeX
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Come scrivere l'output - Controllare l'output del lavoro Aspose.TeX](/tex/net/job-output/)
 - [Catturare l'output della console C# – Sovrascrivere il nome del lavoro e scrivere l'output su disco](/tex/net/job-output/override-job-name-disk-output-csharp/)
 - [Passo dopo passo l'output PDF usando Aspose.TeX per .NET](/tex/net/pdf-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

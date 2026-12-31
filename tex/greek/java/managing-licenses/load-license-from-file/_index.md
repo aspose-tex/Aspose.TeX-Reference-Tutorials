@@ -51,10 +51,6 @@ url: /el/java/managing-licenses/load-license-from-file/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση άδειας Java: πώς να ορίσετε άδεια από αρχείο
 
 ## Εισαγωγή
@@ -171,11 +167,3 @@ A: Η τεκμηρίωση είναι διαθέσιμη στη [official docume
 - [Ορισμός Μετρημένης Άδειας για Aspose.TeX σε Java](/tex/java/managing-licenses/set-metered-license/)
 - [Φόρτωση Άδειας από Stream](/tex/java/managing-licenses/load-license-from-stream/)
 - [Διαχείριση Αδειών](/tex/java/managing-licenses/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

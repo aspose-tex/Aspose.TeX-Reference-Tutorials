@@ -39,10 +39,6 @@ url: /zh/net/xps-output/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 XPS 文档 .NET – 使用 XPS 输出
 
 ## 介绍
@@ -132,14 +128,8 @@ XPS（XML Paper Specification）是 Microsoft 的开放、固定布局文档格�
 **测试环境：** Aspose.TeX 24.11 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [使用 Aspose.TeX 创建 XPS 文档 – 文件输入与输出](/tex/net/file-input-output/)
 - [使用 Aspose.TeX for .NET 的分步 PDF 输出](/tex/net/pdf-output/)
 - [如何编写输出 - 控制 Aspose.TeX 作业输出](/tex/net/job-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

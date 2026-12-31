@@ -35,7 +35,7 @@ schemas:
     text: If your project contains multiple TeX sources, you can fetch them all at
       once. This call returns an array of file names that match the given extension.
   - name: Close the Input Directory
-    text: Always release resources after processing to avoid memory leaks. CODE_BLOCK_PLACEHOLDER_6_END
+    text: Always release resources after processing to avoid memory leaks.
   type: HowTo
 - questions:
   - answer: It tells Aspose.TeX where to look for all TeX source files and related
@@ -57,10 +57,6 @@ title: TeX को कैसे पढ़ें – इनपुट डायर�
 url: /hi/java/advanced-io/required-input-directory/
 weight: 10
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # इनपुट डायरेक्टरी सेट करें जावा – Aspose.TeX for Java के साथ गाइड
 
@@ -147,8 +143,6 @@ inputDirectory.close();
 ### चरण 5: इनपुट डायरेक्टरी बंद करें
 प्रोसेसिंग के बाद हमेशा संसाधनों को रिलीज़ करें ताकि मेमोरी लीक न हो।
 
-CODE_BLOCK_PLACEHOLDER_6_END
-
 ## Aspose.TeX का उपयोग करके tex फ़ाइलें कैसे पढ़ें?
 
 **how to read tex** फ़ाइलें पढ़ने के लिए, बस अपने `RequiredInputDirectory` इंस्टेंस पर `getFile` कॉल करें ताकि `java.io.InputStream` प्राप्त हो सके। उस स्ट्रीम को TeX पार्सर या किसी भी कस्टम प्रोसेसिंग लॉजिक को पास करें। यह तरीका एकल‑फ़ाइल और बैच दोनों परिदृश्यों में काम करता है, और यह पहले कॉन्फ़िगर की गई डायरेक्टरी का सम्मान करता है।
@@ -189,11 +183,3 @@ A5: खरीदने के लिए, खरीद पेज [यहाँ](h
 - [Aspose.TeX के साथ ZIP फ़ाइल जावा पढ़ें – पूर्ण गाइड](/tex/java/zip-archives/)
 - [LaTeX को PNG में बदलें – जावा में फ़ाइल सिस्टम से LaTeX इनपुट फ़ाइलों को संभालें](/tex/java/working-with-lainputs/file-system-input/)
 - [जावा में Aspose.TeX लाइसेंस कैसे लोड करें – चरण‑दर‑चरण गाइड](/tex/java/managing-licenses/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

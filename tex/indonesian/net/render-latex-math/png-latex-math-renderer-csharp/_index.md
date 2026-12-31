@@ -39,10 +39,6 @@ url: /id/net/render-latex-math/png-latex-math-renderer-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekspor LaTeX sebagai PNG dengan Aspose.TeX (C#)
 
 Dalam tutorial komprehensif ini Anda akan belajar **cara mengekspor LaTeX sebagai PNG** menggunakan pustaka Aspose.TeX untuk .NET. Baik Anda sedang membangun generator laporan ilmiah, platform e‑learning, atau layanan render persamaan khusus, mengubah matematika LaTeX menjadi gambar PNG yang tajam adalah kebutuhan yang sering muncul. Kami akan membahas setiap langkah—dari mengonfigurasi opsi rendering hingga menyimpan gambar akhir—sehingga Anda dapat mengintegrasikan rendering LaTeX ke dalam aplikasi C# Anda dengan percaya diri.
@@ -178,15 +174,8 @@ J: Kunjungi [forum Aspose.TeX](https://forum.aspose.com/c/tex/47) untuk bantuan 
 **Diuji Dengan:** Aspose.TeX 24.11 untuk .NET  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Konversi LaTeX ke PNG – Bekerja dengan Input Filesystem & ZIP di Aspose.TeX untuk .NET](/tex/net/file-input-output/required-inputs-from-filesystem-and-zip/)
 - [Render LaTeX ke PNG dengan Aspose.TeX (C#)](/tex/net/render-latex-figures/png-latex-figure-renderer-csharp/)
 - [latex ke pdf .net – 2 Metode Mudah dengan Aspose.TeX](/tex/net/latex-conversion/to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

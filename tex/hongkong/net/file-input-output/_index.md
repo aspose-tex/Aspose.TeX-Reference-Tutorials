@@ -51,10 +51,6 @@ url: /zh-hant/net/file-input-output/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.TeX 建立 XPS – 檔案輸入與輸出
 
 ## 簡介
@@ -162,11 +158,3 @@ doc.Save("sample.xps", SaveFormat.Xps);
 - [如何在 .NET 使用 Aspose.TeX 將 TeX 轉換為 XPS](/tex/net/xps-output/typeset-tex-to-xps/)
 - [使用 C# 建立 XPS 文件 – 透過 Aspose.TeX 將 LaTeX 轉為 XPS](/tex/net/latex-conversion/to-xps/)
 - [取得 TeX 檔案串流 (C#) – 使用 Aspose.TeX API 必要的輸入目錄](/tex/net/advanced-io/required-input-directory-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

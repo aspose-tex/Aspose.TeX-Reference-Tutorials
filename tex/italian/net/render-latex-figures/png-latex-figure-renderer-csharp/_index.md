@@ -14,10 +14,6 @@ url: /it/net/render-latex-figures/png-latex-figure-renderer-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render LaTeX in PNG con Aspose.TeX (C#)
 
 ## Introduzione
@@ -142,13 +138,6 @@ Seguendo questi passaggi potrai renderizzare in modo affidabile **LaTeX in PNG**
 
 ---
 
-**Last Updated:** 2026-05-05  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Ultimo aggiornamento:** 2026-05-05  
+**Testato con:** Aspose.TeX 24.11 for .NET  
+**Autore:** Aspose  

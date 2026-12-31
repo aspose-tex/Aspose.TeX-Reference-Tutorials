@@ -70,10 +70,6 @@ url: /ru/java/typesetting-tex-to-xps/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Пошаговое преобразование TeX файлов в XPS на Java
 
 ## Введение
@@ -169,20 +165,12 @@ Learn how to typeset TeX to XPS in Java using Aspose.TeX. Explore step‑by‑st
 **В: Можно ли настроить вывод XPS (например, DPI, цветовое пространство)?**  
 **О:** Да. API предоставляет `RenderingOptions`, где можно задать DPI, режим цвета и другие параметры рендеринга перед преобразованием.
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.TeX for Java (latest release)  
-**Author:** Aspose
+**Последнее обновление:** 2026-09-09  
+**Тестировано с:** Aspose.TeX for Java (latest release)  
+**Автор:** Aspose
 
 ## Связанные руководства
 
 - [Простое преобразование Xps](/tex/java/converting-lato-xps/simple-xps-conversion/)
 - [Продвинутое преобразование Xps](/tex/java/converting-lato-xps/advanced-xps-conversion/)
 - [Набор Tex в Pdf с внешним потоком](/tex/java/typesetting-tex-to-pdf/typeset-tex-to-pdf-external-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ url: /fr/net/licensing/set-metered-license-csharp/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment définir une licence à compte C# pour Aspose.TeX
 
 ## Introduction
@@ -173,19 +169,12 @@ By following the steps above you now know **how to set metered license C#** for 
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.TeX 24.10 for .NET  
-**Author:** Aspose  
-
+**Dernière mise à jour :** 2026-05-25  
+**Testé avec :** Aspose.TeX 24.10 for .NET  
+**Auteur :** Aspose  
 
 ## Tutoriels associés
 
 - [Load License C# – Load Aspose.TeX License from File](/tex/net/licensing/load-license-from-file-csharp/)
 - [How to Load License from Stream in Aspose.TeX (C#)](/tex/net/licensing/load-license-from-stream-csharp/)
 - [Load Aspose.TeX License – Manage Aspose.TeX Licenses](/tex/net/licensing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -81,10 +81,6 @@ url: /cs/java/custom-format/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte TeX formát v Javě s Aspose.TeX
 
 ## Úvod
@@ -219,15 +215,8 @@ Zvyšte konzistenci sazby v Javě pomocí Aspose.TeX. Vytvářejte vlastní TeX 
 **Testováno s:** Aspose.TeX 24.12 for Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak vytvořit vlastní TeX formát a sazbu TeX v Javě](/tex/java/custom-tex-formats/typesetting-custom-tex-formats/)
 - [Jak vytvořit formát – TeX formáty pro konzistentní sazbu v Javě](/tex/java/custom-format/creating-custom-formats/)
 - [Vytvořte PDF dokument v Javě – vlastní TeX formáty](/tex/java/custom-tex-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

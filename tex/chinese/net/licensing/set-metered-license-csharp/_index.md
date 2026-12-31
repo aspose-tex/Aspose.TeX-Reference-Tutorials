@@ -44,10 +44,6 @@ url: /zh/net/licensing/set-metered-license-csharp/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何为 Aspose.TeX 设置计量许可证（C#）
 
 ## 介绍
@@ -172,15 +168,8 @@ A：可以，只要该服务能够访问 Aspose 的许可端点。
 **测试环境：** Aspose.TeX 24.10 for .NET  
 **作者：** Aspose  
 
-
 ## 相关教程
 
 - [加载许可证 C# – 从文件加载 Aspose.TeX 许可证](/tex/net/licensing/load-license-from-file-csharp/)
 - [如何在 Aspose.TeX 中从流加载许可证（C#）](/tex/net/licensing/load-license-from-stream-csharp/)
 - [加载 Aspose.TeX 许可证 – 管理 Aspose.TeX 许可证](/tex/net/licensing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

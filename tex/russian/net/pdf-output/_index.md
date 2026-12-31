@@ -67,10 +67,6 @@ url: /ru/net/pdf-output/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать PDF с помощью Aspose.TeX для .NET – пошагово  
 
 ## Введение  
@@ -174,18 +170,11 @@ A: Включите функцию логирования библиотеки �
 **Q: Можно ли встраивать шрифты в сгенерированный PDF?**  
 A: Да, установите параметр `EmbedFonts` в `PdfSaveOptions`, чтобы встроить все используемые шрифты.  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Как записать вывод — управление выводом задания Aspose.TeX](/tex/net/job-output/)  
 - [Конвертировать LaTeX в PNG в .NET с Aspose.TeX](/tex/net/latex-conversion/to-png/)  
 - [Продвинутый ввод и вывод Aspose.TeX](/tex/net/advanced-io/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---  
 

@@ -10,17 +10,6 @@ url: /vi/java/working-with-lainputs/file-system-input/
 weight: 10
 ---
 
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi LaTeX sang PNG – Xử lý tệp đầu vào LaTeX từ hệ thống tệp trong Java
 
 Nếu bạn cần **chuyển đổi LaTeX sang PNG** khi làm việc với các tệp được lưu trên hệ thống tệp cục bộ, bạn đã đến đúng nơi. Trong hướng dẫn này, chúng ta sẽ đi qua toàn bộ quy trình — từ việc thiết lập các thư mục cần thiết đến việc render một tài liệu LaTeX thành hình ảnh PNG — bằng cách sử dụng thư viện **Aspose.TeX** cho Java. Khi kết thúc, bạn sẽ có thể **lưu LaTeX dưới dạng PNG**, chỉ định thư mục đầu vào LaTeX, và tích hợp quá trình chuyển đổi vào bất kỳ dự án Java nào.
@@ -157,13 +146,6 @@ Bạn đã học cách **chuyển đổi LaTeX sang PNG** bằng Aspose.TeX, cá
 
 ---
 
-**Last Updated:** 2026-02-20  
-**Tested With:** Aspose.TeX 24.11 for Java  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Cập nhật lần cuối:** 2026-02-20  
+**Kiểm tra với:** Aspose.TeX 24.11 for Java  
+**Tác giả:** Aspose  

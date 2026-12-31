@@ -65,10 +65,6 @@ url: /cs/java/zip-archives/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přečíst zip soubor java pomocí Aspose.TeX – kompletní průvodce
 
 ## Úvod
@@ -198,11 +194,3 @@ A: Podívejte se do oficiální dokumentace Aspose.TeX a ukázkových projektů 
 - [Vytvořit ZIP archiv v Javě s Aspose.TeX – Kompletní průvodce](/tex/java/zip-archives/)
 - [ZIP archivy Vstup Výstup](/tex/java/zip-archives/zip-archives-input-output/)
 - [Převést LaTeX na PNG ze ZIP archivů v Javě](/tex/java/working-with-lainputs/zip-archive-input/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ url: /fr/net/licensing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Charger la licence Aspose.TeX – gérer les licences Aspose.TeX
 
 ## Introduction
@@ -130,18 +126,12 @@ Explorez Aspose.TeX pour .NET, configurez facilement la licence à la consommati
 
 ---
 
-**Last Updated:** 2026-08-13  
-**Tested With:** Aspose.TeX for .NET (latest version)  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-08-13  
+**Testé avec :** Aspose.TeX for .NET (latest version)  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 
 - [Charger la licence C# – Charger la licence Aspose.TeX depuis un fichier](/tex/net/licensing/load-license-from-file-csharp/)
 - [Comment charger la licence depuis un flux dans Aspose.TeX (C#)](/tex/net/licensing/load-license-from-stream-csharp/)
 - [Comment configurer la licence pour Aspose.TeX (C#)](/tex/net/licensing/set-metered-license-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

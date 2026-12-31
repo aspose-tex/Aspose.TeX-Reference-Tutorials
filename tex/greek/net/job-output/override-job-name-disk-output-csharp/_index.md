@@ -40,10 +40,6 @@ url: /el/net/job-output/override-job-name-disk-output-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να καταγράψετε την έξοδο της κονσόλας C# – Παράκαμψη ονόματος εργασίας & εγγραφή στο δίσκο
 
 Σε αυτό το βήμα‑βήμα tutorial θα ανακαλύψετε **πώς να καταγράψετε την έξοδο της κονσόλας C#** όταν χρησιμοποιείτε το Aspose.TeX για .NET. Με την παράκαμψη του ονόματος εργασίας και τη δρομολόγηση της ροής τερματικού σε αρχείο, αποκτάτε καθοριστική ονομασία αρχείων, εύκολη συγκέντρωση καταγραφών και μια σταθερή βάση για CI/CD pipelines ή σενάρια επεξεργασίας παρτίδας.
@@ -185,10 +181,3 @@ A: Η τεκμηρίωση είναι διαθέσιμη [εδώ](https://refere
 - [Μετατροπή TeX σε PDF και Παράκαμψη Ονόματος Εργασίας – Εγγραφή Εξόδου σε ZIP (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
 - [Προηγμένη Είσοδος και Έξοδος Aspose.TeX](/tex/net/advanced-io/)
 - [Καθορισμός Απαιτούμενου Φακέλου Εισόδου για Aspose.TeX (C#)](/tex/net/advanced-io/required-input-directory-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

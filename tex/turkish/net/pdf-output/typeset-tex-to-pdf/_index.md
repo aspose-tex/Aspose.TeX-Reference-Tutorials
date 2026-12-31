@@ -37,10 +37,6 @@ url: /tr/net/pdf-output/typeset-tex-to-pdf/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TeX'i .NET'te PDF'ye Dönüştür
 
 ## Giriş
@@ -195,25 +191,24 @@ A4: Yardım alabilir ve toplulukla etkileşime geçebilirsiniz: [Aspose.TeX foru
 **Doğrudan cevap:** Geçici bir lisans, değerlendirme filigranını kaldırır ve otomatik test hatları için önerilir.  
 A5: Test amaçları için geçici bir lisans şu bağlantıdan alınabilir: [bu link](https://purchase.aspose.com/temporary-license/).
 
-## Sık Sorulan Sorular
-
-**S: **TeX'ten PDF oluşturma** özel sayfa boyutu ile nasıl yapılır?**  
+### Q6: TeX'ten PDF oluşturma özel sayfa boyutu ile nasıl yapılır?
 **Doğrudan cevap:** Dönüşümü çalıştırmadan önce `PdfSaveOptions` üzerindeki `PageSize` özelliğini ayarlayın (ör. `options.PageSize = PageSize.A4`).  
 A: İşi çalıştırmadan önce `PdfSaveOptions` üzerindeki `PageSize` özelliğini ayarlayın.
 
-**S: TeX'i PDF'ye doğrudan bir bellek akışına dışa aktarabilir miyim?**  
+### Q7: TeX'i PDF'ye doğrudan bir bellek akışına dışa aktarabilir miyim?
 **Doğrudan cevap:** Evet – dosya tabanlı `File.Open` çağrısını bir `MemoryStream` ile değiştirin ve `PdfDevice`'a geçirin; ortaya çıkan PDF baytları HTTP üzerinden gönderilebilir veya bir veritabanına kaydedilebilir.  
 A: Evet—dosya tabanlı `File.Open` çağrısını bir `MemoryStream` ile değiştirin ve `PdfDevice`'a geçirin.
 
-**S: Şifre koruması gibi **PDF'yi seçeneklerle kaydet** mümkün mü?**  
+### Q8: Şifre koruması gibi
+PDF'yi seçeneklerle kaydet** mümkün mü?**
 **Doğrudan cevap:** `PdfSaveOptions.EncryptionOptions` kullanarak bir kullanıcı şifresi, sahibi şifresi ve izinleri belirleyin, ardından tipografi metodunu çağırın.  
 A: Kesinlikle. `PdfSaveOptions` ile `EncryptionOptions` belirleyip bir kullanıcı şifresi tanımlayın.
 
-**S: 200 sayfalık bir TeX dosyası için ne tür bir performans bekleyebilirim?**  
+### Q9: 200 sayfalık bir TeX dosyası için ne tür bir performans bekleyebilirim?
 **Doğrudan cevap:** Standart bir 2 GHz sunucuda, Aspose.TeX 200 sayfalık bir belgeyi yaklaşık **22 saniye** içinde işler ve **150 MB**'den az RAM kullanır.  
 A: Standart bir 2 GHz sunucuda, Aspose.TeX 200 sayfalık bir belgeyi yaklaşık 22 saniye içinde işler ve 150 MB'den az RAM kullanır.
 
-**S: Aspose.TeX Unicode karakterleri ve sağ‑dan‑solu dilleri destekliyor mu?**  
+### Q10: Aspose.TeX Unicode karakterleri ve sağ‑dan‑solu dilleri destekliyor mu?
 **Doğrudan cevap:** Evet, motor Unicode ve Arapça, İbranice gibi sağ‑dan‑sol scriptleri tam olarak destekler, doğru glif şekillendirme ve yerleşimi korur.  
 A: Evet, motor Unicode ve Arapça, İbranice gibi sağ‑dan‑sol scriptleri tam olarak destekler, doğru glif şekillendirme ve yerleşimi korur.
 
@@ -223,9 +218,9 @@ Bu öğreticide Aspose.TeX ile .NET'te **TeX'i PDF'ye dönüştürmek** için ge
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-05-25  
+**Test Edilen:** Aspose.TeX 24.11 for .NET  
+**Yazar:** Aspose  
 
 ```csharp
 // Finalize output ZIP archive
@@ -237,11 +232,3 @@ Bu öğreticide Aspose.TeX ile .NET'te **TeX'i PDF'ye dönüştürmek** için ge
 - [latex to pdf .net – Aspose.TeX ile 2 Kolay Yöntem](/tex/net/latex-conversion/to-pdf/)
 - [Aspose.TeX for .NET ile TeX'i XPS Çıktısına Dönüştürme](/tex/net/xps-output/)
 - [TeX'i PDF'ye Dönüştür ve İş Adını Geçersiz Kıl – Çıktıyı ZIP'e Yaz (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

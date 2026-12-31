@@ -68,10 +68,6 @@ url: /hu/net/file-input-output/required-inputs-from-filesystem-and-zip/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # LaTeX konvertálása PNG-re – Fájl rendszer és ZIP bemenetek kezelése az Aspose.TeX for .NET-ben
 
 ## Bevezetés
@@ -216,15 +212,8 @@ Most már megtanulta, hogyan **konvertálja a LaTeX-et PNG‑re**, **mentse a La
 **Tesztelve ezzel:** Aspose.TeX 24.11 for .NET  
 **Szerző:** Aspose  
 
-
 ## Kapcsolódó oktatóanyagok
 
 - [Adja meg a szükséges bemeneti könyvtárat az Aspose.TeX-hez (C#)](/tex/net/advanced-io/required-input-directory-csharp/)
 - [Hogyan olvassunk ZIP fájlokat az Aspose.TeX for .NET használatával](/tex/net/zip-file-io/)
 - [SVG létrehozása LaTeX‑ből .NET‑ben az Aspose.TeX‑szel – Egyszerű útmutató](/tex/net/latex-conversion/to-svg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

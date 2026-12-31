@@ -52,10 +52,6 @@ url: /hu/java/typesetting-tex-to-xps/typeset-tex-to-xps-external-stream/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk TeX-et XPS-re Java-ban külső stream használatával
 
 ## Bevezetés
@@ -202,19 +198,12 @@ Gratulálunk! Most már tudja, **hogyan konvertáljunk TeX-et** XPS dokumentumm�
 
 ---
 
-**Last Updated:** 2026-09-14  
-**Tested with:** Aspose.TeX for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-09-14  
+**Tesztelve:** Aspose.TeX for Java 24.11 (latest at time of writing)  
+**Szerző:** Aspose
 
 ## Kapcsolódó útmutatók
 
 - [Tex PDF-re formázása külső stream használatával](/tex/java/typesetting-tex-to-pdf/typeset-tex-to-pdf-external-stream/)
 - [TeX konvertálása PNG-re stream bemenettel és terminál kezelésével Java-ban](/tex/java/advanced-io/stream-input-image-output/)
 - [Hogyan olvassuk a TeX-et – Bemeneti könyvtár beállítása Java útmutató az Aspose.TeX for Java-val](/tex/java/advanced-io/required-input-directory/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

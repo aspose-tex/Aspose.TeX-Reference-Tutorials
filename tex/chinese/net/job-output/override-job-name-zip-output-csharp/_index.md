@@ -64,10 +64,6 @@ url: /zh/net/job-output/override-job-name-zip-output-csharp/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何将 TeX 转换为 PDF 并覆盖作业名称 – 将输出写入 ZIP (C#)
 
 在本教程中，您将学习 **如何将 tex 转换为 pdf**，同时覆盖作业名称并将终端输出捕获到 ZIP 存档中。Aspose.TeX for .NET 使从 TeX 生成 PDF 变得直截了当，让您完全控制作业配置和输出处理。无论是自动化报告生成还是构建基于 TeX 的出版流水线，下面的步骤都能帮助您从普通的 TeX 源文件生成存放在 ZIP 容器中的可直接使用的 PDF 文件。
@@ -199,19 +195,12 @@ new TeXJob("hello-world", new PdfDevice(), options).Run();
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.TeX 24.12 for .NET  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**最后更新：** 2026-06-19  
+**测试环境：** Aspose.TeX 24.12 for .NET  
+**作者：** Aspose  
 
 ## 相关教程
 
 - [如何写入输出 - 控制 Aspose.TeX 作业输出](/tex/net/job-output/)
 - [捕获控制台输出 C# – 覆盖作业名称并将输出写入磁盘](/tex/net/job-output/override-job-name-disk-output-csharp/)
 - [使用 Aspose.TeX for .NET 的逐步 PDF 输出](/tex/net/pdf-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

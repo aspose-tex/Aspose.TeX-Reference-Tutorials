@@ -9,10 +9,6 @@ url: /vi/net/custom-tex-formats/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo định dạng TeX tùy chỉnh với Aspose.TeX cho .NET
 
 ## Introduction
@@ -86,13 +82,6 @@ A: Định dạng đã biên dịch thường chỉ vài megabyte; giữ các đ
 
 **Q: Aspose.TeX có hỗ trợ PDF/A hoặc các tiêu chuẩn tuân thủ khác không?**  
 A: Có, bạn có thể cấu hình trình render đầu ra để tạo PDF/A‑1b, PDF/A‑2u và các định dạng tuân thủ khác.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

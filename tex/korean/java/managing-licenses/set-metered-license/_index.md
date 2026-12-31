@@ -42,10 +42,6 @@ url: /ko/java/managing-licenses/set-metered-license/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.TeX의 Java 라이선스 설정 방법
 
 ## 소개
@@ -148,20 +144,12 @@ A: 라이선스 검증은 JVM 시작 시 한 번만 수행되며 5 ms 미만�
 
 ---
 
-**Last Updated:** 2026-09-04  
-**Tested With:** Aspose.TeX 24.0 for Java  
-**Author:** Aspose
+**마지막 업데이트:** 2026-09-04  
+**테스트 환경:** Aspose.TeX 24.0 for Java  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 
 - [라이선스 관리](/tex/java/managing-licenses/)
 - [Java 라이선스 관리: 파일에서 라이선스 설정 방법](/tex/java/managing-licenses/load-license-from-file/)
 - [스트림에서 라이선스 로드](/tex/java/managing-licenses/load-license-from-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

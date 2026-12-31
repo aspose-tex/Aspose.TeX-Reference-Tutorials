@@ -37,10 +37,6 @@ url: /id/net/pdf-output/typeset-tex-to-pdf/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi TeX ke PDF di .NET
 
 ## Pendahuluan
@@ -205,29 +201,32 @@ A4: Anda dapat mencari bantuan dan berinteraksi dengan komunitas di [forum Aspos
 
 A5: Anda dapat memperoleh lisensi sementara untuk tujuan pengujian melalui [tautan ini](https://purchase.aspose.com/temporary-license/).
 
-## Pertanyaan yang Sering Diajukan
+### Q6: Bagaimana cara generate PDF from TeX dengan ukuran halaman khusus?
 
-**Q: Bagaimana cara **generate PDF from TeX** dengan ukuran halaman khusus?**  
 **Jawaban langsung:** Atur properti `PageSize` pada `PdfSaveOptions` (misalnya, `options.PageSize = PageSize.A4`) sebelum menjalankan konversi.
 
 A: Atur properti `PageSize` pada `PdfSaveOptions` sebelum menjalankan pekerjaan.
 
-**Q: Bisakah saya **export TeX to PDF** langsung ke aliran memori?**  
+### Q7: Bisakah saya export TeX to PDF langsung ke aliran memori?
+
 **Jawaban langsung:** Ya – ganti pemanggilan berbasis file `File.Open` dengan `MemoryStream` dan berikan ke `PdfDevice`; byte PDF yang dihasilkan kemudian dapat dikirim lewat HTTP atau disimpan di basis data.
 
 A: Ya—cukup ganti pemanggilan berbasis file `File.Open` dengan `MemoryStream` dan berikan ke `PdfDevice`.
 
-**Q: Apakah memungkinkan untuk **save PDF with options** seperti proteksi kata sandi?**  
+### Q8: Apakah memungkinkan untuk save PDF with options seperti proteksi kata sandi?
+
 **Jawaban langsung:** Gunakan `PdfSaveOptions.EncryptionOptions` untuk menentukan kata sandi pengguna, kata sandi pemilik, dan izin sebelum memanggil metode typeset.
 
 A: Tentu saja. Gunakan `PdfSaveOptions` untuk menentukan `EncryptionOptions` dan menetapkan kata sandi pengguna.
 
-**Q: Kinerja apa yang dapat saya harapkan untuk file TeX 200‑halaman?**  
+### Q9: Kinerja apa yang dapat saya harapkan untuk file TeX 200‑halaman?
+
 **Jawaban langsung:** Pada server 2 GHz standar, Aspose.TeX memproses dokumen 200 halaman dalam kira‑kira **22 detik**, menggunakan kurang dari **150 MB** RAM.
 
 A: Pada server 2 GHz standar, Aspose.TeX memproses dokumen 200 halaman dalam kira‑kira 22 detik, menggunakan kurang dari 150 MB RAM.
 
-**Q: Apakah Aspose.TeX mendukung karakter Unicode dan bahasa right‑to‑left?**  
+### Q10: Apakah Aspose.TeX mendukung karakter Unicode dan bahasa right‑to‑left?
+
 **Jawaban langsung:** Ya, mesin ini sepenuhnya mendukung Unicode serta skrip RTL seperti Arab dan Ibrani, menjaga pembentukan glyph dan tata letak yang benar.
 
 A: Ya, mesin ini sepenuhnya mendukung Unicode serta skrip RTL seperti Arab dan Ibrani, menjaga pembentukan glyph dan tata letak yang benar.
@@ -238,9 +237,9 @@ Dalam tutorial ini kami telah membahas semua yang Anda perlukan untuk **mengonve
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-05-25  
+**Diuji Dengan:** Aspose.TeX 24.11 for .NET  
+**Penulis:** Aspose  
 
 ```csharp
 // Finalize output ZIP archive
@@ -252,11 +251,3 @@ Dalam tutorial ini kami telah membahas semua yang Anda perlukan untuk **mengonve
 - [latex to pdf .net – 2 Metode Mudah dengan Aspose.TeX](/tex/net/latex-conversion/to-pdf/)
 - [Cara Mengonversi TeX ke Output XPS dengan Aspose.TeX untuk .NET](/tex/net/xps-output/)
 - [Konversi TeX ke PDF dan Override Job Name – Tulis Output ke ZIP (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

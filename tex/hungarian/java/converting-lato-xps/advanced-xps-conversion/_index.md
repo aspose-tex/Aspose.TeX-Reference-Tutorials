@@ -68,10 +68,6 @@ url: /hu/java/converting-lato-xps/advanced-xps-conversion/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk LaTeX-et XPS-re Java-val az Aspose.TeX segítségével
 
 ## Bevezetés
@@ -214,15 +210,8 @@ Most már rendelkezik egy teljes, termelésre kész példával, amely bemutatja,
 **Tesztelve:** Aspose.TeX 24.11 for Java  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan töltsük be az Aspose.TeX licencet Java-ban – Lépésről‑lépésre útmutató](/tex/java/managing-licenses/)
 - [Java PDF generálása LaTeX‑ből: Haladó konverziós beállítások az Aspose.TeX‑szel](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [java nyomtatható számlák létrehozása – LaTeX konvertálása XPS‑re Java-ban](/tex/java/converting-lato-xps/simple-xps-conversion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

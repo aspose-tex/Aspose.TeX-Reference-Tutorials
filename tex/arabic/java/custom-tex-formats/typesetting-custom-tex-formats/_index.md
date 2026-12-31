@@ -79,10 +79,6 @@ url: /ar/java/custom-tex-formats/typesetting-custom-tex-formats/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء pdf من tex باستخدام تنسيق TeX مخصص في Java
 
 إذا كنت بحاجة إلى **إنشاء pdf من tex** وتنسيق TeX داخل تطبيق Java، توفر Aspose.TeX طريقة نظيفة وعالية الأداء للعمل مع ملفات تنسيق TeX المخصصة. في هذا الدرس ستتعرف على كيفية إعداد البيئة، تحميل ملف `.fmt` الخاص بك، وتشغيل مهمة TeX تنتج ملف PDF (أو XPS). سواء كنت تبني أداة نشر علمية أو مولد تقارير ديناميكي، فإن الخطوات أدناه ستجعلك تبدأ بسرعة.
@@ -243,15 +239,8 @@ formatProvider.close();
 **تم الاختبار مع:** Aspose.TeX for Java 24.10  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [إنشاء تنسيق TeX مخصص في Java باستخدام Aspose.TeX](/tex/java/custom-format/)
 - [كيفية تحميل ترخيص Aspose.TeX في Java – دليل خطوة بخطوة](/tex/java/managing-licenses/)
 - [كيفية إنشاء PDF من TeX في Java – تحويل PDF في Java](/tex/java/typesetting-tex-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -67,10 +67,6 @@ url: /el/java/converting-lato-pdf/
 weight: 20
 ---
 
-{{< blocks/products/products-backtop-button >}}
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία pdf από latex σε Java – βήμα προς βήμα μετατροπή LaTeX σε PDF
 
 ## Εισαγωγή
@@ -157,19 +153,12 @@ A: Δεν υπάρχει άμεσα στο Aspose.TeX, αλλά μπορείτε
 
 ---
 
-**Last Updated:** 2026-08-13  
-**Tested With:** Aspose.TeX for Java latest release  
-**Author:** Aspose  
-
-{{< blocks/products/pf/main-container >}}
+**Τελευταία ενημέρωση:** 2026-08-13  
+**Δοκιμάστηκε με:** Aspose.TeX for Java latest release  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά Μαθήματα
 
 - [Java δημιουργία PDF από LaTeX: Προχωρημένες επιλογές μετατροπής με Aspose.TeX](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [Πώς να φορτώσετε την άδεια Aspose.TeX σε Java – Οδηγός βήμα‑βήμα](/tex/java/managing-licenses/)
 - [Πώς να δημιουργήσετε PDF από TeX σε Java – Μετατροπή PDF Java](/tex/java/typesetting-tex-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

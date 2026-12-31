@@ -37,10 +37,6 @@ url: /ko/net/job-output/override-job-name-disk-output-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 콘솔 출력 캡처 방법 C# – 작업 이름 재정의 및 디스크에 기록
 
 이 단계별 튜토리얼에서는 Aspose.TeX for .NET을 사용할 때 **콘솔 출력 캡처 방법 C#**을 알아봅니다. 작업 이름을 재정의하고 터미널 스트림을 파일로 라우팅하면 결정적인 파일 명명, 쉬운 로그 집계, CI/CD 파이프라인 또는 배치 처리 시나리오를 위한 견고한 기반을 얻을 수 있습니다.
@@ -182,11 +178,3 @@ A: 문서는 [여기](https://reference.aspose.com/tex/net/)에서 확인할 수
 - [TeX를 PDF로 변환하고 작업 이름 재정의 – ZIP에 출력 기록 (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
 - [고급 Aspose.TeX 입력 및 출력](/tex/net/advanced-io/)
 - [Aspose.TeX에 필요한 입력 디렉터리 지정 (C#)](/tex/net/advanced-io/required-input-directory-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ url: /ar/java/customizing-output/render-lafigures-png/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء PNG من LaTeX في Java
 
 ## مقدمة
@@ -117,7 +113,6 @@ import com.aspose.tex.PngFigureRendererOptions;
 
 import util.Utils;
 ```
-```
 
 ## كيفية إنشاء PNG من LaTeX باستخدام Aspose.TeX
 
@@ -137,7 +132,6 @@ options.setBackgroundColor(Color.WHITE);
 options.setLogStream(new ByteArrayOutputStream());
 options.showTerminal(true);
 ```
-```
 
 ### الخطوة 2: تعريف الشكل LaTeX  
 
@@ -150,7 +144,6 @@ String latexFigure = "\\setlength{\\unitlength}{0.8cm}\r\n" +
                     "\\thicklines\r\n" +
                     // ... (your LaTeX figure content)
                     "\\end{picture}";
-```
 ```
 
 ### الخطوة 3: التقديم والحفظ  
@@ -167,7 +160,6 @@ try {
         stream.close();
 }
 ```
-```
 
 ### الخطوة 4: فحص النتائج  
 
@@ -179,7 +171,6 @@ System.out.println(options.getErrorReport());
 System.out.println();
 System.out.println("Size: " + size.getWidth() + "x" + size.getHeight());
 // ExEnd:PngLaTeXFigureRenderer
-```
 ```
 
 ## حالات الاستخدام الشائعة لتقديم أشكال LaTeX إلى PNG
@@ -226,11 +217,3 @@ System.out.println("Size: " + size.getWidth() + "x" + size.getHeight());
 - [Java إنشاء PDF من LaTeX: خيارات التحويل المتقدمة باستخدام Aspose.TeX](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [كيفية تقديم LaTeX إلى SVG في Java باستخدام Aspose.TeX](/tex/java/customizing-output/render-lafigures-svg/)
 - [كيفية استخدام أرشيفات ZIP للإدخال والإخراج في Aspose.TeX Java](/tex/java/zip-archives/zip-archives-input-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

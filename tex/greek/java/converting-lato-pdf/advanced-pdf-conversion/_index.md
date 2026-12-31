@@ -83,10 +83,6 @@ url: /el/java/converting-lato-pdf/advanced-pdf-conversion/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε pdf από latex σε Java – προχωρημένες επιλογές
 
 ## Εισαγωγή
@@ -200,16 +196,9 @@ A: Οι προσωρινές άδειες παρέχονται κατόπιν α
 
 ---
 
-**Last Updated:** 2026-11-05  
-**Tested With:** Aspose.TeX for Java 24.11  
-**Author:** Aspose
-
-
-
-
-
-
-
+**Τελευταία ενημέρωση:** 2026-11-05  
+**Δοκιμάστηκε με:** Aspose.TeX for Java 24.11  
+**Συγγραφέας:** Aspose
 
 ```java
 License license = new License();
@@ -286,11 +275,3 @@ if (pdfStream != null)
 - [Απλούστερη μετατροπή Pdf](/tex/java/converting-lato-pdf/simplest-pdf-conversion/)
 - [Στοίχιση Tex σε Pdf](/tex/java/typesetting-tex-to-pdf/)
 - [Προσαρμογή εξόδου](/tex/java/customizing-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

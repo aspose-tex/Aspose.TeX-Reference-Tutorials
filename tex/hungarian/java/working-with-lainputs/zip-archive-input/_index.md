@@ -78,10 +78,6 @@ url: /hu/java/working-with-lainputs/zip-archive-input/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # LaTeX konvertálása PNG-re zip archívumokból Java-ban
 
 ## Bevezetés
@@ -250,10 +246,3 @@ A **convert latex to png** folyamatának elsajátítása zip archívumokból Jav
 - [LaTeX konvertálása PNG-re – LaTeX bemeneti fájlok kezelése fájlrendszerekből Java-ban](/tex/java/working-with-lainputs/file-system-input/)
 - [ZIP archívum létrehozása Java-ban az Aspose.TeX‑szel – Teljes útmutató](/tex/java/zip-archives/)
 - [Hogyan konvertáljunk LaTeX-et képekké az Aspose.TeX for Java‑val](/tex/java/advanced-io/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

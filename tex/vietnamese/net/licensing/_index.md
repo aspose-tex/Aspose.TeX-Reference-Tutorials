@@ -46,10 +46,6 @@ url: /vi/net/licensing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải giấy phép Aspose.TeX – quản lý giấy phép Aspose.TeX
 
 ## Giới thiệu
@@ -141,9 +137,3 @@ Khám phá Aspose.TeX cho .NET, thiết lập cấp phép metered một cách d�
 - [Tải giấy phép C# – Tải giấy phép Aspose.TeX từ tệp](/tex/net/licensing/load-license-from-file-csharp/)
 - [Cách tải giấy phép từ stream trong Aspose.TeX (C#)](/tex/net/licensing/load-license-from-stream-csharp/)
 - [Cách cài đặt giấy phép cho Aspose.TeX (C#)](/tex/net/licensing/set-metered-license-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

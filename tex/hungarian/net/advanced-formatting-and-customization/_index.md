@@ -75,10 +75,6 @@ url: /hu/net/advanced-formatting-and-customization/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyéni LaTeX makrók létrehozása .NET-ben – Haladó TeX útmutató
 
 Ebben az útmutatóban megtudja, hogyan **hozzon létre egyéni LaTeX makrókat** az Aspose.TeX könyvtárral .NET-hez. Akár tudományos dolgozatokat, műszaki kézikönyveket vagy egyedi jelentés sablonokat készít, a makrók létrehozásának elsajátítása lehetővé teszi, hogy újrahasználható formázási logikát ágyazzon be közvetlenül C# vagy VB.NET kódból. Emellett megmutatjuk, hogyan formázzon szakaszokat, hogyan adjon hozzá extra csomagokat, és hogyan tartsa a teljes folyamatot memóriahatékonyan.
@@ -162,11 +158,3 @@ A: Az Aspose.TeX képes 2 GB-nál nagyobb dokumentumok kezelésére is, ha a s
 - [Egyéni TeX formátumok létrehozása .NET-ben](/tex/net/custom-tex-formats/create-custom-tex-formats/)
 - [Lépésről‑lépésre PDF kimenet Aspose.TeX for .NET használatával](/tex/net/pdf-output/typeset-tex-to-pdf/)
 - [LaTeX matematikák renderelése Aspose.TeX-szel](/tex/net/render-latex-math/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

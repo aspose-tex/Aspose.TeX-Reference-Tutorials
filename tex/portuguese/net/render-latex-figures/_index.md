@@ -61,10 +61,6 @@ url: /pt/net/render-latex-figures/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar gráficos latex c# com Aspose.TeX
 
 ## Introdução
@@ -156,10 +152,3 @@ Aprimore a renderização de documentos em .NET com Aspose.TeX. Aprenda como ren
 - [Renderizar LaTeX para PNG com Aspose.TeX (C#)](/tex/net/render-latex-figures/png-latex-figure-renderer-csharp/)
 - [Como renderizar LaTeX para SVG usando Aspose.TeX FigureRenderer (C#)](/tex/net/render-latex-figures/svg-latex-figure-renderer-csharp/)
 - [Conversão de LaTeX para PDF com Aspose.TeX em .NET – 2 Métodos Fáceis](/tex/net/latex-conversion/to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

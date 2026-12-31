@@ -36,10 +36,6 @@ url: /zh/net/xps-output/typeset-tex-to-xps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 .NET 中使用 Aspose.TeX 将 TeX 转换为 XPS
 
 ## 介绍
@@ -132,42 +128,45 @@ new TeXJob("hello-world", new XpsDevice(stream), options).Run();
 
 ## 常见问题
 
-### Q1：Aspose.TeX 与 .NET Core 兼容吗？
+### Q1: Aspose.TeX 与 .NET Core 兼容吗？
 
-A1：是的，Aspose.TeX 完全兼容 .NET Core。
+A1: 是的，Aspose.TeX 完全兼容 .NET Core。
 
-### Q2：我可以在商业项目中使用 Aspose.TeX 吗？
+### Q2: 我可以在商业项目中使用 Aspose.TeX 吗？
 
-A2：当然！Aspose.TeX 可用于商业和个人用途。
+A2: 当然！Aspose.TeX 可用于商业和个人用途。
 
-### Q3：在哪里可以找到更多示例和资源？
+### Q3: 在哪里可以找到更多示例和资源？
 
-A3：请访问 Aspose.TeX 文档[此处](https://reference.aspose.com/tex/net/)获取更多示例和详细资源。
+A3: 请访问 Aspose.TeX 文档[此处](https://reference.aspose.com/tex/net/)获取更多示例和详细资源。
 
-### Q4：如何获取 Aspose.TeX 的支持？
+### Q4: 如何获取 Aspose.TeX 的支持？
 
-A4：请前往 Aspose.TeX 支持论坛[此处](https://forum.aspose.com/c/tex/47)获取社区帮助。
+A4: 请前往 Aspose.TeX 支持论坛[此处](https://forum.aspose.com/c/tex/47)获取社区帮助。
 
-### Q5：是否提供免费试用？
+### Q5: 是否提供免费试用？
 
-A5：是的，您可以在[此处](https://releases.aspose.com/)获取免费试用。
+A5: 是的，您可以在[此处](https://releases.aspose.com/)获取免费试用。
 
-## 常见问答
+### Q6: 库是否支持 Unicode 数学符号？
 
-**Q: 库是否支持 Unicode 数学符号？**  
-A: 是的，Aspose.TeX 完全支持 Unicode，允许您渲染复杂的数学表达式，无需额外配置。
+A6: 是的，Aspose.TeX 完全支持 Unicode，允许您渲染复杂的数学表达式，无需额外配置。
 
-**Q: 我可以在一次运行中转换多个 TeX 文件吗？**  
-A: 当然。创建一个循环，为每个源文件实例化 `TeXJob` 并复用相同的 `XpsDevice` 设置。
+### Q7: 我可以在一次运行中转换多个 TeX 文件吗？
 
-**Q: 我能处理的最大文件大小是多少？**  
-A: 由于流式架构，引擎可处理高达 **500 MB** 的文件，同时将内存使用保持在 200 MB 以下。
+A7: 当然。创建一个循环，为每个源文件实例化 `TeXJob` 并复用相同的 `XpsDevice` 设置。
 
-**Q: 有办法自定义页面尺寸或边距吗？**  
-A: 有，`XpsDevice` 选项包含页面宽度、高度和边距设置的属性。
+### Q8: 我能处理的最大文件大小是多少？
 
-**Q: 服务器上需要安装 TeX 发行版吗？**  
-A: 不需要外部 TeX 发行版；Aspose.TeX 自带渲染引擎。
+A8: 由于流式架构，引擎可处理高达 **500 MB** 的文件，同时将内存使用保持在 200 MB 以下。
+
+### Q9: 有办法自定义页面尺寸或边距吗？
+
+A9: 有，`XpsDevice` 选项包含页面宽度、高度和边距设置的属性。
+
+### Q10: 服务器上需要安装 TeX 发行版吗？
+
+A10: 不需要外部 TeX 发行版；Aspose.TeX 自带渲染引擎。
 
 ---
 
@@ -175,14 +174,8 @@ A: 不需要外部 TeX 发行版；Aspose.TeX 自带渲染引擎。
 **测试环境：** Aspose.TeX 24.11 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [如何在 .NET 中使用 Aspose.TeX 将 TeX 转换为 PDF](/tex/net/pdf-output/typeset-tex-to-pdf/)
 - [在 .NET 中使用 Aspose.TeX 将 LaTeX 转换为 PNG](/tex/net/latex-conversion/to-png/)
 - [高级 Aspose.TeX 输入与输出](/tex/net/advanced-io/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

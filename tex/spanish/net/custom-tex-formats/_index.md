@@ -10,10 +10,6 @@ url: /es/net/custom-tex-formats/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear formatos TeX personalizados con Aspose.TeX para .NET
 
 ## Introducción
@@ -87,13 +83,6 @@ A: El formato compilado suele ser de unos pocos megabytes; mantén las definicio
 
 **Q: ¿Aspose.TeX admite PDF/A u otros estándares de cumplimiento?**  
 A: Sí, puedes configurar el motor de salida para producir PDF/A‑1b, PDF/A‑2u y otros formatos de cumplimiento.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -80,10 +80,6 @@ url: /ru/java/working-with-lainputs/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как генерировать PDF из LaTeX в Java
 
 ## Введение
@@ -173,20 +169,12 @@ Discover a seamless guide to process LaTeX files from zip archives in Java using
 
 ---
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.TeX latest release (2026)  
-**Author:** Aspose
+**Последнее обновление:** 2026-09-09  
+**Тестировано с:** Aspose.TeX latest release (2026)  
+**Автор:** Aspose
 
 ## Связанные руководства
 
 - [Как конвертировать LaTeX в изображения с помощью Aspose.TeX for Java](/tex/java/advanced-io/)
 - [Создание PDF‑документа Java – Пользовательские форматы TeX](/tex/java/custom-tex-formats/)
 - [Как читать TeX – Установка входного каталога: руководство Java с Aspose.TeX for Java](/tex/java/advanced-io/required-input-directory/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ schemas:
     answer: Yes, as long as the service can reach the Aspose licensing endpoint.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Set Metered License C# for Aspose.TeX
 
 ## Introduction
@@ -176,15 +172,8 @@ By following the steps above you now know **how to set metered license C#** for 
 **Tested With:** Aspose.TeX 24.10 for .NET  
 **Author:** Aspose  
 
-
 ## Related Tutorials
 
-- [Load License C# – Load Aspose.TeX License from File]({{< relref "/net/licensing/load-license-from-file-csharp/" >}})
-- [How to Load License from Stream in Aspose.TeX (C#)]({{< relref "/net/licensing/load-license-from-stream-csharp/" >}})
-- [Load Aspose.TeX License – Manage Aspose.TeX Licenses]({{< relref "/net/licensing/" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+- [Load License C# – Load Aspose.TeX License from File](../load-license-from-file-csharp/)
+- [How to Load License from Stream in Aspose.TeX (C#)](../load-license-from-stream-csharp/)
+- [Load Aspose.TeX License – Manage Aspose.TeX Licenses](../)

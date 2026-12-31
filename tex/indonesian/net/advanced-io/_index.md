@@ -62,10 +62,6 @@ url: /id/net/advanced-io/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurasikan Direktori Input TeX di Aspose.TeX untuk .NET
 
 Aspose.TeX untuk .NET memungkinkan Anda menyematkan pemrosesan TeX lengkap langsung ke dalam aplikasi C# Anda. Dalam tutorial ini Anda akan belajar cara **mengonfigurasi direktori input TeX**, memberi umpan konten LaTeX dari aliran, dan menambahkan gambar tanpa menyentuh sistem file. Jika Anda memerlukan kontrol yang tepat tentang di mana mesin mencari file `.tex` dan sumber daya, Anda berada di tempat yang tepat.
@@ -154,10 +150,3 @@ A: Dua tautan tutorial di atas berisi contoh kode lengkap yang menunjukkan setia
 - [Dapatkan Aliran File TeX (C#) Menggunakan API Aspose.TeX (Direktori Input yang Diperlukan)](/tex/net/advanced-io/required-input-directory-csharp/)
 - [Buat XPS dari TeX dengan Sistem File – Aspose.TeX untuk .NET](/tex/net/file-input-output/filesystem-input-xps-output/)
 - [Konversi LaTeX ke PNG Menggunakan Aspose.TeX untuk .NET – Proses Input Sistem File & ZIP](/tex/net/file-input-output/required-inputs-from-filesystem-and-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

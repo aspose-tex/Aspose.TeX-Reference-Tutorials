@@ -67,10 +67,6 @@ url: /zh-hant/net/pdf-output/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.TeX for .NET 建立 PDF – 逐步指南  
 
 ## 介紹  
@@ -174,18 +170,11 @@ A: Enable the library’s logging feature to capture detailed parsing informatio
 **Q: 能在產生的 PDF 中嵌入字型嗎？**  
 A: Yes, set the `EmbedFonts` option in `PdfSaveOptions` to embed all used fonts.  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何寫入輸出 - 控制 Aspose.TeX 工作輸出](/tex/net/job-output/)
 - [在 .NET 中使用 Aspose.TeX 將 LaTeX 轉換為 PNG](/tex/net/latex-conversion/to-png/)
 - [進階 Aspose.TeX 輸入與輸出](/tex/net/advanced-io/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---  
 

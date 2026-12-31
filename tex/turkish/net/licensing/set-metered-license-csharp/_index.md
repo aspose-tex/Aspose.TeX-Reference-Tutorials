@@ -45,10 +45,6 @@ url: /tr/net/licensing/set-metered-license-csharp/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# için Aspose.TeX Ölçümlü Lisansını Nasıl Ayarlarsınız
 
 ## Giriş
@@ -173,16 +169,8 @@ Yukarıdaki adımları izleyerek artık Aspose.TeX için **C# ölçümlü lisans
 **Test Edildi:** Aspose.TeX 24.10 for .NET  
 **Yazar:** Aspose  
 
-
 ## İlgili Eğitimler
 
 - [Lisansı Yükle C# – Aspose.TeX Lisansını Dosyadan Yükle](/tex/net/licensing/load-license-from-file-csharp/)
 - [Aspose.TeX'te (C#) Akıştan Lisans Nasıl Yüklenir](/tex/net/licensing/load-license-from-stream-csharp/)
 - [Aspose.TeX Lisansını Yükle – Aspose.TeX Lisanslarını Yönet](/tex/net/licensing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ url: /sv/java/converting-lato-xps/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man konverterar XPS: Konvertera LaTeX till XPS i Java
 
 ## Introduktion
@@ -157,11 +153,3 @@ A: Använd `FontSettings`‑klassen för att ange en anpassad typsnittssamling f
 - [Java genererar PDF från LaTeX: Avancerade konverteringsalternativ med Aspose.TeX](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [Hur man laddar Aspose.TeX‑licens i Java – Steg‑för‑steg‑guide](/tex/java/managing-licenses/)
 - [java latex till svg: Anpassa TeX‑utdata i Aspose.TeX för Java](/tex/java/customizing-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

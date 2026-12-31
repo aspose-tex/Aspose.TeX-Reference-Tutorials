@@ -8,10 +8,6 @@ url: /zh-hant/net/advanced-io/required-input-directory-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.TeX 必要輸入目錄中取得檔案串流（C#）
 
 ## 簡介
@@ -156,8 +152,6 @@ A: 有，您可以在[此處](https://releases.aspose.com/)探索免費試用版
 **Q: 我要如何取得 Aspose.TeX for .NET 的臨時授權？**  
 A: 可於[此處](https://purchase.aspose.com/temporary-license/)取得臨時授權。
 
-## 其他常見問與答
-
 **Q: 這個類別能在 .NET Core 專案中使用嗎？**  
 A: 當然可以——`IInputWorkingDirectory` 與 `IFileCollector` 為平台無關的介面。
 
@@ -172,10 +166,3 @@ A: Aspose.TeX 相容 .NET 5、.NET 6 以及更新版本，同時支援 .NET 
 **最後更新：** 2026-03-24  
 **測試環境：** Aspose.TeX 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -85,10 +85,6 @@ url: /zh-hant/java/advanced-io/stream-input-image-output/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用串流輸入與終端處理於 Java 中將 TeX 轉換為 PNG
 
 ## 介紹
@@ -244,10 +240,3 @@ byte[][] result = device.getResult();
 - [如何在 Java 中載入 Aspose.TeX 授權 – 步驟說明指南](/tex/java/managing-licenses/)
 - [將 TeX 轉換為 PDF、覆寫工作名稱並將終端輸出寫入 ZIP（Java）](/tex/java/customizing-output/override-job-name-zip/)
 - [將 LaTeX 轉換為 PNG – 在 Java 中處理來自檔案系統的 LaTeX 輸入檔案](/tex/java/working-with-lainputs/file-system-input/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

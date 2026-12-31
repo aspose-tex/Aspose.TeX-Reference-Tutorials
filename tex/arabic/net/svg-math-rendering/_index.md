@@ -50,10 +50,6 @@ url: /ar/net/svg-math-rendering/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء SVG من LaTeX: عرض رياضيات باستخدام SVG
 
 ## مقدمة
@@ -167,10 +163,3 @@ Aspose.TeX يبرز كحل قوي لمطوري .NET الباحثين عن دقة
 - [إنشاء SVG من LaTeX في .NET باستخدام Aspose.TeX – دليل سهل](/tex/net/latex-conversion/to-svg/)
 - [عرض LaTeX إلى SVG باستخدام Aspose.TeX (C#)](/tex/net/render-latex-figures/svg-latex-figure-renderer-csharp/)
 - [عرض رياضيات LaTeX باستخدام Aspose.TeX](/tex/net/render-latex-math/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

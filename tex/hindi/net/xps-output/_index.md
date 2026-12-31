@@ -42,10 +42,6 @@ url: /hi/net/xps-output/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS दस्तावेज़ .NET बनाना – XPS आउटपुट के साथ काम करना
 
 ## परिचय
@@ -132,15 +128,8 @@ A: Aspose स्थायी और सब्सक्रिप्शन ला�
 **परीक्षित संस्करण:** Aspose.TeX 24.11 for .NET  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल्स
 
 - [Aspose.TeX के साथ XPS दस्तावेज़ बनाएं – फ़ाइल इनपुट और आउटपुट](/tex/net/file-input-output/)
 - [Aspose.TeX for .NET का उपयोग करके चरण‑दर‑चरण PDF आउटपुट](/tex/net/pdf-output/)
 - [आउटपुट कैसे लिखें - Aspose.TeX जॉब आउटपुट को नियंत्रित करें](/tex/net/job-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

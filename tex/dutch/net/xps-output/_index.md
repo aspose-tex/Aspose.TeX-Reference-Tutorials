@@ -42,10 +42,6 @@ url: /nl/net/xps-output/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak XPS-document .NET – Werken met XPS-uitvoer
 
 ## Inleiding
@@ -134,15 +130,8 @@ A: Aspose biedt eeuwigdurende en abonnement‑licenties. Neem contact op met de 
 **Getest met:** Aspose.TeX 24.11 for .NET  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [XPS-document maken met Aspose.TeX – Bestand invoer en uitvoer](/tex/net/file-input-output/)
 - [Stap‑voor‑stap PDF‑output met Aspose.TeX voor .NET](/tex/net/pdf-output/)
 - [Hoe output te schrijven – Controle Aspose.TeX job‑output](/tex/net/job-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

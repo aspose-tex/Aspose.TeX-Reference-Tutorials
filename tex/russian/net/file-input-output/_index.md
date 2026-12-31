@@ -53,10 +53,6 @@ url: /ru/net/file-input-output/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать XPS с помощью Aspose.TeX – ввод и вывод файлов
 
 ## Введение
@@ -150,11 +146,6 @@ Aspose.TeX проявляет себя, когда необходимо **read T
 **Тестировано с:** Aspose.TeX 24.11 for .NET  
 **Автор:** Aspose  
 
-
-
-
-
-
 ```csharp
 // Load a TeX file and export to XPS
 var loadOptions = new LoadOptions();
@@ -167,11 +158,3 @@ doc.Save("sample.xps", SaveFormat.Xps);
 - [Как конвертировать TeX в XPS в .NET с помощью Aspose.TeX](/tex/net/xps-output/typeset-tex-to-xps/)
 - [Создать XPS‑документ C# — LaTeX в XPS с Aspose.TeX](/tex/net/latex-conversion/to-xps/)
 - [Получить поток TeX‑файла (C#) с использованием Aspose.TeX API Required Input Directory](/tex/net/advanced-io/required-input-directory-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

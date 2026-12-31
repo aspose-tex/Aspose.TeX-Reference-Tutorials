@@ -37,10 +37,6 @@ url: /pl/net/xps-output/typeset-tex-to-xps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przekonwertować TeX na XPS w .NET przy użyciu Aspose.TeX
 
 ## Wprowadzenie
@@ -157,22 +153,25 @@ A4: Odwiedź forum wsparcia Aspose.TeX [tutaj](https://forum.aspose.com/c/tex/47
 
 A5: Tak, możesz uzyskać dostęp do darmowej wersji próbnej [tutaj](https://releases.aspose.com/).
 
-## Najczęściej zadawane pytania
+### P6: Czy biblioteka obsługuje symbole matematyczne Unicode?
 
-**P: Czy biblioteka obsługuje symbole matematyczne Unicode?**  
-O: Tak, Aspose.TeX w pełni obsługuje Unicode, umożliwiając renderowanie złożonych wyrażeń matematycznych bez dodatkowej konfiguracji.
+A6: Tak, Aspose.TeX w pełni obsługuje Unicode, umożliwiając renderowanie złożonych wyrażeń matematycznych bez dodatkowej konfiguracji.
 
-**P: Czy mogę konwertować wiele plików TeX w jednym uruchomieniu?**  
-O: Absolutnie. Utwórz pętlę, która tworzy `TeXJob` dla każdego pliku źródłowego i ponownie użyj tych samych ustawień `XpsDevice`.
+### P7: Czy mogę konwertować wiele plików TeX w jednym uruchomieniu?
 
-**P: Jaki jest maksymalny rozmiar pliku, który mogę przetworzyć?**  
-O: Silnik może obsłużyć pliki do **500 MB**, utrzymując zużycie pamięci poniżej 200 MB dzięki architekturze strumieniowej.
+A7: Absolutnie. Utwórz pętlę, która tworzy `TeXJob` dla każdego pliku źródłowego i ponownie użyj tych samych ustawień `XpsDevice`.
 
-**P: Czy istnieje możliwość dostosowania rozmiaru strony lub marginesów?**  
-O: Tak, opcje `XpsDevice` zawierają właściwości określające szerokość, wysokość strony oraz ustawienia marginesów.
+### P8: Jaki jest maksymalny rozmiar pliku, który mogę przetworzyć?
 
-**P: Czy muszę instalować dystrybucję TeX na serwerze?**  
-O: Nie wymagana jest zewnętrzna dystrybucja TeX; Aspose.TeX zawiera własny silnik renderujący.
+A8: Silnik może obsłużyć pliki do **500 MB**, utrzymując zużycie pamięci poniżej 200 MB dzięki architekturze strumieniowej.
+
+### P9: Czy istnieje możliwość dostosowania rozmiaru strony lub marginesów?
+
+A9: Tak, opcje `XpsDevice` zawierają właściwości określające szerokość, wysokość strony oraz ustawienia marginesów.
+
+### P10: Czy muszę instalować dystrybucję TeX na serwerze?
+
+A10: Nie wymagana jest zewnętrzna dystrybucja TeX; Aspose.TeX zawiera własny silnik renderujący.
 
 ---
 
@@ -180,15 +179,8 @@ O: Nie wymagana jest zewnętrzna dystrybucja TeX; Aspose.TeX zawiera własny sil
 **Testowano z:** Aspose.TeX 24.11 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Jak przekonwertować TeX na PDF w .NET przy użyciu Aspose.TeX](/tex/net/pdf-output/typeset-tex-to-pdf/)
 - [Konwertuj LaTeX na PNG w .NET z Aspose.TeX](/tex/net/latex-conversion/to-png/)
 - [Zaawansowany Aspose.TeX – wejście i wyjście](/tex/net/advanced-io/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

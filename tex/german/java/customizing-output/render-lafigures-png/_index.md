@@ -69,10 +69,6 @@ url: /de/java/customizing-output/render-lafigures-png/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man PNG aus LaTeX in Java erzeugt
 
 ## Einleitung
@@ -118,7 +114,6 @@ import com.aspose.tex.PngFigureRendererOptions;
 
 import util.Utils;
 ```
-```
 
 ## Wie man PNG aus LaTeX mit Aspose.TeX erzeugt
 
@@ -138,7 +133,6 @@ options.setBackgroundColor(Color.WHITE);
 options.setLogStream(new ByteArrayOutputStream());
 options.showTerminal(true);
 ```
-```
 
 ### Schritt 2: LaTeX‑Abbildung definieren  
 
@@ -151,7 +145,6 @@ String latexFigure = "\\setlength{\\unitlength}{0.8cm}\r\n" +
                     "\\thicklines\r\n" +
                     // ... (your LaTeX figure content)
                     "\\end{picture}";
-```
 ```
 
 ### Schritt 3: Rendern und speichern  
@@ -169,7 +162,6 @@ try {
         stream.close();
 }
 ```
-```
 
 ### Schritt 4: Ergebnisse prüfen  
 
@@ -181,7 +173,6 @@ System.out.println(options.getErrorReport());
 System.out.println();
 System.out.println("Size: " + size.getWidth() + "x" + size.getHeight());
 // ExEnd:PngLaTeXFigureRenderer
-```
 ```
 
 ## Häufige Anwendungsfälle für das Rendern von LaTeX‑Abbildungen zu PNG
@@ -219,20 +210,12 @@ A: Ja – platzieren Sie die Rendering‑Logik einfach in einem Service‑Bean u
 **Q7: Unterstützt Aspose.TeX das Batch‑Rendering vieler Abbildungen?**  
 A: Sie können über eine Sammlung von LaTeX‑Strings iterieren und dieselbe `PngFigureRendererOptions`‑Instanz wiederverwenden, um jede Abbildung nacheinander zu rendern.
 
-**Last Updated:** 2026-08-18  
-**Tested With:** Aspose.TeX for Java 24.11  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-08-18  
+**Getestet mit:** Aspose.TeX for Java 24.11  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 
 - [Java PDF aus LaTeX erzeugen: Erweiterte Konvertierungsoptionen mit Aspose.TeX](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [Wie man LaTeX in Java zu SVG rendert mit Aspose.TeX](/tex/java/customizing-output/render-lafigures-svg/)
 - [Wie man ZIP‑Archive für Eingabe und Ausgabe in Aspose.TeX Java verwendet](/tex/java/zip-archives/zip-archives-input-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

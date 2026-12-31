@@ -36,10 +36,6 @@ url: /ja/net/job-output/override-job-name-disk-output-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # コンソール出力のキャプチャ方法 C# – ジョブ名のオーバーライドとディスクへの書き込み
 
 ## クイック回答
@@ -179,10 +175,3 @@ A: ドキュメントは [こちら](https://reference.aspose.com/tex/net/) に�
 - [TeX を PDF に変換しジョブ名をオーバーライド – 出力を ZIP に書き込む (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
 - [高度な Aspose.TeX 入力と出力](/tex/net/advanced-io/)
 - [Aspose.TeX の必須入力ディレクトリを指定 (C#)](/tex/net/advanced-io/required-input-directory-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

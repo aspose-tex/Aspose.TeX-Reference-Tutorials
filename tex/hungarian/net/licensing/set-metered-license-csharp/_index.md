@@ -45,10 +45,6 @@ url: /hu/net/licensing/set-metered-license-csharp/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a mérő licencet C#-ban az Aspose.TeX-hez
 
 ## Bevezetés
@@ -173,15 +169,8 @@ A fenti lépések követésével most már tudja, **hogyan állítsuk be a mér�
 **Tesztelve:** Aspose.TeX 24.10 for .NET  
 **Szerző:** Aspose  
 
-
 ## Kapcsolódó oktatóanyagok
 
 - [Licenc betöltése C# – Aspose.TeX licenc betöltése fájlból](/tex/net/licensing/load-license-from-file-csharp/)
 - [Licenc betöltése adatfolyamból az Aspose.TeX-ben (C#)](/tex/net/licensing/load-license-from-stream-csharp/)
 - [Aspose.TeX licenc betöltése – Aspose.TeX licencek kezelése](/tex/net/licensing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

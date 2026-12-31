@@ -8,10 +8,6 @@ url: /zh/net/custom-tex-formats/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.TeX for .NET 创建 TeX 自定义格式
 
 ## 介绍
@@ -85,13 +81,6 @@ A: 编译后的格式通常只有几兆字节；请保持宏定义简洁，避�
 
 **Q: Aspose.TeX 是否支持 PDF/A 或其他合规标准？**  
 A: 支持，你可以配置输出渲染器生成 PDF/A‑1b、PDF/A‑2u 等合规格式。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

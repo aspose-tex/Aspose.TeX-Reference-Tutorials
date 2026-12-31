@@ -67,10 +67,6 @@ url: /id/java/converting-lato-xps/advanced-xps-conversion/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengonversi LaTeX ke XPS di Java dengan Aspose.TeX
 
 ## Pendahuluan
@@ -209,19 +205,12 @@ Anda kini memiliki contoh lengkap yang siap produksi yang menunjukkan **cara men
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.TeX 24.11 for Java  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Terakhir Diperbarui:** 2026-07-23  
+**Diuji Dengan:** Aspose.TeX 24.11 for Java  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 
 - [Cara Memuat Lisensi Aspose.TeX di Java – Panduan Langkah‑per‑Langkah](/tex/java/managing-licenses/)
 - [Java menghasilkan PDF dari LaTeX: Opsi Konversi Lanjutan dengan Aspose.TeX](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [java membuat faktur dapat dicetak – Mengonversi LaTeX ke XPS di Java](/tex/java/converting-lato-xps/simple-xps-conversion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

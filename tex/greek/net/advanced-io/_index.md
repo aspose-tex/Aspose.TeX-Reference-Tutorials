@@ -62,10 +62,6 @@ url: /el/net/advanced-io/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαμόρφωση καταλόγου εισόδου TeX στο Aspose.TeX για .NET
 
 Aspose.TeX for .NET σας επιτρέπει να ενσωματώσετε πλήρη επεξεργασία TeX απευθείας στις εφαρμογές C#. Σε αυτό το tutorial θα μάθετε πώς να **διαμορφώσετε τον κατάλογο εισόδου TeX**, να τροφοδοτήσετε περιεχόμενο LaTeX από ροές και να προσθέσετε εικόνες χωρίς να αγγίξετε το σύστημα αρχείων. Εάν χρειάζεστε ακριβή έλεγχο του πού ψάχνει η μηχανή για αρχεία `.tex` και πόρους, βρίσκεστε στο σωστό μέρος.
@@ -143,19 +139,12 @@ A: Αποδεσμεύστε όλες τις ροές που δημιουργεί
 **Q: Πού μπορώ να βρω πιο προχωρημένα παραδείγματα;**  
 A: Οι δύο παραπάνω σύνδεσμοι tutorial περιέχουν πλήρη δείγματα κώδικα που δείχνουν κάθε σενάριο λεπτομερώς, συμπεριλαμβανομένης της διαχείρισης σφαλμάτων και συμβουλών απόδοσης.
 
-**Last Updated:** 2026-09-24  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-09-24  
+**Δοκιμάστηκε με:** Aspose.TeX 24.11 for .NET  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 
 - [Λήψη ροής αρχείου TeX (C#) χρησιμοποιώντας το Aspose.TeX API – Απαιτούμενος κατάλογος εισόδου](/tex/net/advanced-io/required-input-directory-csharp/)
 - [Δημιουργία XPS από TeX με συστήματα αρχείων – Aspose.TeX για .NET](/tex/net/file-input-output/filesystem-input-xps-output/)
 - [Μετατροπή LaTeX σε PNG χρησιμοποιώντας το Aspose.TeX για .NET – Επεξεργασία εισόδων από σύστημα αρχείων & ZIP](/tex/net/file-input-output/required-inputs-from-filesystem-and-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

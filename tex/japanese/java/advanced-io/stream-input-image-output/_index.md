@@ -87,10 +87,6 @@ url: /ja/java/advanced-io/stream-input-image-output/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ストリーム入力とターミナル処理を使用したJavaでのTeXからPNGへの変換
 
 ## はじめに
@@ -246,10 +242,3 @@ byte[][] result = device.getResult();
 - [JavaでAspose.TeXライセンスをロードする方法 – ステップバイステップガイド](/tex/java/managing-licenses/)
 - [TeXをPDFに変換、ジョブ名を上書きし、ターミナル出力をZIPに書き込む（Java）](/tex/java/customizing-output/override-job-name-zip/)
 - [LaTeXをPNGに変換 – JavaでファイルシステムからLaTeX入力ファイルを処理する](/tex/java/working-with-lainputs/file-system-input/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

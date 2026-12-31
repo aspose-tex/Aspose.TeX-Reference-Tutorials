@@ -69,10 +69,6 @@ url: /cs/java/customizing-output/render-lafigures-png/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generovat PNG z LaTeXu v Javě
 
 ## Úvod
@@ -118,7 +114,6 @@ import com.aspose.tex.PngFigureRendererOptions;
 
 import util.Utils;
 ```
-```
 
 ## Jak generovat PNG z LaTeXu pomocí Aspose.TeX
 
@@ -138,7 +133,6 @@ options.setBackgroundColor(Color.WHITE);
 options.setLogStream(new ByteArrayOutputStream());
 options.showTerminal(true);
 ```
-```
 
 ### Krok 2: definování LaTeXové figury  
 
@@ -151,7 +145,6 @@ String latexFigure = "\\setlength{\\unitlength}{0.8cm}\r\n" +
                     "\\thicklines\r\n" +
                     // ... (your LaTeX figure content)
                     "\\end{picture}";
-```
 ```
 
 ### Krok 3: vykreslit a uložit  
@@ -169,7 +162,6 @@ try {
         stream.close();
 }
 ```
-```
 
 ### Krok 4: kontrola výsledků  
 
@@ -181,7 +173,6 @@ System.out.println(options.getErrorReport());
 System.out.println();
 System.out.println("Size: " + size.getWidth() + "x" + size.getHeight());
 // ExEnd:PngLaTeXFigureRenderer
-```
 ```
 
 ## Běžné případy použití pro vykreslování LaTeXových figur do PNG
@@ -228,11 +219,3 @@ A: Můžete iterovat přes kolekci LaTeXových řetězců a opakovaně používa
 - [Java generování PDF z LaTeXu: Pokročilé možnosti konverze s Aspose.TeX](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [Jak vykreslit LaTeX do SVG v Javě s Aspose.TeX](/tex/java/customizing-output/render-lafigures-svg/)
 - [Jak používat ZIP archivy pro vstup a výstup v Aspose.TeX Java](/tex/java/zip-archives/zip-archives-input-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

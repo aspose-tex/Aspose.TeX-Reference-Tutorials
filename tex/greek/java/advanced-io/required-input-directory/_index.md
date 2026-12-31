@@ -36,7 +36,7 @@ schemas:
     text: If your project contains multiple TeX sources, you can fetch them all at
       once. This call returns an array of file names that match the given extension.
   - name: Close the Input Directory
-    text: Always release resources after processing to avoid memory leaks. CODE_BLOCK_PLACEHOLDER_6_END
+    text: Always release resources after processing to avoid memory leaks.
   type: HowTo
 - questions:
   - answer: It tells Aspose.TeX where to look for all TeX source files and related
@@ -58,10 +58,6 @@ title: Πώς να διαβάσετε TeX – Οδηγός Java για ορισ�
 url: /el/java/advanced-io/required-input-directory/
 weight: 10
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Ορισμός Καταλόγου Εισόδου Java – Οδηγός με Aspose.TeX για Java
 
@@ -148,8 +144,6 @@ inputDirectory.close();
 ### Βήμα 5: Κλείσιμο του Καταλόγου Εισόδου
 Πάντα απελευθερώστε τους πόρους μετά την επεξεργασία για να αποφύγετε διαρροές μνήμης.
 
-CODE_BLOCK_PLACEHOLDER_6_END
-
 ## Πώς να διαβάσετε αρχεία tex χρησιμοποιώντας το Aspose.TeX; 
 
 Για **how to read tex** αρχεία, απλώς καλέστε `getFile` στην παρουσία `RequiredInputDirectory` σας για να λάβετε ένα `java.io.InputStream`. Περάστε αυτή τη ροή στον αναλυτή TeX ή σε οποιαδήποτε προσαρμοσμένη λογική επεξεργασίας. Αυτή η προσέγγιση λειτουργεί τόσο για σενάρια ενός αρχείου όσο και για παρτίδες, και σέβεται τον κατάλογο που διαμορφώσατε νωρίτερα.
@@ -189,11 +183,3 @@ A5: Για αγορά, επισκεφθείτε τη σελίδα αγοράς [
 - [Read ZIP File Java with Aspose.TeX – Complete Guide](/tex/java/zip-archives/)
 - [Convert LaTeX to PNG – Handle LaTeX Input Files from File Systems in Java](/tex/java/working-with-lainputs/file-system-input/)
 - [How to Load Aspose.TeX License in Java – Step‑by‑Step Guide](/tex/java/managing-licenses/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

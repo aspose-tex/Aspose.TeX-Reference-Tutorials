@@ -81,10 +81,6 @@ url: /th/java/converting-lato-pdf/advanced-pdf-conversion/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง pdf จาก latex ใน Java – ตัวเลือกขั้นสูง
 
 ## บทนำ
@@ -202,13 +198,6 @@ A: ใบอนุญาตชั่วคราวจะจัดให้ต�
 **ทดสอบกับ:** Aspose.TeX for Java 24.11  
 **ผู้เขียน:** Aspose
 
-
-
-
-
-
-
-
 ```java
 License license = new License();
 license.setLicense("Aspose.TeX.lic");
@@ -284,11 +273,3 @@ if (pdfStream != null)
 - [การแปลง Pdf ที่ง่ายที่สุด](/tex/java/converting-lato-pdf/simplest-pdf-conversion/)
 - [การจัดรูปแบบ Tex เป็น Pdf](/tex/java/typesetting-tex-to-pdf/)
 - [การปรับแต่งผลลัพธ์](/tex/java/customizing-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

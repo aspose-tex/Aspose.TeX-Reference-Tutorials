@@ -50,10 +50,6 @@ url: /zh/java/typesetting-tex-to-xps/typeset-tex-to-xps-external-stream/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用外部流将 TeX 转换为 XPS
 
 ## 介绍
@@ -212,10 +208,3 @@ A: 是的，您可以在 [临时许可证请求页面](https://purchase.aspose.c
 - [将 Tex 排版为 Pdf 外部流](/tex/java/typesetting-tex-to-pdf/typeset-tex-to-pdf-external-stream/)
 - [在 Java 中使用流输入和终端处理将 TeX 转换为 PNG](/tex/java/advanced-io/stream-input-image-output/)
 - [如何读取 TeX – 使用 Aspose.TeX for Java 的 Java 输入目录设置指南](/tex/java/advanced-io/required-input-directory/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

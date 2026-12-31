@@ -48,10 +48,6 @@ url: /tr/net/licensing/load-license-from-file-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Aspose.TeX lisansını yükleme – aspose.tex lisansını yükle
 
 ## Giriş
@@ -92,9 +88,7 @@ Detaylı API referansı için [belgelere](https://reference.aspose.com/tex/net/)
 Aspose.TeX'i kullanmaya başlamak için lisans sınıflarını içeren temel ad alanını içe aktarın:
 
 ```csharp
-```csharp
 using System;
-```
 ```
 
 ## Aspose.TeX için C# lisansını nasıl yüklenir
@@ -104,11 +98,9 @@ using System;
 ### Adım 1: lisans nesnesini başlat
 
 ```csharp
-```csharp
 // ExStart:LoadLicenseFromFile
 // Initialize license object.
 License license = new License();
-```
 ```
 
 ### Adım 2: lisans dosyasını uygula
@@ -116,11 +108,9 @@ License license = new License();
 `SetLicense`, bir dosya yolu ya da akış (stream) üzerinden lisansı yükleyen `License` sınıfının bir metodudur. `SetLicense` metodunu tam bir dosya yolu ya da bir akış ile çağırın. Akış kullanmak, lisansı bir kaynak (resource) olarak gömmenizi sağlar; bu, dosya sistemi erişiminin kısıtlı olduğu bulut dağıtımları için faydalıdır.
 
 ```csharp
-```csharp
 // ExStart:LoadLicenseFromFile
 // Initialize license object.
 License license = new License();
-```
 ```
 
 > **Pro tip:** Lisans yolunu *appsettings.json* dosyasında ya da bir ortam değişkeninde saklayın ve çalışma zamanında okuyun. Bu, mutlak yolları kod içinde sabitlemekten kaçınmanızı ve uygulamanızın farklı ortamlar arasında taşınabilir olmasını sağlar.
@@ -159,12 +149,10 @@ C: `SetLicense` çağrısından sonra değerlendirme filigranları kaybolur. Yen
 **Yazar:** Aspose
 
 ```csharp
-```csharp
 // Set license.
 license.SetLicense("D:\\Aspose.Total.NET.lic");
 Console.WriteLine("License set successfully.");
 // ExEnd:LoadLicenseFromFile
-```
 ```
 
 ## İlgili Eğitimler
@@ -172,11 +160,3 @@ Console.WriteLine("License set successfully.");
 - [Aspose.TeX Lisansını Yükle – Aspose.TeX Lisanslarını Yönet](/tex/net/licensing/)
 - [Aspose.TeX'te Akıştan Lisans Yükleme (C#)](/tex/net/licensing/load-license-from-stream-csharp/)
 - [Aspose.TeX için Lisans Ayarlama (C#)](/tex/net/licensing/set-metered-license-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

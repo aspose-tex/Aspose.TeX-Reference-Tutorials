@@ -48,10 +48,6 @@ url: /zh/net/svg-math-rendering/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 LaTeX 生成 SVG：使用 SVG 进行数学渲染
 
 ## 介绍
@@ -167,10 +163,3 @@ Aspose.TeX 以其稳健的解决方案脱颖而出，帮助 .NET 开发者实现
 - [使用 Aspose.TeX 在 .NET 中从 LaTeX 创建 SVG – 简易指南](/tex/net/latex-conversion/to-svg/)
 - [使用 Aspose.TeX 将 LaTeX 渲染为 SVG (C#)](/tex/net/render-latex-figures/svg-latex-figure-renderer-csharp/)
 - [使用 Aspose.TeX 渲染 LaTeX 数学](/tex/net/render-latex-math/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

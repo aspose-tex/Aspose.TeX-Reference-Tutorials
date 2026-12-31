@@ -69,10 +69,6 @@ url: /id/java/converting-lato-pdf/simplest-pdf-conversion/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi latex pdf java dengan Aspose.TeX dalam aplikasi Java
 
 ## Pendahuluan
@@ -218,19 +214,12 @@ Siap menjelajah lebih jauh? Lihat dokumentasi Aspose.TeX untuk topik lanjutan se
 
 ---
 
-**Last Updated:** 2026-11-05  
-**Tested With:** Aspose.TeX for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-11-05  
+**Diuji Dengan:** Aspose.TeX for Java 24.11 (latest at time of writing)  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 
-- [Java generate PDF from LaTeX: Advanced Conversion Options with Aspose.TeX](../../../../java/converting-lato-pdf/advanced-pdf-conversion/)
-- [How to Load Aspose.TeX License in Java – Step‑by‑Step Guide](../../../../java/managing-licenses/)
-- [How to Generate PDF from TeX in Java – Java PDF Conversion](../../../../java/typesetting-tex-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+- [Java generate PDF from LaTeX: Advanced Conversion Options with Aspose.TeX](../../../java/converting-lato-pdf/advanced-pdf-conversion/)
+- [How to Load Aspose.TeX License in Java – Step‑by‑Step Guide](../../../java/managing-licenses/)
+- [How to Generate PDF from TeX in Java – Java PDF Conversion](../../../java/typesetting-tex-to-pdf/)

@@ -42,10 +42,6 @@ url: /vi/net/xps-output/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Tài liệu XPS .NET – Làm việc với Đầu ra XPS
 
 ## Giới thiệu
@@ -133,15 +129,8 @@ A: Aspose cung cấp giấy phép vĩnh viễn và giấy phép thuê bao. Liên
 **Kiểm tra với:** Aspose.TeX 24.11 for .NET  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Tạo Tài liệu XPS với Aspose.TeX – Nhập và Xuất Tập tin](/tex/net/file-input-output/)
 - [Xuất PDF từng bước bằng Aspose.TeX cho .NET](/tex/net/pdf-output/)
 - [Cách ghi đầu ra - Kiểm soát Đầu ra Công việc Aspose.TeX](/tex/net/job-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

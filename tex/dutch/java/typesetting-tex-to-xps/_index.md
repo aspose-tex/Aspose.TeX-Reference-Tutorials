@@ -70,10 +70,6 @@ url: /nl/java/typesetting-tex-to-xps/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stap voor stap conversie van TeX-bestanden naar XPS in Java
 
 ## Inleiding
@@ -170,19 +166,12 @@ A: Ja. De API biedt `RenderingOptions` waar je DPI, kleermodus en andere renderâ
 
 ---
 
-**Last Updated:** 2026-09-09  
-**Tested With:** Aspose.TeX for Java (latest release)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-09-09  
+**Getest met:** Aspose.TeX for Java (latest release)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 
 - [Eenvoudige XPS-conversie](/tex/java/converting-lato-xps/simple-xps-conversion/)
 - [Geavanceerde XPS-conversie](/tex/java/converting-lato-xps/advanced-xps-conversion/)
 - [Tex opmaken naar PDF met externe stream](/tex/java/typesetting-tex-to-pdf/typeset-tex-to-pdf-external-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

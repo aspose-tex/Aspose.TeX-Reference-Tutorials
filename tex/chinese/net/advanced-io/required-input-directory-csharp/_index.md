@@ -8,10 +8,6 @@ url: /zh/net/advanced-io/required-input-directory-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.TeX 必需输入目录中获取文件流 C#
 
 ## 介绍
@@ -156,26 +152,17 @@ public void Dispose()
 **问：如何获取 Aspose.TeX for .NET 的临时许可证？**  
 **答：您可以在[此处](https://purchase.aspose.com/temporary-license/)获取临时许可证。**
 
-## 其他常见问答
+**问: 我可以在 .NET Core 项目中使用此类吗？**  
+**答:** 完全可以——`IInputWorkingDirectory` 和 `IFileCollector` 与平台无关。**
 
-**问：我可以在 .NET Core 项目中使用此类吗？**  
-**答：完全可以——`IInputWorkingDirectory` 和 `IFileCollector` 与平台无关。**
+**问: 需要手动向 Aspose.TeX 注册目录吗？**  
+**答:** 需要，将 `RequiredInputDirectory` 实例传递给 `TeXDocument` 构造函数或相应的 API 调用即可。**
 
-**问：需要手动向 Aspose.TeX 注册目录吗？**  
-**答：需要，将 `RequiredInputDirectory` 实例传递给 `TeXDocument` 构造函数或相应的 API 调用即可。**
-
-**问：支持哪些 .NET 版本？**  
-**答：Aspose.TeX 支持 .NET 5、.NET 6 及更高版本，以及 .NET Framework 4.6.2+。 |
+**问: 支持哪些 .NET 版本？**  
+**答:** Aspose.TeX 支持 .NET 5、.NET 6 及更高版本，以及 .NET Framework 4.6.2+。 |
 
 ---
 
 **最后更新：** 2026-03-24  
 **测试环境：** Aspose.TeX 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -40,10 +40,6 @@ url: /ru/net/job-output/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как записать вывод aspose.tex – Управление выводом задания Aspose.TeX
 
 ## Введение
@@ -128,10 +124,3 @@ A: Абсолютно. Направляя вывод в определённую
 - [Захват вывода консоли C# – Переопределить имя задания и записать вывод на диск](/tex/net/job-output/override-job-name-disk-output-csharp/)
 - [Конвертировать TeX в PDF и переопределить имя задания – записать вывод в ZIP (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
 - [Пошаговый вывод PDF с использованием Aspose.TeX для .NET](/tex/net/pdf-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

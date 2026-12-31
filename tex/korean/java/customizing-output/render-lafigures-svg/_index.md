@@ -51,10 +51,6 @@ url: /ko/java/customizing-output/render-lafigures-svg/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose.TeX를 사용하여 LaTeX를 SVG로 렌더링하는 방법
 
 Java 애플리케이션에서 LaTeX 그림을 렌더링하는 것은 어려워 보일 수 있지만, **how to render latex**를 SVG로 변환하는 것은 생각보다 쉽습니다. 과학 보고서, 인터랙티브 웹 대시보드, 인쇄용 PDF 등에서 확장 가능한 그래픽이 필요하든, LaTeX를 직접 SVG로 변환하면 선명하고 해상도에 독립적인 이미지를 얻을 수 있어 어떤 크기에서도 훌륭하게 보입니다. 이 튜토리얼에서는 동일한 엔진을 사용하여 래스터 형식이 필요할 때 **convert latex to png**도 수행할 수 있음을 보여줍니다.
@@ -181,11 +177,3 @@ A: Refer to the [Aspose.TeX documentation](https://reference.aspose.com/tex/java
 - [Java에서 LaTeX를 SVG로 렌더링하는 방법](/tex/java/customizing-output/render-lamath-svg/)
 - [Java에서 Aspose.TeX를 사용하여 LaTeX를 PNG로 렌더링하는 방법](/tex/java/customizing-output/render-lamath-png/)
 - [Java에서 Aspose.TeX 라이선스 로드하기 – 단계별 가이드](/tex/java/managing-licenses/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ url: /th/java/zip-archives/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อ่านไฟล์ zip ด้วย Java โดยใช้ Aspose.TeX – คู่มือครบถ้วน
 
 ## บทนำ
@@ -198,10 +194,3 @@ Aspose.TeX สำหรับ Java รองรับ **50 + รูปแบ�
 - [สร้างไฟล์ ZIP ใน Java ด้วย Aspose.TeX – คู่มือครบถ้วน](/tex/java/zip-archives/)
 - [ไฟล์ ZIP Input Output](/tex/java/zip-archives/zip-archives-input-output/)
 - [แปลง LaTeX เป็น PNG จากไฟล์ ZIP ใน Java](/tex/java/working-with-lainputs/zip-archive-input/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

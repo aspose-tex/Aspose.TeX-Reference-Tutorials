@@ -33,10 +33,6 @@ url: /vi/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo zip archive java và chuyển LaTeX sang PDF
 
 ## Giới thiệu
@@ -165,19 +161,12 @@ A: Thư viện xử lý các tệp ZIP lớn hơn 2 GB bằng chế độ stre
 **Q: Aspose.TeX có hỗ trợ giải nén các tệp cụ thể từ zip mà không cần giải nén toàn bộ không?**  
 A: Có, bạn có thể gọi `extractEntry("path/to/file.tex")` để lấy một mục duy nhất, hữu ích cho việc xử lý chọn lọc.
 
-**Last Updated:** 2026-10-25  
-**Tested With:** Aspose.TeX latest stable release (2026)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-10-25  
+**Kiểm tra với:** Aspose.TeX latest stable release (2026)  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 
 - [Chuyển đổi LaTeX sang PNG - Tùy chọn nâng cao với Aspose.TeX cho Java](/tex/java/converting-lato-images/advanced-png-conversion/)
 - [Cách chuyển đổi LaTeX sang XPS trong Java với Aspose.TeX](/tex/java/converting-lato-xps/advanced-xps-conversion/)
 - [Sử dụng ZIP Archives cho đầu vào và đầu ra trong Aspose.TeX Java](/tex/java/zip-archives/zip-archives-input-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

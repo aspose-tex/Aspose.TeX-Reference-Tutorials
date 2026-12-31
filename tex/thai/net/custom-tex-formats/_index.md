@@ -9,10 +9,6 @@ url: /th/net/custom-tex-formats/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างรูปแบบ TeX แบบกำหนดเองด้วย Aspose.TeX สำหรับ .NET
 
 ## Introduction
@@ -86,13 +82,6 @@ A: The compiled format is typically a few megabytes; keep macro definitions conc
 
 **Q: Does Aspose.TeX support PDF/A or other compliance standards?**  
 A: Yes, you can configure the output renderer to produce PDF/A‑1b, PDF/A‑2u, and other compliance formats.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

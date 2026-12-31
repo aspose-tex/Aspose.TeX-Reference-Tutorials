@@ -57,10 +57,6 @@ url: /de/net/custom-tex-formats/create-custom-tex-formats/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Tex-Dokumentgenerierung mit Format in .NET durchführt
 
 In der modernen .NET-Entwicklung ist **tex document generation** ein leistungsstarkes Mittel, um hochwertige Satzausgaben zu erzeugen, ohne externe LaTeX-Installationen zu benötigen. Aspose.TeX für .NET gibt Ihnen volle Kontrolle: Sie können **create custom tex format**, die Engine auf einen dedizierten Eingabeordner zeigen und nach XPS, PDF, PNG oder andere Geräte exportieren – alles aus einfachem C#‑Code.
@@ -180,11 +176,11 @@ A: Die umfassende Dokumentation ist auf der **API‑Referenz‑Dokumentationssei
 
 ### Zusätzliche Fragen & Antworten
 
-**Q: Kann ich PDF statt XPS ausgeben?**  
-A: Absolut. Ersetzen Sie `new XpsDevice()` durch `new PdfDevice()` und passen Sie den Ausgabepfad entsprechend an.
+### Kann ich PDF statt XPS ausgeben?
+Absolut. Ersetzen Sie `new XpsDevice()` durch `new PdfDevice()` und passen Sie den Ausgabepfad entsprechend an.
 
-**Q: Muss ich die Formatdatei nach jeder Änderung neu kompilieren?**  
-A: Ja. Jede Änderung an Makros oder Engine‑Einstellungen erfordert das erneute Ausführen von `tex -ini`, um eine neue `.fmt`‑Datei zu erzeugen.
+### Muss ich die Formatdatei nach jeder Änderung neu kompilieren?
+Ja. Jede Änderung an Makros oder Engine‑Einstellungen erfordert das erneute Ausführen von `tex -ini`, um eine neue `.fmt`‑Datei zu erzeugen.
 
 ## Fazit
 
@@ -201,11 +197,3 @@ Aspose.TeX für .NET bietet eine **robuste, leistungsstarke Lösung für tex doc
 - [TeX-Datei-Stream (C#) mit Aspose.TeX API erforderliches Eingabeverzeichnis erhalten](/tex/net/advanced-io/required-input-directory-csharp/)
 - [Wie man PDF mit Aspose.TeX für .NET erstellt – Schritt für Schritt](/tex/net/pdf-output/)
 - [Wie man XPS-Dokument in .NET erstellt – TeX in XPS-Ausgabe mit Aspose.TeX für .NET konvertiert](/tex/net/xps-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

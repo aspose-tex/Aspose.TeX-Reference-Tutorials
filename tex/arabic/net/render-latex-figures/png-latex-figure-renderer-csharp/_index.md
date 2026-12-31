@@ -14,10 +14,6 @@ url: /ar/net/render-latex-figures/png-latex-figure-renderer-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل LaTeX إلى PNG باستخدام Aspose.TeX (C#)
 
 ## المقدمة
@@ -145,10 +141,3 @@ System.Console.Out.WriteLine("Size: " + size);
 **آخر تحديث:** 2026-05-05  
 **تم الاختبار مع:** Aspose.TeX 24.11 for .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

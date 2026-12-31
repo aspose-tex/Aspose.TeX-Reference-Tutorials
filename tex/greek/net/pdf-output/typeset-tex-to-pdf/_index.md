@@ -38,10 +38,6 @@ url: /el/net/pdf-output/typeset-tex-to-pdf/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή TeX σε PDF σε .NET
 
 ## Εισαγωγή
@@ -204,29 +200,32 @@ A4: Μπορείτε να ζητήσετε βοήθεια και να συμμε
 
 A5: Μπορείτε να αποκτήσετε προσωρινή άδεια για δοκιμές μέσω [this link](https://purchase.aspose.com/temporary-license/).
 
-## Συχνές Ερωτήσεις
+### Ε6: Πώς μπορώ να generate PDF from TeX με προσαρμοσμένο μέγεθος σελίδας;
 
-**Ε: Πώς μπορώ να **generate PDF from TeX** με προσαρμοσμένο μέγεθος σελίδας;**  
 **Direct answer:** Ορίστε την ιδιότητα `PageSize` στο `PdfSaveOptions` (π.χ., `options.PageSize = PageSize.A4`) πριν εκτελέσετε τη μετατροπή.
 
 A: Ορίστε την ιδιότητα `PageSize` στο `PdfSaveOptions` πριν εκτελέσετε τη δουλειά.
 
-**Ε: Μπορώ να **export TeX to PDF** απευθείας σε memory stream;**  
+### Ε7: Μπορώ να export TeX to PDF απευθείας σε memory stream;
+
 **Direct answer:** Ναι – αντικαταστήστε την κλήση `File.Open` με ένα `MemoryStream` και περάστε το στο `PdfDevice`; τα bytes PDF μπορούν στη συνέχεια να σταλούν μέσω HTTP ή να αποθηκευτούν σε βάση δεδομένων.
 
 A: Ναι—απλώς αντικαταστήστε την κλήση `File.Open` με ένα `MemoryStream` και περάστε το στο `PdfDevice`.
 
-**Ε: Είναι δυνατόν να **save PDF with options** όπως προστασία κωδικού;**  
+### Ε8: Είναι δυνατόν να save PDF with options όπως προστασία κωδικού;
+
 **Direct answer:** Χρησιμοποιήστε το `PdfSaveOptions.EncryptionOptions` για να ορίσετε κωδικό χρήστη, κωδικό ιδιοκτήτη και δικαιώματα πριν καλέσετε τη μέθοδο typeset.
 
 A: Απόλυτα. Χρησιμοποιήστε το `PdfSaveOptions` για να ορίσετε `EncryptionOptions` και να καθορίσετε κωδικό χρήστη.
 
-**Ε: Ποια απόδοση μπορώ να περιμένω για αρχείο TeX 200 σελίδων;**  
+### Ε9: Ποια απόδοση μπορώ να περιμένω για αρχείο TeX 200 σελίδων;
+
 **Direct answer:** Σε τυπικό server 2 GHz, το Aspose.TeX επεξεργάζεται ένα έγγραφο 200 σελίδων σε περίπου **22 δευτερόλεπτα**, χρησιμοποιώντας λιγότερο από **150 MB** RAM.
 
 A: Σε τυπικό server 2 GHz, το Aspose.TeX επεξεργάζεται ένα έγγραφο 200 σελίδων σε περίπου 22 δευτερόλεπτα, χρησιμοποιώντας λιγότερο από 150 MB RAM.
 
-**Ε: Υποστηρίζει το Aspose.TeX χαρακτήρες Unicode και γλώσσες από δεξιά προς αριστερά;**  
+### Ε10: Υποστηρίζει το Aspose.TeX χαρακτήρες Unicode και γλώσσες από δεξιά προς αριστερά;
+
 **Direct answer:** Ναι, η μηχανή υποστηρίζει πλήρως Unicode και σενάρια RTL όπως Αραβικά και Εβραϊκά, διατηρώντας σωστή διαμόρφωση και διάταξη.
 
 A: Ναι, η μηχανή υποστηρίζει πλήρως Unicode και σενάρια RTL όπως Αραβικά και Εβραϊκά, διατηρώντας σωστή διαμόρφωση και διάταξη.
@@ -237,9 +236,9 @@ A: Ναι, η μηχανή υποστηρίζει πλήρως Unicode και σ
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-05-25  
+**Δοκιμάστηκε με:** Aspose.TeX 24.11 for .NET  
+**Συγγραφέας:** Aspose  
 
 ```csharp
 // Finalize output ZIP archive
@@ -251,11 +250,3 @@ A: Ναι, η μηχανή υποστηρίζει πλήρως Unicode και σ
 - [latex σε pdf .net – 2 εύκολες μέθοδοι με Aspose.TeX](/tex/net/latex-conversion/to-pdf/)
 - [Πώς να μετατρέψετε TeX σε έξοδο XPS με Aspose.TeX για .NET](/tex/net/xps-output/)
 - [Μετατροπή TeX σε PDF και Παράκαμψη Ονόματος Εργασίας – Εγγραφή Εξόδου σε ZIP (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /hi/net/custom-tex-formats/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.TeX for .NET के साथ TeX कस्टम फ़ॉर्मैट कैसे बनाएं
 
 ## परिचय
@@ -88,17 +84,10 @@ A: कम्पाइल्ड फ़ॉर्मैट आमतौर पर �
 **Q: क्या Aspose.TeX PDF/A या अन्य अनुपालन मानकों का समर्थन करता है?**  
 A: हाँ, आप आउटपुट रेंडरर को कॉन्फ़िगर करके PDF/A‑1b, PDF/A‑2u, और अन्य अनुपालन फ़ॉर्मैट बना सकते हैं।
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.TeX for .NET (latest release)  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-03-26  
+**परीक्षित संस्करण:** Aspose.TeX for .NET (latest release)  
+**लेखक:** Aspose  
 
 ---

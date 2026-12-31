@@ -81,10 +81,6 @@ url: /hi/java/custom-format/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में Aspose.TeX के साथ TeX फ़ॉर्मेट बनाएं
 
 ## परिचय
@@ -219,15 +215,8 @@ Java में Aspose.TeX के साथ टाइपसेटिंग सु
 **परीक्षित संस्करण:** Aspose.TeX 24.12 for Java  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Java में कस्टम TeX फ़ॉर्मेट बनाना और TeX टाइपसेट करना](/tex/java/custom-tex-formats/typesetting-custom-tex-formats/)
 - [Java में सुसंगत टाइपसेटिंग के लिए फ़ॉर्मेट - TeX फ़ॉर्मेट बनाना](/tex/java/custom-format/creating-custom-formats/)
 - [Java – कस्टम TeX फ़ॉर्मेट के साथ PDF डॉक्यूमेंट बनाएं](/tex/java/custom-tex-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

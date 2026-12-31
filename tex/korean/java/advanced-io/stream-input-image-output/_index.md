@@ -87,10 +87,6 @@ url: /ko/java/advanced-io/stream-input-image-output/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 스트림 입력 및 터미널 처리로 TeX를 PNG로 변환하기
 
 ## 소개
@@ -246,10 +242,3 @@ byte[][] result = device.getResult();
 - [Java에서 Aspose.TeX 라이선스 로드 방법 – 단계별 가이드](/tex/java/managing-licenses/)
 - [Java에서 TeX를 PDF로 변환, 작업 이름 재정의 및 터미널 출력을 ZIP에 기록](/tex/java/customizing-output/override-job-name-zip/)
 - [Java에서 LaTeX를 PNG로 변환 – 파일 시스템에서 LaTeX 입력 파일 처리](/tex/java/working-with-lainputs/file-system-input/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

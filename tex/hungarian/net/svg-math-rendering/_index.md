@@ -51,10 +51,6 @@ url: /hu/net/svg-math-rendering/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG generálása LaTeX-ből: Matematikai megjelenítés SVG-vel
 
 ## Bevezetés
@@ -167,10 +163,3 @@ A: Igen—ciklusba helyezhet egy LaTeX karakterláncok gyűjteményét, és mind
 - [SVG létrehozása LaTeX-ből .NET‑ben az Aspose.TeX‑szel – Egyszerű útmutató](/tex/net/latex-conversion/to-svg/)
 - [LaTeX renderelése SVG‑be az Aspose.TeX‑szel (C#)](/tex/net/render-latex-figures/svg-latex-figure-renderer-csharp/)
 - [LaTeX matematikai renderelése az Aspose.TeX‑szel](/tex/net/render-latex-math/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

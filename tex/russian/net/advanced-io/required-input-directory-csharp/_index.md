@@ -9,10 +9,6 @@ url: /ru/net/advanced-io/required-input-directory-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить поток файла C# в Aspose.TeX Required Input Directory
 
 ## Введение
@@ -156,8 +152,6 @@ A: Да, вы можете ознакомиться с бесплатной пр
 **В: Как получить временную лицензию для Aspose.TeX для .NET?**  
 A: Вы можете получить временную лицензию [здесь](https://purchase.aspose.com/temporary-license/).
 
-## Дополнительные часто задаваемые вопросы
-
 **В: Можно ли использовать этот класс в проекте .NET Core?**  
 A: Конечно — `IInputWorkingDirectory` и `IFileCollector` независимы от платформы.
 
@@ -170,10 +164,3 @@ A: Aspose.TeX работает с .NET 5, .NET 6 и более новыми 
 **Последнее обновление:** 2026-03-24  
 **Тестировано с:** Aspose.TeX 24.11 for .NET  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

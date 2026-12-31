@@ -9,10 +9,6 @@ url: /ko/net/file-input-output/filesystem-input-xps-output/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 파일 시스템을 사용하여 TeX에서 XPS 만들기 – Aspose.TeX for .NET
 
 ## 소개
@@ -152,13 +148,6 @@ A5: Aspose.TeX GitHub 저장소에서 샘플 프로젝트와 코드 스니펫을
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.TeX 24.11 for .NET (latest at time of writing)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**마지막 업데이트:** 2026-03-26  
+**테스트 환경:** Aspose.TeX 24.11 for .NET (latest at time of writing)  
+**작성자:** Aspose  

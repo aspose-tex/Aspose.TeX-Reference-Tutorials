@@ -51,10 +51,6 @@ schemas:
       be rendered by increasing memory allocation.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Convert LaTeX to Image with Aspose.TeX
 
 ## Introduction
@@ -135,9 +131,3 @@ You now have a complete, production‑ready approach to **how to convert LaTeX t
 - [Create SVG from LaTeX in .NET with Aspose.TeX – Easy Guide](/tex/net/latex-conversion/to-svg/)
 - [latex to pdf .net – 2 Easy Methods with Aspose.TeX](/tex/net/latex-conversion/to-pdf/)
 - [Create Unique LaTeX Designs with Aspose.TeX for .NET](/tex/net/advanced-formatting-and-customization/create-custom-tex-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ url: /fr/net/file-input-output/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer des XPS avec Aspose.TeX – entrée et sortie de fichiers
 
 ## Introduction
@@ -152,11 +148,6 @@ R : Oui. Lors du chargement d’un document TeX, la bibliothèque résout auto
 **Testé avec :** Aspose.TeX 24.11 pour .NET  
 **Auteur :** Aspose  
 
-
-
-
-
-
 ```csharp
 // Load a TeX file and export to XPS
 var loadOptions = new LoadOptions();
@@ -169,11 +160,3 @@ doc.Save("sample.xps", SaveFormat.Xps);
 - [Comment convertir TeX en XPS en .NET avec Aspose.TeX](/tex/net/xps-output/typeset-tex-to-xps/)
 - [Créer un document XPS C# – LaTeX vers XPS avec Aspose.TeX](/tex/net/latex-conversion/to-xps/)
 - [Obtenir le flux de fichier TeX (C#) en utilisant l’API Aspose.TeX – Répertoire d’entrée requis](/tex/net/advanced-io/required-input-directory-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

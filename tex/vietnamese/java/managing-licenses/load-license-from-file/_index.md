@@ -51,10 +51,6 @@ url: /vi/java/managing-licenses/load-license-from-file/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý giấy phép Java: cách đặt giấy phép từ tệp
 
 ## Giới thiệu
@@ -169,11 +165,3 @@ Bạn đã nắm vững **java license management** cho Aspose.TeX: khởi tạo
 - [Đặt giấy phép theo mức sử dụng cho Aspose.TeX trong Java](/tex/java/managing-licenses/set-metered-license/)
 - [Tải giấy phép từ luồng](/tex/java/managing-licenses/load-license-from-stream/)
 - [Quản lý giấy phép](/tex/java/managing-licenses/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

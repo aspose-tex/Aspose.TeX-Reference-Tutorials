@@ -58,10 +58,6 @@ url: /vi/net/latex-conversion/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi LaTeX sang PDF, PNG, SVG và XPS
 
 ## Giới thiệu
@@ -186,19 +182,12 @@ A: Chắc chắn. Sử dụng `Save("output.svg")` hoặc lớp `SvgSaveOptions`
 
 ---
 
-**Last Updated:** 2026-06-19  
+**Cập nhật lần cuối:** 2026-06-19  
 **Được kiểm tra với:** Aspose.TeX for .NET (latest release)  
 **Tác giả:** Aspose
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Hướng dẫn liên quan
 
 - [latex to pdf .net – 2 Easy Methods with Aspose.TeX](/tex/net/latex-conversion/to-pdf/)
 - [Convert LaTeX to PNG in .NET with Aspose.TeX](/tex/net/latex-conversion/to-png/)
 - [Create SVG from LaTeX in .NET with Aspose.TeX – Easy Guide](/tex/net/latex-conversion/to-svg/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

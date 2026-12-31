@@ -49,10 +49,6 @@ url: /vi/java/customizing-output/override-job-name-zip/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu PDF từ TeX và nén log trong Java
 
 ## Giới thiệu
@@ -201,16 +197,9 @@ Bạn đã thấy cách **tạo tài liệu PDF từ TeX**, ghi đè tên công 
 
 ---
 
-**Last Updated:** 2026-08-23  
-**Tested With:** Aspose.TeX for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
-
-
-
-
-
-
-
+**Cập nhật lần cuối:** 2026-08-23  
+**Kiểm tra với:** Aspose.TeX for Java 24.11 (latest at time of writing)  
+**Tác giả:** Aspose  
 
 ```java
 // Finalize the output ZIP archive
@@ -222,11 +211,3 @@ Bạn đã thấy cách **tạo tài liệu PDF từ TeX**, ghi đè tên công 
 - [Tạo ZIP Archive trong Java với Aspose.TeX – Hướng dẫn đầy đủ](/tex/java/zip-archives/)
 - [Java tạo PDF từ LaTeX: Tùy chọn chuyển đổi nâng cao với Aspose.TeX](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [Cách tải giấy phép Aspose.TeX trong Java – Hướng dẫn từng bước](/tex/java/managing-licenses/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

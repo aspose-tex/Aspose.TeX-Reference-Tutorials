@@ -75,10 +75,6 @@ url: /it/java/customizing-output/override-job-name-disk/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Scrivi l'output del terminale su file e sovrascrivi il nome del job in Java
 
 ## Introduzione
@@ -217,11 +213,3 @@ A: Acquista una licenza direttamente dalla [pagina di acquisto di Aspose.TeX](ht
 - [Converti TeX in PDF, sovrascrivi il nome del job e scrivi l'output del terminale in ZIP in Java](/tex/java/customizing-output/override-job-name-zip/)
 - [Come usare archivi ZIP per input e output in Aspose.TeX Java](/tex/java/zip-archives/zip-archives-input-output/)
 - [Come convertire TeX in PNG con input stream e gestione del terminale in Java](/tex/java/advanced-io/stream-input-image-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

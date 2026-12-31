@@ -35,7 +35,7 @@ schemas:
     text: If your project contains multiple TeX sources, you can fetch them all at
       once. This call returns an array of file names that match the given extension.
   - name: Close the Input Directory
-    text: Always release resources after processing to avoid memory leaks. CODE_BLOCK_PLACEHOLDER_6_END
+    text: Always release resources after processing to avoid memory leaks.
   type: HowTo
 - questions:
   - answer: It tells Aspose.TeX where to look for all TeX source files and related
@@ -57,10 +57,6 @@ title: Как читать TeX – Руководство по установк�
 url: /ru/java/advanced-io/required-input-directory/
 weight: 10
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Установить входной каталог Java – Руководство по Aspose.TeX для Java
 
@@ -147,8 +143,6 @@ inputDirectory.close();
 ### Шаг 5: Закрыть входной каталог
 Всегда освобождайте ресурсы после обработки, чтобы избежать утечек памяти.
 
-CODE_BLOCK_PLACEHOLDER_6_END
-
 ## Как читать tex‑файлы с помощью Aspose.TeX?
 
 Чтобы **how to read tex** файлы, просто вызовите `getFile` у вашего экземпляра `RequiredInputDirectory`, получив `java.io.InputStream`. Передайте этот поток парсеру TeX или любой пользовательской логике обработки. Такой подход работает как для одиночных файлов, так и для пакетных сценариев и учитывает каталог, настроенный ранее.
@@ -188,11 +182,3 @@ A5: Для покупки перейдите на страницу покупк�
 - [Read ZIP File Java with Aspose.TeX – Complete Guide](/tex/java/zip-archives/)
 - [Convert LaTeX to PNG – Handle LaTeX Input Files from File Systems in Java](/tex/java/working-with-lainputs/file-system-input/)
 - [How to Load Aspose.TeX License in Java – Step‑by‑Step Guide](/tex/java/managing-licenses/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

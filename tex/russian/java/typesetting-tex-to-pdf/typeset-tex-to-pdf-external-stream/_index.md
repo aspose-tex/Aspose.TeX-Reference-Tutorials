@@ -47,10 +47,6 @@ url: /ru/java/typesetting-tex-to-pdf/typeset-tex-to-pdf-external-stream/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование LaTeX в PDF в Java – Набор внешних потоков
 
 В современном Java-разработке **convert LaTeX to PDF** является частой задачей — будь то генерация академических статей, финансовых отчетов или счетов‑фактур из LaTeX‑источников. Aspose.TeX for Java предоставляет чистый, высокопроизводительный API, который позволяет **java tex to pdf** напрямую из потоков, устраняя необходимость во временных файлах на диске. В этом руководстве мы пройдем весь процесс, от открытия входных/выходных потоков до завершения ZIP‑архива, содержащего ваш сгенерированный PDF.
@@ -206,11 +202,3 @@ A: Используя объекты `OutputStream`, вы можете пере�
 - [latex to pdf java – Пошаговое преобразование LaTeX в PDF](/tex/java/converting-lato-pdf/)
 - [Java LaTeX в PDF – Эффективное преобразование в PDF](/tex/java/converting-lato-pdf/simplest-pdf-conversion/)
 - [Как загрузить лицензию Aspose.TeX в Java – Пошаговое руководство](/tex/java/managing-licenses/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

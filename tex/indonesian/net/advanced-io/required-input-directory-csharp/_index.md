@@ -9,10 +9,6 @@ url: /id/net/advanced-io/required-input-directory-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan File Stream C# di Aspose.TeX Direktori Input yang Diperlukan
 
 ## Pendahuluan
@@ -157,8 +153,6 @@ J: Ya, Anda dapat menjelajahi versi percobaan gratis [di sini](https://releases.
 **T: Bagaimana cara memperoleh lisensi sementara untuk Aspose.TeX untuk .NET?**  
 J: Anda dapat memperoleh lisensi sementara [di sini](https://purchase.aspose.com/temporary-license/).
 
-## Pertanyaan Tambahan yang Sering Diajukan
-
 **T: Bisakah saya menggunakan kelas ini dalam proyek .NET Core?**  
 J: Tentu—`IInputWorkingDirectory` dan `IFileCollector` bersifat platform‑agnostik.
 
@@ -170,13 +164,6 @@ J: Aspose.TeX bekerja dengan .NET 5, .NET 6, dan yang lebih baru, serta .NET
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Terakhir Diperbarui:** 2026-03-24  
+**Diuji Dengan:** Aspose.TeX 24.11 for .NET  
+**Penulis:** Aspose  

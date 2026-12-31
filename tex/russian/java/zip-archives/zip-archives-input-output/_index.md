@@ -78,10 +78,6 @@ url: /ru/java/zip-archives/zip-archives-input-output/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tex zip в pdf – Использование ZIP‑архивов для ввода и вывода в Aspose.TeX Java
 
 В этом руководстве вы узнаете **как использовать ZIP‑архивы** для преобразования набора исходных файлов TeX в один PDF‑файл с помощью Aspose.TeX для Java. К концу руководства вы сможете упаковать свои файлы `.tex`, изображения и вспомогательные данные в `.zip`, выполнить преобразование и получить PDF внутри другого `.zip`. Такой подход уменьшает беспорядок в файловой системе, ускоряет ввод‑вывод и делает конвейеры CI/CD гораздо чище.
@@ -218,11 +214,3 @@ options.getTerminalOut().getWriter().newLine();
 - [Создание ZIP‑архива в Java с Aspose.TeX – Полное руководство](/tex/java/zip-archives/)
 - [Конвертация TeX в PDF, переопределение имени задачи и запись вывода терминала в ZIP в Java](/tex/java/customizing-output/override-job-name-zip/)
 - [Конвертация LaTeX в PNG из ZIP‑архивов в Java](/tex/java/working-with-lainputs/zip-archive-input/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ url: /zh-hant/java/customizing-output/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 latex 轉換為 svg：在 Aspose.TeX for Java 中自訂 TeX 輸出
 
 ## 簡介
@@ -176,10 +172,3 @@ A: 可以。透過覆寫作業名稱並將輸出導向已知目錄或 ZIP 檔，
 - [將 TeX 轉換為 PDF，覆寫作業名稱並寫入 ZIP 終端機輸出（Java）](/tex/java/customizing-output/override-job-name-zip/)
 - [如何在 Java 中捕獲主控台輸出並覆寫作業名稱](/tex/java/customizing-output/override-job-name-disk/)
 - [如何在 Aspose.TeX Java 中使用 ZIP 壓縮檔作為輸入與輸出](/tex/java/zip-archives/zip-archives-input-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ url: /nl/net/licensing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Laad Aspose.TeX-licentie – beheer Aspose.TeX-licenties
 
 ## Introductie
@@ -130,18 +126,12 @@ Ontdek Aspose.TeX voor .NET, stel metered‑licensing moeiteloos in, en ontgrend
 
 ---
 
-**Last Updated:** 2026-08-13  
-**Tested With:** Aspose.TeX for .NET (latest version)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-08-13  
+**Getest met:** Aspose.TeX for .NET (latest version)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 
 - [Laad licentie C# – Laad Aspose.TeX-licentie vanuit bestand](/tex/net/licensing/load-license-from-file-csharp/)
 - [Hoe licentie te laden vanuit stream in Aspose.TeX (C#)](/tex/net/licensing/load-license-from-stream-csharp/)
 - [Hoe licentie in te stellen voor Aspose.TeX (C#)](/tex/net/licensing/set-metered-license-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

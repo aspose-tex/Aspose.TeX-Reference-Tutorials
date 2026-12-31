@@ -66,10 +66,6 @@ url: /hi/net/job-output/override-job-name-zip-output-csharp/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TeX को PDF में बदलने और जॉब नाम ओवरराइड करने का तरीका – आउटपुट को ZIP में लिखें (C#)
 
 ## त्वरित उत्तर
@@ -205,15 +201,8 @@ new TeXJob("hello-world", new PdfDevice(), options).Run();
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [आउटपुट लिखना - Aspose.TeX जॉब आउटपुट नियंत्रित करें](/tex/net/job-output/)
 - [कंसोल आउटपुट कैप्चर C# – जॉब नाम ओवरराइड करें और आउटपुट डिस्क पर लिखें](/tex/net/job-output/override-job-name-disk-output-csharp/)
 - [Aspose.TeX for .NET का उपयोग करके चरण-दर-चरण PDF आउटपुट](/tex/net/pdf-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

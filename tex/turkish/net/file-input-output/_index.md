@@ -52,10 +52,6 @@ url: /tr/net/file-input-output/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.TeX ile XPS Oluşturma – dosya girişi ve çıkışı
 
 ## Giriş
@@ -146,13 +142,8 @@ Aspose.TeX for .NET'i keşfedin, TeX ve LaTeX belge işleme için sağlam bir k�
 **C:** Evet. Bir TeX belgesi yüklediğinizde, kütüphane `\usepackage` ve `\documentclass` yönergelerini otomatik olarak çözer; gerekli dosyalar aynı klasörde veya ZIP içinde erişilebilir olduğu sürece.
 
 **Son Güncelleme:** 2026-10-19  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
-
-
-
-
-
+**Test Edilen:** Aspose.TeX 24.11 for .NET  
+**Yazar:** Aspose  
 
 ```csharp
 // Load a TeX file and export to XPS
@@ -166,11 +157,3 @@ doc.Save("sample.xps", SaveFormat.Xps);
 - [Aspose.TeX ile .NET'te TeX'i XPS'ye Dönüştürme](/tex/net/xps-output/typeset-tex-to-xps/)
 - [C# ile XPS Belgesi Oluşturma – Aspose.TeX ile LaTeX'ten XPS'ye](/tex/net/latex-conversion/to-xps/)
 - [Aspose.TeX API Kullanarak TeX Dosya Akışı (C#) – Gerekli Giriş Dizini](/tex/net/advanced-io/required-input-directory-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

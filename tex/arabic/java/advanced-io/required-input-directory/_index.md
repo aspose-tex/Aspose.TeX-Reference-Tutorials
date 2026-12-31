@@ -35,7 +35,7 @@ schemas:
     text: If your project contains multiple TeX sources, you can fetch them all at
       once. This call returns an array of file names that match the given extension.
   - name: Close the Input Directory
-    text: Always release resources after processing to avoid memory leaks. CODE_BLOCK_PLACEHOLDER_6_END
+    text: Always release resources after processing to avoid memory leaks.
   type: HowTo
 - questions:
   - answer: It tells Aspose.TeX where to look for all TeX source files and related
@@ -56,10 +56,6 @@ title: كيفية قراءة TeX – دليل Java لتعيين دليل الإ�
 url: /ar/java/advanced-io/required-input-directory/
 weight: 10
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # تعيين دليل الإدخال Java – دليل مع Aspose.TeX لـ Java
 
@@ -146,8 +142,6 @@ inputDirectory.close();
 ### الخطوة 5: إغلاق دليل الإدخال
 دائمًا حرّر الموارد بعد المعالجة لتجنب تسرب الذاكرة.
 
-CODE_BLOCK_PLACEHOLDER_6_END
-
 ## كيفية قراءة ملفات tex باستخدام Aspose.TeX؟
 
 لـ **how to read tex** الملفات، ببساطة استدعِ `getFile` على مثيل `RequiredInputDirectory` للحصول على `java.io.InputStream`. مرّر هذا التدفق إلى محلل TeX أو إلى أي منطق معالجة مخصص. يعمل هذا النهج لكل من السيناريوهات الفردية والدفعات، ويحترم الدليل الذي قمت بتكوينه مسبقًا.
@@ -178,20 +172,12 @@ A5: للشراء، زر صفحة الشراء [هنا](https://purchase.aspose.c
 
 ---
 
-**Last Updated:** 2026-07-05  
-**Tested With:** Aspose.TeX for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**آخر تحديث:** 2026-07-05  
+**تم الاختبار مع:** Aspose.TeX for Java 24.12 (latest at time of writing)  
+**المؤلف:** Aspose
 
 ## الدروس ذات الصلة
 
 - [Read ZIP File Java with Aspose.TeX – Complete Guide](/tex/java/zip-archives/)
 - [Convert LaTeX to PNG – Handle LaTeX Input Files from File Systems in Java](/tex/java/working-with-lainputs/file-system-input/)
 - [How to Load Aspose.TeX License in Java – Step‑by‑Step Guide](/tex/java/managing-licenses/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

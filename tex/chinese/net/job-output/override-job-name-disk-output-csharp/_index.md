@@ -36,10 +36,6 @@ url: /zh/net/job-output/override-job-name-disk-output-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何捕获控制台输出 C# – 覆盖作业名称并写入磁盘
 
 在本分步教程中，您将了解在使用 Aspose.TeX for .NET 时 **如何捕获控制台输出 C#**。通过覆盖作业名称并将终端流路由到文件，您可以获得确定性的文件命名、轻松的日志聚合，以及为 CI/CD 流水线或批处理场景提供坚实的基础。
@@ -181,11 +177,3 @@ A: 文档可在 [here](https://reference.aspose.com/tex/net/) 获取。
 - [将 TeX 转换为 PDF 并覆盖作业名称 – 将输出写入 ZIP (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
 - [高级 Aspose.TeX 输入与输出](/tex/net/advanced-io/)
 - [指定 Aspose.TeX 所需的输入目录 (C#)](/tex/net/advanced-io/required-input-directory-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

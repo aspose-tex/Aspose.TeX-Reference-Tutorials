@@ -70,10 +70,6 @@ url: /hu/java/customizing-output/render-lafigures-png/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk PNG-t LaTeX-ből Java-ban
 
 ## Bevezetés
@@ -119,7 +115,6 @@ import com.aspose.tex.PngFigureRendererOptions;
 
 import util.Utils;
 ```
-```
 
 ## Hogyan generáljunk PNG-t LaTeX-ből az Aspose.TeX használatával
 
@@ -139,7 +134,6 @@ options.setBackgroundColor(Color.WHITE);
 options.setLogStream(new ByteArrayOutputStream());
 options.showTerminal(true);
 ```
-```
 
 ### 2. lépés: a LaTeX ábra definiálása  
 
@@ -152,7 +146,6 @@ String latexFigure = "\\setlength{\\unitlength}{0.8cm}\r\n" +
                     "\\thicklines\r\n" +
                     // ... (your LaTeX figure content)
                     "\\end{picture}";
-```
 ```
 
 ### 3. lépés: renderelés és mentés  
@@ -169,7 +162,6 @@ try {
         stream.close();
 }
 ```
-```
 
 ### 4. lépés: az eredmények ellenőrzése  
 
@@ -181,7 +173,6 @@ System.out.println(options.getErrorReport());
 System.out.println();
 System.out.println("Size: " + size.getWidth() + "x" + size.getHeight());
 // ExEnd:PngLaTeXFigureRenderer
-```
 ```
 
 ## Gyakori felhasználási esetek LaTeX ábrák PNG-re rendereléséhez
@@ -221,20 +212,12 @@ A: Ciklusba vonhatja a LaTeX sztringek gyűjteményét, ugyanazt a `PngFigureRen
 
 ---
 
-**Last Updated:** 2026-08-18  
-**Tested With:** Aspose.TeX for Java 24.11  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-08-18  
+**Tesztelve:** Aspose.TeX for Java 24.11  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 
 - [Java PDF generálás LaTeX-ből: Haladó konverziós beállítások az Aspose.TeX-szel](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [Hogyan rendereljünk LaTeX-et SVG-re Java-ban az Aspose.TeX segítségével](/tex/java/customizing-output/render-lafigures-svg/)
 - [Hogyan használjunk ZIP archívumokat bemenetként és kimenetként az Aspose.TeX Java-ban](/tex/java/zip-archives/zip-archives-input-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

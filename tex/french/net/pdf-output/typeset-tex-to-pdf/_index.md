@@ -37,10 +37,6 @@ url: /fr/net/pdf-output/typeset-tex-to-pdf/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir TeX en PDF dans .NET
 
 ## Introduction
@@ -173,59 +169,62 @@ Lorsque vous traitez de nombreux fichiers en lot, réutilisez la même instance 
 
 ## FAQ
 
-### Q1 : Aspose.TeX est‑il compatible avec les derniers frameworks .NET ?
+### Q1: Aspose.TeX est‑il compatible avec les derniers frameworks .NET ?
 
 **Réponse directe :** Oui, Aspose.TeX prend pleinement en charge .NET 5, .NET 6 et .NET 7, ainsi que .NET Core 3.1 et .NET Framework 4.5+.
 
 A1 : Aspose.TeX est régulièrement mis à jour pour garantir la compatibilité avec les derniers frameworks .NET.
 
-### Q2 : Puis‑je utiliser Aspose.TeX pour des projets commerciaux ?
+### Q2: Puis‑je utiliser Aspose.TeX pour des projets commerciaux ?
 
 **Réponse directe :** Absolument. Une licence commerciale supprime toutes les limitations de l’essai et vous donne le droit de déployer la bibliothèque en production.
 
 A2 : Vous pouvez acheter une licence pour une utilisation commerciale via le [site web d'Aspose](https://purchase.aspose.com/buy).
 
-### Q3 : Une version d’essai gratuite est‑elle disponible ?
+### Q3: Une version d’essai gratuite est‑elle disponible ?
 
 **Réponse directe :** Oui, vous pouvez télécharger un essai complet de 30 jours qui vous permet de convertir jusqu’à 10 documents sans licence.
 
 A3 : Vous pouvez explorer Aspose.TeX avec un essai gratuit depuis [ici](https://releases.aspose.com/).
 
-### Q4 : Où puis‑je trouver du support pour Aspose.TeX ?
+### Q4: Où puis‑je trouver du support pour Aspose.TeX ?
 
 **Réponse directe :** Le support officiel est fourni via le forum Aspose.TeX, où vous pouvez poser des questions et consulter les solutions de la communauté.
 
 A4 : Vous pouvez obtenir de l’aide et interagir avec la communauté sur le [forum Aspose.TeX](https://forum.aspose.com/c/tex/47).
 
-### Q5 : Ai‑je besoin d’une licence temporaire à des fins de test ?
+### Q5: Ai‑je besoin d’une licence temporaire à des fins de test ?
 
 **Réponse directe :** Une licence temporaire supprime le filigrane d’évaluation et est recommandée pour les pipelines de tests automatisés.
 
 A5 : Vous pouvez obtenir une licence temporaire à des fins de test via [ce lien](https://purchase.aspose.com/temporary-license/).
 
-## Questions fréquemment posées
+### Q6: Comment générer un PDF à partir de TeX avec une taille de page personnalisée ?
 
-**Q : Comment **générer un PDF à partir de TeX** avec une taille de page personnalisée ?**  
 **Réponse directe :** Définissez la propriété `PageSize` sur `PdfSaveOptions` (par ex., `options.PageSize = PageSize.A4`) avant d’exécuter la conversion.
 
 A : Définissez la propriété `PageSize` sur `PdfSaveOptions` avant d’exécuter le travail.
 
-**Q : Puis‑je **exporter TeX en PDF** directement vers un flux mémoire ?**  
+### Q7: Puis‑je exporter TeX en PDF directement vers un flux mémoire ?
+
 **Réponse directe :** Oui – remplacez l’appel basé sur fichier `File.Open` par un `MemoryStream` et transmettez‑le à `PdfDevice` ; les octets PDF résultants peuvent alors être envoyés via HTTP ou stockés dans une base de données.
 
 A : Oui—remplacez simplement l’appel basé sur fichier `File.Open` par un `MemoryStream` et transmettez‑le à `PdfDevice`.
 
-**Q : Est‑il possible de **enregistrer le PDF avec des options** comme la protection par mot de passe ?**  
+### Q8: Est‑il possible de enregistrer le PDF avec des options comme la protection par mot de passe ?
+
 **Réponse directe :** Utilisez `PdfSaveOptions.EncryptionOptions` pour spécifier un mot de passe utilisateur, un mot de passe propriétaire et les permissions avant d’appeler la méthode de composition.
 
 A : Absolument. Utilisez `PdfSaveOptions` pour spécifier `EncryptionOptions` et définir un mot de passe utilisateur.
 
-**Q : quelles performances puis‑je attendre pour un fichier TeX de 200 pages ?**  
+### Q9: quelles performances puis‑je attendre pour un fichier TeX de 200 pages ?
+
 **Réponse directe :** Sur un serveur standard à 2 GHz, Aspose.TeX traite un document de 200 pages en environ **22 secondes**, en utilisant moins de **150 Mo** de RAM.
 
 A : Sur un serveur standard à 2 GHz, Aspose.TeX traite un document de 200 pages en environ 22 secondes, en utilisant moins de 150 Mo de RAM.
 
-**Q : Aspose.TeX prend‑il en charge les caractères Unicode et les langues de droite à gauche ?**  
+### Q10: Aspose.TeX prend‑il en charge les caractères Unicode et les langues de droite à gauche ?
+
 **Réponse directe :** Oui, le moteur prend en charge pleinement Unicode et les scripts RTL tels que l’arabe et l’hébreu, en préservant la bonne forme des glyphes et la mise en page.
 
 A : Oui, le moteur prend en charge pleinement Unicode et les scripts RTL tels que l’arabe et l’hébreu, en préservant la bonne forme des glyphes et la mise en page.
@@ -236,9 +235,9 @@ Dans ce tutoriel, nous avons couvert tout ce dont vous avez besoin pour **conver
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-05-25  
+**Testé avec :** Aspose.TeX 24.11 for .NET  
+**Auteur :** Aspose  
 
 ```csharp
 // Finalize output ZIP archive
@@ -250,11 +249,3 @@ Dans ce tutoriel, nous avons couvert tout ce dont vous avez besoin pour **conver
 - [latex to pdf .net – 2 Easy Methods with Aspose.TeX](/tex/net/latex-conversion/to-pdf/)
 - [How to Convert TeX to XPS Output with Aspose.TeX for .NET](/tex/net/xps-output/)
 - [Convert TeX to PDF and Override Job Name – Write Output to ZIP (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

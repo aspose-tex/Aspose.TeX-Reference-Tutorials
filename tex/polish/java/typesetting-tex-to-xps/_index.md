@@ -71,10 +71,6 @@ url: /pl/java/typesetting-tex-to-xps/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Krok po kroku konwersja plików TeX do XPS w Javie
 
 ## Wprowadzenie
@@ -180,11 +176,3 @@ O: Tak. API udostępnia `RenderingOptions`, gdzie możesz ustawić DPI, tryb kol
 - [Simple Xps Conversion](/tex/java/converting-lato-xps/simple-xps-conversion/)
 - [Advanced Xps Conversion](/tex/java/converting-lato-xps/advanced-xps-conversion/)
 - [Typeset Tex To Pdf External Stream](/tex/java/typesetting-tex-to-pdf/typeset-tex-to-pdf-external-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

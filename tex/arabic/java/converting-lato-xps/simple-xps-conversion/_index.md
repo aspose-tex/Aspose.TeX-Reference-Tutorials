@@ -47,10 +47,6 @@ url: /ar/java/converting-lato-xps/simple-xps-conversion/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحويل خطوة بخطوة – Java إنشاء فواتير قابلة للطباعة: LaTeX إلى تنسيق XPS
 
 ## مقدمة
@@ -233,9 +229,3 @@ new TeXJob(new XpsDevice(), options).run();
 - [كيفية تحويل LaTeX إلى XPS في Java باستخدام Aspose.TeX](/tex/java/converting-lato-xps/advanced-xps-conversion/)
 - [Java إنشاء PDF من LaTeX: خيارات تحويل متقدمة مع Aspose.TeX](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [كيفية تحميل ترخيص Aspose.TeX في Java – دليل خطوة بخطوة](/tex/java/managing-licenses/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

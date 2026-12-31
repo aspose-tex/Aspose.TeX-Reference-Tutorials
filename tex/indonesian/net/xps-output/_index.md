@@ -42,10 +42,6 @@ url: /id/net/xps-output/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Dokumen XPS .NET – Bekerja dengan Output XPS
 
 ## Pendahuluan
@@ -134,15 +130,8 @@ A: Aspose menawarkan lisensi perpetual dan berlangganan. Hubungi tim penjualan u
 **Diuji Dengan:** Aspose.TeX 24.11 for .NET  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Buat Dokumen XPS dengan Aspose.TeX – Input dan Output File](/tex/net/file-input-output/)
 - [Output PDF Langkah demi Langkah Menggunakan Aspose.TeX untuk .NET](/tex/net/pdf-output/)
 - [Cara Menulis Output - Kontrol Output Pekerjaan Aspose.TeX](/tex/net/job-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

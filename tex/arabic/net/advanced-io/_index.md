@@ -62,10 +62,6 @@ url: /ar/net/advanced-io/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تكوين دليل إدخال TeX في Aspose.TeX لـ .NET
 
 Aspose.TeX لـ .NET يتيح لك تضمين معالجة TeX المتكاملة مباشرةً في تطبيقات C# الخاصة بك. في هذا البرنامج التعليمي ستتعلم كيفية **تكوين دليل إدخال TeX**، وتغذية محتوى LaTeX من التدفقات، وإضافة الصور دون لمس نظام الملفات. إذا كنت بحاجة إلى تحكم دقيق في المكان الذي يبحث فيه المحرك عن ملفات `.tex` والموارد، فأنت في المكان المناسب.
@@ -152,10 +148,3 @@ Aspose.TeX يدعم **أكثر من 30 تنسيقًا للإدخال والإخ�
 - [الحصول على تدفق ملف TeX (C#) باستخدام Aspose.TeX API دليل الإدخال المطلوب](/tex/net/advanced-io/required-input-directory-csharp/)
 - [إنشاء XPS من TeX باستخدام أنظمة الملفات – Aspose.TeX لـ .NET](/tex/net/file-input-output/filesystem-input-xps-output/)
 - [تحويل LaTeX إلى PNG باستخدام Aspose.TeX لـ .NET – معالجة مدخلات نظام الملفات وZIP](/tex/net/file-input-output/required-inputs-from-filesystem-and-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

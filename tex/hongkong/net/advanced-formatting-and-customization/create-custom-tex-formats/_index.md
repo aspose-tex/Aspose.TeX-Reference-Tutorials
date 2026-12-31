@@ -70,10 +70,6 @@ url: /zh-hant/net/advanced-formatting-and-customization/create-custom-tex-format
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.TeX for .NET 建立自訂 LaTeX 格式
 
 ## 介紹
@@ -201,11 +197,3 @@ A: 是的，放在輸入目錄的任何 `.sty` 或 `.tex` 檔案都會編譯進�
 - [如何使用 Asprose.TeX for .NET 建立 TeX 自訂格式](/tex/net/custom-tex-formats/)
 - [學習如何在 .NET 使用 Aspose.TeX 將 TeX 轉換為 PDF](/tex/net/pdf-output/typeset-tex-to-pdf/)
 - [進階排版與自訂](/tex/net/advanced-formatting-and-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

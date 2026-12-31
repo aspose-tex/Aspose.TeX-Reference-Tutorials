@@ -72,10 +72,6 @@ url: /hu/java/customizing-output/override-job-name-disk/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Terminálkimenet írása fájlba és a feladatnév felülírása Java-ban
 
 ## Bevezetés
@@ -212,11 +208,3 @@ A: Vásároljon licencet közvetlenül a [Aspose.TeX vásárlási oldalról](htt
 - [TeX konvertálása PDF-re, feladatnév felülírása és terminálkimenet írása ZIP-be Java-ban](/tex/java/customizing-output/override-job-name-zip/)
 - [Hogyan használjunk ZIP archívumokat bemenetként és kimenetként az Aspose.TeX Java-ban](/tex/java/zip-archives/zip-archives-input-output/)
 - [Hogyan konvertáljunk TeX-et PNG-re stream bemenettel és terminálkezeléssel Java-ban](/tex/java/advanced-io/stream-input-image-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

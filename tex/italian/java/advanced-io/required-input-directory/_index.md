@@ -35,7 +35,7 @@ schemas:
     text: If your project contains multiple TeX sources, you can fetch them all at
       once. This call returns an array of file names that match the given extension.
   - name: Close the Input Directory
-    text: Always release resources after processing to avoid memory leaks. CODE_BLOCK_PLACEHOLDER_6_END
+    text: Always release resources after processing to avoid memory leaks.
   type: HowTo
 - questions:
   - answer: It tells Aspose.TeX where to look for all TeX source files and related
@@ -57,10 +57,6 @@ title: Come leggere TeX – Impostare la directory di input Guida Java con Aspos
 url: /it/java/advanced-io/required-input-directory/
 weight: 10
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Imposta Directory di Input Java – Guida con Aspose.TeX per Java
 
@@ -147,8 +143,6 @@ inputDirectory.close();
 ### Passo 5: Chiudi la Directory di Input
 Rilascia sempre le risorse dopo l'elaborazione per evitare perdite di memoria.
 
-CODE_BLOCK_PLACEHOLDER_6_END
-
 ## Come leggere file tex usando Aspose.TeX?
 
 Per **how to read tex** file, chiama semplicemente `getFile` sulla tua istanza `RequiredInputDirectory` per ottenere un `java.io.InputStream`. Passa quello stream al parser TeX o a qualsiasi logica di elaborazione personalizzata. Questo approccio funziona sia per scenari a file singolo sia per batch, e rispetta la directory configurata in precedenza.
@@ -189,11 +183,3 @@ A5: Per acquistare, visita la pagina di acquisto [qui](https://purchase.aspose.c
 - [Leggi File ZIP Java con Aspose.TeX – Guida Completa](/tex/java/zip-archives/)
 - [Converti LaTeX in PNG – Gestisci File di Input LaTeX da File System in Java](/tex/java/working-with-lainputs/file-system-input/)
 - [Come Caricare la Licenza Aspose.TeX in Java – Guida Passo‑Passo](/tex/java/managing-licenses/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

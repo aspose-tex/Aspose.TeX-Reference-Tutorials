@@ -67,10 +67,6 @@ url: /th/net/pdf-output/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง PDF ด้วย Aspose.TeX สำหรับ .NET – ขั้นตอนโดยละเอียด  
 
 ## บทนำ  
@@ -174,21 +170,14 @@ PdfSaveOptions กำหนดค่าการตั้งค่าเอา�
 **ถาม: สามารถฝังฟอนต์ใน PDF ที่สร้างขึ้นได้หรือไม่?**  
 ตอบ: ใช่, ตั้งค่าตัวเลือก `EmbedFonts` ใน `PdfSaveOptions` เพื่อฝังฟอนต์ทั้งหมดที่ใช้  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [วิธีเขียนเอาต์พุต - ควบคุมการทำงานของ Aspose.TeX Job Output](/tex/net/job-output/)
 - [แปลง LaTeX เป็น PNG ใน .NET ด้วย Aspose.TeX](/tex/net/latex-conversion/to-png/)
 - [Aspose.TeX ขั้นสูง: การนำเข้าและส่งออก](/tex/net/advanced-io/)
 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
 ---  
 
-**Last Updated:** 2026-05-15  
-**Tested With:** Aspose.TeX for .NET 24.12  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-05-15  
+**ทดสอบด้วย:** Aspose.TeX for .NET 24.12  
+**ผู้เขียน:** Aspose

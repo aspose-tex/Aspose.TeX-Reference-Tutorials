@@ -36,10 +36,6 @@ schemas:
     answer: Absolutely; the same API works on .NET Framework, .NET Core, and .NET 5+.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Capture Console Output C# – Override Job Name & Write to Disk
 
 In this step‑by‑step tutorial you’ll discover **how to capture console output C#** when using Aspose.TeX for .NET. By overriding the job name and routing the terminal stream to a file, you gain deterministic file naming, easy log aggregation, and a solid foundation for CI/CD pipelines or batch‑processing scenarios.
@@ -181,11 +177,3 @@ You now have a complete, production‑ready pattern for **how to capture console
 - [Convert TeX to PDF and Override Job Name – Write Output to ZIP (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
 - [Advanced Aspose.TeX Input and Output](/tex/net/advanced-io/)
 - [Specify Required Input Directory for Aspose.TeX (C#)](/tex/net/advanced-io/required-input-directory-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

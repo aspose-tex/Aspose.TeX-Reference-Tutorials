@@ -63,10 +63,6 @@ url: /ru/java/custom-tex-formats/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как генерировать PDF в Java с пользовательскими форматами TeX с использованием Aspose.TeX
 
 ## Введение
@@ -169,11 +165,3 @@ A: Конечно. Загружайте каждый формат последо
 - [Набор пользовательских форматов Tex](/tex/java/custom-tex-formats/typesetting-custom-tex-formats/)
 - [Создание пользовательских форматов](/tex/java/custom-format/creating-custom-formats/)
 - [Набор Tex в PDF](/tex/java/typesetting-tex-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

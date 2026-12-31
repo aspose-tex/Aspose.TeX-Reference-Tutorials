@@ -78,10 +78,6 @@ url: /ru/java/working-with-lainputs/zip-archive-input/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование LaTeX в PNG из ZIP-архивов на Java
 
 ## Введение
@@ -247,11 +243,3 @@ new TeXJob("Your Input Directory" + "required-input-zip.tex", new ImageDevice(),
 - [Преобразовать LaTeX в PNG — Обрабатывать входные файлы LaTeX из файловой системы в Java](/tex/java/working-with-lainputs/file-system-input/)
 - [Создать ZIP‑архив в Java с Aspose.TeX — Полное руководство](/tex/java/zip-archives/)
 - [Как преобразовать LaTeX в изображения с помощью Aspose.TeX for Java](/tex/java/advanced-io/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

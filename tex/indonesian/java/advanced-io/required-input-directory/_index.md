@@ -35,7 +35,7 @@ schemas:
     text: If your project contains multiple TeX sources, you can fetch them all at
       once. This call returns an array of file names that match the given extension.
   - name: Close the Input Directory
-    text: Always release resources after processing to avoid memory leaks. CODE_BLOCK_PLACEHOLDER_6_END
+    text: Always release resources after processing to avoid memory leaks.
   type: HowTo
 - questions:
   - answer: It tells Aspose.TeX where to look for all TeX source files and related
@@ -57,10 +57,6 @@ title: Cara Membaca TeX – Panduan Java Mengatur Direktori Input dengan Aspose.
 url: /id/java/advanced-io/required-input-directory/
 weight: 10
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Set Input Directory Java – Panduan dengan Aspose.TeX untuk Java
 
@@ -147,8 +143,6 @@ inputDirectory.close();
 ### Langkah 5: Tutup Direktori Input
 Selalu lepaskan sumber daya setelah pemrosesan untuk menghindari kebocoran memori.
 
-CODE_BLOCK_PLACEHOLDER_6_END
-
 ## Cara membaca file tex menggunakan Aspose.TeX?
 
 Untuk **how to read tex** file, cukup panggil `getFile` pada instance `RequiredInputDirectory` Anda untuk mendapatkan `java.io.InputStream`. Kirimkan stream tersebut ke parser TeX atau ke logika pemrosesan khusus apa pun. Pendekatan ini bekerja untuk skenario file tunggal maupun batch, dan menghormati direktori yang Anda konfigurasikan sebelumnya.
@@ -188,11 +182,3 @@ A5: Untuk membeli, kunjungi halaman pembelian [here](https://purchase.aspose.com
 - [Baca File ZIP Java dengan Aspose.TeX – Panduan Lengkap](/tex/java/zip-archives/)
 - [Konversi LaTeX ke PNG – Menangani File Input LaTeX dari Sistem File di Java](/tex/java/working-with-lainputs/file-system-input/)
 - [Cara Memuat Lisensi Aspose.TeX di Java – Panduan Langkah‑per‑Langkah](/tex/java/managing-licenses/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

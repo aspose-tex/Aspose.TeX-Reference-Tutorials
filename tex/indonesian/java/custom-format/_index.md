@@ -81,10 +81,6 @@ url: /id/java/custom-format/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Format TeX di Java dengan Aspose.TeX
 
 ## Pendahuluan
@@ -222,14 +218,8 @@ Tingkatkan konsistensi typesetting di Java dengan Aspose.TeX. Buat format TeX kh
 **Diuji Dengan:** Aspose.TeX 24.12 for Java  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Cara Membuat Format TeX Khusus dan Typeset TeX di Java](/tex/java/custom-tex-formats/typesetting-custom-tex-formats/)
 - [Cara Membuat Format - TeX Formats untuk Typesetting Konsisten di Java](/tex/java/custom-format/creating-custom-formats/)
 - [Buat Dokumen PDF Java – Format TeX Khusus](/tex/java/custom-tex-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

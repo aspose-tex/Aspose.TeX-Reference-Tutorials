@@ -74,10 +74,6 @@ url: /hu/java/custom-format/creating-custom-formats/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk PDF-et TeX-ből, és hozzunk létre formátumokat Java-ban
 
 A PDF generálása TeX-ből gyakori követelmény, amikor magas minőségű tudományos vagy matematikai dokumentumokra van szükség egy Java‑alapú folyamatban. Ebben az útmutatóban megtudja, hogyan **hozzon létre egy egyedi TeX formátumot** az Aspose.TeX segítségével, **állítsa be a TeX bemeneti és kimeneti könyvtárakat**, és végül **generáljon PDF-et TeX-ből** ismételhető, hatékony módon. A végére egy újrahasználható `.fmt` fájlt kap, amely garantálja az azonos megjelenést minden feldolgozott dokumentum esetén.
@@ -211,11 +207,3 @@ Most már rendelkezik egy teljes, termelés‑kész recepttel a **PDF generálá
 - [Egyedi TeX formátumok tipográfiája](/tex/java/custom-tex-formats/typesetting-custom-tex-formats/)
 - [Hogyan olvassuk a TeX-et – Bemeneti könyvtár beállítása Java útmutató az Aspose.TeX for Java-val](/tex/java/advanced-io/required-input-directory/)
 - [Hogyan konvertáljuk a TeX-et XPS-re Java-ban – Lépésről‑lépésre útmutató](/tex/java/typesetting-tex-to-xps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

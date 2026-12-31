@@ -55,10 +55,6 @@ url: /ru/java/advanced-io/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как преобразовать LaTeX в изображения с помощью Aspose.TeX для Java
 
 Если вам нужно **как преобразовать latex** в готовые к использованию изображения для веб‑страниц, отчетов или мобильных приложений, этот учебник покажет точные шаги с Aspose.TeX для Java. Вы узнаете, как указать процессору пользовательскую входную папку, рендерить PNG, SVG или PDF, и поддерживать низкое потребление памяти, используя потоковую обработку больших документов.
@@ -143,16 +139,8 @@ Learn more: [Stream Input, Image Output, and Terminal Input in Java](./stream-in
 **Тестировано с:** Aspose.TeX for Java 24.11  
 **Автор:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные учебники
 
 - [Установить каталог ввода Java – Руководство с Aspose.TeX for Java](/tex/java/advanced-io/required-input-directory/)
 - [Как преобразовать TeX в PNG с потоковым вводом и обработкой терминала в Java](/tex/java/advanced-io/stream-input-image-output/)
 - [Преобразовать LaTeX в PNG — расширенные параметры с Aspose.TeX for Java](/tex/java/converting-lato-images/advanced-png-conversion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

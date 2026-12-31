@@ -64,10 +64,6 @@ url: /ja/java/zip-archives/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでAspose.TeXを使用してZIPファイルを読む – 完全ガイド
 
 ## はじめに
@@ -197,11 +193,3 @@ A: 公式 Aspose.TeX ドキュメントと Aspose のサンプルプロジェク
 - [Java で Aspose.TeX を使用した ZIP アーカイブ作成 – 完全ガイド](/tex/java/zip-archives/)
 - [ZIP アーカイブ 入出力](/tex/java/zip-archives/zip-archives-input-output/)
 - [ZIP アーカイブから LaTeX を PNG に変換する Java サンプル](/tex/java/working-with-lainputs/zip-archive-input/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

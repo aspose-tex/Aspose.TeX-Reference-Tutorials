@@ -62,10 +62,6 @@ url: /ko/net/advanced-io/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.TeX for .NET에서 TeX 입력 디렉터리 구성
 
 Aspose.TeX for .NET은 전체 기능을 갖춘 TeX 처리를 C# 애플리케이션에 직접 삽입할 수 있게 해줍니다. 이 튜토리얼에서는 **TeX 입력 디렉터리 구성** 방법, 스트림에서 LaTeX 콘텐츠를 제공하는 방법, 파일 시스템을 건드리지 않고 이미지를 추가하는 방법을 배웁니다. 엔진이 `.tex` 파일 및 리소스를 찾는 위치를 정확히 제어해야 한다면, 여기가 바로 적절한 곳입니다.
@@ -161,10 +157,3 @@ A: 위의 두 튜토리얼 링크에는 각 시나리오를 자세히 보여주�
 - [Aspose.TeX API를 사용한 TeX 파일 스트림 가져오기 (C#) - 필요한 입력 디렉터리](/tex/net/advanced-io/required-input-directory-csharp/)
 - [파일 시스템을 사용한 TeX에서 XPS 만들기 – Aspose.TeX for .NET](/tex/net/file-input-output/filesystem-input-xps-output/)
 - [Aspose.TeX for .NET을 사용해 LaTeX를 PNG로 변환 – 파일 시스템 및 ZIP 입력 처리](/tex/net/file-input-output/required-inputs-from-filesystem-and-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

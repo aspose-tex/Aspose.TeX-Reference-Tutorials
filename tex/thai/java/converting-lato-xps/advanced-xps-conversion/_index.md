@@ -66,10 +66,6 @@ url: /th/java/converting-lato-xps/advanced-xps-conversion/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลง LaTeX เป็น XPS ใน Java ด้วย Aspose.TeX
 
 ## บทนำ
@@ -210,19 +206,12 @@ A5: คุณสามารถซื้อ Aspose.TeX for Java ได้ [here]
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.TeX 24.11 for Java  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**อัปเดตล่าสุด:** 2026-07-23  
+**ทดสอบด้วย:** Aspose.TeX 24.11 for Java  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีโหลดใบอนุญาต Aspose.TeX ใน Java – คู่มือขั้นตอนต่อขั้นตอน](/tex/java/managing-licenses/)
 - [Java สร้าง PDF จาก LaTeX: ตัวเลือกการแปลงขั้นสูงด้วย Aspose.TeX](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [java สร้างใบแจ้งหนี้ที่พิมพ์ได้ – แปลง LaTeX เป็น XPS ใน Java](/tex/java/converting-lato-xps/simple-xps-conversion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

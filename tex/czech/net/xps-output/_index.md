@@ -42,10 +42,6 @@ url: /cs/net/xps-output/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření XPS dokumentu .NET – Práce s výstupem XPS
 
 ## Úvod
@@ -134,15 +130,8 @@ A: Aspose nabízí trvalé a předplatné licence. Kontaktujte prodej pro objemo
 **Testováno s:** Aspose.TeX 24.11 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Vytvoření XPS dokumentu s Aspose.TeX – Vstup a výstup souborů](/tex/net/file-input-output/)
 - [Krok za krokem PDF výstup pomocí Aspose.TeX pro .NET](/tex/net/pdf-output/)
 - [Jak zapisovat výstup – Ovládání výstupu úlohy Aspose.TeX](/tex/net/job-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -53,10 +53,6 @@ url: /pt/net/file-input-output/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar XPS com Aspose.TeX – entrada e saída de arquivos
 
 ## Introdução
@@ -146,9 +142,9 @@ A: Absolutamente. A classe `XpsSaveOptions` permite definir a qualidade da image
 **Q: O Aspose.TeX suporta a leitura de pacotes e arquivos de classe LaTeX?**  
 A: Sim. Quando você carrega um documento TeX, a biblioteca resolve as diretivas `\usepackage` e `\documentclass` automaticamente, desde que os arquivos necessários estejam acessíveis na mesma pasta ou ZIP.
 
-**Last Updated:** 2026-10-19  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**Última atualização:** 2026-10-19  
+**Testado com:** Aspose.TeX 24.11 for .NET  
+**Autor:** Aspose  
 
 ```csharp
 // Load a TeX file and export to XPS
@@ -162,11 +158,3 @@ doc.Save("sample.xps", SaveFormat.Xps);
 - [Como converter TeX para XPS em .NET com Aspose.TeX](/tex/net/xps-output/typeset-tex-to-xps/)
 - [Criar documento XPS C# – LaTeX para XPS com Aspose.TeX](/tex/net/latex-conversion/to-xps/)
 - [Obter fluxo de arquivo TeX (C#) usando a API Aspose.TeX – Diretório de entrada necessário](/tex/net/advanced-io/required-input-directory-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

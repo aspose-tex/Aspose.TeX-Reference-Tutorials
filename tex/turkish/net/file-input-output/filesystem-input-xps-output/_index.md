@@ -9,10 +9,6 @@ url: /tr/net/file-input-output/filesystem-input-xps-output/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create XPS from TeX with Filesystems – Aspose.TeX for .NET
 
 ## Introduction
@@ -152,13 +148,6 @@ By following the steps above, you now know how to **create XPS from TeX** using 
 
 ---
 
-**Last Updated:** 2026-03-26  
-**Tested With:** Aspose.TeX 24.11 for .NET (latest at time of writing)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Son Güncelleme:** 2026-03-26  
+**Test Edilen:** Aspose.TeX 24.11 for .NET (latest at time of writing)  
+**Yazar:** Aspose  

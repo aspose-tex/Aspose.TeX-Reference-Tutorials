@@ -38,10 +38,6 @@ url: /id/net/svg-math-rendering/render-latex-math-svg/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi LaTeX ke SVG di .NET dengan Aspose.TeX
 
 ## Pendahuluan
@@ -183,28 +179,21 @@ A: Dapatkan lisensi sementara dari [sini](https://purchase.aspose.com/temporary-
 **Q: Apakah ada tutorial contoh yang tersedia dalam dokumentasi?**  
 A: Ya, Anda dapat menjelajahi lebih banyak contoh di [dokumentasi Aspose.TeX](https://reference.aspose.com/tex/net/).
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kesimpulan
 
 Anda kini telah mempelajari cara **mengonversi LaTeX ke SVG** menggunakan Aspose.TeX untuk .NET. Alur kerja ini memungkinkan Anda **merender LaTeX sebagai SVG**, **menghasilkan SVG dari LaTeX**, dan **mengoutput persamaan LaTeX SVG** dengan gaya yang tepat dan skalabilitas instan—sempurna untuk aplikasi apa pun yang membutuhkan grafik matematika berkualitas tinggi.
 
 ---
 
-**Last Updated:** 2026-05-15  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-05-15  
+**Diuji Dengan:** Aspose.TeX 24.11 for .NET  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 
 - [Konversi LaTeX ke PDF, PNG, SVG, dan XPS di .NET](/tex/net/latex-conversion/)
 - [Render LaTeX ke SVG dengan Aspose.TeX (C#)](/tex/net/render-latex-figures/svg-latex-figure-renderer-csharp/)
 - [Render Matematika LaTeX dengan Aspose.TeX](/tex/net/render-latex-math/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```csharp
 // Show other results.

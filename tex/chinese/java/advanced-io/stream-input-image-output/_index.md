@@ -85,10 +85,6 @@ url: /zh/java/advanced-io/stream-input-image-output/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用流输入和终端处理在 Java 中将 TeX 转换为 PNG
 
 ## 介绍
@@ -232,9 +228,9 @@ A: 请查阅完整的 [documentation](https://reference.aspose.com/tex/java/) �
 
 ---
 
-**Last Updated:** 2026-11-18  
-**Tested With:** Aspose.TeX for Java 24.11  
-**Author:** Aspose
+**最后更新：** 2026-11-18  
+**测试环境：** Aspose.TeX for Java 24.11  
+**作者：** Aspose
 
 ```java
 byte[][] result = device.getResult();
@@ -245,10 +241,3 @@ byte[][] result = device.getResult();
 - [如何在 Java 中加载 Aspose.TeX 许可证 – 步骤指南](/tex/java/managing-licenses/)
 - [在 Java 中将 TeX 转换为 PDF、覆盖作业名称并将终端输出写入 ZIP](/tex/java/customizing-output/override-job-name-zip/)
 - [将 LaTeX 转换为 PNG – 在 Java 中处理来自文件系统的 LaTeX 输入文件](/tex/java/working-with-lainputs/file-system-input/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

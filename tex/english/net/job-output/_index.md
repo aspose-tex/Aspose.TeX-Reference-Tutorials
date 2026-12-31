@@ -38,10 +38,6 @@ schemas:
       job name, you can manage large sets of files without clutter or naming conflicts.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Write Output aspose.tex – Control Aspose.TeX Job Output
 
 ## Introduction
@@ -127,11 +123,3 @@ A: Absolutely. By directing output to a specific folder and using a custom job n
 - [Capture Console Output C# – Override Job Name & Write Output to Disk](/tex/net/job-output/override-job-name-disk-output-csharp/)
 - [Convert TeX to PDF and Override Job Name – Write Output to ZIP (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
 - [Step by Step PDF Output Using Aspose.TeX for .NET](/tex/net/pdf-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

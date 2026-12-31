@@ -37,10 +37,6 @@ url: /vi/net/pdf-output/typeset-tex-to-pdf/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi TeX sang PDF trong .NET
 
 ## Giới thiệu
@@ -205,29 +201,35 @@ A4: Bạn có thể tìm trợ giúp và tham gia cộng đồng tại [diễn �
 
 A5: Bạn có thể nhận giấy phép tạm thời cho mục đích thử nghiệm thông qua [liên kết này](https://purchase.aspose.com/temporary-license/).
 
-## Các câu hỏi thường gặp
+### Làm thế nào để
 
-**Q: Làm thế nào để **tạo PDF từ TeX** với kích thước trang tùy chỉnh?**  
+tạo PDF từ TeX** với kích thước trang tùy chỉnh?**
 **Câu trả lời ngắn gọn:** Đặt thuộc tính `PageSize` trên `PdfSaveOptions` (ví dụ, `options.PageSize = PageSize.A4`) trước khi chạy chuyển đổi.
 
 A: Đặt thuộc tính `PageSize` trên `PdfSaveOptions` trước khi chạy công việc.
 
-**Q: Tôi có thể **xuất TeX sang PDF** trực tiếp vào một memory stream không?**  
+### Tôi có thể
+
+xuất TeX sang PDF** trực tiếp vào một memory stream không?**
 **Câu trả lời ngắn gọn:** Có – chỉ cần thay thế lời gọi `File.Open` dựa trên tệp bằng một `MemoryStream` và truyền nó cho `PdfDevice`; các byte PDF sau đó có thể được gửi qua HTTP hoặc lưu vào cơ sở dữ liệu.
 
 A: Có—chỉ cần thay thế lời gọi `File.Open` dựa trên tệp bằng một `MemoryStream` và truyền nó cho `PdfDevice`.
 
-**Q: Có thể **lưu PDF với các tùy chọn** như bảo vệ bằng mật khẩu không?**  
+### Có thể
+
+lưu PDF với các tùy chọn** như bảo vệ bằng mật khẩu không?**
 **Câu trả lời ngắn gọn:** Sử dụng `PdfSaveOptions.EncryptionOptions` để chỉ định mật khẩu người dùng, mật khẩu chủ và các quyền trước khi gọi phương thức typeset.
 
 A: Chắc chắn. Sử dụng `PdfSaveOptions` để chỉ định `EncryptionOptions` và định nghĩa mật khẩu người dùng.
 
-**Q: Hiệu năng tôi có thể mong đợi cho một tệp TeX 200 trang là bao nhiêu?**  
+### Hiệu năng tôi có thể mong đợi cho một tệp TeX 200 trang là bao nhiêu?
+
 **Câu trả lời ngắn gọn:** Trên một máy chủ tiêu chuẩn 2 GHz, Aspose.TeX xử lý tài liệu 200 trang trong khoảng **22 giây**, sử dụng dưới **150 MB** RAM.
 
 A: Trên một máy chủ tiêu chuẩn 2 GHz, Aspose.TeX xử lý tài liệu 200 trang trong khoảng 22 giây, sử dụng dưới 150 MB RAM.
 
-**Q: Aspose.TeX có hỗ trợ ký tự Unicode và ngôn ngữ viết từ phải sang trái không?**  
+### Aspose.TeX có hỗ trợ ký tự Unicode và ngôn ngữ viết từ phải sang trái không?
+
 **Câu trả lời ngắn gọn:** Có, engine hỗ trợ đầy đủ Unicode và các script RTL như Arabic và Hebrew, duy trì đúng hình dạng glyph và bố cục.
 
 A: Có, engine hỗ trợ đầy đủ Unicode và các script RTL như Arabic và Hebrew, duy trì đúng hình dạng glyph và bố cục.
@@ -238,9 +240,9 @@ Trong hướng dẫn này, chúng tôi đã trình bày mọi thứ bạn cần 
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-05-25  
+**Kiểm tra với:** Aspose.TeX 24.11 for .NET  
+**Tác giả:** Aspose  
 
 ```csharp
 // Finalize output ZIP archive
@@ -252,11 +254,3 @@ Trong hướng dẫn này, chúng tôi đã trình bày mọi thứ bạn cần 
 - [latex to pdf .net – 2 Easy Methods with Aspose.TeX](/tex/net/latex-conversion/to-pdf/)
 - [How to Convert TeX to XPS Output with Aspose.TeX for .NET](/tex/net/xps-output/)
 - [Convert TeX to PDF and Override Job Name – Write Output to ZIP (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

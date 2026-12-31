@@ -51,10 +51,6 @@ url: /id/java/managing-licenses/load-license-from-file/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manajemen lisensi Java: cara mengatur lisensi dari file
 
 ## Pendahuluan
@@ -171,10 +167,3 @@ Anda kini telah menguasai **manajemen lisensi java** untuk Aspose.TeX: menginisi
 - [Set Metered License untuk Aspose.TeX di Java](/tex/java/managing-licenses/set-metered-license/)
 - [Muat Lisensi Dari Stream](/tex/java/managing-licenses/load-license-from-stream/)
 - [Mengelola Lisensi](/tex/java/managing-licenses/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

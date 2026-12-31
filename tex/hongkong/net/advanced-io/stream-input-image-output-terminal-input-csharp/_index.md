@@ -47,10 +47,6 @@ url: /zh-hant/net/advanced-io/stream-input-image-output-terminal-input-csharp/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 LaTeX 渲染為圖像 – 在 C# 中將 TeX 轉換為 PNG
 
 在本綜合教學中，您將 **render latex to image** 從 TeX 原始字串使用 Aspose.TeX for C# 進行渲染。無論您是需要在網頁中嵌入數學公式、在雲端服務產生預覽圖像，或是自動化報告產生，我們都會帶您一步步處理串流、設定圖像輸出，並捕獲終端機輸入——全部不需要觸碰檔案系統。  
@@ -173,10 +169,3 @@ A: 您可透過 **[temporary license request page](https://purchase.aspose.com/t
 - [使用 Aspose.TeX for .NET 將 LaTeX 轉換為 PNG – 處理檔案系統與 ZIP 輸入](/tex/net/file-input-output/required-inputs-from-filesystem-and-zip/)
 - [使用 Aspose.TeX 渲染 LaTeX 為 PNG（C#）](/tex/net/render-latex-figures/png-latex-figure-renderer-csharp/)
 - [Aspose.TeX 在 .NET 中的 LaTeX PDF 轉換 – 兩種簡易方法](/tex/net/latex-conversion/to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

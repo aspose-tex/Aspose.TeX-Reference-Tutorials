@@ -78,10 +78,6 @@ url: /th/java/working-with-lainputs/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง PDF จาก LaTeX ด้วย Java
 
 ## บทนำ
@@ -178,10 +174,3 @@ A: Aspose.TeX รองรับ Java 8 และรุ่นต่อ ๆ ม�
 - [วิธีแปลง LaTeX เป็นภาพด้วย Aspose.TeX for Java](/tex/java/advanced-io/)
 - [สร้างเอกสาร PDF Java – รูปแบบ TeX แบบกำหนดเอง](/tex/java/custom-tex-formats/)
 - [วิธีอ่าน TeX – ตั้งค่าไดเรกทอรีอินพุต คู่มือ Java กับ Aspose.TeX for Java](/tex/java/advanced-io/required-input-directory/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -82,10 +82,6 @@ url: /hi/java/converting-lato-pdf/advanced-pdf-conversion/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में LaTeX से PDF कैसे जनरेट करें – उन्नत विकल्प
 
 ## परिचय
@@ -272,11 +268,3 @@ if (pdfStream != null)
 - [सबसे सरल PDF रूपांतरण](/tex/java/converting-lato-pdf/simplest-pdf-conversion/)
 - [Tex को PDF में टाइपसेट करना](/tex/java/typesetting-tex-to-pdf/)
 - [आउटपुट को कस्टमाइज़ करना](/tex/java/customizing-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ url: /th/net/licensing/load-license-from-file-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โหลดใบอนุญาต Aspose.TeX ใน C# – โหลดใบอนุญาต aspose.tex
 
 ## บทนำ
@@ -160,11 +156,3 @@ Console.WriteLine("License set successfully.");
 - [โหลดใบอนุญาต Aspose.TeX – จัดการใบอนุญาต Aspose.TeX](/tex/net/licensing/)
 - [วิธีโหลดใบอนุญาตจากสตรีมใน Aspose.TeX (C#)](/tex/net/licensing/load-license-from-stream-csharp/)
 - [วิธีตั้งค่าใบอนุญาตสำหรับ Aspose.TeX (C#)](/tex/net/licensing/set-metered-license-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

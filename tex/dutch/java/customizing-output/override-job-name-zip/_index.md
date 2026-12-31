@@ -48,10 +48,6 @@ url: /nl/java/customizing-output/override-job-name-zip/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-document maken vanuit TeX en logbestanden zippen in Java
 
 ## Inleiding
@@ -208,16 +204,9 @@ U heeft nu gezien hoe u **PDF-documenten kunt maken vanuit TeX**, de jobnaam kun
 
 ---
 
-**Last Updated:** 2026-08-23  
-**Tested With:** Aspose.TeX for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
-
-
-
-
-
-
-
+**Laatst bijgewerkt:** 2026-08-23  
+**Getest met:** Aspose.TeX for Java 24.11 (latest at time of writing)  
+**Auteur:** Aspose  
 
 ```java
 // Finalize the output ZIP archive
@@ -229,11 +218,3 @@ U heeft nu gezien hoe u **PDF-documenten kunt maken vanuit TeX**, de jobnaam kun
 - [Maak ZIP‑archief in Java met Aspose.TeX – Complete gids](/tex/java/zip-archives/)
 - [Java genereert PDF vanuit LaTeX: Geavanceerde conversie‑opties met Aspose.TeX](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [Hoe Aspose.TeX‑licentie te laden in Java – Stapsgewijze gids](/tex/java/managing-licenses/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

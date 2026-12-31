@@ -42,10 +42,6 @@ url: /el/net/xps-output/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εγγράφου XPS .NET – Εργασία με έξοδο XPS
 
 ## Εισαγωγή
@@ -134,15 +130,8 @@ A: Η Aspose προσφέρει άδειες δια βίου και συνδρο
 **Δοκιμάστηκε με:** Aspose.TeX 24.11 for .NET  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Tutorials
 
 - [Δημιουργία εγγράφου XPS με Aspose.TeX – Είσοδος και Έξοδος Αρχείου](/tex/net/file-input-output/)
 - [Βήμα‑βήμα Έξοδος PDF χρησιμοποιώντας Aspose.TeX για .NET](/tex/net/pdf-output/)
 - [Πώς να γράψετε έξοδο - Έλεγχος εξόδου εργασίας Aspose.TeX](/tex/net/job-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

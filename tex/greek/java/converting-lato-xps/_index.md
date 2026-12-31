@@ -69,10 +69,6 @@ url: /el/java/converting-lato-xps/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μετατρέψετε XPS: Μετατροπή LaTeX σε XPS με Java
 
 ## Εισαγωγή
@@ -147,18 +143,11 @@ A: Απόλυτα. Αντικαταστήστε το `SaveFormat.XPS` με `Save
 **Q: Τι γίνεται αν χρειαστεί να αλλάξω την προεπιλεγμένη οικογένεια γραμματοσειρών;**  
 A: Χρησιμοποιήστε την κλάση `FontSettings` για να ορίσετε μια προσαρμοσμένη συλλογή γραμματοσειρών πριν από την απόδοση.
 
-**Last updated:** 2026-08-23  
-**Tested with:** Aspose.TeX for Java (latest)  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-08-23  
+**Δοκιμάστηκε με:** Aspose.TeX for Java (latest)  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Tutorials
 - [Java δημιουργία PDF από LaTeX: Προηγμένες επιλογές μετατροπής με Aspose.TeX](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [Πώς να φορτώσετε άδεια Aspose.TeX σε Java – Οδηγός βήμα‑βήμα](/tex/java/managing-licenses/)
 - [java latex σε svg: Προσαρμογή εξόδου TeX σε Aspose.TeX for Java](/tex/java/customizing-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

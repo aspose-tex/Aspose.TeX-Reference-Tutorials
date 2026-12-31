@@ -66,10 +66,6 @@ url: /pt/java/zip-archives/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ler arquivo zip java usando Aspose.TeX – guia completo
 
 ## Introdução
@@ -190,20 +186,12 @@ A: Consulte a documentação oficial do Aspose.TeX e os projetos de exemplo no s
 
 ---
 
-**Last Updated:** 2026-09-14  
-**Tested With:** Aspose.TeX for Java 23.12 (latest)  
-**Author:** Aspose
+**Última atualização:** 2026-09-14  
+**Testado com:** Aspose.TeX for Java 23.12 (latest)  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 
 - [Criar Arquivo ZIP em Java com Aspose.TeX – Guia Completo](/tex/java/zip-archives/)
 - [Arquivos ZIP Entrada Saída](/tex/java/zip-archives/zip-archives-input-output/)
 - [Converter LaTeX para PNG a partir de Arquivos ZIP em Java](/tex/java/working-with-lainputs/zip-archive-input/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

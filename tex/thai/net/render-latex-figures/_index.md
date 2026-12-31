@@ -61,10 +61,6 @@ url: /th/net/render-latex-figures/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างกราฟิก LaTeX ด้วย C# ด้วย Aspose.TeX
 
 ## บทนำ
@@ -155,10 +151,3 @@ A: คำแนะนำย่อยที่เชื่อมโยงด้�
 - [เรนเดอร์ LaTeX เป็น PNG ด้วย Aspose.TeX (C#)](/tex/net/render-latex-figures/png-latex-figure-renderer-csharp/)
 - [วิธีเรนเดอร์ LaTeX เป็น SVG ด้วย Aspose.TeX FigureRenderer (C#)](/tex/net/render-latex-figures/svg-latex-figure-renderer-csharp/)
 - [การแปลง LaTeX เป็น PDF ด้วย Aspose.TeX ใน .NET – 2 วิธีง่าย](/tex/net/latex-conversion/to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

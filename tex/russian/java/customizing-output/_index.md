@@ -48,10 +48,6 @@ url: /ru/java/customizing-output/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Отображение latex как svg: настройка вывода TeX в Aspose.TeX для Java
 
 ## Введение
@@ -162,20 +158,12 @@ A: Да. Переопределив имя задания и направив в
 
 ---
 
-**Last Updated:** 2026-08-18  
-**Tested With:** Aspose.TeX for Java 24.11  
-**Author:** Aspose
+**Последнее обновление:** 2026-08-18  
+**Тестировано с:** Aspose.TeX for Java 24.11  
+**Автор:** Aspose
 
 ## Связанные учебники
 
 - [Конвертировать TeX в PDF, переопределить имя задания и записать вывод терминала в ZIP в Java](/tex/java/customizing-output/override-job-name-zip/)
 - [Как захватить вывод консоли и переопределить имя задания в Java](/tex/java/customizing-output/override-job-name-disk/)
 - [Как использовать ZIP‑архивы для ввода и вывода в Aspose.TeX Java](/tex/java/zip-archives/zip-archives-input-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

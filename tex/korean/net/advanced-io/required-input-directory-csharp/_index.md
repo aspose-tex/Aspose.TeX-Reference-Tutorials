@@ -9,10 +9,6 @@ url: /ko/net/advanced-io/required-input-directory-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.TeX Required Input Directory에서 파일 스트림 C# 가져오기
 
 ## 소개
@@ -157,8 +153,6 @@ A: 예, 무료 체험 버전은 [here](https://releases.aspose.com/)에서 확�
 **Q: Aspose.TeX for .NET 임시 라이선스를 어떻게 얻나요?**  
 A: 임시 라이선스는 [here](https://purchase.aspose.com/temporary-license/)에서 획득할 수 있습니다.
 
-## Additional Frequently Asked Questions
-
 **Q: 이 클래스를 .NET Core 프로젝트에서 사용할 수 있나요?**  
 A: 물론 가능합니다—`IInputWorkingDirectory`와 `IFileCollector`는 플랫폼에 구애받지 않습니다.
 
@@ -173,10 +167,3 @@ A: Aspose.TeX는 .NET 5, .NET 6 및 이후 버전은 물론 .NET Framework�
 **마지막 업데이트:** 2026-03-24  
 **테스트 환경:** Aspose.TeX 24.11 for .NET  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

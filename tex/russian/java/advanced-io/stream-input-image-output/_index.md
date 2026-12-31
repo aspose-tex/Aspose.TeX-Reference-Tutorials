@@ -89,10 +89,6 @@ url: /ru/java/advanced-io/stream-input-image-output/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование TeX в PNG с вводом потока и обработкой терминала в Java
 
 ## Введение
@@ -249,10 +245,3 @@ byte[][] result = device.getResult();
 - [Как загрузить лицензию Aspose.TeX в Java – пошаговое руководство](/tex/java/managing-licenses/)
 - [Преобразовать TeX в PDF, переопределить имя задания и записать вывод терминала в ZIP в Java](/tex/java/customizing-output/override-job-name-zip/)
 - [Преобразовать LaTeX в PNG – обработка файлов ввода LaTeX из файловой системы в Java](/tex/java/working-with-lainputs/file-system-input/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

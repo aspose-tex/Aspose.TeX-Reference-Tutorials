@@ -68,10 +68,6 @@ url: /ko/java/customizing-output/render-lafigures-png/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 LaTeX를 사용하여 PNG 생성하기
 
 ## 소개
@@ -117,7 +113,6 @@ import com.aspose.tex.PngFigureRendererOptions;
 
 import util.Utils;
 ```
-```
 
 ## Aspose.TeX를 사용하여 LaTeX에서 PNG를 생성하는 방법
 
@@ -137,7 +132,6 @@ options.setBackgroundColor(Color.WHITE);
 options.setLogStream(new ByteArrayOutputStream());
 options.showTerminal(true);
 ```
-```
 
 ### 2단계: LaTeX 그림 정의  
 
@@ -150,7 +144,6 @@ String latexFigure = "\\setlength{\\unitlength}{0.8cm}\r\n" +
                     "\\thicklines\r\n" +
                     // ... (your LaTeX figure content)
                     "\\end{picture}";
-```
 ```
 
 ### 3단계: 렌더링 및 저장  
@@ -168,7 +161,6 @@ try {
         stream.close();
 }
 ```
-```
 
 ### 4단계: 결과 확인  
 
@@ -180,7 +172,6 @@ System.out.println(options.getErrorReport());
 System.out.println();
 System.out.println("Size: " + size.getWidth() + "x" + size.getHeight());
 // ExEnd:PngLaTeXFigureRenderer
-```
 ```
 
 ## LaTeX 그림을 PNG로 렌더링하는 일반적인 사용 사례
@@ -229,11 +220,3 @@ A: LaTeX 문자열 컬렉션을 반복하면서 동일한 `PngFigureRendererOpti
 - [Java에서 LaTeX를 사용하여 PDF 생성: Aspose.TeX를 활용한 고급 변환 옵션](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [Java에서 Aspose.TeX로 LaTeX를 SVG로 렌더링하는 방법](/tex/java/customizing-output/render-lafigures-svg/)
 - [Aspose.TeX Java에서 ZIP 아카이브를 입력 및 출력으로 사용하는 방법](/tex/java/zip-archives/zip-archives-input-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

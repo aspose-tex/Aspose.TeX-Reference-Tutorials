@@ -42,10 +42,6 @@ url: /zh/java/managing-licenses/set-metered-license/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中为 Aspose.TeX 设置许可证
 
 ## 介绍
@@ -157,11 +153,3 @@ A: 许可证验证仅在 JVM 启动时执行一次，开销不足 5 ms，对�
 - [管理许可证](/tex/java/managing-licenses/)
 - [Java 许可证管理：如何从文件设置许可证](/tex/java/managing-licenses/load-license-from-file/)
 - [从流加载许可证](/tex/java/managing-licenses/load-license-from-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

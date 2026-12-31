@@ -75,10 +75,6 @@ url: /el/java/customizing-output/override-job-name-disk/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Γράψτε την έξοδο του τερματικού σε αρχείο και αντικαταστήστε το όνομα εργασίας σε Java
 
 ## Εισαγωγή
@@ -215,10 +211,3 @@ A: Αγοράστε άδεια απευθείας από τη [Aspose.TeX buying
 - [Μετατροπή TeX σε PDF, Αντικατάσταση Ονόματος Εργασίας και Εγγραφή Εξόδου Τερματικού σε ZIP σε Java](/tex/java/customizing-output/override-job-name-zip/)
 - [Πώς να Χρησιμοποιήσετε Αρχεία ZIP για Είσοδο και Έξοδο στο Aspose.TeX Java](/tex/java/zip-archives/zip-archives-input-output/)
 - [Πώς να Μετατρέψετε TeX σε PNG με Είσοδο Ροής και Διαχείριση Τερματικού σε Java](/tex/java/advanced-io/stream-input-image-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

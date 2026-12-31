@@ -33,10 +33,6 @@ url: /th/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างไฟล์ zip ใน Java และแปลง LaTeX เป็น PDF
 
 ## บทนำ
@@ -167,19 +163,12 @@ A: ได้, คุณสามารถเรียก `extractEntry("path/to/
 
 ---
 
-**Last Updated:** 2026-10-25  
-**Tested With:** Aspose.TeX latest stable release (2026)  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-10-25  
+**ทดสอบด้วย:** Aspose.TeX latest stable release (2026)  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [แปลง LaTeX เป็น PNG - ตัวเลือกขั้นสูงกับ Aspose.TeX สำหรับ Java](/tex/java/converting-lato-images/advanced-png-conversion/)
 - [วิธีแปลง LaTeX เป็น XPS ใน Java ด้วย Aspose.TeX](/tex/java/converting-lato-xps/advanced-xps-conversion/)
 - [การใช้ไฟล์ ZIP สำหรับการรับเข้าและส่งออกใน Aspose.TeX Java](/tex/java/zip-archives/zip-archives-input-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

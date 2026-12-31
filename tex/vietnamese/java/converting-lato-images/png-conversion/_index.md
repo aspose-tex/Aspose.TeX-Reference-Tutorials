@@ -80,10 +80,6 @@ url: /vi/java/converting-lato-images/png-conversion/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PNG từ LaTeX trong Java với Aspose.TeX
 
 ## Giới thiệu
@@ -246,19 +242,12 @@ Bây giờ bạn đã có một quy trình hoàn chỉnh, sẵn sàng cho sản 
 
 ---
 
-**Last updated:** 2026-10-31  
-**Tested with:** Aspose.TeX for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-10-31  
+**Kiểm tra với:** Aspose.TeX for Java 24.11 (latest at time of writing)  
+**Tác giả:** Aspose  
 
 ## Hướng dẫn liên quan
 
 - [Cách tải giấy phép Aspose.TeX trong Java – Hướng dẫn từng bước](/tex/java/managing-licenses/)
 - [Chuyển đổi LaTeX sang PNG - Tùy chọn nâng cao với Aspose.TeX cho Java](/tex/java/converting-lato-images/advanced-png-conversion/)
 - [Tạo hình ảnh từ TeX với Aspose.TeX cho Java](/tex/java/advanced-io/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

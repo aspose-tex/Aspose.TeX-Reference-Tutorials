@@ -73,10 +73,6 @@ url: /vi/java/typesetting-tex-to-pdf/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF từ LaTeX trong Java
 
 Nếu bạn cần **tạo PDF từ LaTeX** một cách lập trình, bạn đã đến đúng nơi. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn toàn bộ quy trình **java pdf conversion** bằng cách sử dụng Aspose.TeX cho Java. Dù bạn đang xây dựng một công cụ báo cáo, một pipeline tài liệu tự động, hay một dịch vụ PDF đám mây‑native, các bước dưới đây sẽ cho phép bạn tạo PDF từ nguồn TeX nhanh chóng, an toàn và không cần cài đặt LaTeX gốc.
@@ -182,10 +178,3 @@ Tìm hiểu cách đánh máy TeX sang PDF trong Java bằng cách sử dụng l
 - [Java LaTeX sang PDF - Chuyển đổi hiệu quả sang PDF](/tex/java/converting-lato-pdf/simplest-pdf-conversion/)
 - [Java tạo PDF từ LaTeX: Tùy chọn chuyển đổi nâng cao với Aspose.TeX](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [Tạo PDF từ TeX trong Java – Đánh máy Luồng Ngoại](/tex/java/typesetting-tex-to-pdf/typeset-tex-to-pdf-external-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

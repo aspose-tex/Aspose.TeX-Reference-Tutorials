@@ -54,10 +54,6 @@ url: /zh/net/custom-tex-formats/create-custom-tex-formats/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 .NET 中进行 tex 文档生成并使用格式
 
 ## 快速答案
@@ -175,11 +171,11 @@ A: 完整文档托管在 **API 参考文档** (https://reference.aspose.com/tex/
 
 ### 其他问答
 
-**Q: 我可以输出 PDF 而不是 XPS 吗？**  
-A: 当然。将 `new XpsDevice()` 替换为 `new PdfDevice()` 并相应调整输出路径。
+### 我可以输出 PDF 而不是 XPS 吗？
+当然。将 `new XpsDevice()` 替换为 `new PdfDevice()` 并相应调整输出路径。
 
-**Q: 每次更改后我需要重新编译格式文件吗？**  
-A: 是的。对宏或引擎设置的任何修改都需要重新运行 `tex -ini` 以生成新的 `.fmt` 文件。
+### 每次更改后我需要重新编译格式文件吗？
+是的。对宏或引擎设置的任何修改都需要重新运行 `tex -ini` 以生成新的 `.fmt` 文件。
 
 ## 结论
 
@@ -196,11 +192,3 @@ Aspose.TeX for .NET 提供了 **强大且高性能的 tex 文档生成解决方�
 - [获取 TeX 文件流（C#）使用 Aspose.TeX API 必需的输入目录](/tex/net/advanced-io/required-input-directory-csharp/)
 - [如何使用 Aspose.TeX for .NET 创建 PDF – 步骤指南](/tex/net/pdf-output/)
 - [如何在 .NET 中创建 XPS 文档 – 使用 Aspose.TeX for .NET 将 TeX 转换为 XPS 输出](/tex/net/xps-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

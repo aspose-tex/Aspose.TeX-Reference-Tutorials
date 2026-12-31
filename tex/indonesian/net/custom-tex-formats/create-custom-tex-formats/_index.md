@@ -57,10 +57,6 @@ url: /id/net/custom-tex-formats/create-custom-tex-formats/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara melakukan pembuatan dokumen tex dengan format di .NET
 
 ## Jawaban singkat
@@ -178,11 +174,11 @@ J: Dokumentasi lengkap tersedia di **dokumentasi referensi API** (https://refere
 
 ### Tambahan Q&A
 
-**T: Bisakah saya menghasilkan PDF alih-alih XPS?**  
-J: Tentu saja. Ganti `new XpsDevice()` dengan `new PdfDevice()` dan sesuaikan jalur outputnya.
+### Bisakah saya menghasilkan PDF alih-alih XPS?
+Tentu saja. Ganti `new XpsDevice()` dengan `new PdfDevice()` dan sesuaikan jalur outputnya.
 
-**T: Apakah saya harus meng‑kompilasi ulang file format setelah setiap perubahan?**  
-J: Ya. Setiap modifikasi makro atau pengaturan mesin memerlukan menjalankan kembali `tex -ini` untuk menghasilkan file `.fmt` yang baru.
+### Apakah saya harus meng‑kompilasi ulang file format setelah setiap perubahan?
+Ya. Setiap modifikasi makro atau pengaturan mesin memerlukan menjalankan kembali `tex -ini` untuk menghasilkan file `.fmt` yang baru.
 
 ## Kesimpulan
 
@@ -199,11 +195,3 @@ Aspose.TeX untuk .NET menyediakan solusi **kuat dan berperforma tinggi untuk pem
 - [Dapatkan Stream File TeX (C#) Menggunakan Aspose.TeX API Direktori Input yang Diperlukan](/tex/net/advanced-io/required-input-directory-csharp/)
 - [Cara Membuat PDF dengan Aspose.TeX untuk .NET – Langkah demi Langkah](/tex/net/pdf-output/)
 - [Cara membuat dokumen XPS .NET – Konversi TeX ke Output XPS dengan Aspose.TeX untuk .NET](/tex/net/xps-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

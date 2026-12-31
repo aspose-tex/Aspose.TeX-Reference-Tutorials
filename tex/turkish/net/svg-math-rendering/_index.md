@@ -50,10 +50,6 @@ url: /tr/net/svg-math-rendering/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # LaTeX'ten SVG Oluşturma: SVG ile Matematik Renderleme
 
 ## Giriş
@@ -157,19 +153,12 @@ A: Evet—LaTeX dizesi koleksiyonunu döngüyle işleyebilir ve her birini minim
 
 ---
 
-**Last Updated:** 2026-08-08  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**Son Güncelleme:** 2026-08-08  
+**Test Edilen:** Aspose.TeX 24.11 for .NET  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 
 - [Aspose.TeX ile .NET'te LaTeX'ten SVG Oluşturma – Kolay Kılavuz](/tex/net/latex-conversion/to-svg/)
 - [Aspose.TeX ile LaTeX'i SVG'ye Renderleme (C#)](/tex/net/render-latex-figures/svg-latex-figure-renderer-csharp/)
 - [Aspose.TeX ile LaTeX Matematiğini Renderleme](/tex/net/render-latex-math/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

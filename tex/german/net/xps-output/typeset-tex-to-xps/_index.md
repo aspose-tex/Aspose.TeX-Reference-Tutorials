@@ -37,10 +37,6 @@ url: /de/net/xps-output/typeset-tex-to-xps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man TeX in XPS in .NET mit Aspose.TeX konvertiert
 
 ## Einleitung
@@ -150,22 +146,20 @@ A4: Besuchen Sie das Aspose.TeX-Support-Forum [hier](https://forum.aspose.com/c/
 ### Q5: Gibt es eine kostenlose Testversion?
 A5: Ja, Sie können eine kostenlose Testversion [hier](https://releases.aspose.com/) erhalten.
 
-## Häufig gestellte Fragen
+### Q6: Unterstützt die Bibliothek Unicode‑Mathe‑Symbole?
+A6: Ja, Aspose.TeX unterstützt Unicode vollständig, sodass Sie komplexe mathematische Ausdrücke ohne zusätzliche Konfiguration rendern können.
 
-**Q: Unterstützt die Bibliothek Unicode‑Mathe‑Symbole?**  
-A: Ja, Aspose.TeX unterstützt Unicode vollständig, sodass Sie komplexe mathematische Ausdrücke ohne zusätzliche Konfiguration rendern können.
+### Q7: Kann ich mehrere TeX‑Dateien in einem Durchlauf konvertieren?
+A7: Absolut. Erstellen Sie eine Schleife, die für jede Quelldatei einen `TeXJob` instanziiert und dieselben `XpsDevice`‑Einstellungen wiederverwendet.
 
-**Q: Kann ich mehrere TeX‑Dateien in einem Durchlauf konvertieren?**  
-A: Absolut. Erstellen Sie eine Schleife, die für jede Quelldatei einen `TeXJob` instanziiert und dieselben `XpsDevice`‑Einstellungen wiederverwendet.
+### Q8: Wie groß ist die maximale Dateigröße, die ich verarbeiten kann?
+A8: Die Engine kann Dateien bis zu **500 MB** verarbeiten, während der Speicherverbrauch dank ihrer Streaming‑Architektur unter 200 MB bleibt.
 
-**Q: Wie groß ist die maximale Dateigröße, die ich verarbeiten kann?**  
-A: Die Engine kann Dateien bis zu **500 MB** verarbeiten, während der Speicherverbrauch dank ihrer Streaming‑Architektur unter 200 MB bleibt.
+### Q9: Gibt es eine Möglichkeit, Seitengröße oder Ränder anzupassen?
+A9: Ja, die `XpsDevice`‑Optionen enthalten Eigenschaften für Seitenbreite, -höhe und Rand‑Einstellungen.
 
-**Q: Gibt es eine Möglichkeit, Seitengröße oder Ränder anzupassen?**  
-A: Ja, die `XpsDevice`‑Optionen enthalten Eigenschaften für Seitenbreite, -höhe und Rand‑Einstellungen.
-
-**Q: Muss ich eine TeX-Distribution auf dem Server installieren?**  
-A: Keine externe TeX-Distribution ist erforderlich; Aspose.TeX enthält seine eigene Rendering‑Engine.
+### Q10: Muss ich eine TeX-Distribution auf dem Server installieren?
+A10: Keine externe TeX-Distribution ist erforderlich; Aspose.TeX enthält seine eigene Rendering‑Engine.
 
 ---
 
@@ -173,15 +167,8 @@ A: Keine externe TeX-Distribution ist erforderlich; Aspose.TeX enthält seine ei
 **Getestet mit:** Aspose.TeX 24.11 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Wie man TeX in PDF in .NET mit Aspose.TeX konvertiert](/tex/net/pdf-output/typeset-tex-to-pdf/)
 - [LaTeX in PNG in .NET mit Aspose.TeX konvertieren](/tex/net/latex-conversion/to-png/)
 - [Erweiterte Aspose.TeX Eingabe und Ausgabe](/tex/net/advanced-io/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

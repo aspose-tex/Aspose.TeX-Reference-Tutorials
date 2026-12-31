@@ -35,7 +35,7 @@ schemas:
     text: If your project contains multiple TeX sources, you can fetch them all at
       once. This call returns an array of file names that match the given extension.
   - name: Close the Input Directory
-    text: Always release resources after processing to avoid memory leaks. CODE_BLOCK_PLACEHOLDER_6_END
+    text: Always release resources after processing to avoid memory leaks.
   type: HowTo
 - questions:
   - answer: It tells Aspose.TeX where to look for all TeX source files and related
@@ -57,10 +57,6 @@ title: Hur man läser TeX – Ställ in inmatningskatalog Java-guide med Aspose.
 url: /sv/java/advanced-io/required-input-directory/
 weight: 10
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Ställ in inmatningskatalog Java – Guide med Aspose.TeX för Java
 
@@ -147,8 +143,6 @@ inputDirectory.close();
 ### Steg 5: Stäng inmatningskatalogen
 Frigör alltid resurser efter bearbetning för att undvika minnesläckor.
 
-CODE_BLOCK_PLACEHOLDER_6_END
-
 ## Hur man läser tex‑filer med Aspose.TeX?
 
 För att **how to read tex**‑filer, anropa helt enkelt `getFile` på din `RequiredInputDirectory`‑instans för att få ett `java.io.InputStream`. Skicka den strömmen till TeX‑parsern eller till någon anpassad bearbetningslogik. Detta tillvägagångssätt fungerar både för enskilda filer och batch‑scenarier, och det respekterar den katalog du konfigurerade tidigare.
@@ -188,11 +182,3 @@ A5: För att köpa, besök köpsidan [här](https://purchase.aspose.com/buy).
 - [Read ZIP File Java with Aspose.TeX – Complete Guide](/tex/java/zip-archives/)
 - [Convert LaTeX to PNG – Handle LaTeX Input Files from File Systems in Java](/tex/java/working-with-lainputs/file-system-input/)
 - [How to Load Aspose.TeX License in Java – Step‑by‑Step Guide](/tex/java/managing-licenses/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

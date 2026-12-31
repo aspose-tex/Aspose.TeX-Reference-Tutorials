@@ -9,10 +9,6 @@ url: /tr/net/advanced-io/required-input-directory-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.TeX Gerekli Girdi Dizininde C# Dosya Akışı Almak
 
 ## Giriş
@@ -156,8 +152,6 @@ C: Evet, ücretsiz deneme sürümünü [burada](https://releases.aspose.com/) in
 **S: Aspose.TeX for .NET için geçici lisans nasıl alınır?**  
 C: Geçici bir lisansı [buradan](https://purchase.aspose.com/temporary-license/) edinebilirsiniz.
 
-## Ek Sıkça Sorulan Sorular
-
 **S: Bu sınıfı bir .NET Core projesinde kullanabilir miyim?**  
 C: Kesinlikle—`IInputWorkingDirectory` ve `IFileCollector` platformdan bağımsızdır.
 
@@ -172,10 +166,3 @@ C: Aspose.TeX, .NET 5, .NET 6 ve sonrası ile birlikte, ayrıca .NET Framewo
 **Son Güncelleme:** 2026-03-24  
 **Test Edilen Versiyon:** Aspose.TeX 24.11 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

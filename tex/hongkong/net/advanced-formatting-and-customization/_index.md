@@ -71,10 +71,6 @@ url: /zh-hant/net/advanced-formatting-and-customization/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中建立自訂 LaTeX 巨集 – 進階 TeX 指南
 
 在本教學中，您將了解如何使用 Aspose.TeX for .NET 函式庫**建立自訂 LaTeX 巨集**。無論您是撰寫學術論文、技術手冊，或是客製化報告範本，精通巨集的建立都能讓您直接從 C# 或 VB.NET 程式碼中嵌入可重複使用的格式化邏輯。您還將看到如何為章節設定樣式、插入額外套件，並保持整個流程的記憶體效能。
@@ -168,11 +164,3 @@ A: 當啟用串流模式時，Aspose.TeX 可處理超過 2 GB 的文件，因�
 - [在 .NET 中建立自訂 TeX 格式](/tex/net/custom-tex-formats/create-custom-tex-formats/)
 - [使用 Aspose.TeX for .NET 逐步產生 PDF 輸出](/tex/net/pdf-output/typeset-tex-to-pdf/)
 - [使用 Aspose.TeX 呈現 LaTeX 數學](/tex/net/render-latex-math/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

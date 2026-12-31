@@ -9,10 +9,6 @@ url: /th/net/advanced-io/required-input-directory-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get File Stream C# in Aspose.TeX Required Input Directory
 
 ## บทนำ
@@ -157,8 +153,6 @@ A: มี, คุณสามารถสำรวจเวอร์ชันท
 **Q: How can I obtain a temporary license for Aspose.TeX for .NET?**  
 A: คุณสามารถขอรับไลเซนส์ชั่วคราวได้ที่ [ที่นี่](https://purchase.aspose.com/temporary-license/).
 
-## คำถามที่พบบ่อยเพิ่มเติม
-
 **Q: Can I use this class in a .NET Core project?**  
 A: ได้แน่นอน—`IInputWorkingDirectory` และ `IFileCollector` เป็นแบบไม่ขึ้นกับแพลตฟอร์ม
 
@@ -173,10 +167,3 @@ A: Aspose.TeX ทำงานกับ .NET 5, .NET 6 และรุ่น�
 **อัปเดตล่าสุด:** 2026-03-24  
 **ทดสอบกับ:** Aspose.TeX 24.11 for .NET  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

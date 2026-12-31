@@ -34,7 +34,7 @@ schemas:
     text: If your project contains multiple TeX sources, you can fetch them all at
       once. This call returns an array of file names that match the given extension.
   - name: Close the Input Directory
-    text: Always release resources after processing to avoid memory leaks. CODE_BLOCK_PLACEHOLDER_6_END
+    text: Always release resources after processing to avoid memory leaks.
   type: HowTo
 - questions:
   - answer: It tells Aspose.TeX where to look for all TeX source files and related
@@ -55,10 +55,6 @@ title: Hoe TeX Lezen – Instellen Invoermap Java Gids met Aspose.TeX for Java
 url: /nl/java/advanced-io/required-input-directory/
 weight: 10
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Stel invoermap Java in – Gids met Aspose.TeX voor Java
 
@@ -145,8 +141,6 @@ inputDirectory.close();
 ### Stap 5: Sluit de invoermap
 Release altijd resources na verwerking om geheugenlekken te voorkomen.
 
-CODE_BLOCK_PLACEHOLDER_6_END
-
 ## Hoe tex‑bestanden lezen met Aspose.TeX?
 
 Om **how to read tex** bestanden te lezen, roep je simpelweg `getFile` aan op je `RequiredInputDirectory`‑instantie om een `java.io.InputStream` te verkrijgen. Geef die stream door aan de TeX‑parser of aan enige aangepaste verwerkingslogica. Deze aanpak werkt zowel voor enkel‑bestand‑ als batch‑scenario's, en respecteert de map die je eerder hebt geconfigureerd.
@@ -187,11 +181,3 @@ A5: Om te kopen, bezoek de aankooppagina [hier](https://purchase.aspose.com/buy)
 - [ZIP‑bestand lezen Java met Aspose.TeX – Complete gids](/tex/java/zip-archives/)
 - [LaTeX naar PNG converteren – LaTeX‑invoergegevens uit bestandssystemen in Java verwerken](/tex/java/working-with-lainputs/file-system-input/)
 - [Hoe Aspose.TeX‑licentie te laden in Java – Stapsgewijze gids](/tex/java/managing-licenses/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

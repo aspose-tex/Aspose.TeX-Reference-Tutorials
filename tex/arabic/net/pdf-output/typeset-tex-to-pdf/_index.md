@@ -37,10 +37,6 @@ url: /ar/net/pdf-output/typeset-tex-to-pdf/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل TeX إلى PDF في .NET
 
 ## مقدمة
@@ -205,29 +201,32 @@ A4: يمكنك طلب المساعدة والتفاعل مع المجتمع عل
 
 A5: يمكنك الحصول على ترخيص مؤقت لأغراض الاختبار عبر [هذا الرابط](https://purchase.aspose.com/temporary-license/).
 
-## الأسئلة المتكررة الشائعة
+### س6: كيف يمكنني إنشاء PDF من TeX بحجم صفحة مخصص؟
 
-**س: كيف يمكنني **إنشاء PDF من TeX** بحجم صفحة مخصص؟**  
 **الإجابة المباشرة:** اضبط خاصية `PageSize` في `PdfSaveOptions` (مثال: `options.PageSize = PageSize.A4`) قبل تشغيل التحويل.
 
 A: اضبط خاصية `PageSize` في `PdfSaveOptions` قبل تشغيل المهمة.
 
-**س: هل يمكنني **تصدير TeX إلى PDF** مباشرةً إلى تدفق الذاكرة؟**  
+### س7: هل يمكنني تصدير TeX إلى PDF مباشرةً إلى تدفق الذاكرة؟
+
 **الإجابة المباشرة:** نعم – استبدل استدعاء `File.Open` القائم على الملف بـ `MemoryStream` ومرره إلى `PdfDevice`؛ يمكن بعد ذلك إرسال بايتات PDF عبر HTTP أو تخزينها في قاعدة بيانات.
 
 A: نعم—ببساطة استبدل استدعاء `File.Open` القائم على الملف بـ `MemoryStream` ومرره إلى `PdfDevice`.
 
-**س: هل من الممكن **حفظ PDF مع خيارات** مثل حماية كلمة المرور؟**  
+### س8: هل من الممكن حفظ PDF مع خيارات مثل حماية كلمة المرور؟
+
 **الإجابة المباشرة:** استخدم `PdfSaveOptions.EncryptionOptions` لتحديد كلمة مرور المستخدم، كلمة مرور المالك، والأذونات قبل استدعاء طريقة typeset.
 
 A: بالتأكيد. استخدم `PdfSaveOptions` لتحديد `EncryptionOptions` وتعريف كلمة مرور المستخدم.
 
-**س: ما هو الأداء المتوقع لملف TeX مكون من 200 صفحة؟**  
+### س9: ما هو الأداء المتوقع لملف TeX مكون من 200 صفحة؟
+
 **الإجابة المباشرة:** على خادم عادي بسرعة 2 GHz، يعالج Aspose.TeX مستندًا من 200 صفحة في حوالي **22 ثانية**، باستخدام أقل من **150 MB** من الذاكرة.
 
 A: على خادم عادي بسرعة 2 GHz، يعالج Aspose.TeX مستندًا من 200 صفحة في حوالي 22 ثانية، باستخدام أقل من 150 MB من الذاكرة.
 
-**س: هل يدعم Aspose.TeX الأحرف Unicode واللغات من اليمين إلى اليسار؟**  
+### س10: هل يدعم Aspose.TeX الأحرف Unicode واللغات من اليمين إلى اليسار؟
+
 **الإجابة المباشرة:** نعم، يدعم المحرك Unicode بالكامل واللغات RTL مثل العربية والعبرية، مع الحفاظ على تشكيل الحروف وتنسيق النص الصحيح.
 
 A: نعم، يدعم المحرك Unicode بالكامل واللغات RTL مثل العربية والعبرية، مع الحفاظ على تشكيل الحروف وتنسيق النص الصحيح.
@@ -252,10 +251,3 @@ A: نعم، يدعم المحرك Unicode بالكامل واللغات RTL مث
 - [latex إلى pdf .net – طريقتان سهلتان مع Aspose.TeX](/tex/net/latex-conversion/to-pdf/)
 - [كيفية تحويل TeX إلى مخرجات XPS باستخدام Aspose.TeX لـ .NET](/tex/net/xps-output/)
 - [تحويل TeX إلى PDF وتجاوز اسم المهمة – كتابة الإخراج إلى ZIP (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

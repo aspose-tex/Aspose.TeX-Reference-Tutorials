@@ -68,10 +68,6 @@ url: /fr/net/pdf-output/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un PDF avec Aspose.TeX pour .NET – Étape par étape  
 
 ## Introduction  
@@ -175,18 +171,11 @@ A: Activez la fonction de journalisation de la bibliothèque pour capturer des i
 **Q: Est‑il possible d’incorporer des polices dans le PDF généré ?**  
 A: Oui, définissez l’option `EmbedFonts` dans `PdfSaveOptions` pour incorporer toutes les polices utilisées.  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Comment écrire la sortie – Contrôler la sortie du travail Aspose.TeX](/tex/net/job-output/)  
 - [Convertir LaTeX en PNG sous .NET avec Aspose.TeX](/tex/net/latex-conversion/to-png/)  
 - [Entrée et sortie avancées d’Aspose.TeX](/tex/net/advanced-io/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---  
 

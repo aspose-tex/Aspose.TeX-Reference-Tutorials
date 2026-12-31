@@ -64,10 +64,6 @@ url: /el/java/custom-tex-formats/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε PDF σε Java με προσαρμοσμένες μορφές TeX χρησιμοποιώντας το Aspose.TeX
 
 ## Εισαγωγή
@@ -171,11 +167,3 @@ A: Απόλυτα. Φορτώστε κάθε μορφή διαδοχικά ή σ
 - [Διευθέτηση Προσαρμοσμένων Μορφών Tex](/tex/java/custom-tex-formats/typesetting-custom-tex-formats/)
 - [Δημιουργία Προσαρμοσμένων Μορφών](/tex/java/custom-format/creating-custom-formats/)
 - [Διευθέτηση Tex σε Pdf](/tex/java/typesetting-tex-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

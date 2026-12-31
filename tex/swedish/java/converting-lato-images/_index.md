@@ -83,10 +83,6 @@ url: /sv/java/converting-lato-images/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man exporterar latex till transparenta PNG‑bilder i Java
 
 ## Introduktion
@@ -233,10 +229,3 @@ A: Återanvänd en enda `PngExportOptions`‑instans, öka JVM‑heap‑storleke
 - [Hur man ställer in licens och genererar PNG från LaTeX (Java)](/tex/java/converting-lato-images/png-conversion/)
 - [Hur man renderar LaTeX till PNG i Java med Aspose.TeX](/tex/java/customizing-output/render-lamath-png/)
 - [Hur man konverterar TeX till PNG med ström‑inmatning och terminalhantering i Java](/tex/java/advanced-io/stream-input-image-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

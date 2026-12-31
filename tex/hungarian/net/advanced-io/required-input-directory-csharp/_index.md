@@ -9,10 +9,6 @@ url: /hu/net/advanced-io/required-input-directory-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fájláram lekérése C#-ban az Aspose.TeX Követelmény Bemeneti Könyvtárban
 
 ## Bevezetés
@@ -156,8 +152,6 @@ A: Igen, a ingyenes próbaverziót [itt](https://releases.aspose.com/) tekinthet
 **Q: Hogyan szerezhetek ideiglenes licencet az Aspose.TeX for .NET-hez?**  
 A: Ideiglenes licencet [itt](https://purchase.aspose.com/temporary-license/) szerezhetsz.
 
-## További Gyakran Ismételt Kérdések
-
 **Q: Használhatom ezt az osztályt .NET Core projektben?**  
 A: Természetesen – a `IInputWorkingDirectory` és `IFileCollector` platformfüggetlenek.
 
@@ -172,10 +166,3 @@ A: Az Aspose.TeX a .NET 5, .NET 6 és újabb, valamint a .NET Framework 4.
 **Utolsó frissítés:** 2026-03-24  
 **Tesztelve:** Aspose.TeX 24.11 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

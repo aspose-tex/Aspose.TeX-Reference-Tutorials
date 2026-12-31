@@ -70,10 +70,6 @@ url: /ar/java/customizing-output/override-job-name-disk/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كتابة مخرجات الطرفية إلى ملف وتجاوز اسم المهمة في Java
 
 ## مقدمة
@@ -212,11 +208,3 @@ job.run();
 - [تحويل TeX إلى PDF، تجاوز اسم المهمة وكتابة مخرجات الطرفية إلى ZIP في Java](/tex/java/customizing-output/override-job-name-zip/)
 - [كيفية استخدام أرشيفات ZIP للإدخال والإخراج في Aspose.TeX Java](/tex/java/zip-archives/zip-archives-input-output/)
 - [كيفية تحويل TeX إلى PNG باستخدام إدخال تدفق ومعالجة الطرفية في Java](/tex/java/advanced-io/stream-input-image-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

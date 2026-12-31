@@ -48,10 +48,6 @@ url: /id/java/customizing-output/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render latex sebagai svg: menyesuaikan output TeX di Aspose.TeX untuk Java
 
 ## Pendahuluan
@@ -169,11 +165,3 @@ Pelajari cara merender persamaan matematika LaTeX ke SVG di Java menggunakan Asp
 - [Konversi TeX ke PDF, Ganti Nama Pekerjaan dan Tulis Output Terminal ke ZIP di Java](/tex/java/customizing-output/override-job-name-zip/)
 - [Cara Menangkap Output Konsol dan Ganti Nama Pekerjaan di Java](/tex/java/customizing-output/override-job-name-disk/)
 - [Cara Menggunakan Arsip ZIP untuk Input dan Output di Aspose.TeX Java](/tex/java/zip-archives/zip-archives-input-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

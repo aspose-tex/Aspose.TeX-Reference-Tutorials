@@ -62,10 +62,6 @@ url: /sv/net/advanced-io/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurera TeX‑indatakatalog i Aspose.TeX för .NET
 
 Aspose.TeX för .NET låter dig bädda in full‑funktionell TeX‑behandling direkt i dina C#‑applikationer. I den här handledningen lär du dig hur du **configure TeX input directory**, matar LaTeX‑innehåll från strömmar och lägger till bilder utan att röra filsystemet. Om du behöver exakt kontroll över var motorn letar efter `.tex`‑filer och resurser, är du på rätt plats.
@@ -145,20 +141,12 @@ A: De två handledningslänkarna ovan innehåller kompletta kodexempel som demon
 
 ---
 
-**Last Updated:** 2026-09-24  
-**Tested With:** Aspose.TeX 24.11 för .NET  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-09-24  
+**Testad med:** Aspose.TeX 24.11 för .NET  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 
 - [Get TeX File Stream (C#) Using Aspose.TeX API Required Input Directory](/tex/net/advanced-io/required-input-directory-csharp/)
 - [Create XPS from TeX with Filesystems – Aspose.TeX for .NET](/tex/net/file-input-output/filesystem-input-xps-output/)
 - [Convert LaTeX to PNG Using Aspose.TeX for .NET – Process Filesystem & ZIP Inputs](/tex/net/file-input-output/required-inputs-from-filesystem-and-zip/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,7 +35,7 @@ schemas:
     text: If your project contains multiple TeX sources, you can fetch them all at
       once. This call returns an array of file names that match the given extension.
   - name: Close the Input Directory
-    text: Always release resources after processing to avoid memory leaks. CODE_BLOCK_PLACEHOLDER_6_END
+    text: Always release resources after processing to avoid memory leaks.
   type: HowTo
 - questions:
   - answer: It tells Aspose.TeX where to look for all TeX source files and related
@@ -56,10 +56,6 @@ title: Jak czytać TeX – Ustaw katalog wejściowy – Poradnik Java z Aspose.T
 url: /pl/java/advanced-io/required-input-directory/
 weight: 10
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Ustaw katalog wejściowy Java – Przewodnik z Aspose.TeX dla Java
 
@@ -146,8 +142,6 @@ inputDirectory.close();
 ### Krok 5: Zamknij katalog wejściowy
 Zawsze zwalniaj zasoby po przetworzeniu, aby uniknąć wycieków pamięci.
 
-CODE_BLOCK_PLACEHOLDER_6_END
-
 ## Jak odczytać pliki tex przy użyciu Aspose.TeX?
 
 Aby **how to read tex** pliki, po prostu wywołaj `getFile` na swojej instancji `RequiredInputDirectory`, aby uzyskać `java.io.InputStream`. Przekaż ten strumień do parsera TeX lub dowolnej niestandardowej logiki przetwarzania. To podejście działa zarówno dla pojedynczych plików, jak i scenariuszy wsadowych oraz respektuje katalog skonfigurowany wcześniej.
@@ -188,11 +182,3 @@ A5: Aby dokonać zakupu, odwiedź stronę zakupu [tutaj](https://purchase.aspose
 - [Odczyt pliku ZIP w Javie z Aspose.TeX – Kompletny przewodnik](/tex/java/zip-archives/)
 - [Konwersja LaTeX do PNG – Obsługa plików wejściowych LaTeX z systemów plików w Javie](/tex/java/working-with-lainputs/file-system-input/)
 - [Jak załadować licencję Aspose.TeX w Javie – Przewodnik krok po kroku](/tex/java/managing-licenses/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

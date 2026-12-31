@@ -68,10 +68,6 @@ url: /ko/java/converting-lato-pdf/simplest-pdf-conversion/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 애플리케이션에서 Aspose.TeX를 사용하여 LaTeX PDF 변환하기
 
 ## 소개
@@ -221,13 +217,6 @@ new TeXJob("Your Input Directory" + "hello-world.ltx", new PdfDevice(), options)
 
 ## 관련 튜토리얼
 
-- [Java에서 LaTeX로 PDF 생성: Aspose.TeX를 활용한 고급 변환 옵션](../../../../java/converting-lato-pdf/advanced-pdf-conversion/)
-- [Java에서 Aspose.TeX 라이선스 로드 방법 – 단계별 가이드](../../../../java/managing-licenses/)
-- [Java에서 TeX를 PDF로 생성하기 – Java PDF 변환](../../../../java/typesetting-tex-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+- [Java에서 LaTeX로 PDF 생성: Aspose.TeX를 활용한 고급 변환 옵션](../../../java/converting-lato-pdf/advanced-pdf-conversion/)
+- [Java에서 Aspose.TeX 라이선스 로드 방법 – 단계별 가이드](../../../java/managing-licenses/)
+- [Java에서 TeX를 PDF로 생성하기 – Java PDF 변환](../../../java/typesetting-tex-to-pdf/)

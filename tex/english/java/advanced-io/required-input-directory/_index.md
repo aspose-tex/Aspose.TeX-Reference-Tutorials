@@ -38,7 +38,7 @@ schemas:
     text: If your project contains multiple TeX sources, you can fetch them all at
       once. This call returns an array of file names that match the given extension.
   - name: Close the Input Directory
-    text: Always release resources after processing to avoid memory leaks. CODE_BLOCK_PLACEHOLDER_6_END
+    text: Always release resources after processing to avoid memory leaks.
 - type: FAQPage
   questions:
   - question: What does “set input directory java” mean?
@@ -54,10 +54,6 @@ schemas:
     answer: A temporary license works for testing; a full license is required for
       production.
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Set Input Directory Java – Guide with Aspose.TeX for Java
 
@@ -144,8 +140,6 @@ inputDirectory.close();
 ### Step 5: Close the Input Directory
 Always release resources after processing to avoid memory leaks.
 
-CODE_BLOCK_PLACEHOLDER_6_END
-
 ## How to read tex files using Aspose.TeX?
 
 To **how to read tex** files, simply call `getFile` on your `RequiredInputDirectory` instance to obtain a `java.io.InputStream`. Pass that stream to the TeX parser or to any custom processing logic. This approach works for both single‑file and batch scenarios, and it respects the directory you configured earlier.
@@ -185,11 +179,3 @@ A5: To buy, visit the purchase page [here](https://purchase.aspose.com/buy).
 - [Read ZIP File Java with Aspose.TeX – Complete Guide](/tex/java/zip-archives/)
 - [Convert LaTeX to PNG – Handle LaTeX Input Files from File Systems in Java](/tex/java/working-with-lainputs/file-system-input/)
 - [How to Load Aspose.TeX License in Java – Step‑by‑Step Guide](/tex/java/managing-licenses/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

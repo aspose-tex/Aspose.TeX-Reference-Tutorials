@@ -35,10 +35,6 @@ schemas:
     answer: Typically under 15 minutes for a basic conversion.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert TeX to PDF in .NET
 
 ## Introduction
@@ -203,29 +199,32 @@ A4: You can seek assistance and engage with the community on the [Aspose.TeX for
 
 A5: You can obtain a temporary license for testing purposes through the [temporary license request page](https://purchase.aspose.com/temporary-license/).
 
-## Frequently asked questions
+### Q6: How do I generate PDF from TeX with custom page size?
 
-**Q: How do I **generate PDF from TeX** with custom page size?**  
 **Direct answer:** Set the `PageSize` property on `PdfSaveOptions` (e.g., `options.PageSize = PageSize.A4`) before running the conversion.
 
 A: Set the `PageSize` property on `PdfSaveOptions` before running the job.
 
-**Q: Can I **export TeX to PDF** directly to a memory stream?**  
+### Q7: Can I export TeX to PDF directly to a memory stream?
+
 **Direct answer:** Yes – replace the file‑based `File.Open` call with a `MemoryStream` and pass it to `PdfDevice`; the resulting PDF bytes can then be sent over HTTP or stored in a database.
 
 A: Yes—simply replace the file‑based `File.Open` call with a `MemoryStream` and pass it to `PdfDevice`.
 
-**Q: Is it possible to **save PDF with options** like password protection?**  
+### Q8: Is it possible to save PDF with options like password protection?
+
 **Direct answer:** Use `PdfSaveOptions.EncryptionOptions` to specify a user password, owner password, and permissions before calling the typeset method.
 
 A: Absolutely. Use `PdfSaveOptions` to specify `EncryptionOptions` and define a user password.
 
-**Q: What performance can I expect for a 200‑page TeX file?**  
+### Q9: What performance can I expect for a 200‑page TeX file?
+
 **Direct answer:** On a standard 2 GHz server, Aspose.TeX processes a 200‑page document in roughly **22 seconds**, using less than **150 MB** of RAM.
 
 A: On a standard 2 GHz server, Aspose.TeX processes a 200‑page document in roughly 22 seconds, using less than 150 MB of RAM.
 
-**Q: Does Aspose.TeX support Unicode characters and right‑to‑left languages?**  
+### Q10: Does Aspose.TeX support Unicode characters and right‑to‑left languages?
+
 **Direct answer:** Yes, the engine fully supports Unicode and RTL scripts such as Arabic and Hebrew, preserving correct glyph shaping and layout.
 
 A: Yes, the engine fully supports Unicode and RTL scripts such as Arabic and Hebrew, preserving correct glyph shaping and layout.
@@ -250,11 +249,3 @@ In this tutorial we’ve covered everything you need to **convert TeX to PDF** i
 - [latex to pdf .net – 2 Easy Methods with Aspose.TeX](/tex/net/latex-conversion/to-pdf/)
 - [How to Convert TeX to XPS Output with Aspose.TeX for .NET](/tex/net/xps-output/)
 - [Convert TeX to PDF and Override Job Name – Write Output to ZIP (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

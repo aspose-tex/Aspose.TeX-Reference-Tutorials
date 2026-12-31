@@ -53,10 +53,6 @@ url: /de/net/file-input-output/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man XPS mit Aspose.TeX erstellt – Datei‑Ein‑ und Ausgabe
 
 ## Einleitung
@@ -150,11 +146,6 @@ A: Ja. Beim Laden eines TeX‑Dokuments löst die Bibliothek `\usepackage`‑ un
 **Getestet mit:** Aspose.TeX 24.11 for .NET  
 **Autor:** Aspose  
 
-
-
-
-
-
 ```csharp
 // Load a TeX file and export to XPS
 var loadOptions = new LoadOptions();
@@ -167,11 +158,3 @@ doc.Save("sample.xps", SaveFormat.Xps);
 - [Wie man TeX zu XPS in .NET mit Aspose.TeX konvertiert](/tex/net/xps-output/typeset-tex-to-xps/)
 - [XPS‑Dokument erstellen C# – LaTeX zu XPS mit Aspose.TeX](/tex/net/latex-conversion/to-xps/)
 - [TeX‑Datei‑Stream erhalten (C#) mit Aspose.TeX‑API – Erforderliches Eingabeverzeichnis](/tex/net/advanced-io/required-input-directory-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

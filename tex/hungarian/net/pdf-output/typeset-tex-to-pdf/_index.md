@@ -39,10 +39,6 @@ url: /hu/net/pdf-output/typeset-tex-to-pdf/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TeX konvertálása PDF-re .NET-ben
 
 ## Bevezetés
@@ -208,33 +204,34 @@ A4: Segítséget kérhet és részt vehet a közösségben az [Aspose.TeX fórum
 
 A5: Ideiglenes licencet tesztelési célokra szerezhet [ezen a linken](https://purchase.aspose.com/temporary-license/).
 
-## Gyakran Ismételt Kérdések
+### Q6: Hogyan generate PDF from TeX-t generálok egyedi oldalmérettel?
 
-**Q: Hogyan **generate PDF from TeX**-t generálok egyedi oldalmérettel?**  
 
 **Direct answer:** Állítsa be a `PageSize` tulajdonságot a `PdfSaveOptions`-on (pl. `options.PageSize = PageSize.A4`) a konverzió futtatása előtt.
 
 A: Állítsa be a `PageSize` tulajdonságot a `PdfSaveOptions`-on a feladat futtatása előtt.
 
-**Q: Exportálhatom a **export TeX to PDF**-t közvetlenül memória stream-be?**  
+### Q7: Exportálhatom a export TeX to PDF-t közvetlenül memória stream-be?
+
 
 **Direct answer:** Igen – cserélje le a fájl‑alapú `File.Open` hívást egy `MemoryStream`-re, és adja át a `PdfDevice`-nek; a kapott PDF bájtok ezután HTTP-n keresztül küldhetők vagy adatbázisban tárolhatók.
 
 A: Igen—egyszerűen cserélje le a fájl‑alapú `File.Open` hívást egy `MemoryStream`-re, és adja át a `PdfDevice`-nek.
 
-**Q: Lehetséges **save PDF with options** jelszóvédelemmel?**  
+### Q8: Lehetséges save PDF with options jelszóvédelemmel?
+
 
 **Direct answer:** Használja a `PdfSaveOptions.EncryptionOptions`-t a felhasználói jelszó, tulajdonosi jelszó és jogosultságok megadásához a szedő metódus meghívása előtt.
 
 A: Teljesen. Használja a `PdfSaveOptions`-t az `EncryptionOptions` megadásához és egy felhasználói jelszó definiálásához.
 
-**Q: Milyen teljesítményt várhat egy 200‑oldalas TeX fájltól?**  
+### Q9: Milyen teljesítményt várhat egy 200‑oldalas TeX fájltól?
 
 **Direct answer:** Egy tipikus 2 GHz szerveren az Aspose.TeX körülbelül **22 másodperc** alatt dolgozza fel a 200‑oldalas dokumentumot, kevesebb mint **150 MB** RAM használatával.
 
 A: Egy tipikus 2 GHz szerveren az Aspose.TeX körülbelül 22 másodperc alatt dolgozza fel a 200‑oldalas dokumentumot, kevesebb mint 150 MB RAM használatával.
 
-**Q: Támogatja az Aspose.TeX a Unicode karaktereket és a jobbról balra írást?**  
+### Q10: Támogatja az Aspose.TeX a Unicode karaktereket és a jobbról balra írást?
 
 **Direct answer:** Igen, a motor teljes mértékben támogatja a Unicode-ot és a RTL (jobbról balra) írásrendszereket, mint az arab és héber, megőrizve a helyes glif formázást és elrendezést.
 
@@ -260,11 +257,3 @@ Ebben az útmutatóban mindent lefedtünk, ami a **convert TeX to PDF** .NET-ben
 - [latex to pdf .net – 2 egyszerű módszer az Aspose.TeX-szel](/tex/net/latex-conversion/to-pdf/)
 - [Hogyan konvertáljunk TeX-et XPS kimenetre az Aspose.TeX for .NET segítségével](/tex/net/xps-output/)
 - [TeX konvertálása PDF-re és a feladat név felülírása – Kimenet írása ZIP-be (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

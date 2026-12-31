@@ -68,10 +68,6 @@ url: /zh-hant/java/typesetting-tex-to-xps/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 逐步將 TeX 檔案轉換為 XPS（Java）
 
 ## 簡介
@@ -180,10 +176,3 @@ A: 可以。API 提供 `RenderingOptions`，您可在轉換前設定 DPI、色�
 - [簡易 Xps 轉換](/tex/java/converting-lato-xps/simple-xps-conversion/)
 - [進階 Xps 轉換](/tex/java/converting-lato-xps/advanced-xps-conversion/)
 - [使用外部串流排版 Tex 為 Pdf](/tex/java/typesetting-tex-to-pdf/typeset-tex-to-pdf-external-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

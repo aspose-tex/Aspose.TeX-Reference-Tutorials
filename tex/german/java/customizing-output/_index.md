@@ -48,10 +48,6 @@ url: /de/java/customizing-output/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # LaTeX als SVG rendern: Anpassung der TeX-Ausgabe in Aspose.TeX für Java
 
 ## Einleitung
@@ -170,11 +166,3 @@ Erfahren Sie, wie Sie LaTeX‑Mathe‑Gleichungen zu SVG in Java mit Aspose.TeX 
 - [TeX zu PDF konvertieren, Job‑Namen überschreiben und Terminalausgabe in ZIP in Java schreiben](/tex/java/customizing-output/override-job-name-zip/)
 - [Wie man Konsolenausgabe erfasst und Job‑Namen in Java überschreibt](/tex/java/customizing-output/override-job-name-disk/)
 - [Wie man ZIP‑Archive für Eingabe und Ausgabe in Aspose.TeX Java verwendet](/tex/java/zip-archives/zip-archives-input-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

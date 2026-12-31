@@ -32,10 +32,6 @@ url: /zh/net/latex-conversion/to-xps/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # LaTeX 转 XPS（.NET） – 使用 Aspose.TeX 的轻松转换
 
 ## 介绍
@@ -271,10 +267,3 @@ A: 有，您可以在 **[此处](https://github.com/aspose-tex/Aspose.TeX-for-.N
 - [如何在 .NET 中将 LaTeX 转换为 XPS – 使用 Aspose.TeX 的轻松转换](/tex/net/latex-conversion/to-xps/)
 - [如何使用 Aspose.TeX for .NET 将 TeX 转换为 XPS 输出](/tex/net/xps-output/)
 - [使用 Aspose.TeX 创建 XPS 文档 – 文件输入与输出](/tex/net/file-input-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

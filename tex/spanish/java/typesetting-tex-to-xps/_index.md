@@ -70,10 +70,6 @@ url: /es/java/typesetting-tex-to-xps/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversión paso a paso de archivos TeX a XPS en Java
 
 ## Introducción
@@ -179,11 +175,3 @@ A: Yes. The API provides `RenderingOptions` where you can set DPI, color mode, a
 - [Conversión simple de Xps](/tex/java/converting-lato-xps/simple-xps-conversion/)
 - [Conversión avanzada de Xps](/tex/java/converting-lato-xps/advanced-xps-conversion/)
 - [Componer Tex a Pdf con flujo externo](/tex/java/typesetting-tex-to-pdf/typeset-tex-to-pdf-external-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

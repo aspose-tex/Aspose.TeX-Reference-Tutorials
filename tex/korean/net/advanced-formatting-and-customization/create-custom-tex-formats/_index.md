@@ -71,10 +71,6 @@ url: /ko/net/advanced-formatting-and-customization/create-custom-tex-formats/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.TeX for .NET로 사용자 지정 LaTeX 형식 만들기
 
 ## 소개
@@ -192,7 +188,7 @@ A: 예, 입력 디렉터리에 배치된 모든 `.sty` 또는 `.tex` 파일이 �
 
 ---
 
-**Last Updated:** 2026-10-04  
+**마지막 업데이트:** 2026-10-04  
 **테스트 환경:** Aspose.TeX 24.11 for .NET (latest at time of writing)  
 **작성자:** Aspose
 
@@ -201,11 +197,3 @@ A: 예, 입력 디렉터리에 배치된 모든 `.sty` 또는 `.tex` 파일이 �
 - [Aspose.TeX for .NET에서 TeX 사용자 지정 형식 만들기](/tex/net/custom-tex-formats/)
 - [Aspose.TeX를 사용해 .NET에서 TeX를 PDF로 변환하는 방법](/tex/net/pdf-output/typeset-tex-to-pdf/)
 - [고급 서식 지정 및 사용자 정의](/tex/net/advanced-formatting-and-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

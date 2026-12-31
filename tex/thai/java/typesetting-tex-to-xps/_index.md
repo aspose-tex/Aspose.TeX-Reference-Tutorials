@@ -68,10 +68,6 @@ url: /th/java/typesetting-tex-to-xps/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแปลงไฟล์ TeX ไปเป็น XPS ใน Java อย่างเป็นขั้นตอน
 
 ## บทนำ
@@ -178,10 +174,3 @@ A: ได้. API มี `RenderingOptions` ที่คุณสามารถ
 - [การแปลง Xps อย่างง่าย](/tex/java/converting-lato-xps/simple-xps-conversion/)
 - [การแปลง Xps ขั้นสูง](/tex/java/converting-lato-xps/advanced-xps-conversion/)
 - [จัดรูป Tex เป็น Pdf ด้วยสตรีมภายนอก](/tex/java/typesetting-tex-to-pdf/typeset-tex-to-pdf-external-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

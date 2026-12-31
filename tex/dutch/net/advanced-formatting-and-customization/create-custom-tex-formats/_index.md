@@ -72,10 +72,6 @@ url: /nl/net/advanced-formatting-and-customization/create-custom-tex-formats/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak aangepaste LaTeX-indeling met Aspose.TeX voor .NET
 
 ## Introductie
@@ -193,20 +189,12 @@ Door deze stappen te volgen weet je nu hoe je **custom LaTeX format** bestanden 
 
 ---
 
-**Last Updated:** 2026-10-04  
-**Tested With:** Aspose.TeX 24.11 for .NET (latest at time of writing)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-10-04  
+**Getest met:** Aspose.TeX 24.11 for .NET (latest at time of writing)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 
 - [Hoe maak je aangepaste TeX-formaten met Aspose.TeX voor .NET](/tex/net/custom-tex-formats/)
 - [Leer hoe je TeX naar PDF converteert in .NET met Aspose.TeX](/tex/net/pdf-output/typeset-tex-to-pdf/)
 - [Geavanceerde opmaak en aanpassing](/tex/net/advanced-formatting-and-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

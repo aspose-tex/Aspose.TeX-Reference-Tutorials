@@ -45,10 +45,6 @@ url: /pl/net/licensing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Załaduj licencję Aspose.TeX – zarządzaj licencjami Aspose.TeX
 
 ## Wprowadzenie
@@ -127,18 +123,12 @@ Poznaj Aspose.TeX dla .NET, skonfiguruj licencjonowanie metrowe bez wysiłku i o
 **Q:** *Czy mogę załadować licencję z zasobu osadzonego?*  
 **A:** Tak. Pobierz strumień zasobu i przekaż go do ładowarki licencji tak jak każdy inny `Stream`.
 
-**Last Updated:** 2026-08-13  
-**Tested With:** Aspose.TeX for .NET (latest version)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-08-13  
+**Testowano z:** Aspose.TeX for .NET (latest version)  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 
 - [Załaduj licencję C# – Załaduj licencję Aspose.TeX z pliku](/tex/net/licensing/load-license-from-file-csharp/)
 - [Jak załadować licencję ze strumienia w Aspose.TeX (C#)](/tex/net/licensing/load-license-from-stream-csharp/)
 - [Jak ustawić licencję dla Aspose.TeX (C#)](/tex/net/licensing/set-metered-license-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

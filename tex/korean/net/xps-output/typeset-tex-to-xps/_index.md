@@ -37,10 +37,6 @@ url: /ko/net/xps-output/typeset-tex-to-xps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.TeX를 사용하여 .NET에서 TeX를 XPS로 변환하는 방법
 
 ## 소개
@@ -150,22 +146,20 @@ A4: 커뮤니티로부터 도움을 받으려면 Aspose.TeX 지원 포럼 [여�
 ### Q5: 무료 체험판이 있습니까?
 A5: 예, 무료 체험판은 [여기](https://releases.aspose.com/)에서 이용할 수 있습니다.
 
-## 자주 묻는 질문
+### Q6: 라이브러리가 Unicode 수학 기호를 지원합니까?
+A6: 예, Aspose.TeX는 Unicode를 완전히 지원하므로 추가 설정 없이 복잡한 수학 표현식을 렌더링할 수 있습니다.
 
-**Q: 라이브러리가 Unicode 수학 기호를 지원합니까?**  
-A: 예, Aspose.TeX는 Unicode를 완전히 지원하므로 추가 설정 없이 복잡한 수학 표현식을 렌더링할 수 있습니다.
+### Q7: 한 번에 여러 TeX 파일을 변환할 수 있습니까?
+A7: 물론입니다. 각 소스 파일에 대해 `TeXJob`을 인스턴스화하고 동일한 `XpsDevice` 설정을 재사용하는 루프를 만들면 됩니다.
 
-**Q: 한 번에 여러 TeX 파일을 변환할 수 있습니까?**  
-A: 물론입니다. 각 소스 파일에 대해 `TeXJob`을 인스턴스화하고 동일한 `XpsDevice` 설정을 재사용하는 루프를 만들면 됩니다.
+### Q8: 처리할 수 있는 최대 파일 크기는 얼마입니까?
+A8: 스트리밍 아키텍처 덕분에 엔진은 메모리 사용량을 200 MB 이하로 유지하면서 **500 MB**까지의 파일을 처리할 수 있습니다.
 
-**Q: 처리할 수 있는 최대 파일 크기는 얼마입니까?**  
-A: 스트리밍 아키텍처 덕분에 엔진은 메모리 사용량을 200 MB 이하로 유지하면서 **500 MB**까지의 파일을 처리할 수 있습니다.
+### Q9: 페이지 크기나 여백을 사용자 정의할 수 있는 방법이 있습니까?
+A9: 예, `XpsDevice` 옵션에는 페이지 너비, 높이 및 여백 설정을 위한 속성이 포함되어 있습니다.
 
-**Q: 페이지 크기나 여백을 사용자 정의할 수 있는 방법이 있습니까?**  
-A: 예, `XpsDevice` 옵션에는 페이지 너비, 높이 및 여백 설정을 위한 속성이 포함되어 있습니다.
-
-**Q: 서버에 TeX 배포판을 설치해야 합니까?**  
-A: 외부 TeX 배포판이 필요하지 않습니다; Aspose.TeX는 자체 렌더링 엔진을 포함하고 있습니다.
+### Q10: 서버에 TeX 배포판을 설치해야 합니까?
+A10: 외부 TeX 배포판이 필요하지 않습니다; Aspose.TeX는 자체 렌더링 엔진을 포함하고 있습니다.
 
 ---
 
@@ -173,14 +167,8 @@ A: 외부 TeX 배포판이 필요하지 않습니다; Aspose.TeX는 자체 렌�
 **테스트 환경:** Aspose.TeX 24.11 for .NET  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.TeX를 사용하여 .NET에서 TeX를 PDF로 변환하는 방법](/tex/net/pdf-output/typeset-tex-to-pdf/)
 - [Aspose.TeX와 함께 .NET에서 LaTeX를 PNG로 변환](/tex/net/latex-conversion/to-png/)
 - [고급 Aspose.TeX 입력 및 출력](/tex/net/advanced-io/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

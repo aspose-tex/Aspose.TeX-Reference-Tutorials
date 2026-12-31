@@ -43,10 +43,6 @@ url: /cs/java/managing-licenses/set-metered-license/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit licenci pro Aspose.TeX v Javě
 
 ## Úvod
@@ -158,11 +154,3 @@ Nyní víte **jak nastavit licenci** pro Aspose.TeX v Javě, od přípravy prost
 - [Správa licencí](/tex/java/managing-licenses/)
 - [Správa licencí v Javě: Jak nastavit licenci ze souboru](/tex/java/managing-licenses/load-license-from-file/)
 - [Načíst licenci ze streamu](/tex/java/managing-licenses/load-license-from-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

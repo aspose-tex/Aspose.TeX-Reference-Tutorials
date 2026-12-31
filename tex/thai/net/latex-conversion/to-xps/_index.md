@@ -32,10 +32,6 @@ url: /th/net/latex-conversion/to-xps/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # LaTeX เป็น XPS ใน .NET – การแปลงที่ง่ายด้วย Aspose.TeX
 
 ## บทนำ
@@ -271,10 +267,3 @@ A: มี, สำรวจตัวอย่าง Aspose.TeX **[ที่นี
 - [วิธีแปลง LaTeX เป็น XPS ใน .NET – การแปลงที่ง่ายด้วย Aspose.TeX](/tex/net/latex-conversion/to-xps/)
 - [วิธีแปลง TeX เป็น XPS Output ด้วย Aspose.TeX สำหรับ .NET](/tex/net/xps-output/)
 - [สร้างเอกสาร XPS ด้วย Aspose.TeX – การรับเข้าและส่งออกไฟล์](/tex/net/file-input-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

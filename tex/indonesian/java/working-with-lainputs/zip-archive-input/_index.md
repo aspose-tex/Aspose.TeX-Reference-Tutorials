@@ -78,10 +78,6 @@ url: /id/java/working-with-lainputs/zip-archive-input/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi LaTeX ke PNG dari Arsip Zip di Java
 
 ## Pendahuluan
@@ -248,11 +244,3 @@ Menguasai proses **convert latex to png** dari arsip zip di Java adalah keteramp
 - [Konversi LaTeX ke PNG – Tangani File Input LaTeX dari Sistem File di Java](/tex/java/working-with-lainputs/file-system-input/)
 - [Buat Arsip ZIP di Java dengan Aspose.TeX – Panduan Lengkap](/tex/java/zip-archives/)
 - [Cara Mengonversi LaTeX ke Gambar dengan Aspose.TeX untuk Java](/tex/java/advanced-io/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ url: /th/net/custom-tex-formats/create-custom-tex-formats/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างเอกสาร tex ด้วยฟอร์แมตใน .NET
 
 ## คำตอบสั้น
@@ -176,11 +172,11 @@ A: เอกสารครบถ้วนอยู่ที่ **API reference 
 
 ### คำถามเพิ่มเติม
 
-**Q: ฉันสามารถส่งออกเป็น PDF แทน XPS ได้หรือไม่?**  
-A: แน่นอน. แทนที่ `new XpsDevice()` ด้วย `new PdfDevice()` และปรับเส้นทางเอาต์พุตตามต้องการ  
+### ฉันสามารถส่งออกเป็น PDF แทน XPS ได้หรือไม่?
+แน่นอน. แทนที่ `new XpsDevice()` ด้วย `new PdfDevice()` และปรับเส้นทางเอาต์พุตตามต้องการ  
 
-**Q: ฉันต้องคอมไพล์ไฟล์ฟอร์แมตใหม่หลังจากการเปลี่ยนแปลงทุกครั้งหรือไม่?**  
-A: ใช่. การแก้ไขมาโครหรือการตั้งค่าเอนจินใด ๆ ต้องรัน `tex -ini` ใหม่เพื่อสร้างไฟล์ `.fmt` ใหม่  
+### ฉันต้องคอมไพล์ไฟล์ฟอร์แมตใหม่หลังจากการเปลี่ยนแปลงทุกครั้งหรือไม่?
+ใช่. การแก้ไขมาโครหรือการตั้งค่าเอนจินใด ๆ ต้องรัน `tex -ini` ใหม่เพื่อสร้างไฟล์ `.fmt` ใหม่  
 
 ## สรุป
 
@@ -197,11 +193,3 @@ Aspose.TeX for .NET ให้โซลูชัน **ที่แข็งแก
 - [รับสตรีมไฟล์ TeX (C#) ด้วย Aspose.TeX API จำเป็นต้องมีไดเรกทอรีอินพุต](/tex/net/advanced-io/required-input-directory-csharp/)
 - [วิธีสร้าง PDF ด้วย Aspose.TeX for .NET – ขั้นตอนโดยละเอียด](/tex/net/pdf-output/)
 - [วิธีสร้างเอกสาร XPS .NET – แปลง TeX เป็น XPS ด้วย Aspose.TeX for .NET](/tex/net/xps-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -83,10 +83,6 @@ url: /cs/java/converting-lato-images/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat LaTeX do průhledných PNG obrázků v Javě
 
 ## Úvod
@@ -231,10 +227,3 @@ A: Znovu použijte jedinou instanci `PngExportOptions`, v případě potřeby zv
 - [Jak nastavit licenci a generovat PNG z LaTeX (Java)](/tex/java/converting-lato-images/png-conversion/)
 - [Jak renderovat LaTeX do PNG v Javě s Aspose.TeX](/tex/java/customizing-output/render-lamath-png/)
 - [Jak převést TeX na PNG se vstupem ze streamu a terminálovým zpracováním v Javě](/tex/java/advanced-io/stream-input-image-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

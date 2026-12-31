@@ -67,10 +67,6 @@ url: /el/net/job-output/override-job-name-zip-output-csharp/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Μετατρέψετε TeX σε PDF και Να Παρακάμψετε το Όνομα Εργασίας – Να Γράψετε την Έξοδο σε ZIP (C#)
 
 ## Σύντομες Απαντήσεις
@@ -206,15 +202,8 @@ new TeXJob("hello-world", new PdfDevice(), options).Run();
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Πώς να Γράψετε Έξοδο - Έλεγχος Εξόδου Εργασίας Aspose.TeX](/tex/net/job-output/)
 - [Καταγραφή Εξόδου Κονσόλας C# – Παρακάμψη Ονόματος Εργασίας & Γραφή Εξόδου σε Δίσκο](/tex/net/job-output/override-job-name-disk-output-csharp/)
 - [Βήμα-βήμα Έξοδος PDF Χρησιμοποιώντας Aspose.TeX για .NET](/tex/net/pdf-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

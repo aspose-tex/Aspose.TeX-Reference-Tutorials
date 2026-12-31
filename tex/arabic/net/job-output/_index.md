@@ -39,10 +39,6 @@ url: /ar/net/job-output/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية كتابة المخرجات aspose.tex – التحكم في مخرجات وظيفة Aspose.TeX
 
 ## مقدمة
@@ -129,10 +125,3 @@ weight: 24
 - [التقاط مخرجات وحدة التحكم C# – تجاوز اسم الوظيفة وكتابة المخرجات إلى القرص](/tex/net/job-output/override-job-name-disk-output-csharp/)
 - [تحويل TeX إلى PDF وتجاوز اسم الوظيفة – كتابة المخرجات إلى ZIP (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
 - [مخرجات PDF خطوة بخطوة باستخدام Aspose.TeX لـ .NET](/tex/net/pdf-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

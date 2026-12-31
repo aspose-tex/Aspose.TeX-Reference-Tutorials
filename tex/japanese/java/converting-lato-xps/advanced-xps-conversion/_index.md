@@ -64,10 +64,6 @@ url: /ja/java/converting-lato-xps/advanced-xps-conversion/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでAspose.TeXを使用してLaTeXをXPSに変換する方法
 
 ## はじめに
@@ -212,15 +208,8 @@ A5: Aspose.TeX for Java は[こちら](https://purchase.aspose.com/buy)から購
 **テスト環境:** Aspose.TeX 24.11 for Java  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Java で Aspose.TeX ライセンスをロードする方法 – ステップバイステップガイド](/tex/java/managing-licenses/)
 - [Java で LaTeX から PDF を生成: Aspose.TeX を使用した高度な変換オプション](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [java で印刷可能な請求書を作成 – Java で LaTeX を XPS に変換](/tex/java/converting-lato-xps/simple-xps-conversion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

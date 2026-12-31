@@ -42,10 +42,6 @@ url: /pt/net/xps-output/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Documento XPS .NET – Trabalhando com Saída XPS
 
 ## Introdução
@@ -130,19 +126,12 @@ A: Aspose oferece licenças perpétuas e por assinatura. Entre em contato com ve
 
 ---
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Última atualização:** 2026-06-04  
+**Testado com:** Aspose.TeX 24.11 for .NET  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 
 - [Criar Documento XPS com Aspose.TeX – Entrada e Saída de Arquivo](/tex/net/file-input-output/)
 - [Saída PDF Passo a Passo Usando Aspose.TeX para .NET](/tex/net/pdf-output/)
 - [Como Escrever Saída - Controlar Saída de Trabalho do Aspose.TeX](/tex/net/job-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

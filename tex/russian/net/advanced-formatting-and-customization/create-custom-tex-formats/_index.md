@@ -73,10 +73,6 @@ url: /ru/net/advanced-formatting-and-customization/create-custom-tex-formats/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать пользовательский формат LaTeX с помощью Aspose.TeX для .NET
 
 ## Введение
@@ -194,20 +190,12 @@ A: Да, любые файлы `.sty` или `.tex`, помещённые в к�
 
 ---
 
-**Last Updated:** 2026-10-04  
-**Tested With:** Aspose.TeX 24.11 for .NET (latest at time of writing)  
-**Author:** Aspose
+**Последнее обновление:** 2026-10-04  
+**Тестировано с:** Aspose.TeX 24.11 for .NET (latest at time of writing)  
+**Автор:** Aspose
 
 ## Связанные руководства
 
 - [How to Create TeX Custom Formats with Asprose.TeX for .NET](/tex/net/custom-tex-formats/)
 - [Learn How to Convert TeX to PDF in .NET using Aspose.TeX](/tex/net/pdf-output/typeset-tex-to-pdf/)
 - [Advanced Formatting And Customization](/tex/net/advanced-formatting-and-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

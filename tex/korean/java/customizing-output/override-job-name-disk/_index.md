@@ -70,10 +70,6 @@ url: /ko/java/customizing-output/override-job-name-disk/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 터미널 출력을 파일에 기록하고 작업 이름을 재정의하기
 
 ## 소개
@@ -212,11 +208,3 @@ A: [Aspose.TeX 구매 페이지](https://purchase.aspose.com/buy)에서 직접 �
 - [Java에서 TeX를 PDF로 변환, 작업 이름 재정의 및 터미널 출력을 ZIP에 기록](/tex/java/customizing-output/override-job-name-zip/)
 - [Aspose.TeX Java에서 입력 및 출력을 위한 ZIP 아카이브 사용 방법](/tex/java/zip-archives/zip-archives-input-output/)
 - [Java에서 스트림 입력 및 터미널 처리로 TeX를 PNG로 변환하는 방법](/tex/java/advanced-io/stream-input-image-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ url: /fr/net/svg-math-rendering/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Générer du SVG à partir de LaTeX : rendu mathématique avec SVG
 
 ## Introduction
@@ -170,11 +166,3 @@ R : Oui—vous pouvez parcourir une collection de chaînes LaTeX et rendre cha
 - [Créer du SVG à partir de LaTeX dans .NET avec Aspose.TeX – Guide facile](/tex/net/latex-conversion/to-svg/)
 - [Rendre LaTeX en SVG avec Aspose.TeX (C#)](/tex/net/render-latex-figures/svg-latex-figure-renderer-csharp/)
 - [Rendre les mathématiques LaTeX avec Aspose.TeX](/tex/net/render-latex-math/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

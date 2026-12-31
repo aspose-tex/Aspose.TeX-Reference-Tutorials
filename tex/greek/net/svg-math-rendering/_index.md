@@ -50,10 +50,6 @@ url: /el/net/svg-math-rendering/
 weight: 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία SVG από LaTeX: Απόδοση μαθηματικών με SVG
 
 ## Εισαγωγή
@@ -169,11 +165,3 @@ renderer.RenderToSvg(@"\frac{a}{b}", "fraction.svg", options);
 - [Δημιουργία SVG από LaTeX σε .NET με Aspose.TeX – Εύκολος Οδηγός](/tex/net/latex-conversion/to-svg/)
 - [Απόδοση LaTeX σε SVG με Aspose.TeX (C#)](/tex/net/render-latex-figures/svg-latex-figure-renderer-csharp/)
 - [Απόδοση μαθηματικών LaTeX με Aspose.TeX](/tex/net/render-latex-math/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

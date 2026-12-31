@@ -54,10 +54,6 @@ url: /ja/net/custom-tex-formats/create-custom-tex-formats/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET でフォーマット付き tex ドキュメント生成を行う方法
 
 ## クイック回答
@@ -175,11 +171,11 @@ A: 詳細なドキュメントは **API リファレンス ドキュメント** 
 
 ### 追加 Q&A
 
-**Q: XPS ではなく PDF を出力できますか？**  
-A: もちろんです。`new XpsDevice()` を `new PdfDevice()` に置き換え、出力パスを適切に変更してください。
+### XPS ではなく PDF を出力できますか？
+もちろんです。`new XpsDevice()` を `new PdfDevice()` に置き換え、出力パスを適切に変更してください。
 
-**Q: フォーマット ファイルを変更したら毎回再コンパイルが必要ですか？**  
-A: はい。マクロやエンジン設定を変更した場合は、`tex -ini` を再実行して新しい `.fmt` ファイルを生成する必要があります。
+### フォーマット ファイルを変更したら毎回再コンパイルが必要ですか？
+はい。マクロやエンジン設定を変更した場合は、`tex -ini` を再実行して新しい `.fmt` ファイルを生成する必要があります。
 
 ## 結論
 
@@ -196,11 +192,3 @@ Aspose.TeX for .NET は **tex ドキュメント生成のための堅牢で高�
 - [Get TeX File Stream (C#) Using Aspose.TeX API Required Input Directory](/tex/net/advanced-io/required-input-directory-csharp/)
 - [How to Create PDF with Aspose.TeX for .NET – Step by Step](/tex/net/pdf-output/)
 - [How to create XPS document .NET – Convert TeX to XPS Output with Aspose.TeX for .NET](/tex/net/xps-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

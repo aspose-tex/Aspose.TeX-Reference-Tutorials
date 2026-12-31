@@ -64,10 +64,6 @@ url: /th/net/job-output/override-job-name-zip-output-csharp/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลง TeX เป็น PDF และแทนที่ชื่อ Job – เขียนผลลัพธ์ลงใน ZIP (C#)
 
 ในบทเรียนนี้คุณจะได้เรียนรู้ **วิธีแปลง tex เป็น pdf** พร้อมกับการแทนที่ชื่อ job และการจับผลลัพธ์ของเทอร์มินัลภายในไฟล์ ZIP. Aspose.TeX for .NET ทำให้การสร้าง PDF จาก TeX เป็นเรื่องง่าย, ให้คุณควบคุมการกำหนดค่าของ job และการจัดการผลลัพธ์ได้อย่างเต็มที่. ไม่ว่าจะเป็นการอัตโนมัติการสร้างรายงานหรือการสร้าง pipeline การเผยแพร่ที่ใช้ TeX, ขั้นตอนต่อไปนี้จะพาคุณจากไฟล์ต้นฉบับ TeX ธรรมดาไปสู่ไฟล์ PDF ที่พร้อมใช้งานและจัดเก็บในคอนเทนเนอร์ ZIP.
@@ -199,21 +195,14 @@ new TeXJob("hello-world", new PdfDevice(), options).Run();
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.TeX 24.12 for .NET  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-06-19  
+**ทดสอบด้วย:** Aspose.TeX 24.12 for .NET  
+**ผู้เขียน:** Aspose  
 
 ---
-
-{{< blocks/products/products-backtop-button >}}
 
 ## บทเรียนที่เกี่ยวข้อง
 
 - [วิธีเขียนผลลัพธ์ - ควบคุมการแสดงผลของ Aspose.TeX Job Output](/tex/net/job-output/)
 - [จับผลลัพธ์คอนโซล C# – แทนที่ชื่อ Job & เขียนผลลัพธ์ลงดิสก์](/tex/net/job-output/override-job-name-disk-output-csharp/)
 - [PDF Output ทีละขั้นตอนโดยใช้ Aspose.TeX for .NET](/tex/net/pdf-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

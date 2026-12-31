@@ -45,10 +45,6 @@ url: /ar/net/licensing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل ترخيص Aspose.TeX – إدارة تراخيص Aspose.TeX
 
 ## مقدمة
@@ -136,9 +132,3 @@ weight: 23
 - [تحميل الترخيص C# – تحميل ترخيص Aspose.TeX من ملف](/tex/net/licensing/load-license-from-file-csharp/)
 - [كيفية تحميل الترخيص من تدفق في Aspose.TeX (C#)](/tex/net/licensing/load-license-from-stream-csharp/)
 - [كيفية تعيين الترخيص لـ Aspose.TeX (C#)](/tex/net/licensing/set-metered-license-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

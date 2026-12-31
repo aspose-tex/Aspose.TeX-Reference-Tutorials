@@ -9,10 +9,6 @@ url: /hi/net/file-input-output/filesystem-input-xps-output/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ाइल सिस्टम के साथ TeX से XPS बनाएं – Aspose.TeX for .NET
 
 ## परिचय
@@ -155,10 +151,3 @@ A5: नमूना प्रोजेक्ट और कोड स्निप
 **अंतिम अपडेट:** 2026-03-26  
 **परीक्षण किया गया:** Aspose.TeX 24.11 for .NET (latest at time of writing)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

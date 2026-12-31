@@ -44,10 +44,6 @@ url: /el/java/managing-licenses/set-metered-license/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε άδεια για το Aspose.TeX σε Java
 
 ## Εισαγωγή
@@ -150,20 +146,12 @@ new Metered().setMeteredKey(
 
 ---
 
-**Last Updated:** 2026-09-04  
-**Tested With:** Aspose.TeX 24.0 for Java  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-09-04  
+**Δοκιμάστηκε με:** Aspose.TeX 24.0 for Java  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 
 - [Managing Licenses](/tex/java/managing-licenses/)
 - [Java License Management: How to Set License from File](/tex/java/managing-licenses/load-license-from-file/)
 - [Load License From Stream](/tex/java/managing-licenses/load-license-from-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -79,10 +79,6 @@ url: /hu/java/zip-archives/zip-archives-input-output/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tex zip to pdf – ZIP archívumok használata bemenetként és kimenetként az Aspose.TeX Java-ban
 
 Ebben az útmutatóban megtanulja, **hogyan kell használni a ZIP archívumokat**, hogy a TeX források egy gyűjteményét egyetlen PDF fájlba konvertálja az Aspose.TeX for Java segítségével. A útmutató végére képes lesz a `.tex` fájlokat, képeket és segédadatokat egy `.zip`-be csomagolni, futtatni a konverziót, és a PDF-et egy másik `.zip`-ben visszakapni. Ez a megközelítés csökkenti a fájlrendszer rendetlenségét, felgyorsítja a I/O-t, és sokkal tisztábbá teszi a CI/CD folyamatokat.
@@ -203,7 +199,7 @@ A: Az Aspose.TeX fórum aktív és a termékcsapat figyeli – látogassa meg [i
 
 ---
 
-**Last Updated:** 2026-08-03  
+**Utoljára frissítve:** 2026-08-03  
 **Tesztelve:** Aspose.TeX for Java (legújabb kiadás)  
 **Szerző:** Aspose
 
@@ -219,11 +215,3 @@ options.getTerminalOut().getWriter().newLine();
 - [ZIP archívum létrehozása Java-ban az Aspose.TeX segítségével – Teljes útmutató](/tex/java/zip-archives/)
 - [TeX konvertálása PDF-re, feladatnév felülbírálása és terminál kimenet írása ZIP-be Java-ban](/tex/java/customizing-output/override-job-name-zip/)
 - [LaTeX konvertálása PNG-re ZIP archívumokból Java-ban](/tex/java/working-with-lainputs/zip-archive-input/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

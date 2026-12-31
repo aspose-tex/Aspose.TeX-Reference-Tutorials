@@ -72,10 +72,6 @@ url: /id/java/customizing-output/override-job-name-disk/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menulis output terminal ke file dan mengganti nama pekerjaan di Java
 
 ## Pendahuluan
@@ -214,11 +210,3 @@ A: Beli lisensi langsung dari [halaman pembelian Aspose.TeX](https://purchase.as
 - [Mengonversi TeX ke PDF, Ganti Nama Pekerjaan, dan Menulis Output Terminal ke ZIP di Java](/tex/java/customizing-output/override-job-name-zip/)
 - [Cara Menggunakan Arsip ZIP untuk Input dan Output di Aspose.TeX Java](/tex/java/zip-archives/zip-archives-input-output/)
 - [Cara Mengonversi TeX ke PNG dengan Input Stream dan Penanganan Terminal di Java](/tex/java/advanced-io/stream-input-image-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

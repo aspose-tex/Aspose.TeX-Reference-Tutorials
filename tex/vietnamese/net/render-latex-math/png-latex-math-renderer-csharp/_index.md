@@ -39,10 +39,6 @@ url: /vi/net/render-latex-math/png-latex-math-renderer-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất LaTeX thành PNG với Aspose.TeX (C#)
 
 Trong hướng dẫn toàn diện này, bạn sẽ học **cách xuất LaTeX thành PNG** bằng cách sử dụng thư viện Aspose.TeX cho .NET. Cho dù bạn đang xây dựng một trình tạo báo cáo khoa học, một nền tảng e‑learning, hoặc một dịch vụ hiển thị phương trình tùy chỉnh, việc chuyển đổi toán học LaTeX thành các hình ảnh PNG sắc nét là một yêu cầu thường gặp. Chúng tôi sẽ hướng dẫn từng bước—từ cấu hình các tùy chọn render đến lưu hình ảnh cuối cùng—để bạn có thể tích hợp việc render LaTeX vào các ứng dụng C# của mình một cách tự tin.
@@ -168,14 +164,7 @@ A: Truy cập [diễn đàn Aspose.TeX](https://forum.aspose.com/c/tex/47) để
 **Kiểm tra với:** Aspose.TeX 24.11 for .NET  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 - [Chuyển đổi LaTeX sang PNG – Làm việc với đầu vào Hệ thống tệp & ZIP trong Aspose.TeX cho .NET](/tex/net/file-input-output/required-inputs-from-filesystem-and-zip/)
 - [Render LaTeX sang PNG với Aspose.TeX (C#)](/tex/net/render-latex-figures/png-latex-figure-renderer-csharp/)
 - [latex sang pdf .net – 2 phương pháp dễ dàng với Aspose.TeX](/tex/net/latex-conversion/to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

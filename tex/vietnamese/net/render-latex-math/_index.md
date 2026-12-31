@@ -52,10 +52,6 @@ url: /vi/net/render-latex-math/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi LaTeX thành hình ảnh với Aspose.TeX
 
 ## Giới thiệu
@@ -152,18 +148,12 @@ Bạn giờ đã có một phương pháp hoàn chỉnh, sẵn sàng cho sản x
 
 ---
 
-**Last Updated:** 2026-05-25  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-05-25  
+**Kiểm tra với:** Aspose.TeX 24.11 for .NET  
+**Tác giả:** Aspose  
 
 ## Các hướng dẫn liên quan
 
 - [Tạo SVG từ LaTeX trong .NET với Aspose.TeX – Hướng dẫn dễ dàng](/tex/net/latex-conversion/to-svg/)
 - [latex sang pdf .net – 2 phương pháp dễ dàng với Aspose.TeX](/tex/net/latex-conversion/to-pdf/)
 - [Tạo các thiết kế LaTeX độc đáo với Aspose.TeX cho .NET](/tex/net/advanced-formatting-and-customization/create-custom-tex-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

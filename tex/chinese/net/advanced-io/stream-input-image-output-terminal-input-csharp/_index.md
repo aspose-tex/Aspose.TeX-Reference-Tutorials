@@ -47,13 +47,9 @@ url: /zh/net/advanced-io/stream-input-image-output-terminal-input-csharp/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 LaTeX 渲染为图像 – 将 TeX 转换为 PNG（C#）
 
-## 常见问题快速解答
+## 快速答案
 - **Aspose.TeX 的作用是什么？** 它解析 TeX 源并将其渲染为多种格式，包括 PNG。  
 - **是否可以在不写入磁盘文件的情况下将 TeX 转换为 PNG？** 可以——您可以通过 `MemoryStream` 提供 TeX 并直接捕获 PNG 字节。  
 - **支持哪些 .NET 版本？** 所有现代 .NET 版本（Framework 4.6+、.NET Core 3.1+、.NET 5/6）。  
@@ -173,10 +169,3 @@ A: 您可以通过 **[临时许可证申请页面](https://purchase.aspose.com/t
 - [使用 Aspose.TeX for .NET 将 LaTeX 转换为 PNG – 处理文件系统和 ZIP 输入](/tex/net/file-input-output/required-inputs-from-filesystem-and-zip/)
 - [使用 Aspose.TeX 渲染 LaTeX 为 PNG（C#）](/tex/net/render-latex-figures/png-latex-figure-renderer-csharp/)
 - [Aspose.TeX LaTeX PDF 转换（.NET） – 两种简易方法](/tex/net/latex-conversion/to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

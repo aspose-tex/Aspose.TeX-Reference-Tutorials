@@ -39,10 +39,6 @@ schemas:
       pricing and support plans.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create XPS Document .NET – Working with XPS Output
 
 ## Introduction
@@ -131,15 +127,8 @@ A: Aspose offers perpetual and subscription licenses. Contact sales for volume p
 **Tested With:** Aspose.TeX 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Create XPS Document with Aspose.TeX – File Input and Output](/tex/net/file-input-output/)
 - [Step by Step PDF Output Using Aspose.TeX for .NET](/tex/net/pdf-output/)
 - [How to Write Output - Control Aspose.TeX Job Output](/tex/net/job-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -8,10 +8,6 @@ url: /zh-hant/net/file-input-output/filesystem-input-xps-output/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用檔案系統從 TeX 建立 XPS – Aspose.TeX for .NET
 
 ## 介紹
@@ -154,10 +150,3 @@ A5：可在 Aspose.TeX 的 GitHub 倉庫中找到範例專案與程式碼片段�
 **最後更新：** 2026-03-26  
 **測試環境：** Aspose.TeX 24.11 for .NET（撰寫時的最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

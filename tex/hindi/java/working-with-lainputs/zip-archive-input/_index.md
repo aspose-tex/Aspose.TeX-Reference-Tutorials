@@ -78,10 +78,6 @@ url: /hi/java/working-with-lainputs/zip-archive-input/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जिप अभिलेखों से LaTeX को PNG में परिवर्तित करें जावा में
 
 ## परिचय
@@ -250,10 +246,3 @@ A: मूल्यांकन के लिए एक [temporary license](https
 - [LaTeX को PNG में परिवर्तित करें – जावा में फ़ाइल सिस्टम से LaTeX इनपुट फ़ाइलों को संभालें](/tex/java/working-with-lainputs/file-system-input/)
 - [Aspose.TeX के साथ जावा में ZIP अभिलेख बनाएं – पूर्ण गाइड](/tex/java/zip-archives/)
 - [Aspose.TeX for Java के साथ LaTeX को छवियों में कैसे बदलें](/tex/java/advanced-io/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

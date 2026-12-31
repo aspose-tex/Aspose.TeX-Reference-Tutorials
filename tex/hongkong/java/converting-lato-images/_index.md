@@ -80,10 +80,6 @@ url: /zh-hant/java/converting-lato-images/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中將 LaTeX 匯出為透明 PNG 圖像
 
 ## 介紹
@@ -230,10 +226,3 @@ Aspose.TeX for Java 不僅止於基本轉換 —— 它提供進階自訂選項�
 - [如何設定授權並從 LaTeX 產生 PNG（Java）](/tex/java/converting-lato-images/png-conversion/)
 - [如何在 Java 中使用 Aspose.TeX 將 LaTeX 渲染為 PNG](/tex/java/customizing-output/render-lamath-png/)
 - [如何在 Java 中使用串流輸入與終端處理將 TeX 轉換為 PNG](/tex/java/advanced-io/stream-input-image-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

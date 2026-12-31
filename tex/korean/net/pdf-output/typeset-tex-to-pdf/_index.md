@@ -36,10 +36,6 @@ url: /ko/net/pdf-output/typeset-tex-to-pdf/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 TeX를 PDF로 변환
 
 ## 소개
@@ -204,29 +200,32 @@ A4: 지원 및 커뮤니티와의 교류는 [Aspose.TeX forum](https://forum.asp
 
 A5: 테스트용 임시 라이선스는 [this link](https://purchase.aspose.com/temporary-license/)에서 얻을 수 있습니다.
 
-## 자주 묻는 질문
+### Q6: 커스텀 페이지 크기로 generate PDF from TeX하려면 어떻게 하나요?
 
-**Q: 커스텀 페이지 크기로 **generate PDF from TeX**하려면 어떻게 하나요?**  
 **Direct answer:** 변환을 실행하기 전에 `PdfSaveOptions`의 `PageSize` 속성을 설정합니다(예: `options.PageSize = PageSize.A4`).  
 
 A: 변환 전에 `PdfSaveOptions`의 `PageSize` 속성을 설정합니다.
 
-**Q: **export TeX to PDF**를 메모리 스트림으로 직접 출력할 수 있나요?**  
+### Q7: export TeX to PDF를 메모리 스트림으로 직접 출력할 수 있나요?
+
 **Direct answer:** 예 – 파일 기반 `File.Open` 호출을 `MemoryStream`으로 교체하고 이를 `PdfDevice`에 전달하면 됩니다. 결과 PDF 바이트를 HTTP로 전송하거나 데이터베이스에 저장할 수 있습니다.  
 
 A: 예—파일 기반 `File.Open` 호출을 `MemoryStream`으로 교체하고 `PdfDevice`에 전달하면 됩니다.
 
-**Q: **save PDF with options**처럼 비밀번호 보호 같은 옵션을 설정할 수 있나요?**  
+### Q8: save PDF with options처럼 비밀번호 보호 같은 옵션을 설정할 수 있나요?
+
 **Direct answer:** `PdfSaveOptions.EncryptionOptions`를 사용해 사용자 비밀번호, 소유자 비밀번호 및 권한을 지정한 뒤 조판 메서드를 호출하면 됩니다.  
 
 A: 물론입니다. `PdfSaveOptions`의 `EncryptionOptions`를 사용해 사용자 비밀번호를 정의하십시오.
 
-**Q: 200페이지 TeX 파일의 성능은 어느 정도인가요?**  
+### Q9: 200페이지 TeX 파일의 성능은 어느 정도인가요?
+
 **Direct answer:** 일반적인 2 GHz 서버에서는 200페이지 문서를 약 **22 seconds**에 처리하며, 메모리 사용량은 **150 MB** 이하입니다.  
 
 A: 일반적인 2 GHz 서버에서 200페이지 문서는 약 22 seconds에 처리되며, 메모리 사용량은 150 MB 이하입니다.
 
-**Q: Aspose.TeX가 유니코드 문자와 RTL 언어를 지원하나요?**  
+### Q10: Aspose.TeX가 유니코드 문자와 RTL 언어를 지원하나요?
+
 **Direct answer:** 예, 엔진은 유니코드와 아랍어·히브리어와 같은 오른쪽‑왼쪽 스크립트를 완벽히 지원해 올바른 글리프 형태와 레이아웃을 보장합니다.  
 
 A: 예, 엔진은 유니코드와 아랍어·히브리어와 같은 RTL 스크립트를 완전히 지원하며 올바른 글리프 형태와 레이아웃을 유지합니다.
@@ -251,11 +250,3 @@ A: 예, 엔진은 유니코드와 아랍어·히브리어와 같은 RTL 스크�
 - [latex to pdf .net – 2 Easy Methods with Aspose.TeX](/tex/net/latex-conversion/to-pdf/)
 - [How to Convert TeX to XPS Output with Aspose.TeX for .NET](/tex/net/xps-output/)
 - [Convert TeX to PDF and Override Job Name – Write Output to ZIP (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

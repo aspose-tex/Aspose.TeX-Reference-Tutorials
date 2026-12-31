@@ -48,10 +48,6 @@ url: /vi/java/converting-lato-xps/simple-xps-conversion/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # chuyển đổi từng bước – Java tạo hoá đơn có thể in: LaTeX sang Định dạng XPS
 
 ## Giới thiệu
@@ -231,10 +227,3 @@ A: Tài liệu API đầy đủ có sẵn tại [Aspose.TeX Java reference](http
 - [Cách chuyển đổi LaTeX sang XPS trong Java với Aspose.TeX](/tex/java/converting-lato-xps/advanced-xps-conversion/)
 - [Java tạo PDF từ LaTeX: Tùy chọn chuyển đổi nâng cao với Aspose.TeX](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [Cách tải giấy phép Aspose.TeX trong Java – Hướng dẫn từng bước](/tex/java/managing-licenses/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

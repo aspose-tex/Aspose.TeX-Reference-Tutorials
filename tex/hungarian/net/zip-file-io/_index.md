@@ -42,10 +42,6 @@ url: /hu/net/zip-file-io/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zip archívum létrehozása és ZIP fájlok olvasása az Aspose.TeX segítségével
 
 ## Bevezetés
@@ -145,11 +141,3 @@ Fedezd fel az Aspose.TeX for .NET erejét a ZIP fájlok könnyed kezelésében. 
 - [XPS dokumentum létrehozása az Aspose.TeX‑szel – Fájl bemenet és kimenet](/tex/net/file-input-output/)
 - [Hogyan konvertáljunk TeX PDF-et ZIP fájlok használatával az Aspose.TeX for .NET‑vel](/tex/net/zip-file-io/zip-files-aspose-tex/)
 - [LaTeX konvertálása PNG‑re – Fájlrendszer és ZIP bemenetek kezelése az Aspose.TeX for .NET‑ben](/tex/net/file-input-output/required-inputs-from-filesystem-and-zip/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

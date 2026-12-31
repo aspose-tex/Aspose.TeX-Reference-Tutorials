@@ -31,10 +31,6 @@ schemas:
     answer: Yes, using a `MemoryStream` as shown later.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # LaTeX to XPS in .NET – Easy Conversion with Aspose.TeX
 
 ## Introduction
@@ -269,10 +265,3 @@ By following these steps, you now have a complete, production‑ready workflow f
 - [How to Convert LaTeX to XPS in .NET – Easy Conversion with Aspose.TeX](/tex/net/latex-conversion/to-xps/)
 - [How to Convert TeX to XPS Output with Aspose.TeX for .NET](/tex/net/xps-output/)
 - [Create XPS Document with Aspose.TeX – File Input and Output](/tex/net/file-input-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

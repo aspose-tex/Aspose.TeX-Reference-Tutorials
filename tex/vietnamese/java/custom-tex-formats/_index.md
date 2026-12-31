@@ -61,10 +61,6 @@ url: /vi/java/custom-tex-formats/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo PDF trong Java với các định dạng TeX tùy chỉnh bằng Aspose.TeX
 
 ## Giới thiệu
@@ -165,11 +161,3 @@ Trong hướng dẫn [Dàn trang với Các Định dạng TeX Tùy chỉnh tron
 - [Dàn trang Định dạng Tex Tùy chỉnh](/tex/java/custom-tex-formats/typesetting-custom-tex-formats/)
 - [Tạo Định dạng Tùy chỉnh](/tex/java/custom-format/creating-custom-formats/)
 - [Dàn trang Tex sang Pdf](/tex/java/typesetting-tex-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -77,10 +77,6 @@ url: /nl/java/managing-licenses/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe aspose tex-licentie laden in Java – stapsgewijze handleiding
 
 ## Introductie
@@ -227,19 +223,12 @@ A: Haal de resource op als een `InputStream` met `ClassLoader.getResourceAsStrea
 **Q: Wat als ik de licentie moet wijzigen tijdens runtime (bijv. overschakelen naar een proefversie)?**  
 A: Instantieer het `License`‑object opnieuw en roep `setLicense` opnieuw aan; de nieuwe licentie wordt direct van kracht.
 
-**Last Updated:** 2026-08-29  
-**Tested With:** Aspose.TeX for Java 24.0  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-08-29  
+**Getest met:** Aspose.TeX for Java 24.0  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 
 - [Java-licentiebeheer: Hoe licentie instellen vanuit bestand](/tex/java/managing-licenses/load-license-from-file/)
 - [Licentie laden vanuit stream](/tex/java/managing-licenses/load-license-from-stream/)
 - [Metered‑licentie instellen voor Aspose.TeX in Java](/tex/java/managing-licenses/set-metered-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

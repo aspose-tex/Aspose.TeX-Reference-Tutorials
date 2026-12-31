@@ -51,10 +51,6 @@ url: /ru/net/advanced-io/stream-input-image-output-terminal-input-csharp/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Отображение LaTeX в изображение – преобразование TeX в PNG на C#
 
 В этом полном руководстве вы **отображать LaTeX в изображение** из строки исходного кода TeX с помощью Aspose.TeX для C#. Независимо от того, нужно ли вам внедрить математические формулы в веб‑страницу, генерировать превью‑изображения в облачном сервисе или автоматизировать создание отчётов, мы пройдёмся по работе с потоками, настройке вывода изображения и захвату ввода из терминала — без обращения к файловой системе.
@@ -179,11 +175,3 @@ A: Вы можете запросить временную лицензию че
 - [Преобразовать LaTeX в PNG с помощью Aspose.TeX для .NET – обработка файловой системы и ZIP‑входов](/tex/net/file-input-output/required-inputs-from-filesystem-and-zip/)
 - [Отобразить LaTeX в PNG с помощью Aspose.TeX (C#)](/tex/net/render-latex-figures/png-latex-figure-renderer-csharp/)
 - [Конвертация LaTeX PDF в .NET с Aspose.TeX – 2 простых метода](/tex/net/latex-conversion/to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

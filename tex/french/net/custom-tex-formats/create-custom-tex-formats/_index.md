@@ -57,10 +57,6 @@ url: /fr/net/custom-tex-formats/create-custom-tex-formats/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment générer des documents tex avec un format dans .NET
 
 Dans le développement .NET moderne, la **génération de documents tex** est un moyen puissant de produire une sortie typographique de haute qualité sans dépendre d’installations LaTeX externes. Aspose.TeX pour .NET vous donne un contrôle complet : vous pouvez **créer un format tex personnalisé**, indiquer au moteur un dossier d’entrée dédié, et exporter vers XPS, PDF, PNG ou d’autres périphériques — le tout à partir d’un code C# simple.
@@ -180,11 +176,11 @@ R : La documentation complète est hébergée sur la **documentation de réfé
 
 ### Questions‑réponses supplémentaires
 
-**Q : Puis‑je générer un PDF au lieu d’un XPS ?**  
-R : Absolument. Remplacez `new XpsDevice()` par `new PdfDevice()` et ajustez le chemin de sortie en conséquence.
+### Puis‑je générer un PDF au lieu d’un XPS ?
+Absolument. Remplacez `new XpsDevice()` par `new PdfDevice()` et ajustez le chemin de sortie en conséquence.
 
-**Q : Dois‑je recompiler le fichier de format après chaque modification ?**  
-R : Oui. Toute modification des macros ou des paramètres du moteur nécessite de relancer `tex -ini` pour générer un nouveau fichier `.fmt`.
+### Dois‑je recompiler le fichier de format après chaque modification ?
+Oui. Toute modification des macros ou des paramètres du moteur nécessite de relancer `tex -ini` pour générer un nouveau fichier `.fmt`.
 
 ## Conclusion
 
@@ -201,11 +197,3 @@ Aspose.TeX for .NET offre une **solution robuste et haute performance pour la g�
 - [Get TeX File Stream (C#) Using Aspose.TeX API Required Input Directory](/tex/net/advanced-io/required-input-directory-csharp/)
 - [How to Create PDF with Aspose.TeX for .NET – Step by Step](/tex/net/pdf-output/)
 - [How to create XPS document .NET – Convert TeX to XPS Output with Aspose.TeX for .NET](/tex/net/xps-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

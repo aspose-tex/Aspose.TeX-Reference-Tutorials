@@ -36,10 +36,6 @@ url: /zh-hant/net/pdf-output/typeset-tex-to-pdf/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中將 TeX 轉換為 PDF
 
 ## 簡介
@@ -175,60 +171,66 @@ using (Stream stream = File.Open(Path.Combine("Your Output Directory", "file-nam
 
 ## 常見問答
 
-### Q1：Aspose.TeX 是否相容於最新的 .NET 框架？
+### Q1: Aspose.TeX 是否相容於最新的 .NET 框架？
 
-**直接回答：** 是，Aspose.TeX 完全支援 .NET 5、.NET 6、.NET 7，以及 .NET Core 3.1 與 .NET Framework 4.5+。
+**直接回答1:** **直接回答：** 是，Aspose.TeX 完全支援 .NET 5、.NET 6、.NET 7，以及 .NET Core 3.1 與 .NET Framework 4.5+。
 
 A1：Aspose.TeX 會定期更新，以確保相容最新的 .NET 框架。
 
-### Q2：我可以將 Aspose.TeX 用於商業專案嗎？
+### Q2: 我可以將 Aspose.TeX 用於商業專案嗎？
 
-**直接回答：** 當然可以。商業授權會移除所有試用限制，並允許您在正式環境部署此函式庫。
+**直接回答2:** **直接回答：** 當然可以。商業授權會移除所有試用限制，並允許您在正式環境部署此函式庫。
 
 A2：您可透過 [Aspose 的網站](https://purchase.aspose.com/buy) 購買商業授權。
 
-### Q3：是否提供免費試用？
+### Q3: 是否提供免費試用？
 
-**直接回答：** 是的，您可以下載功能完整的 30 天試用版，允許在未授權情況下轉換最多 10 份文件。
+**直接回答3:** **直接回答：** 是的，您可以下載功能完整的 30 天試用版，允許在未授權情況下轉換最多 10 份文件。
 
 A3：您可從 [此處](https://releases.aspose.com/) 取得免費試用版以體驗 Aspose.TeX。
 
-### Q4：在哪裡可以取得 Aspose.TeX 的支援？
+### Q4: 在哪裡可以取得 Aspose.TeX 的支援？
 
-**直接回答：** 官方支援透過 Aspose.TeX 論壇提供，您可在此發問並瀏覽社群解答。
+**直接回答4:** **直接回答：** 官方支援透過 Aspose.TeX 論壇提供，您可在此發問並瀏覽社群解答。
 
 A4：您可於 [Aspose.TeX 論壇](https://forum.aspose.com/c/tex/47) 尋求協助並與社群互動。
 
-### Q5：測試用途是否需要臨時授權？
+### Q5: 測試用途是否需要臨時授權？
 
-**直接回答：** 臨時授權會移除評估浮水印，建議於自動化測試流程中使用。
+**直接回答5:** **直接回答：** 臨時授權會移除評估浮水印，建議於自動化測試流程中使用。
 
 A5：您可透過 [此連結](https://purchase.aspose.com/temporary-license/) 取得測試用的臨時授權。
 
-## 常見問題集
+### Q6: 如何使用自訂頁面大小
 
-**Q: 如何使用自訂頁面大小 **generate PDF from TeX**？**  
+**直接回答6:** generate PDF from TeX**？**
 **直接回答：** 在執行轉換前，於 `PdfSaveOptions` 上設定 `PageSize` 屬性（例如 `options.PageSize = PageSize.A4`）。
 
 A：在執行工作前，於 `PdfSaveOptions` 設定 `PageSize` 屬性。
 
-**Q: 是否能將 **export TeX to PDF** 直接輸出至記憶體串流？**  
+### Q7: 是否能將
+
+**直接回答7:** export TeX to PDF** 直接輸出至記憶體串流？**
 **直接回答：** 可以——將基於檔案的 `File.Open` 呼叫改為 `MemoryStream`，並傳遞給 `PdfDevice`；產生的 PDF 位元組即可透過 HTTP 傳送或儲存至資料庫。
 
 A：可以，只要將基於檔案的 `File.Open` 呼叫改為 `MemoryStream`，並傳遞給 `PdfDevice` 即可。
 
-**Q: 是否可以使用 **save PDF with options** 進行密碼保護等設定？**  
+### Q8: 是否可以使用
+
+**直接回答8:** save PDF with options** 進行密碼保護等設定？**
 **直接回答：** 在呼叫排版方法前，使用 `PdfSaveOptions.EncryptionOptions` 指定使用者密碼、擁有者密碼與權限。
 
 A：當然可以。使用 `PdfSaveOptions` 設定 `EncryptionOptions` 並定義使用者密碼。
 
-**Q: 200 頁的 TeX 檔案預期的效能如何？**  
-**直接回答：** 在標準 2 GHz 伺服器上，Aspose.TeX 可在約 **22 秒** 內處理 200 頁文件，記憶體使用低於 **150 MB**。
+### Q9: 200 頁的 TeX 檔案預期的效能如何？
+
+**直接回答9:** **直接回答：** 在標準 2 GHz 伺服器上，Aspose.TeX 可在約 **22 秒** 內處理 200 頁文件，記憶體使用低於 **150 MB**。
 
 A：在標準 2 GHz 伺服器上，Aspose.TeX 大約在 22 秒內處理 200 頁文件，記憶體使用低於 150 MB。
 
-**Q: Aspose.TeX 是否支援 Unicode 字元與從右至左語言？**  
-**直接回答：** 是，該引擎完整支援 Unicode 與 RTL（從右至左）腳本，如阿拉伯文與希伯來文，並保留正確的字形與版面配置。
+### Q10: Aspose.TeX 是否支援 Unicode 字元與從右至左語言？
+
+**直接回答10:** **直接回答：** 是，該引擎完整支援 Unicode 與 RTL（從右至左）腳本，如阿拉伯文與希伯來文，並保留正確的字形與版面配置。
 
 A：是的，該引擎完整支援 Unicode 與 RTL 腳本（如阿拉伯文與希伯來文），並保留正確的字形與版面配置。
 
@@ -252,11 +254,3 @@ A：是的，該引擎完整支援 Unicode 與 RTL 腳本（如阿拉伯文與�
 - [latex to pdf .net – 兩種簡易方法使用 Aspose.TeX](/tex/net/latex-conversion/to-pdf/)
 - [如何使用 Aspose.TeX for .NET 將 TeX 轉換為 XPS 輸出](/tex/net/xps-output/)
 - [將 TeX 轉換為 PDF 並覆寫工作名稱 – 輸出寫入 ZIP (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

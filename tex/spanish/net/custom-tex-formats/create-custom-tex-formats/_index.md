@@ -57,10 +57,6 @@ url: /es/net/custom-tex-formats/create-custom-tex-formats/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo generar documentos tex con formato en .NET
 
 En el desarrollo moderno de .NET, **tex document generation** es una forma poderosa de producir salida tipográfica de alta calidad sin depender de instalaciones externas de LaTeX. Aspose.TeX para .NET le brinda control total: puede **create custom tex format**, apuntar el motor a una carpeta de entrada dedicada y exportar a XPS, PDF, PNG u otros dispositivos, todo desde un código C# sencillo.
@@ -179,11 +175,11 @@ A: La documentación completa se aloja en la **API reference documentation** (ht
 
 ### Preguntas adicionales
 
-**Q: ¿Puedo generar PDF en lugar de XPS?**  
-A: Por supuesto. Reemplace `new XpsDevice()` por `new PdfDevice()` y ajuste la ruta de salida en consecuencia.
+### ¿Puedo generar PDF en lugar de XPS?
+Por supuesto. Reemplace `new XpsDevice()` por `new PdfDevice()` y ajuste la ruta de salida en consecuencia.
 
-**Q: ¿Necesito recompilar el archivo de formato después de cada cambio?**  
-A: Sí. Cualquier modificación a macros o configuraciones del motor requiere volver a ejecutar `tex -ini` para generar un nuevo archivo `.fmt`.
+### ¿Necesito recompilar el archivo de formato después de cada cambio?
+Sí. Cualquier modificación a macros o configuraciones del motor requiere volver a ejecutar `tex -ini` para generar un nuevo archivo `.fmt`.
 
 ## Conclusión
 
@@ -191,20 +187,12 @@ Aspose.TeX para .NET ofrece una **solución robusta y de alto rendimiento para l
 
 ---
 
-**Last Updated:** 2026-10-19  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**Última actualización:** 2026-10-19  
+**Probado con:** Aspose.TeX 24.11 for .NET  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 
 - [Obtener flujo de archivo TeX (C#) usando Aspose.TeX API Directorio de entrada requerido](/tex/net/advanced-io/required-input-directory-csharp/)
 - [Cómo crear PDF con Aspose.TeX para .NET – Paso a paso](/tex/net/pdf-output/)
 - [Cómo crear documento XPS .NET – Convertir TeX a salida XPS con Aspose.TeX para .NET](/tex/net/xps-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

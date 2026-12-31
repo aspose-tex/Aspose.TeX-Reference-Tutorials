@@ -57,10 +57,6 @@ url: /th/net/latex-conversion/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแปลง LaTeX เป็น PDF, PNG, SVG, และ XPS
 
 ## บทนำ
@@ -183,19 +179,12 @@ A: Aspose.TeX รองรับเอกสารขนาดใหญ่ แ�
 **Q: Aspose.TeX รองรับการแปลง latex เป็น svg สำหรับกราฟิกเวกเตอร์หรือไม่?**  
 A: แน่นอน ใช้ `Save("output.svg")` หรือคลาส `SvgSaveOptions` เพื่อปรับแต่งผลลัพธ์  
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.TeX for .NET (latest release)  
-**Author:** Aspose
-
-{{< blocks/products/products-backtop-button >}}
+**อัปเดตล่าสุด:** 2026-06-19  
+**ทดสอบด้วย:** Aspose.TeX for .NET (latest release)  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [latex to pdf .net – 2 วิธีง่ายด้วย Aspose.TeX](/tex/net/latex-conversion/to-pdf/)
 - [แปลง LaTeX เป็น PNG ใน .NET ด้วย Aspose.TeX](/tex/net/latex-conversion/to-png/)
 - [สร้าง SVG จาก LaTeX ใน .NET ด้วย Aspose.TeX – คู่มือง่าย](/tex/net/latex-conversion/to-svg/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

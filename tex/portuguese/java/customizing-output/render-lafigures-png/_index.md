@@ -69,10 +69,6 @@ url: /pt/java/customizing-output/render-lafigures-png/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como gerar PNG a partir de LaTeX em Java
 
 ## Introdução
@@ -118,7 +114,6 @@ import com.aspose.tex.PngFigureRendererOptions;
 
 import util.Utils;
 ```
-```
 
 ## Como gerar PNG a partir de LaTeX usando Aspose.TeX
 
@@ -138,7 +133,6 @@ options.setBackgroundColor(Color.WHITE);
 options.setLogStream(new ByteArrayOutputStream());
 options.showTerminal(true);
 ```
-```
 
 ### Etapa 2: definir a figura LaTeX  
 
@@ -151,7 +145,6 @@ String latexFigure = "\\setlength{\\unitlength}{0.8cm}\r\n" +
                     "\\thicklines\r\n" +
                     // ... (your LaTeX figure content)
                     "\\end{picture}";
-```
 ```
 
 ### Etapa 3: renderizar e salvar  
@@ -169,7 +162,6 @@ try {
         stream.close();
 }
 ```
-```
 
 ### Etapa 4: inspecionar resultados  
 
@@ -181,7 +173,6 @@ System.out.println(options.getErrorReport());
 System.out.println();
 System.out.println("Size: " + size.getWidth() + "x" + size.getHeight());
 // ExEnd:PngLaTeXFigureRenderer
-```
 ```
 
 ## Casos de uso comuns para renderizar figuras LaTeX em PNG
@@ -230,11 +221,3 @@ A: Você pode iterar sobre uma coleção de strings LaTeX, reutilizando a mesma 
 - [Java gerar PDF a partir de LaTeX: Opções avançadas de conversão com Aspose.TeX](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [Como renderizar LaTeX para SVG em Java com Aspose.TeX](/tex/java/customizing-output/render-lafigures-svg/)
 - [Como usar arquivos ZIP para entrada e saída no Aspose.TeX Java](/tex/java/zip-archives/zip-archives-input-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

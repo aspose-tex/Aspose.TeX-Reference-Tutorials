@@ -80,10 +80,6 @@ url: /el/java/converting-lato-images/png-conversion/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PNG από LaTeX σε Java με Aspose.TeX
 
 ## Εισαγωγή
@@ -236,11 +232,11 @@ A: Μπορείτε να ζητήσετε δοκιμαστική άδεια απ
 
 ### Πρόσθετες ερωτήσεις & απαντήσεις
 
-**Q: Πώς μπορώ προγραμματιστικά να αλλάξω το χρώμα φόντου του PNG;**  
-A: Χρησιμοποιήστε `PngSaveOptions.setBackgroundColor(java.awt.Color)` πριν αναθέσετε τις επιλογές στο αντικείμενο `TeXOptions`.
+### Πώς μπορώ προγραμματιστικά να αλλάξω το χρώμα φόντου του PNG;
+Χρησιμοποιήστε `PngSaveOptions.setBackgroundColor(java.awt.Color)` πριν αναθέσετε τις επιλογές στο αντικείμενο `TeXOptions`.
 
-**Q: Είναι δυνατόν να μετατρέψετε πολλαπλά αρχεία LaTeX σε μία εκτέλεση;**  
-A: Ναι. Επανάληψη πάνω στη λίστα αρχείων σας και δημιουργία νέου `TeXJob` για κάθε αρχείο, επαναχρησιμοποιώντας το ίδιο αντικείμενο `options`.
+### Είναι δυνατόν να μετατρέψετε πολλαπλά αρχεία LaTeX σε μία εκτέλεση;
+Ναι. Επανάληψη πάνω στη λίστα αρχείων σας και δημιουργία νέου `TeXJob` για κάθε αρχείο, επαναχρησιμοποιώντας το ίδιο αντικείμενο `options`.
 
 ## Συμπέρασμα
 
@@ -257,10 +253,3 @@ A: Ναι. Επανάληψη πάνω στη λίστα αρχείων σας �
 - [How to Load Aspose.TeX License in Java – Step‑by‑Step Guide](/tex/java/managing-licenses/)
 - [Convert LaTeX to PNG - Advanced Options with Aspose.TeX for Java](/tex/java/converting-lato-images/advanced-png-conversion/)
 - [Generate Images from TeX with Aspose.TeX for Java](/tex/java/advanced-io/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

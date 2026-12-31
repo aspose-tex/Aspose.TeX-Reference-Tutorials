@@ -64,10 +64,6 @@ url: /ko/java/zip-archives/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.TeX를 사용한 Java zip 파일 읽기 – 완전 가이드
 
 ## 소개
@@ -187,20 +183,12 @@ A: 예, 엔트리를 추가하기 전에 `ZipOutputStream`에서 `setPassword`�
 **Q: ZIP 처리에 대한 고급 예제는 어디서 찾을 수 있나요?**  
 A: 공식 Aspose.TeX 문서와 Aspose 웹사이트의 샘플 프로젝트를 확인하면 다중 스레드 추출 및 맞춤형 암호화와 같은 시나리오를 확인할 수 있습니다.
 
-**Last Updated:** 2026-09-14  
-**Tested With:** Aspose.TeX for Java 23.12 (latest)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-09-14  
+**테스트 환경:** Aspose.TeX for Java 23.12 (latest)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 
 - [Java에서 Aspose.TeX로 ZIP 아카이브 만들기 – 완전 가이드](/tex/java/zip-archives/)
 - [ZIP 아카이브 입력 출력](/tex/java/zip-archives/zip-archives-input-output/)
 - [Java에서 Zip 아카이브에서 LaTeX를 PNG로 변환](/tex/java/working-with-lainputs/zip-archive-input/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

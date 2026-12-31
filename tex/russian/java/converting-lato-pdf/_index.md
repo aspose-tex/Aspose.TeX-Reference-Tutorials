@@ -67,10 +67,6 @@ url: /ru/java/converting-lato-pdf/
 weight: 20
 ---
 
-{{< blocks/products/products-backtop-button >}}
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать PDF из LaTeX в Java – пошаговое преобразование LaTeX в PDF
 
 ## Введение
@@ -161,15 +157,8 @@ A: Прямой поддержки в Aspose.TeX нет, но после кон�
 **Тестировано с:** Aspose.TeX for Java latest release  
 **Автор:** Aspose  
 
-{{< blocks/products/pf/main-container >}}
-
 ## Связанные руководства
 
 - [Java generate PDF from LaTeX: Advanced Conversion Options with Aspose.TeX](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [How to Load Aspose.TeX License in Java – Step‑by‑Step Guide](/tex/java/managing-licenses/)
 - [How to Generate PDF from TeX in Java – Java PDF Conversion](/tex/java/typesetting-tex-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

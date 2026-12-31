@@ -47,10 +47,6 @@ url: /ar/java/managing-licenses/load-license-from-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل ترخيص Aspose TeX من تدفق في Java
 
 ## مقدمة
@@ -131,17 +127,6 @@ System.out.println("License set successfully.");
 | لم يتم تطبيق الترخيص | تم إغلاق التدفق قبل `setLicense` | مرّر التدفق المفتوح مباشرة؛ لا تغلقه مسبقًا. |
 | ما زالت العلامة المائية للتقييم تظهر | ملف الترخيص قديم أو تالف | أعد تنزيل أحدث ترخيص من حساب Aspose الخاص بك. |
 
-## الأسئلة المتكررة (إضافية)
-
-**س: هل يمكنني تخزين الترخيص في متغيّر بيئي؟**  
-ج: نعم. استخرج سلسلة Base‑64 من المتغيّر، فكّ شفرتها إلى `ByteArrayInputStream`، ومرّرها إلى `setLicense`.
-
-**س: هل من الآمن تضمين ملف الترخيص داخل JAR؟**  
-ج: نعم إذا كان الـ JAR محميًا وغير موزع علنًا. استخدم `getResourceAsStream` لتحميله.
-
-**س: هل يعمل هذا النهج مع منتجات Aspose الأخرى؟**  
-ج: النمط هو نفسه لمعظم مكتبات Aspose – أنشئ كائن `License` واستدعِ `setLicense` مع تدفق.
-
 ## الأسئلة الشائعة
 
 ### س1: هل يمكنني استخدام Aspose.TeX for Java بدون ترخيص؟
@@ -158,6 +143,15 @@ System.out.println("License set successfully.");
 
 ### س5: هل تقدمون تراخيص مؤقتة؟
 ج5: نعم، يمكن الحصول على تراخيص مؤقتة [هنا](https://purchase.aspose.com/temporary-license/).
+
+### س6: هل يمكنني تخزين الترخيص في متغيّر بيئي؟
+ج6: نعم. استخرج سلسلة Base‑64 من المتغيّر، فكّ شفرتها إلى `ByteArrayInputStream`، ومرّرها إلى `setLicense`.
+
+### س7: هل من الآمن تضمين ملف الترخيص داخل JAR؟
+ج7: نعم إذا كان الـ JAR محميًا وغير موزع علنًا. استخدم `getResourceAsStream` لتحميله.
+
+### س8: هل يعمل هذا النهج مع منتجات Aspose الأخرى؟
+ج8: النمط هو نفسه لمعظم مكتبات Aspose – أنشئ كائن `License` واستدعِ `setLicense` مع تدفق.
 
 ## أسئلة متكررة إضافية
 
@@ -185,15 +179,8 @@ System.out.println("License set successfully.");
 **تم الاختبار مع:** Aspose.TeX for Java 24.11 (أحدث نسخة وقت الكتابة)  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية تحميل ترخيص Aspose.TeX في Java – دليل خطوة بخطوة](/tex/java/managing-licenses/)
 - [تعيين ترخيص مقنن لـ Aspose.TeX في Java](/tex/java/managing-licenses/set-metered-license/)
 - [إنشاء PDF من TeX في Java – تنضيد تدفق خارجي](/tex/java/typesetting-tex-to-pdf/typeset-tex-to-pdf-external-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -39,10 +39,6 @@ url: /ru/net/job-output/override-job-name-disk-output-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как захватить вывод консоли C# – переопределить имя задания и записать на диск
 
 ## Быстрые ответы
@@ -182,11 +178,3 @@ A: Документация доступна [здесь](https://reference.aspo
 - [Конвертировать TeX в PDF и переопределить имя задания – записать вывод в ZIP (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
 - [Продвинутый ввод и вывод Aspose.TeX](/tex/net/advanced-io/)
 - [Указание обязательного каталога входных файлов для Aspose.TeX (C#)](/tex/net/advanced-io/required-input-directory-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

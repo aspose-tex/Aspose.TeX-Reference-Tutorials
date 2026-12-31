@@ -37,10 +37,6 @@ url: /th/net/job-output/override-job-name-disk-output-csharp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีจับเอาต์พุตคอนโซล C# – แทนที่ชื่องานและบันทึกลงดิสก์
 
 ในบทแนะนำแบบขั้นตอนนี้คุณจะค้นพบ **how to capture console output C#** เมื่อใช้ Aspose.TeX สำหรับ .NET โดยการแทนที่ชื่องานและกำหนดเส้นทางสตรีมเทอร์มินัลไปยังไฟล์ คุณจะได้ชื่อไฟล์ที่กำหนดได้อย่างแน่นอน การรวมบันทึกที่ง่าย และพื้นฐานที่แข็งแรงสำหรับสายงาน CI/CD หรือสถานการณ์การประมวลผลแบบแบตช์
@@ -177,20 +173,12 @@ A: เอกสารพร้อมให้บริการที่ [ที
 
 ---
 
-**Last Updated:** 2026-05-20  
-**Tested With:** Aspose.TeX 24.11 for .NET  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-05-20  
+**ทดสอบด้วย:** Aspose.TeX 24.11 for .NET  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [แปลง TeX เป็น PDF และแทนที่ชื่องาน – เขียนเอาต์พุตเป็น ZIP (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
 - [การนำเข้าและส่งออกขั้นสูงของ Aspose.TeX](/tex/net/advanced-io/)
 - [ระบุโฟลเดอร์อินพุตที่จำเป็นสำหรับ Aspose.TeX (C#)](/tex/net/advanced-io/required-input-directory-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

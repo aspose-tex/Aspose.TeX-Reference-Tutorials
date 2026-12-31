@@ -46,10 +46,6 @@ url: /ko/java/customizing-output/override-job-name-zip/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 TeX를 사용해 PDF 문서를 만들고 로그를 ZIP으로 압축
 
 ## 소개
@@ -206,16 +202,9 @@ A: 커뮤니티 지원 및 공식 지원을 위해 [Aspose.TeX 포럼](https://f
 
 ---
 
-**Last Updated:** 2026-08-23  
-**Tested With:** Aspose.TeX for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
-
-
-
-
-
-
-
+**마지막 업데이트:** 2026-08-23  
+**테스트 환경:** Aspose.TeX for Java 24.11 (latest at time of writing)  
+**작성자:** Aspose  
 
 ```java
 // Finalize the output ZIP archive
@@ -227,11 +216,3 @@ A: 커뮤니티 지원 및 공식 지원을 위해 [Aspose.TeX 포럼](https://f
 - [Java에서 Aspose.TeX로 ZIP 아카이브 만들기 – 완전 가이드](/tex/java/zip-archives/)
 - [Java에서 LaTeX로 PDF 생성: Aspose.TeX 고급 변환 옵션](/tex/java/converting-lato-pdf/advanced-pdf-conversion/)
 - [Java에서 Aspose.TeX 라이선스 로드 방법 – 단계별 가이드](/tex/java/managing-licenses/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

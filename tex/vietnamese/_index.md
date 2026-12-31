@@ -52,10 +52,6 @@ url: /vi/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi LaTeX sang PDF với Aspose.TeX – hướng dẫn xử lý tài liệu
 
 Trong trung tâm toàn diện này, bạn sẽ khám phá cách **chuyển đổi LaTeX sang PDF** bằng thư viện Aspose.TeX, cùng cách hiển thị các phương trình dưới dạng PNG, SVG hoặc XPS. Dù bạn đang xây dựng công cụ desktop .NET, dịch vụ microservice Java, hay API cloud‑native, các hướng dẫn dưới đây sẽ dẫn bạn qua mọi bước—từ chuyển đổi cơ bản đến định dạng TeX nâng cao và xử lý hàng loạt. Tất cả các hướng dẫn đều đồng bộ cho cả .NET và Java, vì vậy bạn có thể chọn ngăn xếp phù hợp với dự án của mình.
@@ -80,9 +76,8 @@ Aspose.TeX có thể xử lý tài liệu lên tới **500 trang** trong khi gi�
 Aspose.TeX có thể xuất **PDF, PNG, SVG và XPS** trực tiếp từ nguồn LaTeX. Nó cũng cho phép bạn trích xuất luồng DVI trung gian để xử lý hậu kỳ tùy chỉnh. Tất cả các định dạng đầu ra đều giữ chất lượng vector và nhúng phông chữ, đảm bảo việc render nhất quán trên trình duyệt và máy in.
 
 ## Hướng dẫn Aspose.TeX cho .NET
-{{% alert color="primary" %}}
-Khám phá vô vàn khả năng của Aspose.TeX cho .NET. Từ định dạng TeX nâng cao đến chuyển đổi LaTeX liền mạch (PDF, PNG, SVG, XPS), xử lý tệp, quản lý giấy phép và hơn thế nữa, các hướng dẫn của chúng tôi giúp bạn khai thác toàn bộ tiềm năng của Aspose.TeX. Nâng cao kỹ năng phát triển .NET một cách dễ dàng và mở khóa xử lý tài liệu chính xác. Chúc lập trình vui vẻ!
-{{% /alert %}}
+> [!NOTE]
+> Khám phá vô vàn khả năng của Aspose.TeX cho .NET. Từ định dạng TeX nâng cao đến chuyển đổi LaTeX liền mạch (PDF, PNG, SVG, XPS), xử lý tệp, quản lý giấy phép và hơn thế nữa, các hướng dẫn của chúng tôi giúp bạn khai thác toàn bộ tiềm năng của Aspose.TeX. Nâng cao kỹ năng phát triển .NET một cách dễ dàng và mở khóa xử lý tài liệu chính xác. Chúc lập trình vui vẻ!
 
 Đây là một số liên kết tài nguyên hữu ích:
 
@@ -101,9 +96,8 @@ Khám phá vô vàn khả năng của Aspose.TeX cho .NET. Từ định dạng T
 - [Nhập và Xuất tệp Zip](./net/zip-file-io/)
 
 ## Hướng dẫn Aspose.TeX cho Java
-{{% alert color="primary" %}}
-Bắt đầu hành trình chuyển đổi với Aspose.TeX cho Java, nơi tích hợp liền mạch và tối ưu hoá xử lý tài liệu trở thành hiện thực. Các hướng dẫn toàn diện của chúng tôi bao gồm chuyển đổi LaTeX sang PDF, XPS và hình ảnh, tạo định dạng TeX tùy chỉnh, và I/O nâng cao trong Java. Mở khóa khả năng mạnh mẽ và nâng cao dự án Java của bạn với hướng dẫn từng bước.
-{{% /alert %}}
+> [!NOTE]
+> Bắt đầu hành trình chuyển đổi với Aspose.TeX cho Java, nơi tích hợp liền mạch và tối ưu hoá xử lý tài liệu trở thành hiện thực. Các hướng dẫn toàn diện của chúng tôi bao gồm chuyển đổi LaTeX sang PDF, XPS và hình ảnh, tạo định dạng TeX tùy chỉnh, và I/O nâng cao trong Java. Mở khóa khả năng mạnh mẽ và nâng cao dự án Java của bạn với hướng dẫn từng bước.
 
 Đây là một số liên kết tài nguyên hữu ích:
 
@@ -142,10 +136,3 @@ A: Có, API cung cấp nhật ký chi tiết và một cờ `DebugMode`. Khi b�
 **Cập nhật lần cuối:** 2026-10-25  
 **Kiểm tra với:** Aspose.TeX 2026.1 (phiên bản ổn định mới nhất)  
 **Tác giả:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

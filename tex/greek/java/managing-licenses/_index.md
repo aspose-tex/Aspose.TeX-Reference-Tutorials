@@ -77,10 +77,6 @@ url: /el/java/managing-licenses/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να φορτώσετε την άδεια aspose tex σε Java – οδηγός βήμα‑βήμα
 
 ## Εισαγωγή
@@ -236,11 +232,3 @@ if (License.isLicenseSet()) {
 - [Διαχείριση άδειας Java: Πώς να ορίσετε άδεια από αρχείο](/tex/java/managing-licenses/load-license-from-file/)
 - [Φόρτωση άδειας από ροή](/tex/java/managing-licenses/load-license-from-stream/)
 - [Ρύθμιση μετρημένης άδειας για Aspose.TeX σε Java](/tex/java/managing-licenses/set-metered-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

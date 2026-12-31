@@ -79,10 +79,6 @@ url: /zh/java/converting-lato-pdf/advanced-pdf-conversion/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中从 LaTeX 生成 PDF 的高级选项
 
 ## 介绍
@@ -269,11 +265,3 @@ if (pdfStream != null)
 - [最简 PDF 转换](/tex/java/converting-lato-pdf/simplest-pdf-conversion/)
 - [排版 Tex 为 PDF](/tex/java/typesetting-tex-to-pdf/)
 - [自定义输出](/tex/java/customizing-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

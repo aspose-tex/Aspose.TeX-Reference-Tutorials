@@ -37,10 +37,6 @@ url: /nl/net/pdf-output/typeset-tex-to-pdf/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converteer TeX naar PDF in .NET
 
 ## Introductie
@@ -195,25 +191,26 @@ A4: Je kunt hulp zoeken en deelnemen aan de community op het [Aspose.TeX‑forum
 **Direct answer:** Een tijdelijke licentie verwijdert het evaluatiewatermerk en wordt aanbevolen voor geautomatiseerde test‑pipelines.
 A5: Je kunt een tijdelijke licentie voor testdoeleinden verkrijgen via [deze link](https://purchase.aspose.com/temporary-license/).
 
-## Veelgestelde vragen
-
-**Q: Hoe genereer ik **PDF van TeX** met aangepaste paginagrootte?**  
+### Q6: Hoe genereer ik
+PDF van TeX** met aangepaste paginagrootte?**
 **Direct answer:** Stel de `PageSize`‑eigenschap in op `PdfSaveOptions` (bijv. `options.PageSize = PageSize.A4`) voordat je de conversie uitvoert.  
 A: Stel de `PageSize`‑eigenschap in op `PdfSaveOptions` voordat je de job uitvoert.
 
-**Q: Kan ik **TeX naar PDF** direct naar een geheugen‑stream exporteren?**  
+### Q7: Kan ik
+TeX naar PDF** direct naar een geheugen‑stream exporteren?**
 **Direct answer:** Ja – vervang de bestands‑gebaseerde `File.Open`‑aanroep door een `MemoryStream` en geef deze door aan `PdfDevice`; de resulterende PDF‑bytes kunnen vervolgens via HTTP worden verzonden of in een database worden opgeslagen.  
 A: Ja—vervang eenvoudig de bestands‑gebaseerde `File.Open`‑aanroep door een `MemoryStream` en geef deze door aan `PdfDevice`.
 
-**Q: Is het mogelijk om **save PDF with options** zoals wachtwoordbeveiliging?**  
+### Q8: Is het mogelijk om
+save PDF with options** zoals wachtwoordbeveiliging?**
 **Direct answer:** Gebruik `PdfSaveOptions.EncryptionOptions` om een gebruikers‑wachtwoord, eigenaar‑wachtwoord en permissies op te geven voordat je de typeset‑methode aanroept.  
 A: Absoluut. Gebruik `PdfSaveOptions` om `EncryptionOptions` te specificeren en een gebruikers‑wachtwoord te definiëren.
 
-**Q: Welke prestaties kan ik verwachten voor een TeX‑bestand van 200 pagina's?**  
+### Q9: Welke prestaties kan ik verwachten voor een TeX‑bestand van 200 pagina's?
 **Direct answer:** Op een standaard 2 GHz server verwerkt Aspose.TeX een document van 200 pagina's in ongeveer **22 seconden**, met minder dan **150 MB** RAM.  
 A: Op een standaard 2 GHz server verwerkt Aspose.TeX een document van 200 pagina's in ongeveer 22 seconden, met minder dan 150 MB RAM.
 
-**Q: Ondersteunt Aspose.TeX Unicode‑tekens en rechts‑naar‑links talen?**  
+### Q10: Ondersteunt Aspose.TeX Unicode‑tekens en rechts‑naar‑links talen?
 **Direct answer:** Ja, de engine ondersteunt volledig Unicode en RTL‑scripts zoals Arabisch en Hebreeuws, en behoudt correcte glyph‑vormgeving en lay‑out.  
 A: Ja, de engine ondersteunt volledig Unicode en RTL‑scripts zoals Arabisch en Hebreeuws, en behoudt correcte glyph‑vormgeving en lay‑out.
 
@@ -237,11 +234,3 @@ In deze tutorial hebben we alles behandeld wat je nodig hebt om **TeX naar PDF**
 - [latex naar pdf .net – 2 eenvoudige methoden met Aspose.TeX](/tex/net/latex-conversion/to-pdf/)
 - [Hoe TeX naar XPS-output te converteren met Aspose.TeX voor .NET](/tex/net/xps-output/)
 - [TeX naar PDF converteren en job‑naam overschrijven – output naar ZIP schrijven (C#)](/tex/net/job-output/override-job-name-zip-output-csharp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

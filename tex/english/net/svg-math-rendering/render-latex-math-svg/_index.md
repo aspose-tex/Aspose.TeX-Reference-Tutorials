@@ -36,10 +36,6 @@ schemas:
     answer: Yes, you can explore more examples in the [Aspose.TeX documentation](https://reference.aspose.com/tex/net/).
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert LaTeX to SVG in .NET with Aspose.TeX
 
 ## Introduction
@@ -181,8 +177,6 @@ A: Obtain a temporary license from the [temporary license page](https://purchase
 **Q: Are there any example tutorials available in the documentation?**  
 A: Yes, you can explore more examples in the [Aspose.TeX documentation](https://reference.aspose.com/tex/net/).
 
-
-
 ## Conclusion
 
 You’ve now learned how to **convert LaTeX to SVG** using Aspose.TeX for .NET. This workflow lets you **render LaTeX as SVG**, **generate SVG from LaTeX**, and **output LaTeX equation SVG** with precise styling and instant scalability—perfect for any application that demands high‑quality mathematical graphics.
@@ -205,10 +199,3 @@ System.Console.Out.WriteLine(options.ErrorReport);
 System.Console.Out.WriteLine();
 System.Console.Out.WriteLine("Size: " + size);
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

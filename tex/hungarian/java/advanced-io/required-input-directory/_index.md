@@ -36,7 +36,7 @@ schemas:
     text: If your project contains multiple TeX sources, you can fetch them all at
       once. This call returns an array of file names that match the given extension.
   - name: Close the Input Directory
-    text: Always release resources after processing to avoid memory leaks. CODE_BLOCK_PLACEHOLDER_6_END
+    text: Always release resources after processing to avoid memory leaks.
   type: HowTo
 - questions:
   - answer: It tells Aspose.TeX where to look for all TeX source files and related
@@ -58,10 +58,6 @@ title: Hogyan olvassuk a TeX – Bemeneti könyvtár beállítása Java útmutat
 url: /hu/java/advanced-io/required-input-directory/
 weight: 10
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Beállítási bemeneti könyvtár Java – Útmutató az Aspose.TeX for Java használatához
 
@@ -148,8 +144,6 @@ inputDirectory.close();
 ### 5. lépés: A bemeneti könyvtár bezárása
 Mindig szabadítsa fel az erőforrásokat a feldolgozás után, hogy elkerülje a memória szivárgásokat.
 
-CODE_BLOCK_PLACEHOLDER_6_END
-
 ## Hogyan olvassuk a tex fájlokat az Aspose.TeX segítségével?
 
 A **how to read tex** fájlokhoz egyszerűen hívja meg a `getFile`-t a `RequiredInputDirectory` példányán, hogy egy `java.io.InputStream`-et kapjon. Adja át ezt a streamet a TeX parsernek vagy bármely egyedi feldolgozási logikának. Ez a megközelítés mind egyetlen fájlra, mind kötegelt esetekre működik, és tiszteletben tartja a korábban beállított könyvtárat.
@@ -188,10 +182,3 @@ A vásárláshoz látogassa meg a vásárlási oldalt [here](https://purchase.as
 - [ZIP fájl olvasása Java-val az Aspose.TeX segítségével – Teljes útmutató](/tex/java/zip-archives/)
 - [LaTeX konvertálása PNG-re – LaTeX bemeneti fájlok kezelése fájlrendszerekből Java-ban](/tex/java/working-with-lainputs/file-system-input/)
 - [Hogyan töltse be az Aspose.TeX licencet Java-ban – Lépésről‑lépésre útmutató](/tex/java/managing-licenses/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

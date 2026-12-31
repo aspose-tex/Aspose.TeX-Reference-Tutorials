@@ -57,10 +57,6 @@ url: /es/net/latex-conversion/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversión de LaTeX a PDF, PNG, SVG y XPS
 
 ## Introducción
@@ -185,18 +181,12 @@ A: Absolutamente. Usa `Save("output.svg")` o la clase `SvgSaveOptions` para afin
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.TeX for .NET (latest release)  
-**Author:** Aspose
-
-{{< blocks/products/products-backtop-button >}}
+**Última actualización:** 2026-06-19  
+**Probado con:** Aspose.TeX for .NET (latest release)  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 
 - [latex to pdf .net – 2 Métodos fáciles con Aspose.TeX](/tex/net/latex-conversion/to-pdf/)
 - [Convertir LaTeX a PNG en .NET con Aspose.TeX](/tex/net/latex-conversion/to-png/)
 - [Crear SVG desde LaTeX en .NET con Aspose.TeX – Guía fácil](/tex/net/latex-conversion/to-svg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

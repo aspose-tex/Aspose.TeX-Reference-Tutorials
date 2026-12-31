@@ -8,10 +8,6 @@ url: /ar/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل LaTeX إلى PDF باستخدام Aspose.TeX لـ .NET
 
 ## مقدمة
@@ -105,12 +101,6 @@ weight: 10
 اكتشف إتقان توليد المستندات باستخدام Aspose.TeX لـ .NET. تعلم إنشاء صيغ TeX مخصصة بسهولة في هذا الدرس الشامل.
 ### [Zip File Input and Output](./zip-file-io/)
 اكتشف إمكانات Aspose.TeX لـ .NET من خلال دروس إدخال وإخراج ملفات Zip. استكشف معالجة ملفات ZIP، ومعالجة المستندات لتطبيقاتك.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## الأسئلة المتداولة
 

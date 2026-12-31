@@ -32,10 +32,6 @@ url: /hi/net/latex-conversion/to-xps/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # LaTeX को XPS में .NET – Aspose.TeX के साथ आसान रूपांतरण
 
 ## परिचय
@@ -241,9 +237,3 @@ A: हाँ, Aspose.TeX उदाहरण **[here](https://github.com/aspose-t
 - [LaTeX को XPS में .NET में कैसे रूपांतरित करें – Aspose.TeX के साथ आसान रूपांतरण](/tex/net/latex-conversion/to-xps/)
 - [TeX को XPS आउटपुट में Aspose.TeX for .NET के साथ कैसे रूपांतरित करें](/tex/net/xps-output/)
 - [Aspose.TeX के साथ XPS दस्तावेज़ बनाएं – फ़ाइल इनपुट और आउटपुट](/tex/net/file-input-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

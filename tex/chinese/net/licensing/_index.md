@@ -43,10 +43,6 @@ url: /zh/net/licensing/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 加载 Aspose.TeX 许可证 – 管理 Aspose.TeX 许可证
 
 ## 介绍
@@ -138,8 +134,3 @@ Aspose.TeX 提供的 `License` 类用于加载和应用许可证文件或流。
 - [加载许可证 C# – 从文件加载 Aspose.TeX 许可证](/tex/net/licensing/load-license-from-file-csharp/)
 - [如何在 Aspose.TeX 中从流加载许可证 (C#)](/tex/net/licensing/load-license-from-stream-csharp/)
 - [如何为 Aspose.TeX 设置许可证 (C#)](/tex/net/licensing/set-metered-license-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

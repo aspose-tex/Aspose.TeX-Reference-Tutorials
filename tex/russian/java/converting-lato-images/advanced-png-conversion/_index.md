@@ -71,10 +71,6 @@ url: /ru/java/converting-lato-images/advanced-png-conversion/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертировать LaTeX в PNG с расширенными опциями с помощью Aspose.TeX for Java
 
 ## Введение
@@ -248,11 +244,3 @@ Aspose.TeX for Java даёт Java‑разработчикам возможно�
 - [Как конвертировать LaTeX в изображения с помощью Aspose.TeX for Java](/tex/java/advanced-io/)
 - [Конвертировать LaTeX в PNG — обработка входных файлов LaTeX из файловой системы в Java](/tex/java/working-with-lainputs/file-system-input/)
 - [Конвертировать TeX в PNG с потоковым вводом и обработкой терминала в Java](/tex/java/advanced-io/stream-input-image-output/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

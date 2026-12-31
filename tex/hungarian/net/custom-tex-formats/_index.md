@@ -10,10 +10,6 @@ url: /hu/net/custom-tex-formats/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre egyedi TeX formátumokat az Aspose.TeX for .NET segítségével
 
 ## Introduction
@@ -87,13 +83,6 @@ A: A lefordított formátum általában néhány megabájt; tartsa a makródefin
 
 **K: Támogatja az Aspose.TeX a PDF/A vagy más megfelelőségi szabványokat?**  
 A: Igen, beállíthatja a kimeneti renderert, hogy PDF/A‑1b, PDF/A‑2u és más megfelelőségi formátumokat állítson elő.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

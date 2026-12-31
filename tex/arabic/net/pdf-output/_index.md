@@ -67,10 +67,6 @@ url: /ar/net/pdf-output/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء PDF باستخدام Aspose.TeX لـ .NET – خطوة بخطوة  
 
 ## مقدمة  
@@ -174,18 +170,11 @@ PdfSaveOptions يكوّن إعدادات مخرجات PDF مثل تضمين ال
 **س: هل يمكن تضمين الخطوط في PDF المُولد؟**  
 ج: نعم، اضبط خيار `EmbedFonts` في `PdfSaveOptions` لتضمين جميع الخطوط المستخدمة.  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية كتابة الإخراج - التحكم في مخرجات Aspose.TeX](/tex/net/job-output/)
 - [تحويل LaTeX إلى PNG في .NET باستخدام Aspose.TeX](/tex/net/latex-conversion/to-png/)
 - [إدخال وإخراج Aspose.TeX المتقدم](/tex/net/advanced-io/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---  
 

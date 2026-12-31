@@ -67,10 +67,6 @@ url: /hi/net/pdf-output/
 weight: 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.TeX for .NET के साथ PDF बनाने का तरीका – चरण दर चरण  
 
 ## परिचय  
@@ -174,17 +170,11 @@ A: विस्तृत पार्सिंग जानकारी कै�
 **Q: क्या जेनरेटेड PDF में फ़ॉन्ट एम्बेड करना संभव है?**  
 A: हाँ, सभी उपयोग किए गए फ़ॉन्ट को एम्बेड करने के लिए `PdfSaveOptions` में `EmbedFonts` विकल्प सेट करें।  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल्स
 
 - [आउटपुट कैसे लिखें - Aspose.TeX जॉब आउटपुट को नियंत्रित करें](/tex/net/job-output/)
 - [Aspose.TeX के साथ .NET में LaTeX को PNG में बदलें](/tex/net/latex-conversion/to-png/)
 - [उन्नत Aspose.TeX इनपुट और आउटपुट](/tex/net/advanced-io/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---  
 

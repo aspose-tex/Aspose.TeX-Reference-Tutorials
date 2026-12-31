@@ -43,10 +43,6 @@ url: /ar/java/managing-licenses/set-metered-license/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعيين الترخيص لـ Aspose.TeX في Java
 
 ## مقدمة
@@ -158,11 +154,3 @@ new Metered().setMeteredKey(
 - [إدارة التراخيص](/tex/java/managing-licenses/)
 - [إدارة ترخيص Java: كيفية تعيين الترخيص من ملف](/tex/java/managing-licenses/load-license-from-file/)
 - [تحميل الترخيص من تدفق](/tex/java/managing-licenses/load-license-from-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

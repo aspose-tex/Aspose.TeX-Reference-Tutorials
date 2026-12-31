@@ -36,10 +36,6 @@ schemas:
       rendering engine.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Convert TeX to XPS in .NET with Aspose.TeX
 
 ## Introduction
@@ -156,22 +152,25 @@ A4: Visit the Aspose.TeX support forum [here](https://forum.aspose.com/c/tex/47)
 
 A5: Yes, you can access a free trial [here](https://releases.aspose.com/).
 
-## Frequently asked questions
+### Q6: Does the library support Unicode math symbols?
 
-**Q: Does the library support Unicode math symbols?**  
-A: Yes, Aspose.TeX fully supports Unicode, allowing you to render complex mathematical expressions without additional configuration.
+A6: Yes, Aspose.TeX fully supports Unicode, allowing you to render complex mathematical expressions without additional configuration.
 
-**Q: Can I convert multiple TeX files in a single run?**  
-A: Absolutely. Create a loop that instantiates a `TeXJob` for each source file and reuse the same `XpsDevice` settings.
+### Q7: Can I convert multiple TeX files in a single run?
 
-**Q: What is the maximum file size I can process?**  
-A: The engine can handle files up to **500 MB** while keeping memory usage under 200 MB thanks to its streaming architecture.
+A7: Absolutely. Create a loop that instantiates a `TeXJob` for each source file and reuse the same `XpsDevice` settings.
 
-**Q: Is there a way to customize page size or margins?**  
-A: Yes, the `XpsDevice` options include properties for page width, height, and margin settings.
+### Q8: What is the maximum file size I can process?
 
-**Q: Do I need to install a TeX distribution on the server?**  
-A: No external TeX distribution is required; Aspose.TeX contains its own rendering engine.
+A8: The engine can handle files up to **500 MB** while keeping memory usage under 200 MB thanks to its streaming architecture.
+
+### Q9: Is there a way to customize page size or margins?
+
+A9: Yes, the `XpsDevice` options include properties for page width, height, and margin settings.
+
+### Q10: Do I need to install a TeX distribution on the server?
+
+A10: No external TeX distribution is required; Aspose.TeX contains its own rendering engine.
 
 ---
 
@@ -179,17 +178,8 @@ A: No external TeX distribution is required; Aspose.TeX contains its own renderi
 **Tested With:** Aspose.TeX 24.11 for .NET  
 **Author:** Aspose  
 
-
-
 ## Related Tutorials
 
 - [How to Convert TeX to PDF in .NET using Aspose.TeX](/tex/net/pdf-output/typeset-tex-to-pdf/)
 - [Convert LaTeX to PNG in .NET with Aspose.TeX](/tex/net/latex-conversion/to-png/)
 - [Advanced Aspose.TeX Input and Output](/tex/net/advanced-io/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

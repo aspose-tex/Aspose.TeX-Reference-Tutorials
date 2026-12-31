@@ -41,10 +41,6 @@ url: /nl/net/zip-file-io/
 weight: 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak zip-archief en lees ZIP-bestanden met Aspose.TeX
 
 ## Introductie
@@ -133,20 +129,12 @@ A: Ja, je kunt een ZIP in update‑modus openen en items on‑the‑fly toevoege
 **Q: Welk licentiemodel geldt voor Aspose.TeX voor .NET?**  
 A: Het volgt een per‑developer of per‑server model; een gratis proefversie is beschikbaar voor evaluatie.
 
-**Last Updated:** 2026-05-30  
-**Tested With:** Aspose.TeX for .NET (latest release)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-05-30  
+**Getest met:** Aspose.TeX for .NET (latest release)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 
 - [Create XPS Document with Aspose.TeX – File Input and Output](/tex/net/file-input-output/)
 - [How to Convert TeX PDF Using Zip Files with Aspose.TeX for .NET](/tex/net/zip-file-io/zip-files-aspose-tex/)
 - [Convert LaTeX to PNG – Work with Filesystem & ZIP Inputs in Aspose.TeX for .NET](/tex/net/file-input-output/required-inputs-from-filesystem-and-zip/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
